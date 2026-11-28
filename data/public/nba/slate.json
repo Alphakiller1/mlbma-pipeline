@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-11-28",
- "generated_at_utc": "2026-11-28T12:25:01+00:00",
+ "generated_at_utc": "2026-11-28T16:54:58+00:00",
  "data_through_utc": "2026-11-28T02:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -8336,6 +8336,11 @@
      "value": 3.09
     },
     {
+     "player_id": "5174563",
+     "player_name": "Kyshawn George",
+     "value": 1.69
+    },
+    {
      "player_id": "4277905",
      "player_name": "Trae Young",
      "value": 1.69
@@ -8343,11 +8348,6 @@
     {
      "player_id": "5142718",
      "player_name": "AJ Dybantsa",
-     "value": 1.69
-    },
-    {
-     "player_id": "5174563",
-     "player_name": "Kyshawn George",
      "value": 1.69
     },
     {
@@ -12276,7 +12276,7 @@
       "player_name": "Moritz Wagner",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3150844.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 17.1,
       "ppg": 9.5,
       "height_in": 83.0,
@@ -12656,12 +12656,12 @@
     {
      "player_id": "3150844",
      "player_name": "Moritz Wagner",
-     "status": "Out",
+     "status": "Day-To-Day",
      "source": "espn",
      "reason": null,
      "detail": "Left Knee Soreness",
      "comment": "Wagner (knee) won't be available for Friday's game against Toronto.",
-     "date": "2026-11-26T21:33Z",
+     "date": "2026-11-28T13:58Z",
      "return_date": "2026-11-28",
      "value": 0.72,
      "value_recent": 0.73,
@@ -16774,13 +16774,13 @@
      "value": 0.37
     },
     {
-     "player_id": "4701225",
-     "player_name": "PJ Hall",
+     "player_id": "5061575",
+     "player_name": "Kon Knueppel",
      "value": 0.19
     },
     {
-     "player_id": "5061575",
-     "player_name": "Kon Knueppel",
+     "player_id": "4701225",
+     "player_name": "PJ Hall",
      "value": 0.19
     }
    ],
@@ -16833,10 +16833,10 @@
      "status": "Out",
      "source": "official",
      "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
+     "detail": "Left Lower Leg",
+     "comment": "Charlotte transferred Ajayi to the G League on Tuesday.",
+     "date": "2026-11-28T15:46Z",
+     "return_date": "2026-11-28",
      "value": null
     },
     {
@@ -21147,8 +21147,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Left Hamstring Strain",
-     "comment": "Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
-     "date": "2026-11-27T16:20Z",
+     "comment": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
+     "date": "2026-11-28T15:24Z",
      "return_date": "2026-12-13",
      "value": 2.66,
      "value_recent": 0.0,
@@ -33712,7 +33712,7 @@
       "player_name": "Kasparas Jakucionis",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 17.6,
       "ppg": 8.2,
       "height_in": 77.0,
@@ -34085,12 +34085,12 @@
     {
      "player_id": "5214640",
      "player_name": "Kasparas Jakucionis",
-     "status": "Out",
+     "status": "Day-To-Day",
      "source": "espn",
      "reason": null,
      "detail": "Left Ankle",
      "comment": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-     "date": "2026-11-27T17:58Z",
+     "date": "2026-11-28T13:58Z",
      "return_date": "2026-11-28",
      "value": 0.66,
      "value_recent": 0.81,
@@ -37815,7 +37815,7 @@
       "player_name": "Dean Wade",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 26.7,
       "ppg": 4.7,
       "height_in": 81.0,
@@ -38300,13 +38300,13 @@
      "value": 0.97
     },
     {
-     "player_id": "2581018",
-     "player_name": "Kentavious Caldwell-Pope",
+     "player_id": "3912848",
+     "player_name": "Dean Wade",
      "value": 0.95
     },
     {
-     "player_id": "3912848",
-     "player_name": "Dean Wade",
+     "player_id": "2581018",
+     "player_name": "Kentavious Caldwell-Pope",
      "value": 0.95
     },
     {
@@ -38379,20 +38379,6 @@
      "missed": 0
     },
     {
-     "player_id": "3912848",
-     "player_name": "Dean Wade",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Hamstring",
-     "comment": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-     "date": "2026-11-27T23:33Z",
-     "return_date": "2026-11-28",
-     "value": 0.95,
-     "value_recent": 1.04,
-     "missed": 1
-    },
-    {
      "player_id": "4871141",
      "player_name": "Ariel Hukporti",
      "status": "Out",
@@ -38405,6 +38391,20 @@
      "value": 0.94,
      "value_recent": 0.0,
      "missed": null
+    },
+    {
+     "player_id": "3912848",
+     "player_name": "Dean Wade",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Hamstring",
+     "comment": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+     "date": "2026-11-28T13:58Z",
+     "return_date": "2026-11-28",
+     "value": 0.95,
+     "value_recent": 1.04,
+     "missed": 1
     }
    ],
    "home_form": {
@@ -42650,7 +42650,7 @@
    ]
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_15AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_11_45AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -42783,5 +42783,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-11-28T12:53:14+00:00"
+ "published_at_utc": "2026-11-28T21:40:45+00:00"
 }
