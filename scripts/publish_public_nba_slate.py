@@ -239,6 +239,25 @@ def publish_evidence(source: str = EVIDENCE_SOURCE) -> bool:
         return False
 
 
+def attach_x_factor(slate: dict) -> int:
+    """The X Factor Score per side (scripts/nba_trip.py). nba-model files a
+    season under the year it ends. The slate publishes without it on failure."""
+    games = slate.get("games") or []
+    try:
+        import nba_trip
+        day = datetime.fromisoformat(str(slate.get("slate_date")))
+        built = nba_trip.build(games, day.year + (1 if day.month >= 8 else 0))
+    except Exception as exc:  # noqa: BLE001
+        print(f"::warning::NBA x factor unavailable: {exc}")
+        return 0
+    for game in games:
+        for side in ("away", "home"):
+            if built.get(game.get(side)):
+                game[side + "_x_factor"] = built[game[side]]
+    print(f"NBA x factor: {len(built)} clubs priced")
+    return len(built)
+
+
 def main() -> int:
     publish_evidence()
     now = datetime.now(timezone.utc)
@@ -264,6 +283,7 @@ def main() -> int:
                   f"{len(prev['games'])} published; keeping the published slate")
             return 0
     slate = merge_live(slate)
+    attach_x_factor(slate)
     dropped = prune_unclassified(slate)
     if dropped:
         print("::warning::NBA slate: unclassified keys dropped (classify them in "

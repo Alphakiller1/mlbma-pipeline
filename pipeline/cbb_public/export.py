@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-import gzip,json,math
+import gzip,json,math,sys
 from .data import ZONES,read,write,table
 from .. import power, predictability
 from . import pressure, resume, venues
@@ -565,6 +565,13 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
                 row[side+'_schedule']=load
                 row[side+'_rest_label']=venues.rest_label(load)
         assert_public(row);games.append(row)
+    # The X Factor Score per side (scripts/cbb_trip.py); the slate publishes without it.
+    try:
+        sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'scripts'))
+        import cbb_trip
+        print(f'  x factor: {cbb_trip.attach(games,str(as_of)[:10])} sides priced')
+    except Exception as error:  # noqa: BLE001
+        print(f'  x factor unavailable: {error}')
     through=max((c['data_through'] for (y,_),c in all_context.items() if y==current and c['data_through']),default=None)
     cutoff = min(generated, datetime.combine(date.fromisoformat(through), time(23,59,59),
                                              ZoneInfo('America/New_York'))) if through else None

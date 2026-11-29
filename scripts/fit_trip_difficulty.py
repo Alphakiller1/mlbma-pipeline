@@ -1,6 +1,7 @@
 """What a trip is worth: rest, distance and the games either side of this one.
 
     python scripts/fit_trip_difficulty.py cfb [2021 2022 2023 2024 2025 2026]
+    python scripts/fit_trip_difficulty.py nfl 2012 2013 ... 2026
 
 Walk-forward, the way scripts/cfb_strength.py is fitted: rate every team on
 the weeks before the one being predicted, predict that week's result from the
@@ -58,6 +59,40 @@ sys.path.insert(0, str(ROOT / "scripts"))
 # are most of it, and a linear term priced a 3,000 mile flight at nine points.
 MEASURED = ("rest", "miles", "tz", "letdown", "lookahead")
 FEATURES = ("sqrt_miles", "lookahead")
+# Each sport keeps the inputs that earn their place in its own held-out fit.
+# NFL, 2012-2026 regular seasons, 2,795 rated games:
+#   letdown alone                            +0.0021
+#   rest + letdown                           +0.0027   <- scored (shuffled p 0.0025)
+#   rest + tz + letdown                      +0.0032
+# Time zones add a little held out, but price a longer trip as a *better*
+# result (t +1.6): a sign nobody could defend is noise, so it is shown, not
+# scored. Previous Opponent is the line that stands on its own (t -2.6).
+#
+# NBA, 2022-2026 regular seasons, 5,240 rated games (2020 and 2021 are left
+# out: the bubble, and a season Toronto played in Tampa mostly without fans):
+#   rest, linear                             +0.0054
+#   rest capped at 4 / 3 / 2 days            +0.0063 / +0.0069 / +0.0098   <- 2 scored
+#   rest2 with any other input               worse
+#
+# CBB, 2022-2027 regular seasons, 21,783 rated games (hoopR schedules):
+#   sqrt(miles) alone                        +0.0046   <- scored (t -9.2, 6 of 6 seasons)
+#   sqrt(miles) + rest                       +0.0051
+# Rest adds a little held out but prices more rest as a *worse* result
+# (t -2.6); like the NFL's time zones it is shown, not scored.
+SPORT_FEATURES = {"cfb": FEATURES, "nfl": ("rest", "letdown"), "nba": ("rest2",), "cbb": ("sqrt_miles",)}
+# A scored feature built from a measured one: the measured row carries its points.
+DERIVED = {"miles": "sqrt_miles", "rest": "rest2"}
+SEQUENCE_NOTE = {
+    "cfb": ("Over these seasons a team between two tougher games beats expectation rather than "
+            "falling short, with or without a control for how its own last game went. The measure "
+            "is a schedule spot, not a let-down."),
+    "nfl": ("Over these seasons a club coming off a stronger opponent than this one falls short of "
+            "expectation, and one with more rest beats it. Nothing here reads a line."),
+    "nba": ("Over these seasons the schedule spot that moves an NBA result is the back-to-back; "
+            "travel, time zones and the opponents either side add nothing held out."),
+    "cbb": ("Over these seasons the schedule spot that moves a college basketball result is the "
+            "trip; rest, time zones and the opponents either side add nothing that holds up."),
+}
 RESPONSES = ("margin", "offense", "defense")
 RIDGE = 4.0
 MIN_GAMES_BEFORE = 250
@@ -71,6 +106,10 @@ def feature(side: dict, key: str):
     """One model feature from a side's measured week."""
     if key == "sqrt_miles":
         return None if side.get("miles") is None else math.sqrt(max(float(side["miles"]), 0.0))
+    if key == "rest2":
+        # Rest capped at two days: in the NBA the effect is the back-to-back,
+        # and a straight line would price an All-Star break at six points.
+        return None if side.get("rest") is None else min(float(side["rest"]), 2.0)
     return side.get(key)
 
 
@@ -130,7 +169,159 @@ def cfb_places() -> dict[str, dict]:
     return places
 
 
-ADAPTERS = {"cfb": (cfb_games, cfb_places)}
+NFL_GAMES = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
+# nflverse codes the schedule uses for clubs the venue table keys differently,
+# and the three homes a club has since left. A club's home is a city fact, so
+# the Rams' and Chargers' temporary LA buildings sit with their current ones.
+NFL_CODE = {"LA": "LAR", "WAS": "WSH"}
+NFL_FORMER_HOMES = {
+    "OAK": {"lat": 37.7516, "lon": -122.2005, "timezone": "America/Los_Angeles"},
+    "SD": {"lat": 32.7831, "lon": -117.1196, "timezone": "America/Los_Angeles"},
+    "STL": {"lat": 38.6328, "lon": -90.1885, "timezone": "America/Chicago"},
+}
+
+
+def nfl_games(season: int) -> list[dict]:
+    """Regular-season finals from nflverse games.csv, one row per game."""
+    import pandas as pd
+    frame = getattr(nfl_games, "_frame", None)
+    if frame is None:
+        frame = nfl_games._frame = pd.read_csv(NFL_GAMES)
+    rows = frame[(frame["season"] == season) & (frame["game_type"] == "REG")
+                 & frame["home_score"].notna() & frame["away_score"].notna()]
+    out = []
+    for g in rows.itertuples(index=False):
+        start = f"{g.gameday}T{g.gametime if isinstance(g.gametime, str) else '13:00'}:00"
+        out.append({"season": season, "week": int(g.week), "start": start,
+                    "home": g.home_team, "away": g.away_team,
+                    "home_points": float(g.home_score), "away_points": float(g.away_score),
+                    "neutral": g.location == "Neutral"})
+    out.sort(key=lambda g: _when(g["start"]))
+    return out
+
+
+def nfl_places() -> dict[str, dict]:
+    """Each club's home city: its building in outputs/nfl_venues.py."""
+    from outputs import nfl_venues
+    codes = set(nfl_venues.HOME_VENUE) | set(NFL_CODE)
+    places = dict(NFL_FORMER_HOMES)
+    for code in codes:
+        lat, lon, zone = nfl_venues.VENUES[nfl_venues.HOME_VENUE[NFL_CODE.get(code, code)]]
+        places[code] = {"lat": lat, "lon": lon, "timezone": zone}
+    return places
+
+
+# nba-model's finals, one file per season (its season is the year it ends).
+NBA_GAMES = "https://raw.githubusercontent.com/Alphakiller1/nba-model/main/data/games/{season}_games.csv"
+# Each club's arena: (latitude, longitude, IANA zone), keyed as ESPN codes them.
+NBA_ARENAS = {
+    "ATL": (33.7573, -84.3963, "America/New_York"), "BKN": (40.6826, -73.9754, "America/New_York"),
+    "BOS": (42.3662, -71.0621, "America/New_York"), "CHA": (35.2251, -80.8392, "America/New_York"),
+    "CHI": (41.8807, -87.6742, "America/Chicago"), "CLE": (41.4965, -81.6882, "America/New_York"),
+    "DAL": (32.7905, -96.8103, "America/Chicago"), "DEN": (39.7487, -105.0077, "America/Denver"),
+    "DET": (42.3410, -83.0553, "America/Detroit"), "GS": (37.7680, -122.3877, "America/Los_Angeles"),
+    "HOU": (29.7508, -95.3621, "America/Chicago"), "IND": (39.7640, -86.1555, "America/Indiana/Indianapolis"),
+    "LAC": (33.9447, -118.3416, "America/Los_Angeles"), "LAL": (34.0430, -118.2673, "America/Los_Angeles"),
+    "MEM": (35.1382, -90.0506, "America/Chicago"), "MIA": (25.7814, -80.1870, "America/New_York"),
+    "MIL": (43.0451, -87.9172, "America/Chicago"), "MIN": (44.9795, -93.2761, "America/Chicago"),
+    "NO": (29.9490, -90.0821, "America/Chicago"), "NY": (40.7505, -73.9934, "America/New_York"),
+    "OKC": (35.4634, -97.5151, "America/Chicago"), "ORL": (28.5392, -81.3839, "America/New_York"),
+    "PHI": (39.9012, -75.1720, "America/New_York"), "PHX": (33.4457, -112.0712, "America/Phoenix"),
+    "POR": (45.5316, -122.6668, "America/Los_Angeles"), "SA": (29.4270, -98.4375, "America/Chicago"),
+    "SAC": (38.5802, -121.4997, "America/Los_Angeles"), "TOR": (43.6435, -79.3791, "America/Toronto"),
+    "UTAH": (40.7683, -111.9011, "America/Denver"), "WSH": (38.8981, -77.0209, "America/New_York"),
+}
+
+
+def nba_games(season: int) -> list[dict]:
+    """Regular-season finals for the season ending in ``season``, with a week
+    index counted from its first game so the walk-forward can step by week."""
+    import pandas as pd
+    frame = pd.read_csv(NBA_GAMES.format(season=season))
+    frame = frame[frame["home_pts"].notna() & frame["away_pts"].notna()]
+    opener = min(_when(d) for d in frame["date_utc"])
+    out = []
+    for g in frame.itertuples(index=False):
+        start = _when(g.date_utc)
+        out.append({"season": season, "week": (start - opener).days // 7 + 1, "start": g.date_utc,
+                    "home": g.home, "away": g.away,
+                    "home_points": float(g.home_pts), "away_points": float(g.away_pts),
+                    "neutral": bool(g.neutral)})
+    out.sort(key=lambda g: _when(g["start"]))
+    return out
+
+
+def nba_places() -> dict[str, dict]:
+    return {code: {"lat": lat, "lon": lon, "timezone": zone} for code, (lat, lon, zone) in NBA_ARENAS.items()}
+
+
+# Men's college basketball: ESPN's schedules as sportsdataverse's hoopR
+# archives them, the same columns pipeline/cbb_public reads (mbb_sched).
+CBB_SCHEDULE = ("https://github.com/sportsdataverse/hoopR-mbb-data/raw/main/mbb/schedules/parquet/"
+                "mbb_schedule_{season}.parquet")
+CBB_SEASONS = range(2022, 2028)
+
+
+def _cbb_schedule(season: int):
+    import pandas as pd
+    cache = _cbb_schedule.__dict__.setdefault("cache", {})
+    if season not in cache:
+        cache[season] = pd.read_parquet(CBB_SCHEDULE.format(season=season))
+    return cache[season]
+
+
+def cbb_games(season: int) -> list[dict]:
+    """Regular-season finals, teams keyed by ESPN id, weeks from the opener."""
+    frame = _cbb_schedule(season)
+    frame = frame[(frame["season_type"] == 2) & (frame["status_type_name"] == "STATUS_FINAL")
+                  & frame["home_score"].notna() & frame["away_score"].notna()]
+    opener = min(_when(d) for d in frame["start_date"])
+    out = []
+    for g in frame.itertuples(index=False):
+        start = _when(g.start_date)
+        out.append({"season": season, "week": (start - opener).days // 7 + 1, "start": g.start_date,
+                    "home": str(g.home_id), "away": str(g.away_id),
+                    "home_points": float(g.home_score), "away_points": float(g.away_score),
+                    "neutral": bool(g.neutral_site)})
+    out.sort(key=lambda g: _when(g["start"]))
+    return out
+
+
+def cbb_places() -> dict[str, dict]:
+    """Each team's home city: where most of its non-neutral home games are,
+    over the fitted seasons, geocoded through pipeline/cbb_public/venues.
+    Written once to outputs/cbb_home_places.json, which the desk reads."""
+    from collections import Counter
+    from pipeline.cbb_public import venues
+    path = ROOT / "outputs" / "cbb_home_places.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    rows, cities = [], {}
+    for season in CBB_SEASONS:
+        try:
+            frame = _cbb_schedule(season)
+        except Exception:  # noqa: BLE001 - a season not archived yet adds no homes
+            continue
+        home = frame[~frame["neutral_site"].astype(bool)]
+        for g in home[["home_id", "venue_address_city", "venue_address_state"]].itertuples(index=False):
+            key = venues.place_key(g.venue_address_city, g.venue_address_state)
+            if key:
+                cities.setdefault(str(g.home_id), Counter())[key] += 1
+                rows.append({"venue_address_city": g.venue_address_city,
+                             "venue_address_state": g.venue_address_state})
+    known = venues.load_places(rows)
+    places = {team: {**known[city], "city": city} for team, count in cities.items()
+              for city in [count.most_common(1)[0][0]] if known.get(city)}
+    path.write_text(json.dumps(places, indent=1, sort_keys=True), encoding="utf-8")
+    return places
+
+
+ADAPTERS = {"cfb": (cfb_games, cfb_places), "nfl": (nfl_games, nfl_places), "nba": (nba_games, nba_places),
+            "cbb": (cbb_games, cbb_places)}
+# Games a season must have played before its next week is rated. College has
+# ~800 FBS games a season; the NFL plays 16 a week, so it starts at week 4;
+# the NBA plays ~50 a week, so it starts in its fourth week.
+MIN_GAMES = {"cfb": MIN_GAMES_BEFORE, "nfl": 48, "nba": 150, "cbb": 600}
 
 
 # --------------------------------------------------------------------------
@@ -195,14 +386,15 @@ def _schedule(games: list[dict]) -> dict[str, list[tuple]]:
 def rows_for(sport: str, season: int, places: dict) -> list[dict]:
     from pipeline.cbb_public import venues
     games = ADAPTERS[sport][0](season)
-    if len(games) < MIN_GAMES_BEFORE:
+    floor = MIN_GAMES.get(sport, MIN_GAMES_BEFORE)
+    if len(games) < floor:
         return []
     teams = sorted({g["home"] for g in games} | {g["away"] for g in games})
     schedule = _schedule(games)
     out = []
     for week in sorted({g["week"] for g in games}):
         before = [g for g in games if g["week"] < week]
-        if len(before) < MIN_GAMES_BEFORE:
+        if len(before) < floor:
             continue
         net, hfa, offense, defense, home_points, league = _ratings(before, teams)
         for g in (x for x in games if x["week"] == week):
@@ -346,7 +538,7 @@ def _rejected(rows: list[dict]) -> dict:
     base, *_ = _held_out(rows, list(FEATURES))
     out = {"scored_alone": round(base, 4)}
     for key in MEASURED:
-        if key in FEATURES or (key == "miles" and "sqrt_miles" in FEATURES):
+        if key in FEATURES or DERIVED.get(key) in FEATURES:
             continue
         added, *_ = _held_out(rows, list(FEATURES) + [key])
         out[key] = {"held_out_r2_with_it": round(added, 4),
@@ -372,10 +564,12 @@ def _held_out(rows: list[dict], keys: list[str]):
 
 
 def main(argv: list[str]) -> int:
+    global FEATURES
     sport = (argv[0] if argv else "cfb").lower()
     if sport not in ADAPTERS:
         print(f"no adapter for {sport}; have {sorted(ADAPTERS)}")
         return 2
+    FEATURES = SPORT_FEATURES[sport]
     seasons = [int(x) for x in argv[1:]] or list(range(2021, datetime.now().year + 1))
     places = ADAPTERS[sport][1]()
     print(f"{sport}: {len(places)} teams placed")
@@ -400,10 +594,7 @@ def main(argv: list[str]) -> int:
                    "fitted on the home-minus-away difference; points scored and allowed are fitted per side. "
                    "Each season is scored by weights fitted on the other seasons." % (
                        ", ".join(str(s) for s in seasons))),
-               "sequence_note": (
-                   "Over these seasons a team between two tougher games beats expectation rather than "
-                   "falling short, with or without a control for how its own last game went. The measure "
-                   "is a schedule spot, not a let-down.")}
+               "sequence_note": SEQUENCE_NOTE[sport]}
     out = ROOT / "outputs" / f"trip_difficulty_{sport}.json"
     out.write_text(json.dumps(payload, indent=1), encoding="utf-8")
     print(f"\nwrote {out.relative_to(ROOT)}")

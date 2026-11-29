@@ -1202,6 +1202,7 @@ def nfl_producer_from_espn(payload: dict, injuries: dict | None = None,
         return windows or None
     special_teams = context.get("special_teams") or {}
     strength = context.get("strength") or {}
+    x_factor = context.get("x_factor") or {}
 
     def special_for(club: str) -> dict | None:
         windows = {window: clubs.get(club) for window, clubs in special_teams.items() if clubs.get(club)}
@@ -1393,6 +1394,8 @@ def nfl_producer_from_espn(payload: dict, injuries: dict | None = None,
             "home_special_teams": special_for(home_abbr),
             "away_strength": strength.get(away_abbr),
             "home_strength": strength.get(home_abbr),
+            "away_x_factor": x_factor.get(away_abbr),
+            "home_x_factor": x_factor.get(home_abbr),
             "away_run_game": run_game.get(away_abbr),
             "home_run_game": run_game.get(home_abbr),
             "away_defenders_current": defenders_current.get(away_abbr),
@@ -1729,6 +1732,13 @@ def publish_nfl() -> bool:
         for warning in practice.get("warnings", []):
             print(f"  WARNING {warning}")
         injuries = fetch_nfl_injuries(pairs, practice=practice, fixtures=fixtures)
+        # The X Factor Score: what this week's spot is worth (scripts/nfl_trip.py).
+        try:
+            from scripts import nfl_trip
+            context["x_factor"] = nfl_trip.build(season)
+            print(f"  nfl x factor: {len(context['x_factor'])} clubs priced this week")
+        except Exception as exc:  # noqa: BLE001 - the slate still publishes without it
+            print(f"  WARNING nfl x factor unavailable: {exc}")
         try:
             evidence = nfl_player_evidence.load(season)
         except Exception as exc:  # noqa: BLE001

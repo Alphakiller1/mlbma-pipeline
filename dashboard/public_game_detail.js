@@ -106,10 +106,10 @@
     projection: 'target', clash: 'football', players: 'users',
     efficiency: 'trend', quarterbacks: 'football', coverage: 'target', looks: 'target',
     rushing: 'football', trenches: 'users', receivers: 'users', strength: 'gauge', 'cfb-strength': 'gauge', 'position-coverage': 'target', redzone: 'target',
-    tendencies: 'lineup', 'game-log': 'calendar', regression: 'trend', pace: 'trend',
+    tendencies: 'lineup', 'game-log': 'calendar', regression: 'trend', 'x-factor': 'calendar', pace: 'trend',
     'cfb-efficiency': 'trend', 'cfb-passing': 'football', 'cfb-rushing': 'football',
     'cfb-rushers': 'users', 'cfb-quarterbacks': 'football', 'cfb-situational': 'target',
-    'cfb-game-log': 'calendar', 'cfb-pace': 'trend', 'cfb-regression': 'trend', 'cfb-schedule': 'calendar', 'cfb-x-factor': 'calendar', 'cfb-availability': 'whistle',
+    'cfb-game-log': 'calendar', 'cfb-pace': 'trend', 'cfb-regression': 'trend', 'cfb-schedule': 'calendar', 'cfb-x-factor': 'calendar', 'nba-x-factor': 'calendar', 'cfb-availability': 'whistle',
     'cfb-special': 'target',
     'nba-ratings': 'gauge', 'nba-efficiency': 'trend', 'nba-shooting': 'target',
     'nba-rotation': 'users', 'nba-availability': 'whistle', 'nba-game-log': 'calendar',
@@ -119,7 +119,7 @@
     'nba-player-bio': 'users', 'nba-schedule': 'plane', 'nba-edge-map': 'target', 'nba-fingerprint': 'lineup',
     'nba-tape': 'gauge', 'nba-aging': 'trend', 'nba-shot-maps': 'target', 'nba-onfloor': 'users',
     'special-teams': 'football', situational: 'target', penalties: 'target', 'cfb-penalties': 'target', 'cfb-receivers': 'users', 'cfb-defenders': 'users',
-    'cbb-resume': 'gauge', 'cbb-regression': 'trend', 'cbb-schedule': 'plane',
+    'cbb-resume': 'gauge', 'cbb-regression': 'trend', 'cbb-schedule': 'plane', 'cbb-x-factor': 'calendar',
     'nba-lineups': 'lineup', 'nba-splits': 'trend'
   };
 
@@ -5970,7 +5970,7 @@ function seasonToggle(game) {
 
   var NFL_TABS = [
     ['units', 'Units', ['power', 'strength', 'efficiency', 'dvoa', 'predictability']],
-    ['games', 'Games', ['game-log', 'regression']],
+    ['games', 'Games', ['game-log', 'regression', 'x-factor']],
     ['passing', 'Passing', ['quarterbacks', 'coverage', 'looks']],
     ['rushing', 'Rushing', ['run-game', 'trenches', 'rushing']],
     ['receiving', 'Receiving', ['position-coverage', 'receivers']],
@@ -6538,6 +6538,9 @@ function seasonToggle(game) {
 
       section('regression', 'Regression Watch', 'Kicking, Fumble Luck And One-Score Games',
         nflRegressionBody(sport, game, undefined)),
+
+      section('x-factor', 'X Factor Score', 'Rest And Schedule Spot · Fitted On 2012-2026',
+        nflXFactorBody(sport, game)),
 
       section('quarterbacks', 'Quarterbacks', 'Season Line And Splits By Defensive Look',
         nflDuo(nflBackPanel, sport, game, 'QB')),
@@ -7376,12 +7379,17 @@ function seasonToggle(game) {
     return (value < 0 ? '−' : '+') + Math.abs(Number(value)).toFixed(1);
   }
 
-  function xFactorSpotCell(block) {
+  // Football ranks a spot among the week's games; basketball among the day's.
+  function xFactorDaily(sport) { return sport === 'nba' || sport === 'cbb'; }
+
+  function xFactorSpotCell(block, sport) {
     if (!block || block.score == null) return '<td class="num ca-vs-none">Not Priced</td>';
     var place = block.place;
     var tone = place ? rankTone(place.rank, place.of) : '';
-    var words = place ? place.rank + ordinal(place.rank) + ' of ' + place.of + ' this week' : '';
-    var title = 'Points of margin this week’s spot is worth, against the league’s average week' +
+    var daily = xFactorDaily(sport);
+    var words = place ? place.rank + ordinal(place.rank) + ' of ' + place.of + (daily ? ' today' : ' this week') : '';
+    var title = (daily ? 'Points of margin this game’s spot is worth, against the league’s average game'
+      : 'Points of margin this week’s spot is worth, against the league’s average week') +
       (words ? ' · ' + words : '') +
       ' · held-out R² ' + block.fit.held_out_r2 + ' over ' + block.fit.games + ' games';
     return '<td class="num" title="' + esc(title) + '"><span class="' + tone + '">' +
@@ -7400,10 +7408,12 @@ function seasonToggle(game) {
       (unit.stands_alone ? '' : '<small class="ca-qb-volume">Share Only</small>') + '</td>';
   }
 
-  function xFactorInputCell(part) {
+  function xFactorInputCell(part, sport) {
     if (!part || part.value == null) {
-      return '<td class="num ca-vs-none">' + esc(part && part.key === 'lookahead' ?
-        'No Next Game' : 'Not Measured') + '</td>';
+      // Football's missing next game is the end of the schedule; a basketball
+      // one is opponent ratings not yet measurable.
+      return '<td class="num ca-vs-none">' + esc(part && part.key === 'lookahead' &&
+        (sport === 'cfb' || sport === 'nfl') ? 'No Next Game' : 'Not Measured') + '</td>';
     }
     var shown = part.unit === 'miles' ? Math.round(part.value).toLocaleString() :
       part.unit === 'rating' ? xFactorPoints(part.value) : String(part.value);
@@ -7416,19 +7426,44 @@ function seasonToggle(game) {
   }
 
   function cfbXFactorBody(sport, game) {
+    return xFactorBody(sport, game, cfbName, 'School', ' ca-cfb-panel');
+  }
+
+  // NFL and NBA: the same score, each fitted on the league's own games
+  // (scripts/nfl_trip.py, scripts/nba_trip.py).
+  function nflXFactorBody(sport, game) {
+    return xFactorBody(sport, game, nflNick, 'Club', '');
+  }
+
+  function nbaXFactorBody(sport, game) {
+    return xFactorBody(sport, game, deskName, 'Club', ' ca-cfb-panel');
+  }
+
+  // CBB (scripts/cbb_trip.py): neutral sites are not priced, and say so.
+  function cbbXFactorBody(sport, game) {
+    if (game.neutral && !game.away_x_factor && !game.home_x_factor) {
+      return '<section class="ca-form-panel ca-cfb-panel"><h3>' +
+        esc(deskName(sport, game, 'away') + ' vs ' + deskName(sport, game, 'home') + ' X Factor Score') + '</h3>' +
+        pending('Neutral-site games are not priced: the X Factor is fitted on home and away games.') +
+        '</section>';
+    }
+    return xFactorBody(sport, game, deskName, 'Team', ' ca-cfb-panel');
+  }
+
+  function xFactorBody(sport, game, nameOf, rowLabel, panelClass) {
     var blocks = ['away', 'home'].map(function (side) { return game[side + '_x_factor']; });
-    var head = '<section class="ca-form-panel ca-cfb-panel"><h3>' +
-      esc(cfbName(sport, game, 'away') + ' vs ' + cfbName(sport, game, 'home') + ' X Factor Score') +
+    var head = '<section class="ca-form-panel' + panelClass + '"><h3>' +
+      esc(nameOf(sport, game, 'away') + ' vs ' + nameOf(sport, game, 'home') + ' X Factor Score') +
       '</h3>';
     if (!blocks.some(Boolean)) {
       return head + pending('The X Factor Score is not published for this matchup yet.') + '</section>';
     }
     var spot = ['away', 'home'].map(function (side) {
       var block = game[side + '_x_factor'];
-      return '<tr><td>' + esc(cfbName(sport, game, side)) +
+      return '<tr><td>' + esc(nameOf(sport, game, side)) +
         (block && block.neutral ? '<small class="ca-qb-volume">Neutral Site</small>' :
           block && block.home_game ? '<small class="ca-qb-volume">At Home</small>' : '') + '</td>' +
-        xFactorSpotCell(block) +
+        xFactorSpotCell(block, sport) +
         xFactorUnitCell(block, 'offense', 'Points it scores against what its offense was expected to') +
         xFactorUnitCell(block, 'defense', 'Points it allows against what its defense was expected to') +
         '</tr>';
@@ -7438,15 +7473,16 @@ function seasonToggle(game) {
       var parts = (block && block.inputs) || [];
       var byLabel = {};
       parts.forEach(function (part) { byLabel[part.label] = part; });
-      return '<tr><td>' + esc(cfbName(sport, game, side)) + '</td>' +
-        X_FACTOR_INPUTS.map(function (label) { return xFactorInputCell(byLabel[label]); }).join('') +
+      return '<tr><td>' + esc(nameOf(sport, game, side)) + '</td>' +
+        X_FACTOR_INPUTS.map(function (label) { return xFactorInputCell(byLabel[label], sport); }).join('') +
         '</tr>';
     });
     return '<div class="ca-detail-stack-inner">' + head +
-      '<div class="ca-split-block"><h4>' + esc(deskCase('This Week’s Spot')) + '</h4>' +
-      nflSplitTable(['X Factor', 'Scores', 'Allows'], spot, 'School') + '</div>' +
+      '<div class="ca-split-block"><h4>' +
+      esc(deskCase(xFactorDaily(sport) ? 'Tonight’s Spot' : 'This Week’s Spot')) + '</h4>' +
+      nflSplitTable(['X Factor', 'Scores', 'Allows'], spot, rowLabel) + '</div>' +
       '<div class="ca-split-block"><h4>' + esc(deskCase('What It Is Built From')) + '</h4>' +
-      nflSplitTable(X_FACTOR_INPUTS, built, 'School') + '</div></section></div>';
+      nflSplitTable(X_FACTOR_INPUTS, built, rowLabel) + '</div></section></div>';
   }
 
   function cfbScheduleBody(sport, game) {
@@ -8015,7 +8051,7 @@ function seasonToggle(game) {
    * ------------------------------------------------------------------ */
   var NBA_TABS = [
     ['units', 'Units', ['nba-power', 'nba-edge-map', 'nba-ratings', 'nba-efficiency', 'nba-predictability']],
-    ['games', 'Games', ['nba-game-log']],
+    ['games', 'Games', ['nba-game-log', 'nba-x-factor']],
     ['availability', 'Injuries', ['nba-availability']],
     ['rotation', 'Rotation', ['nba-rotation', 'nba-lineups']],
     ['players', 'Players', ['nba-player-types', 'nba-player-zones', 'nba-shot-maps', 'nba-player-bio']],
@@ -9219,6 +9255,8 @@ function seasonToggle(game) {
         nflDuo(cfbInjuryPanel, sport, game)),
       section('nba-game-log', 'Game Log', 'Every Game, Final And Noise-Adjusted',
         nbaGameLogs(sport, game)),
+      section('nba-x-factor', 'X Factor Score', 'Back-To-Back And Schedule Spot · Fitted On 2022-2026',
+        nbaXFactorBody(sport, game)),
       section('team-context', 'Fixture Context', 'Records, Rest And Evidence Windows',
         '<div class="ca-detail-duo">' + context('away') + context('home') + '</div>')
     ].join('') + nbaDepthSections(sport, game);
@@ -9355,7 +9393,7 @@ function seasonToggle(game) {
     ['roster','Roster',['cbb-availability','cbb-rotation','cbb-size']],
     ['games','Games',['cbb-game-log']],
     ['resume','Résumé',['cbb-resume','cbb-regression']],
-    ['context','Context',['cbb-schedule']]
+    ['context','Context',['cbb-schedule','cbb-x-factor']]
   ];
   function cbbYear(game) { return game.__cbbYear || 2027; }
   function cbbClock(game) { return scoreOrTime(game).replace(/\s+(AM|PM)\s+ET<\/strong>/,'<span class="ca-cbb-meridiem"> $1 ET</span></strong>'); }
@@ -10603,7 +10641,8 @@ function seasonToggle(game) {
       part('cbb-game-log','Game Log','Completed Games · Each Figure Ranked Against That Week',cbbGameLogs(sport,game))+
       part('cbb-resume','Résumé','NET, Quadrant Records And T-Rank',cbbResume(sport,game))+
       part('cbb-regression','Regression Watch','Shooting Luck And Close Games',cbbRegression(sport,game))+
-      part('cbb-schedule','Schedule Load','Rest, Travel And Altitude Into This Game',nflDuo(cbbSchedulePanel,sport,game));
+      part('cbb-schedule','Schedule Load','Rest, Travel And Altitude Into This Game',nflDuo(cbbSchedulePanel,sport,game))+
+      part('cbb-x-factor','X Factor Score','Travel Spot · Fitted On 2022-2027',cbbXFactorBody(sport,game));
   }
   function wireCbbControls(host,game) {
     host.addEventListener('click',function(event){
