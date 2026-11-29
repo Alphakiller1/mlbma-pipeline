@@ -5208,11 +5208,33 @@ function seasonToggle(game) {
     return html + '</section>';
   }
 
+  /* The pass-catching depth a reader asks for (owner 2026-11-28): three
+     receivers, two backs and two tight ends, each room ordered by this
+     season's targets. A quarterback's trick-play catch is not a receiving
+     line; a fullback is a back. */
+  var NFL_CATCHER_SLOTS = [['WR', 3], ['RB', 2], ['TE', 2]];
+
+  function nflCatcherSlots(players) {
+    var slotted = [];
+    NFL_CATCHER_SLOTS.forEach(function (slot) {
+      (players || []).filter(function (p) {
+        return (p.position === 'FB' ? 'RB' : p.position) === slot[0];
+      }).sort(function (a, b) { return Number(b.targets) - Number(a.targets); })
+        .slice(0, slot[1]).forEach(function (p, i) {
+          slotted.push({ key: playerNameKey(p.player_name), label: slot[0] + (i + 1), player: p });
+        });
+    });
+    return slotted;
+  }
+
   function nflCatchersPanel(sport, game, side) {
     var defSide = nflOther(side);
-    var players = availability.available(game, side, game[side + '_player_stats']).filter(function (p) {
+    var slotted = nflCatcherSlots(availability.available(game, side, game[side + '_player_stats']).filter(function (p) {
       return Number(p.targets) > 0;
-    }).sort(function (a, b) { return Number(b.targets) - Number(a.targets); });
+    }));
+    var players = slotted.map(function (s) { return s.player; });
+    var slotOf = {};
+    slotted.forEach(function (s) { slotOf[s.key] = s.label; });
     var head = '<section class="ca-form-panel"><h3>' +
       esc(nflVs(sport, game, side, 'Pass Catchers', 'Pass Defense')) + '</h3>';
     if (!players.length) return head + pending('Receiving totals are not published yet.') + '</section>';
@@ -5237,10 +5259,7 @@ function seasonToggle(game) {
         }).map(read);
       });
     }
-    // Pass catchers are receivers, tight ends and backs; a quarterback's
-    // trick-play catch is not a receiving line.
-    list = (list || []).filter(function (p) { return ['WR', 'TE', 'RB', 'FB'].indexOf(p.position) >= 0; });
-    var rows = list.map(function (p) {
+    var rows = (list || []).map(function (p) {
       var stText = availability.status(game, side, p);
       // Every row is graded (owner rule): a player under the target floor is
       // placed against the players above it; his targets are in the row.
@@ -5259,7 +5278,8 @@ function seasonToggle(game) {
       }
       var tgtG = perG(p, 'targets');
       return '<tr' + (thin ? ' class="is-thin"' : '') + '><td>' + esc(p.player_name) +
-        ' <span class="ca-lineup-player__position">' + esc(p.position) + '</span>' +
+        ' <span class="ca-lineup-player__position">' +
+        esc(slotOf[playerNameKey(p.player_name)] || p.position) + '</span>' +
         (stText ? ' <span class="ca-rank ' + (NFL_STATUS_TAG[stText] || [0, 'c-poor'])[1] + '">' +
           esc((NFL_STATUS_TAG[stText] || [stText])[0]) + '</span>' : '') +
         (thin ? ' <span class="ca-thin-tag" title="Under ' + MIN_TARGETS + ' targets: printed, not graded">Low n</span>' : '') +
@@ -5297,7 +5317,7 @@ function seasonToggle(game) {
     var mixHtml = mixRows.length
       ? '<div class="ca-split-block"><h4>Target Distribution</h4>' +
         nflMixTable('Position', [nflNick(sport, game, defSide) + ' Allow'], mixRows) + '</div>' : '';
-    return head + volume + mixHtml + nflReceiverMatrices(sport, game, side, players) + '</section>';
+    return head + volume + mixHtml + nflReceiverMatrices(sport, game, side, players, slotOf) + '</section>';
   }
 
   /* Receivers against coverage, in the quarterback table's shape: rows are the
@@ -5371,12 +5391,12 @@ function seasonToggle(game) {
     return v.toFixed(2);
   }
 
-  function nflReceiverTracking(leaders, byName, floor) {
-    // One column per receiver, the same three the coverage matrix shows.
+  function nflReceiverTracking(leaders, byName, floor, slotOf) {
+    // One column per pass catcher, the same slots the coverage matrix shows.
     var cols = leaders.map(function (k) {
       var rows = byName[k] || [];
       var withTracking = rows.filter(function (r) { return r && r.tracking; })[0];
-      return { profile: rows[0], tracking: (withTracking || {}).tracking || null };
+      return { profile: rows[0], slot: (slotOf || {})[k], tracking: (withTracking || {}).tracking || null };
     });
     if (!cols.some(function (c) { return c.tracking; })) return '';
     var body = '';
@@ -5429,7 +5449,7 @@ function seasonToggle(game) {
     var heads = cols.map(function (c) {
       var profile = c.profile || {};
       return '<th class="num">' + esc(nflSurname(profile.player_name)) + ' ' +
-        '<span class="ca-lineup-player__position">' + esc(profile.position) + '</span></th>';
+        '<span class="ca-lineup-player__position">' + esc(c.slot || profile.position) + '</span></th>';
     }).join('');
     var season = cols.reduce(function (best, c) {
       var year = c.tracking && Number(c.tracking.season);
@@ -5449,17 +5469,17 @@ function seasonToggle(game) {
     return parts[parts.length - 1] || '';
   }
 
-  function nflReceiverMatrices(sport, game, side, statRows) {
+  function nflReceiverMatrices(sport, game, side, statRows, slotOf) {
     var profiles = availability.available(game, side, game[side + '_player_coverage']);
     if (!profiles.length) return '';
-    // The leading receivers this season, by targets, who have a split profile.
+    // The slotted pass catchers (WR1-3, RB1-2, TE1-2) who have a split profile.
     var order = (statRows || []).map(function (p) { return playerNameKey(p.player_name); });
     var byName = {};
     profiles.forEach(function (p) {
       var k = playerNameKey(p.player_name);
       (byName[k] = byName[k] || []).push(p);
     });
-    var leaders = order.filter(function (k) { return byName[k]; }).slice(0, 3);
+    var leaders = order.filter(function (k) { return byName[k]; });
     if (!leaders.length) return '';
     var oppSide = nflOther(side);
     var oppScheme = game[oppSide + '_scheme'] || {};
@@ -5523,7 +5543,7 @@ function seasonToggle(game) {
       var heads = leaders.map(function (k) {
         var p = byName[k][0];
         return '<th class="num">' + esc(nflSurname(p.player_name)) + ' ' +
-          '<span class="ca-lineup-player__position">' + esc(p.position) + '</span></th>';
+          '<span class="ca-lineup-player__position">' + esc((slotOf || {})[k] || p.position) + '</span></th>';
       }).join('');
       return '<div class="ca-split-block"><h4>' + esc(title) + '</h4>' +
         '<div class="ca-lineup-scroll"><table class="ca-lineup-table ca-split-table ca-nfl-split">' +
@@ -5555,7 +5575,7 @@ function seasonToggle(game) {
     }
     // Tracking sits above the season tabs: it is this season either way, and
     // it is the only current-season read on the coverage the tabs describe.
-    return nflReceiverTracking(leaders, byName, NFL_TRACK_FLOOR) + nflSeasonViews(
+    return nflReceiverTracking(leaders, byName, NFL_TRACK_FLOOR, slotOf) + nflSeasonViews(
       switchable(combinedCols, allSeasons.join(' + '), oppScheme),
       switchable(currentCols, String(now), game[oppSide + '_scheme_current'] || {}));
   }

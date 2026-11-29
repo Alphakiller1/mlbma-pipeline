@@ -1221,12 +1221,23 @@ def nfl_producer_from_espn(payload: dict, injuries: dict | None = None,
         return re.sub(r"(?:jr|sr|ii|iii|iv)$", "",
                       re.sub(r"[^a-z0-9]", "", str(value or "").lower()))
 
+    # The pass-catching depth the matchup page reads: WR1-3, RB1-2 and TE1-2
+    # from the depth chart, whether or not the lineup card names them.
+    catcher_depth_limits = {"WR": 3, "RB": 2, "TE": 2}
+
+    def catcher_depth(team: str) -> list[dict]:
+        return [
+            player for player in players.get(team, [])
+            if int(player.get("depth_rank") or 99) <=
+            catcher_depth_limits.get(str(player.get("position") or "").upper(), 0)
+        ]
+
     def starter_coverage(team: str) -> list[dict]:
-        """Keep coverage history for the published RB/WR/TE starters only."""
+        """Keep coverage history for the RB/WR/TE starters and catcher depth only."""
         lineup = lineups.get(team) or {}
         names = {
             re.sub(r"[^a-z0-9]", "", str(player.get("name") or "").lower())
-            for player in ((lineup.get("offense") or {}).get("players") or [])
+            for player in [*((lineup.get("offense") or {}).get("players") or []), *catcher_depth(team)]
             if str(player.get("position") or "").upper() in {"RB", "WR", "TE"}
         }
         return [
@@ -1267,6 +1278,7 @@ def nfl_producer_from_espn(payload: dict, injuries: dict | None = None,
                 if str(player.get("position") or "").upper() in {"QB", "RB", "WR", "TE"}
                 and int(player.get("depth_rank") or 99) == 1
             )
+        named.update(player_key(player.get("name")) for player in catcher_depth(team))
         ids = {
             str(player.get("player_id")) for player in players.get(team, [])
             if player.get("player_id") and player_key(player.get("name")) in named
