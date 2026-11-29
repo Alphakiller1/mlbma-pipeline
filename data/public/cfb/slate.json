@@ -61221,7 +61221,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -61247,7 +61247,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.31,
             "scored": false,
             "points": null,
@@ -230676,7 +230676,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -230702,7 +230702,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.0,
             "scored": false,
             "points": null,
@@ -234794,7 +234794,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -234820,7 +234820,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.0,
             "scored": false,
             "points": null,
@@ -393261,7 +393261,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -393287,7 +393287,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -10.27,
             "scored": false,
             "points": null,
@@ -520906,7 +520906,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -520932,7 +520932,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -14.91,
             "scored": false,
             "points": null,
@@ -605330,7 +605330,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -605356,7 +605356,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -4.99,
             "scored": false,
             "points": null,
@@ -635593,7 +635593,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -635619,7 +635619,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.0,
             "scored": false,
             "points": null,
@@ -639432,7 +639432,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -639458,7 +639458,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -5.86,
             "scored": false,
             "points": null,
@@ -647598,7 +647598,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -647624,7 +647624,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 1.56,
             "scored": false,
             "points": null,
@@ -651555,7 +651555,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -651581,7 +651581,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -4.1,
             "scored": false,
             "points": null,
@@ -659185,7 +659185,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -659211,7 +659211,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.0,
             "scored": false,
             "points": null,
@@ -663079,7 +663079,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -663105,7 +663105,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 8.37,
             "scored": false,
             "points": null,
@@ -671055,7 +671055,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -671081,7 +671081,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -2.8,
             "scored": false,
             "points": null,
@@ -674791,7 +674791,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -674817,7 +674817,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 6.15,
             "scored": false,
             "points": null,
@@ -682729,7 +682729,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -682755,7 +682755,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 15.91,
             "scored": false,
             "points": null,
@@ -686721,7 +686721,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -686747,7 +686747,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -6.16,
             "scored": false,
             "points": null,
@@ -694649,7 +694649,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -694675,7 +694675,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -16.72,
             "scored": false,
             "points": null,
@@ -698466,7 +698466,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -698492,7 +698492,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -7.92,
             "scored": false,
             "points": null,
@@ -703584,7 +703584,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -703610,7 +703610,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 20.41,
             "scored": false,
             "points": null,
@@ -707580,7 +707580,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -707606,7 +707606,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -7.61,
             "scored": false,
             "points": null,
@@ -715997,7 +715997,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -716023,7 +716023,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.33,
             "scored": false,
             "points": null,
@@ -719856,7 +719856,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -719882,7 +719882,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -5.24,
             "scored": false,
             "points": null,
@@ -728035,7 +728035,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -728061,7 +728061,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -1.14,
             "scored": false,
             "points": null,
@@ -731954,7 +731954,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -731980,7 +731980,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -2.25,
             "scored": false,
             "points": null,
@@ -739949,7 +739949,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -739975,7 +739975,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -4.83,
             "scored": false,
             "points": null,
@@ -743804,7 +743804,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -743830,7 +743830,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -3.58,
             "scored": false,
             "points": null,
@@ -751834,7 +751834,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -751860,7 +751860,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 4.38,
             "scored": false,
             "points": null,
@@ -755683,7 +755683,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -755709,7 +755709,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -8.59,
             "scored": false,
             "points": null,
@@ -763546,7 +763546,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -763572,7 +763572,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -2.26,
             "scored": false,
             "points": null,
@@ -767402,7 +767402,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -767428,7 +767428,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 0.41,
             "scored": false,
             "points": null,
@@ -775016,7 +775016,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -775042,7 +775042,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -4.68,
             "scored": false,
             "points": null,
@@ -778955,7 +778955,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -778981,7 +778981,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": -16.35,
             "scored": false,
             "points": null,
@@ -786762,7 +786762,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -786788,7 +786788,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 1.02,
             "scored": false,
             "points": null,
@@ -790664,7 +790664,7 @@
           {
             "key": "lookahead",
             "label": "Next Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": null,
             "scored": true,
             "points": null
@@ -790690,7 +790690,7 @@
           {
             "key": "letdown",
             "label": "Previous Opponent",
-            "unit": "rating",
+            "unit": "rating_gap",
             "value": 16.76,
             "scored": false,
             "points": null,

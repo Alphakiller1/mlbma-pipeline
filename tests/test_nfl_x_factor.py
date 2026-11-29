@@ -80,6 +80,14 @@ class NflXFactorTests(unittest.TestCase):
     def test_too_few_games_publishes_nothing(self):
         self.assertEqual(nfl_trip.build(2026, as_of(2), frame(weeks_played=2)), {})
 
+    def test_no_restricted_word_appears_anywhere_in_a_block(self):
+        # The published-artifact check reads quoted values as well as keys:
+        # a "rating" unit label failed the deploy gate (2026-11-29).
+        import json
+        spec = json.loads((ROOT / "design" / "public_restricted_fields.json").read_text(encoding="utf-8"))
+        blob = json.dumps(nfl_trip.build(2026, as_of(12), frame()))
+        self.assertEqual([k for k in spec["forbidden_keys"] if f'"{k}"' in blob], [])
+
     def test_the_block_survives_the_public_projection(self):
         block = next(iter(nfl_trip.build(2026, as_of(12), frame()).values()))
         out = project_slate("nfl", {"games": [{"id": "nfl-x", "away": "AAA", "home": "BBB",
