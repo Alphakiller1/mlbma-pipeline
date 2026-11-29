@@ -361,7 +361,9 @@ def sized_headshot(url: str | None) -> str | None:
 # Quarterback runs three deep on purpose. The card names whoever is actually
 # taking the snap, which means walking down the chart past anyone ruled out -
 # and it can only do that if the men below the starter were published.
-DEPTH_LIMITS = {"QB": 3, "RB": 2, "WR": 3, "TE": 1}
+#
+# Tight end runs two deep so the pass-catcher tables can show TE2.
+DEPTH_LIMITS = {"QB": 3, "RB": 2, "WR": 3, "TE": 2}
 
 
 def key_players(board: dict) -> dict[str, list[dict]]:

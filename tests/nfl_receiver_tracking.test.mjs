@@ -174,6 +174,31 @@ test('a non-numeric tracking value is unavailable, not a dash', () => {
   assert.match(html, /ca-rank is-sample">44 tgt</);
 });
 
+test('pass catchers are slotted WR1-3, RB1-2, TE1-2 by targets', () => {
+  const ctx = vm.createContext({ playerNameKey: n => String(n).toLowerCase() });
+  vm.runInContext([constant('NFL_CATCHER_SLOTS'), declaration('nflCatcherSlots')].join('\n'), ctx);
+  const p = (player_name, position, targets) => ({ player_name, position, targets });
+  const slotted = vm.runInContext('nflCatcherSlots', ctx)([
+    p('QB', 'QB', 1), p('W1', 'WR', 80), p('W4', 'WR', 5), p('W3', 'WR', 20), p('W2', 'WR', 60),
+    p('R1', 'RB', 30), p('F1', 'FB', 8), p('R3', 'RB', 2), p('T2', 'TE', 9), p('T1', 'TE', 40),
+  ]);
+  // Joined: the array was built inside the vm context, so deepEqual would
+  // fail on its prototype rather than its contents.
+  assert.equal(slotted.map(s => `${s.label}:${s.player.player_name}`).join(' '),
+    'WR1:W1 WR2:W2 WR3:W3 RB1:R1 RB2:F1 TE1:T1 TE2:T2');
+});
+
+test('tracking columns carry their depth slot', () => {
+  const sandbox = vm.createContext({
+    esc: v => String(v == null ? '' : v), pctText: v => String(v), ordinal: () => 'th',
+    rankTone: () => 'c-tone', nflBadge: () => '', nflSurname: n => String(n || '').split(/\s+/).pop(),
+  });
+  vm.runInContext([constant('NFL_TRACK_GROUPS'), declaration('nflTrackNum'), declaration('nflTrackText'),
+    declaration('nflReceiverTracking')].join('\n'), sandbox);
+  const html = vm.runInContext('nflReceiverTracking', sandbox)(['k0'], { k0: [GRADED] }, 20, { k0: 'WR2' });
+  assert.match(html, /ca-lineup-player__position">WR2</);
+});
+
 test('a group whose only values are malformed is omitted, not rendered empty', () => {
   const broken = {
     player_name: 'I Broken', position: 'WR',
