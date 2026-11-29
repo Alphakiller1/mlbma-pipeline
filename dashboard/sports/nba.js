@@ -199,6 +199,8 @@
       // schedule's toll into tonight.
       mapped[side + '_profile'] = g[side + '_profile'] || null;
       mapped[side + '_schedule'] = g[side + '_schedule'] || null;
+      // The X Factor Score (scripts/nba_trip.py): what tonight's spot is worth.
+      mapped[side + '_x_factor'] = g[side + '_x_factor'] || null;
       mapped[side + '_lineup_units'] = g[side + '_lineup_units'] || null;
       mapped[side + '_splits'] = g[side + '_splits'] || null;
       mapped[side + '_rest_days'] = g[side + '_rest_days'] != null ? g[side + '_rest_days'] : null;

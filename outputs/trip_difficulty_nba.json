@@ -1,0 +1,124 @@
+{
+ "sport": "nba",
+ "seasons": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "games": 5240,
+ "features": [
+  "rest2"
+ ],
+ "measured": [
+  "rest",
+  "miles",
+  "tz",
+  "letdown",
+  "lookahead"
+ ],
+ "not_scored": {
+  "scored_alone": 0.0098,
+  "miles": {
+   "held_out_r2_with_it": 0.0095,
+   "helps": false
+  },
+  "tz": {
+   "held_out_r2_with_it": 0.0095,
+   "helps": false
+  },
+  "letdown": {
+   "held_out_r2_with_it": 0.0093,
+   "helps": false
+  },
+  "lookahead": {
+   "held_out_r2_with_it": 0.0095,
+   "helps": false
+  }
+ },
+ "league_mean": {
+  "tz": 0.5344,
+  "letdown": 0.005,
+  "rest2": 1.8067,
+  "miles": 534.1443,
+  "lookahead": 0.0038,
+  "rest": 2.14
+ },
+ "weights": {
+  "margin": {
+   "intercept": -0.346922,
+   "rest2": 2.89974
+  },
+  "offense": {
+   "intercept": -1.655526,
+   "home": -0.296212,
+   "rest2": 1.345341
+  },
+  "defense": {
+   "intercept": 2.670768,
+   "home": 0.291305,
+   "rest2": -1.211819
+  }
+ },
+ "fit": {
+  "margin": {
+   "held_out_r2": 0.0098,
+   "by_season": {
+    "2022": 0.0123,
+    "2023": 0.0074,
+    "2024": 0.0111,
+    "2025": 0.0158,
+    "2026": 0.0025
+   },
+   "rows": 5240,
+   "response_sd": 14.08,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": -1.79,
+    "rest2": 7.32
+   },
+   "shuffled_p": 0.0
+  },
+  "offense": {
+   "held_out_r2": 0.0017,
+   "by_season": {
+    "2022": 0.0018,
+    "2023": 0.001,
+    "2024": 0.0009,
+    "2025": 0.0042,
+    "2026": 0.0007
+   },
+   "rows": 10480,
+   "response_sd": 11.83,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": -2.84,
+    "home": -1.28,
+    "rest2": 4.29
+   },
+   "shuffled_p": 0.0
+  },
+  "defense": {
+   "held_out_r2": 0.0014,
+   "by_season": {
+    "2022": 0.0023,
+    "2023": 0.0012,
+    "2024": 0.0027,
+    "2025": 0.0006,
+    "2026": 0.0
+   },
+   "rows": 10480,
+   "response_sd": 11.83,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": 4.57,
+    "home": 1.26,
+    "rest2": -3.87
+   },
+   "shuffled_p": 0.0
+  }
+ },
+ "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+ "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out."
+}

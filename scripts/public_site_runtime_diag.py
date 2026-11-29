@@ -606,7 +606,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
               && !td.querySelector('.ca-rank')).length
           }; }""")
         check("NFL Games tab logs both clubs with a margin strip",
-              page.evaluate(shown) == "game-log,regression" and log_cells["panels"] == 2
+              page.evaluate(shown) == "game-log,regression,x-factor" and log_cells["panels"] == 2
               and log_cells["strips"] == 2 and log_cells["rows"] >= 4, str(log_cells))
         check("NFL game log grades every rate with a pill and no dash cells",
               log_cells["unpilled"] == 0 and log_cells["dashes"] == 0, str(log_cells))
