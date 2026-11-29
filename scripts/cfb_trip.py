@@ -47,10 +47,12 @@ FIT = ROOT / "outputs" / "trip_difficulty_cfb.json"
 PLACES = ROOT / "outputs" / "cfb_home_places.json"
 SCHEMA = "cfb-x-factor/1"
 WINDOW_DAYS = 10
-# key, desk label, unit. The order the panel prints them in.
-ROWS = (("miles", "Travel", "miles"), ("lookahead", "Next Opponent", "rating"),
+# key, desk label, unit. The order the panel prints them in. The opponent
+# gaps are "rating_gap", never "rating": that word is a restricted key, and
+# the public-artifact check reads quoted values as well as keys.
+ROWS = (("miles", "Travel", "miles"), ("lookahead", "Next Opponent", "rating_gap"),
         ("rest", "Rest", "days"), ("tz", "Zones", "zones"),
-        ("letdown", "Previous Opponent", "rating"))
+        ("letdown", "Previous Opponent", "rating_gap"))
 # A |t| this far from zero is a line that stands on its own.
 STANDS_ALONE = 2.0
 

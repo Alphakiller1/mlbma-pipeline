@@ -7435,9 +7435,11 @@ function seasonToggle(game) {
       return '<td class="num ca-vs-none">' + esc(part && part.key === 'lookahead' &&
         (sport === 'cfb' || sport === 'nfl') ? 'No Next Game' : 'Not Measured') + '</td>';
     }
+    // 'rating' is the unit's name in slates published before 2026-11-29.
+    var gap = part.unit === 'rating_gap' || part.unit === 'rating';
     var shown = part.unit === 'miles' ? Math.round(part.value).toLocaleString() :
-      part.unit === 'rating' ? xFactorPoints(part.value) : String(part.value);
-    var title = part.label + ' · ' + shown + ' ' + part.unit +
+      gap ? xFactorPoints(part.value) : String(part.value);
+    var title = part.label + ' · ' + shown + ' ' + (gap ? 'rating points' : part.unit) +
       (part.scored ? '' : ' · measured; it does not improve the held-out fit, so it is not scored');
     return '<td class="num" title="' + esc(title) + '">' + esc(shown) +
       (part.scored && part.points != null ?
