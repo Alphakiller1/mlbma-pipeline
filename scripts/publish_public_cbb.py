@@ -52,6 +52,19 @@ def alignment_admissible(share, published):
     return share >= published - ALIGNMENT_REGRESSION
 
 
+def rebuild_rank_payloads(staged, contexts):
+    """Make aggregate ranks describe every validated team, including skipped files."""
+    from pipeline.cbb_public.export import grade_baselines, split_matchup_ranks
+    baselines = {str(year): grade_baselines(contexts, year) for year in (2026, 2027)}
+    rebuilt = split_matchup_ranks(baselines)
+    for index, (rel, value) in enumerate(staged):
+        if rel.name == 'matchup-ranks.json':
+            staged[index] = (rel, rebuilt)
+        elif rel.name == 'teams.json':
+            staged[index] = (rel, {**value, 'grade_baselines': baselines})
+    return staged
+
+
 def validate_context(value,old=None,division=None):
     if not isinstance(value.get('identity',{}).get('name'),str):raise ValueError('Missing team identity')
     for k,n in value['rates'].items():
@@ -152,7 +165,7 @@ def publish(source):
     source=Path(source).resolve();manifest=json.loads((source/'manifest.json').read_text(encoding='utf-8'))
     if manifest.get('sport')!='cbb' or set(manifest.get('seasons',[]))!={2026,2027}:raise ValueError('Wrong competition or seasons')
     spec=json.loads(guard.CLASSIFICATION.read_text(encoding='utf-8'));restricted=json.loads(guard.RESTRICTED.read_text(encoding='utf-8'))
-    files=sorted(source.rglob('*.json'));staged=[]
+    files=sorted(source.rglob('*.json'));staged=[];contexts={}
     divisions={year:{f.stem for f in (source/str(year)/'teams').glob('*.json')} for year in (2026,2027)}
     retained_tactics={}
     for file in files:
@@ -178,6 +191,7 @@ def publish(source):
                 retained_tactics.setdefault(value['season'],[]).append(value['identity']['name'])
                 if (issues:=guard.classify_artifact(spec,value,str(file.relative_to(source)))):
                     raise ValueError(chr(10).join(issues[:40]))
+            contexts[(value['season'], file.stem)] = value
             if previous and value['season']<manifest['season']:
                 before=previous.get('observed_tactics') or {}
                 after=value.get('observed_tactics') or {}
@@ -190,17 +204,8 @@ def publish(source):
         # it had, before a retained team's published tactics were put back. The
         # ranks a reader sees must be the ranks of the evidence beside them, so
         # they are rebuilt from the staged contexts.
-        from pipeline.cbb_public.export import grade_baselines, split_matchup_ranks
-        contexts = {(int(rel.parts[0]), Path(rel).stem): value for rel, value in staged
-                    if len(rel.parts) == 3 and rel.parts[1] == 'teams'}
         if contexts:
-            baselines = {str(year): grade_baselines(contexts, year) for year in (2026, 2027)}
-            rebuilt = split_matchup_ranks(baselines)
-            for index, (rel, value) in enumerate(staged):
-                if rel.name == 'matchup-ranks.json':
-                    staged[index] = (rel, rebuilt)
-                elif rel.name == 'teams.json':
-                    staged[index] = (rel, {**value, 'grade_baselines': baselines})
+            staged = rebuild_rank_payloads(staged, contexts)
     for season,names in sorted(retained_tactics.items()):
         cohort=len(divisions.get(season) or ())
         limit=max(5,round(TACTICAL_RETENTION_SHARE*cohort))
