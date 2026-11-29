@@ -110,9 +110,21 @@ def validate_context(value,old=None,division=None):
             if not (division and new_n>=d1 and old_n>d1):
                 raise ValueError('Team game count regressed; existing publication retained')
         if old.get('players') and not value.get('players'):raise ValueError('Player coverage regressed; existing publication retained')
-        prior=old.get('observed_tactics') or {}
-        if tactics and prior.get('data_through') and (tactics.get('data_through') or '')<prior['data_through']:
+        if tactics_regressed(value,old):
             raise ValueError('Tactical evidence regressed; existing publication retained')
+
+def tactics_regressed(value,old):
+    tactics=value.get('observed_tactics');prior=(old or {}).get('observed_tactics') or {}
+    return bool(tactics and prior.get('data_through') and (tactics.get('data_through') or '')<prior['data_through'])
+
+def retain_tactics(value,old):
+    # The NCAA feed revises games after the fact; one that stops reconciling
+    # drops out and can move a team's tactical window backwards. Keep that
+    # team's published tactics rather than holding back all 365 teams.
+    if not tactics_regressed(value,old):return value
+    print(f"::warning::{value['identity']['name']}: tactics through {value['observed_tactics'].get('data_through')} "
+          f"would replace {old['observed_tactics']['data_through']}; keeping the published tactics.")
+    return {**value,'observed_tactics':old['observed_tactics']}
 
 def publish(source):
     source=Path(source).resolve();manifest=json.loads((source/'manifest.json').read_text(encoding='utf-8'))
@@ -134,6 +146,7 @@ def publish(source):
         if file.parent.name=='teams':
             old=ROOT/'data/public/cbb'/file.relative_to(source)
             previous=json.loads(old.read_text(encoding='utf-8')) if old.is_file() else None
+            value=retain_tactics(value,previous)
             validate_context(value,previous,divisions.get(value.get('season')))
             if previous and value['season']<manifest['season']:
                 before=previous.get('observed_tactics') or {}
