@@ -1,0 +1,128 @@
+{
+ "sport": "cbb",
+ "seasons": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "games": 21783,
+ "features": [
+  "sqrt_miles"
+ ],
+ "measured": [
+  "rest",
+  "miles",
+  "tz",
+  "letdown",
+  "lookahead"
+ ],
+ "not_scored": {
+  "scored_alone": 0.0046,
+  "rest": {
+   "held_out_r2_with_it": 0.0051,
+   "helps": true
+  },
+  "tz": {
+   "held_out_r2_with_it": 0.0047,
+   "helps": true
+  },
+  "letdown": {
+   "held_out_r2_with_it": 0.0047,
+   "helps": true
+  },
+  "lookahead": {
+   "held_out_r2_with_it": 0.0046,
+   "helps": false
+  }
+ },
+ "league_mean": {
+  "rest": 4.0818,
+  "miles": 217.0665,
+  "sqrt_miles": 9.4163,
+  "tz": 0.1702,
+  "lookahead": -0.1958,
+  "letdown": -0.3009
+ },
+ "weights": {
+  "margin": {
+   "intercept": -8.15863,
+   "sqrt_miles": -0.087042
+  },
+  "offense": {
+   "intercept": 2.44857,
+   "home": -6.19329,
+   "sqrt_miles": -0.03865
+  },
+  "defense": {
+   "intercept": -4.615213,
+   "home": 6.335902,
+   "sqrt_miles": 0.046222
+  }
+ },
+ "fit": {
+  "margin": {
+   "held_out_r2": 0.0046,
+   "by_season": {
+    "2022": 0.0035,
+    "2023": 0.0027,
+    "2024": 0.0041,
+    "2025": 0.0044,
+    "2026": 0.0032,
+    "2027": 0.0097
+   },
+   "rows": 21783,
+   "response_sd": 12.5,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": -41.31,
+    "sqrt_miles": -9.18
+   },
+   "shuffled_p": 0.0
+  },
+  "offense": {
+   "held_out_r2": 0.0672,
+   "by_season": {
+    "2022": 0.0638,
+    "2023": 0.0571,
+    "2024": 0.0604,
+    "2025": 0.064,
+    "2026": 0.0715,
+    "2027": 0.0867
+   },
+   "rows": 43566,
+   "response_sd": 10.82,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": 14.77,
+    "home": -34.34,
+    "sqrt_miles": -4.86
+   },
+   "shuffled_p": 0.0
+  },
+  "defense": {
+   "held_out_r2": 0.0673,
+   "by_season": {
+    "2022": 0.0638,
+    "2023": 0.0578,
+    "2024": 0.0605,
+    "2025": 0.0626,
+    "2026": 0.073,
+    "2027": 0.0863
+   },
+   "rows": 43566,
+   "response_sd": 10.82,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": -27.84,
+    "home": 35.14,
+    "sqrt_miles": 5.81
+   },
+   "shuffled_p": 0.0
+  }
+ },
+ "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026, 2027: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+ "sequence_note": "Over these seasons the schedule spot that moves a college basketball result is the trip; rest, time zones and the opponents either side add nothing that holds up."
+}

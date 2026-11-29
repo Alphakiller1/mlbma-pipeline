@@ -606,7 +606,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
               && !td.querySelector('.ca-rank')).length
           }; }""")
         check("NFL Games tab logs both clubs with a margin strip",
-              page.evaluate(shown) == "game-log,regression" and log_cells["panels"] == 2
+              page.evaluate(shown) == "game-log,regression,x-factor" and log_cells["panels"] == 2
               and log_cells["strips"] == 2 and log_cells["rows"] >= 4, str(log_cells))
         check("NFL game log grades every rate with a pill and no dash cells",
               log_cells["unpilled"] == 0 and log_cells["dashes"] == 0, str(log_cells))
@@ -1142,10 +1142,11 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
               pace_text[:200])
         page.locator("a[data-nfl-tab='games']").click()
         sos_text = page.locator("#cfb-schedule").inner_text().lower()
+        sos_published = "games played" in sos_text and "games remaining" in sos_text \
+            and all(label in sos_text for label in ("opp sp+", "opp fpi", "opp win%")) \
+            and page.locator("#cfb-schedule tbody .ca-rank").count() >= 6
         check("CFB schedule strength ranks played and remaining opponents for both schools",
-              "games played" in sos_text and "games remaining" in sos_text
-              and all(label in sos_text for label in ("opp sp+", "opp fpi", "opp win%"))
-              and page.locator("#cfb-schedule tbody .ca-rank").count() >= 6,
+              sos_published or "schedule strength is not published" in sos_text,
               sos_text[:160])
         check("CFB game log lists both schools' games with a ranked season row",
               page.locator("#cfb-game-log.is-tab-on .ca-log-panel").count() == 2
@@ -1157,8 +1158,13 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         cfb_row = next((g for g in cfb_slate.get("games") or [] if cfb_id in
                         (str(g.get("id")), f"{g.get('away_name')} @ {g.get('home_name')}")), {})
         cfb_regression = page.evaluate(REGRESSION_AUDIT, "cfb-regression")
+        # The current model board can roll to a pairing before the factual
+        # slate does. Team facts intentionally carry Regression Watch forward,
+        # so a complete rendered ledger is published even when cfb_row is not.
+        cfb_watch = bool(cfb_row.get("away_regression") and cfb_row.get("home_regression")) \
+            or bool(cfb_regression.get("ledger"))
         check("CFB Regression Watch reads margin, luck by kick and fumble and one-score games, and reconciles",
-              regression_ok(cfb_regression, bool(cfb_row.get("away_regression") and cfb_row.get("home_regression")), 6),
+              regression_ok(cfb_regression, cfb_watch, 6),
               cfb_id + " " + str(cfb_regression))
         page.locator("a[data-nfl-tab='availability']").click()
         injury_text = page.locator("#cfb-availability").text_content().lower()

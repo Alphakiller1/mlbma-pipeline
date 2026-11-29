@@ -114,6 +114,8 @@ def project_game(sport: str, game: dict) -> dict:
         "home_special_teams": game.get("home_special_teams"),
         "away_strength": game.get("away_strength"),
         "home_strength": game.get("home_strength"),
+        "away_x_factor": game.get("away_x_factor"),
+        "home_x_factor": game.get("home_x_factor"),
         "away_run_game": game.get("away_run_game"),
         "home_run_game": game.get("home_run_game"),
         "away_defenders_current": game.get("away_defenders_current"),

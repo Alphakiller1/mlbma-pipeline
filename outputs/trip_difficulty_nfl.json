@@ -1,0 +1,166 @@
+{
+ "sport": "nfl",
+ "seasons": [
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "games": 2795,
+ "features": [
+  "rest",
+  "letdown"
+ ],
+ "measured": [
+  "rest",
+  "miles",
+  "tz",
+  "letdown",
+  "lookahead"
+ ],
+ "not_scored": {
+  "scored_alone": 0.0027,
+  "miles": {
+   "held_out_r2_with_it": 0.0027,
+   "helps": false
+  },
+  "tz": {
+   "held_out_r2_with_it": 0.0032,
+   "helps": true
+  },
+  "lookahead": {
+   "held_out_r2_with_it": 0.0027,
+   "helps": false
+  }
+ },
+ "league_mean": {
+  "miles": 483.0217,
+  "rest": 7.5619,
+  "tz": 0.4916,
+  "letdown": -0.0076,
+  "lookahead": 0.0049
+ },
+ "weights": {
+  "margin": {
+   "intercept": 0.133181,
+   "rest": 0.135659,
+   "letdown": -0.076094
+  },
+  "offense": {
+   "intercept": -0.119505,
+   "home": 0.149104,
+   "rest": -0.003034,
+   "letdown": -0.098544
+  },
+  "defense": {
+   "intercept": 0.842657,
+   "home": -0.183409,
+   "rest": -0.108209,
+   "letdown": -0.023394
+  }
+ },
+ "fit": {
+  "margin": {
+   "held_out_r2": 0.0027,
+   "by_season": {
+    "2012": -0.0124,
+    "2013": 0.0029,
+    "2014": -0.002,
+    "2015": 0.0044,
+    "2016": -0.0064,
+    "2017": 0.0043,
+    "2018": 0.0025,
+    "2019": -0.0032,
+    "2020": 0.0051,
+    "2021": 0.0012,
+    "2022": 0.003,
+    "2023": 0.0089,
+    "2024": 0.0087,
+    "2025": 0.0044,
+    "2026": 0.0194
+   },
+   "rows": 2795,
+   "response_sd": 13.35,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": 0.53,
+    "rest": 1.5,
+    "letdown": -2.56
+   },
+   "shuffled_p": 0.0025
+  },
+  "offense": {
+   "held_out_r2": 0.003,
+   "by_season": {
+    "2012": -0.0051,
+    "2013": 0.0068,
+    "2014": 0.0028,
+    "2015": 0.0021,
+    "2016": 0.0006,
+    "2017": 0.0062,
+    "2018": -0.004,
+    "2019": -0.0,
+    "2020": -0.0022,
+    "2021": 0.0044,
+    "2022": 0.0072,
+    "2023": 0.012,
+    "2024": 0.0096,
+    "2025": 0.0038,
+    "2026": 0.0015
+   },
+   "rows": 5590,
+   "response_sd": 9.66,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": -0.25,
+    "home": 0.58,
+    "rest": -0.05,
+    "letdown": -4.63
+   },
+   "shuffled_p": 0.0
+  },
+  "defense": {
+   "held_out_r2": -0.0,
+   "by_season": {
+    "2012": 0.0032,
+    "2013": 0.0021,
+    "2014": -0.0093,
+    "2015": 0.0031,
+    "2016": 0.0017,
+    "2017": -0.0042,
+    "2018": -0.0027,
+    "2019": -0.0052,
+    "2020": -0.0012,
+    "2021": 0.002,
+    "2022": 0.0011,
+    "2023": 0.006,
+    "2024": 0.0015,
+    "2025": -0.0021,
+    "2026": 0.0038
+   },
+   "rows": 5590,
+   "response_sd": 9.66,
+   "null": "an intercept fitted on the training seasons",
+   "t_values": {
+    "intercept": 1.79,
+    "home": -0.71,
+    "rest": -1.9,
+    "letdown": -1.1
+   },
+   "shuffled_p": 0.1475
+  }
+ },
+ "method": "Walk-forward over 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+ "sequence_note": "Over these seasons a club coming off a stronger opponent than this one falls short of expectation, and one with more rest beats it. Nothing here reads a line."
+}

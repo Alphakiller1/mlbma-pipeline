@@ -42,6 +42,18 @@ class DeskTabTests(unittest.TestCase):
         self.assertIn("cfb-x-factor", built_sections("cfb"))
         self.assertIn("cfb-x-factor", tab_sections("CFB_TABS"))
 
+    def test_the_nfl_x_factor_sits_in_a_tab(self):
+        # NFL section ids carry no sport prefix, so the sweep above misses them.
+        self.assertIn("section('x-factor'", JS)
+        self.assertIn("x-factor", tab_sections("NFL_TABS"))
+
+    def test_every_desk_has_an_x_factor_in_a_tab(self):
+        self.assertIn("nba-x-factor", tab_sections("NBA_TABS"))
+        self.assertIn("section('nba-x-factor'", JS)
+        # CBB builds its sections with part(), which the sweep above does not read.
+        self.assertIn("cbb-x-factor", tab_sections("CBB_TABS"))
+        self.assertIn("part('cbb-x-factor'", JS)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -66,6 +66,8 @@ def _model_value(key: str, values: dict):
     """The feature the fit priced, from the measured week."""
     if key == "sqrt_miles":
         return None if values.get("miles") is None else math.sqrt(max(float(values["miles"]), 0.0))
+    if key == "rest2":
+        return None if values.get("rest") is None else min(float(values["rest"]), 2.0)
     return values.get(key)
 
 
@@ -92,7 +94,10 @@ def priced(fit: dict, values: dict) -> dict:
 def _entry(fit: dict, key: str, label: str, unit: str, values: dict, by_input: dict) -> dict:
     """One printed row: its value, its points when it is scored, and the
     record of why it is not when it is not."""
-    model_key = "sqrt_miles" if key == "miles" else key
+    # A measured row carries the points of the feature derived from it
+    # (fit_trip_difficulty.DERIVED) when that is what the fit scores.
+    derived = {"miles": "sqrt_miles", "rest": "rest2"}.get(key)
+    model_key = derived if derived in fit["features"] else key
     scored = model_key in fit["features"]
     row = {"key": key, "label": label, "unit": unit, "value": values.get(key), "scored": scored,
            "points": by_input.get(model_key) if scored else None}
@@ -146,6 +151,11 @@ def build(season: int, as_of: datetime | None = None) -> dict[str, dict]:
             continue
         for side in ("homeTeam", "awayTeam"):
             team = g[side]
+            # Games run in kickoff order, so a school already priced has an
+            # earlier game in the window: that one is this week's, and a later
+            # one must not overwrite it.
+            if cfb_depth._norm(team) in out:
+                continue
             opponent = g["awayTeam" if side == "homeTeam" else "homeTeam"]
             mine = schedule.get(team) or []
             at = next((i for i, x in enumerate(mine) if x[1] is g), None)
@@ -165,38 +175,47 @@ def build(season: int, as_of: datetime | None = None) -> dict[str, dict]:
                 day = kickoff.date().isoformat()
                 a, b = venues.utc_hours(home, day), venues.utc_hours(here, day)
                 values["tz"] = round(abs(a - b), 1) if (a is not None and b is not None) else None
-            prices = priced(fit, values)
-            if prices["points"]["margin"] is None:
-                continue
-            units = {}
-            for response in ("offense", "defense"):
-                t = fit["fit"][response]["t_values"]
-                units[response] = {
-                    "points": prices["points"][response],
-                    # A line stands on its own when the features it is built
-                    # from do; otherwise it is a share of a measured total and
-                    # is marked as one.
-                    "stands_alone": any(abs(t.get(k, 0.0)) >= STANDS_ALONE for k in fit["features"]),
-                    "held_out_r2": fit["fit"][response]["held_out_r2"],
-                    "shuffled_p": fit["fit"][response]["shuffled_p"],
-                }
-            out[cfb_depth._norm(team)] = {
-                "schema": SCHEMA,
-                "score": prices["points"]["margin"],
-                "home_game": side == "homeTeam" and not g.get("neutralSite"),
-                "neutral": bool(g.get("neutralSite")),
-                "inputs": [_entry(fit, key, label, unit, values, prices["by_input"])
-                           for key, label, unit in ROWS],
-                "units": units,
-                "basis": "empirical",
-                "fit": {"held_out_r2": fit["fit"]["margin"]["held_out_r2"],
-                        "shuffled_p": fit["fit"]["margin"]["shuffled_p"],
-                        "seasons": fit["seasons"], "games": fit["games"],
-                        "response_sd": fit["fit"]["margin"]["response_sd"]},
-                "method": fit["method"],
-                "sequence_note": fit["sequence_note"],
-            }
+            built = block(fit, values, side == "homeTeam" and not g.get("neutralSite"),
+                          bool(g.get("neutralSite")))
+            if built:
+                out[cfb_depth._norm(team)] = built
     return ranked(out)
+
+
+def block(fit: dict, values: dict, home_game: bool, neutral: bool, schema: str = SCHEMA) -> dict | None:
+    """One side's X Factor block from its measured week, or None when none of
+    the scored inputs is known. Shared by every sport's builder."""
+    prices = priced(fit, values)
+    if prices["points"]["margin"] is None:
+        return None
+    units = {}
+    for response in ("offense", "defense"):
+        t = fit["fit"][response]["t_values"]
+        units[response] = {
+            "points": prices["points"][response],
+            # A line stands on its own when the features it is built from
+            # do; otherwise it is a share of a measured total and is marked
+            # as one.
+            "stands_alone": any(abs(t.get(k, 0.0)) >= STANDS_ALONE for k in fit["features"]),
+            "held_out_r2": fit["fit"][response]["held_out_r2"],
+            "shuffled_p": fit["fit"][response]["shuffled_p"],
+        }
+    return {
+        "schema": schema,
+        "score": prices["points"]["margin"],
+        "home_game": home_game,
+        "neutral": neutral,
+        "inputs": [_entry(fit, key, label, unit, values, prices["by_input"])
+                   for key, label, unit in ROWS],
+        "units": units,
+        "basis": "empirical",
+        "fit": {"held_out_r2": fit["fit"]["margin"]["held_out_r2"],
+                "shuffled_p": fit["fit"]["margin"]["shuffled_p"],
+                "seasons": fit["seasons"], "games": fit["games"],
+                "response_sd": fit["fit"]["margin"]["response_sd"]},
+        "method": fit["method"],
+        "sequence_note": fit["sequence_note"],
+    }
 
 
 def ranked(blocks: dict[str, dict]) -> dict[str, dict]:
