@@ -6,6 +6,7 @@ import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from scripts import publish_public_cbb as pub
 
@@ -67,6 +68,17 @@ class TacticalRetentionTests(unittest.TestCase):
         self.assertEqual(limit, 11)
         self.assertLessEqual(2, limit)   # the real 2026-11-25 case publishes
         self.assertLess(limit, 40)       # a source-wide break does not
+
+    def test_rank_rebuild_uses_contexts_even_when_team_files_are_skipped(self):
+        contexts = {(2026, "old"): {"season": 2026}, (2027, "new"): {"season": 2027}}
+        staged = [(Path("matchup-ranks.json"), {}), (Path("teams.json"), {"teams": {}})]
+        with patch("pipeline.cbb_public.export.grade_baselines",
+                   side_effect=lambda rows, year: sorted(team for season, team in rows if season == year)), \
+             patch("pipeline.cbb_public.export.split_matchup_ranks",
+                   side_effect=lambda values: {"grade_baselines": values}):
+            rebuilt = pub.rebuild_rank_payloads(staged, contexts)
+        self.assertEqual(rebuilt[0][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
+        self.assertEqual(rebuilt[1][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
 
     def test_the_source_export_is_published_when_two_teams_regress(self):
         """End to end over a two-team export: the publication goes out, and the
