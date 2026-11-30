@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-11-30",
- "generated_at_utc": "2026-11-30T08:42:01+00:00",
+ "generated_at_utc": "2026-11-30T14:31:14+00:00",
  "data_through_utc": "2026-11-30T02:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -4320,7 +4320,7 @@
      "detail": "Left Hip Pinched Nerve",
      "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
      "date": "2026-11-23T22:10Z",
-     "return_date": "2026-11-30",
+     "return_date": "2026-12-03",
      "value": 1.15,
      "value_recent": 0.0,
      "missed": null
@@ -25842,13 +25842,13 @@
      "value": 1.01
     },
     {
-     "player_id": "4712896",
-     "player_name": "Noah Clowney",
+     "player_id": "5107173",
+     "player_name": "Danny Wolf",
      "value": 0.93
     },
     {
-     "player_id": "5107173",
-     "player_name": "Danny Wolf",
+     "player_id": "4712896",
+     "player_name": "Noah Clowney",
      "value": 0.93
     },
     {
@@ -34428,13 +34428,13 @@
      "value": 0.75
     },
     {
-     "player_id": "2990992",
-     "player_name": "Marcus Smart",
+     "player_id": "5105553",
+     "player_name": "Julian Phillips",
      "value": 0.68
     },
     {
-     "player_id": "5105553",
-     "player_name": "Julian Phillips",
+     "player_id": "2990992",
+     "player_name": "Marcus Smart",
      "value": 0.68
     },
     {
@@ -38943,13 +38943,13 @@
      "value": 0.5
     },
     {
-     "player_id": "4277951",
-     "player_name": "Luka Garza",
+     "player_id": "3195",
+     "player_name": "Mike Conley",
      "value": 0.49
     },
     {
-     "player_id": "3195",
-     "player_name": "Mike Conley",
+     "player_id": "4277951",
+     "player_name": "Luka Garza",
      "value": 0.49
     },
     {
@@ -42939,11 +42939,6 @@
      "value": 0.45
     },
     {
-     "player_id": "5279129",
-     "player_name": "Sergio de Larrea",
-     "value": 0.42
-    },
-    {
      "player_id": "4432107",
      "player_name": "Marcus Sasser",
      "value": 0.42
@@ -42951,6 +42946,11 @@
     {
      "player_id": "4432582",
      "player_name": "Max Christie",
+     "value": 0.42
+    },
+    {
+     "player_id": "5279129",
+     "player_name": "Sergio de Larrea",
      "value": 0.42
     },
     {
@@ -47475,7 +47475,7 @@
      "detail": "Left Calf Strain",
      "comment": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
      "date": "2026-11-29T19:26Z",
-     "return_date": "2026-12-03",
+     "return_date": "2026-12-04",
      "value": 1.56,
      "value_recent": 0.0,
      "missed": null
@@ -47489,7 +47489,7 @@
      "detail": "Right Knee Surgery",
      "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
      "date": "2026-10-05T21:43Z",
-     "return_date": "2026-12-03",
+     "return_date": "2026-12-04",
      "value": null
     }
    ],
@@ -51699,13 +51699,13 @@
      "value": 1.38
     },
     {
-     "player_id": "4432848",
-     "player_name": "Jaime Jaquez Jr.",
+     "player_id": "4397114",
+     "player_name": "Cormac Ryan",
      "value": 1.29
     },
     {
-     "player_id": "4397114",
-     "player_name": "Cormac Ryan",
+     "player_id": "4432848",
+     "player_name": "Jaime Jaquez Jr.",
      "value": 1.29
     },
     {
@@ -54719,7 +54719,7 @@
       "player_name": "Zion Williamson",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 32.8,
       "ppg": 22.1,
       "height_in": 78.0,
@@ -56177,20 +56177,6 @@
    ],
    "away_injuries": [
     {
-     "player_id": "4395628",
-     "player_name": "Zion Williamson",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Left Thigh",
-     "comment": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
-     "date": "2026-11-29T22:07Z",
-     "return_date": "2026-11-30",
-     "value": 2.24,
-     "value_recent": 2.22,
-     "missed": 1
-    },
-    {
      "player_id": "3907497",
      "player_name": "Dejounte Murray",
      "status": "Out",
@@ -56217,6 +56203,20 @@
      "value": 0.5,
      "value_recent": 0.0,
      "missed": 8
+    },
+    {
+     "player_id": "4395628",
+     "player_name": "Zion Williamson",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Left Thigh",
+     "comment": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+     "date": "2026-11-30T13:20Z",
+     "return_date": "2026-11-30",
+     "value": 2.24,
+     "value_recent": 2.22,
+     "missed": 1
     },
     {
      "player_id": "4683742",
@@ -59103,7 +59103,7 @@
       "player_name": "Zach LaVine",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 32.9,
       "ppg": 20.3,
       "height_in": 77.0,
@@ -60361,20 +60361,6 @@
      "missed": null
     },
     {
-     "player_id": "3064440",
-     "player_name": "Zach LaVine",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Knee Soreness",
-     "comment": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
-     "date": "2026-11-29T19:50Z",
-     "return_date": "2026-11-30",
-     "value": 1.69,
-     "value_recent": 1.72,
-     "missed": 2
-    },
-    {
      "player_id": "3907387",
      "player_name": "Ben Simmons",
      "status": "Out",
@@ -60385,6 +60371,20 @@
      "date": "2026-10-21T04:22Z",
      "return_date": "2027-10-01",
      "value": null
+    },
+    {
+     "player_id": "3064440",
+     "player_name": "Zach LaVine",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Right Knee Soreness",
+     "comment": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
+     "date": "2026-11-30T13:23Z",
+     "return_date": "2026-11-30",
+     "value": 1.69,
+     "value_recent": 1.72,
+     "missed": 2
     }
    ],
    "away_x_factor": {
@@ -60561,7 +60561,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_09_30AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -60694,5 +60694,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-11-30T12:05:09+00:00"
+ "published_at_utc": "2026-11-30T15:14:17+00:00"
 }
