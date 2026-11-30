@@ -589,10 +589,16 @@ class AdapterHoleTests(unittest.TestCase):
         self.assertIn('<div class="ca-detail-duo ca-nfl-duo">', nfl)
         # The pairs stack before a table must scroll, keeping the other club's column on screen.
         self.assertRegex(css, r"@media \(max-width: 1379px\) \{\s+\.ca-nfl-duo \{ grid-template-columns: minmax\(0, 1fr\); \}")
-        for section_id in ("efficiency", "dvoa", "quarterbacks", "coverage", "looks", "rushing",
+        for section_id in ("efficiency", "dvoa", "pass-game", "quarterbacks", "coverage", "looks", "rushing",
                            "trenches", "receivers", "redzone", "tendencies", "availability", "radar",
                            "team-context"):
             self.assertIn("section('" + section_id + "'", detail)
+        self.assertIn("function nflPassGamePanel", detail)
+        self.assertIn("'Pass Defense Allowed'", detail)
+        self.assertIn("['pass_epa', 'EPA/Dropback', 'epa']", detail)
+        self.assertIn("['pass_epa_man', 'EPA vs Man', 'epa']", detail)
+        self.assertIn("['pass_epa_blitz', 'EPA vs Blitz', 'epa']", detail)
+        self.assertIn("['passing', 'Passing', ['pass-game', 'quarterbacks', 'coverage', 'looks']]", detail)
         # 2026-11-19: DVOA sits in Units beside the other team-strength reads (no tab of its own).
         self.assertIn("['units', 'Units', ['power', 'strength', 'efficiency', 'dvoa', 'predictability']]", detail)
         self.assertNotIn("['dvoa', 'DVOA', ['dvoa']]", detail)

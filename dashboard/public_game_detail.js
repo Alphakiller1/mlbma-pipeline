@@ -101,7 +101,7 @@
     starters: 'baseball', arsenal: 'target', lineups: 'lineup',
     'club-splits': 'users', 'pitch-matchup': 'target', bvp: 'lineup', 'runs-hand': 'trend', series: 'calendar',
     recent: 'calendar', form: 'trend', radar: 'gauge', bullpens: 'users',
-    availability: 'whistle', scheme: 'football', 'team-context': 'plane', 'run-game': 'football',
+    availability: 'whistle', scheme: 'football', 'team-context': 'plane', 'pass-game': 'football', 'run-game': 'football',
     'def-tendencies': 'target',
     projection: 'target', clash: 'football', players: 'users',
     efficiency: 'trend', quarterbacks: 'football', coverage: 'target', looks: 'target',
@@ -4900,6 +4900,67 @@ function seasonToggle(game) {
     };
   }
 
+  /* The passing tab opens with the same matchup ledger as the run game: one
+     offense beside the defense it actually meets. The scheme feed already
+     publishes each result in both phases and both evidence windows; keeping
+     them in one table makes the comparison explicit instead of asking the
+     reader to reconcile the quarterback, coverage and pressure panels. */
+  var NFL_PASS_UNIT = [
+    ['Core Efficiency', [
+      ['pass_epa', 'EPA/Dropback', 'epa'], ['pass_success_rate', 'Success%', 'pct']
+    ]],
+    ['Coverage', [
+      ['pass_epa_man', 'EPA vs Man', 'epa'], ['pass_epa_zone', 'EPA vs Zone', 'epa']
+    ]],
+    ['Pressure', [
+      ['pass_epa_blitz', 'EPA vs Blitz', 'epa'], ['pass_epa_no_blitz', 'EPA Without Blitz', 'epa'],
+      ['pass_epa_pressure', 'EPA Under Pressure', 'epa']
+    ]],
+    ['Design', [
+      ['pass_epa_play_action', 'Play Action EPA', 'epa'], ['pass_epa_motion', 'EPA With Motion', 'epa'],
+      ['pass_epa_screen', 'Screen EPA', 'epa']
+    ]]
+  ];
+
+  function nflPassEntry(scheme, phase, spec) {
+    var raw = nflResponse(scheme, phase)[spec[0]];
+    if (raw == null || !isFinite(Number(raw))) return null;
+    var entry = nflLedgerEntry(raw, spec[2], nflResultRank(scheme, phase, spec[0], raw), spec[1]);
+    if (!entry) return null;
+    entry.better = phase === 'offense' ? 'high' : 'low';
+    var sample = ((((scheme || {})[phase] || {}).response_samples) || {})[spec[0]];
+    if (sample != null && isFinite(Number(sample))) entry.sample = Math.round(Number(sample)) + ' plays';
+    return entry;
+  }
+
+  function nflPassGamePanel(sport, game, offSide) {
+    var defSide = nflOther(offSide);
+    var offense = nflScheme(game, offSide), defense = nflScheme(game, defSide);
+    var oNick = nflNick(sport, game, offSide), dNick = nflNick(sport, game, defSide);
+    var head = '<section class="ca-form-panel ca-cfb-ledger"><h3>' +
+      esc(nflVs(sport, game, offSide, 'Pass Offense', 'Pass Defense')) + '</h3>';
+    var groups = NFL_PASS_UNIT.map(function (group) {
+      return {
+        title: group[0],
+        rows: group[1].map(function (spec) {
+          var off = nflPassEntry(offense, 'offense', spec);
+          var allowed = nflPassEntry(defense, 'defense', spec);
+          return off || allowed ? cfbLedgerRow(spec[1], off, allowed) : '';
+        }).filter(Boolean)
+      };
+    });
+    if (!groups.some(function (group) { return group.rows.length; })) {
+      return head + pending('Passing unit figures are not published for this pairing yet.') + '</section>';
+    }
+    var context = [nflSampleLabel(offense, false),
+      offense.offense_plays ? offense.offense_plays + ' offense plays' : '',
+      defense.defense_plays ? defense.defense_plays + ' defense plays faced' : ''
+    ].filter(Boolean).join(' · ');
+    return head + (context ? '<p class="ca-lineup-context">' + esc(context) + '</p>' : '') +
+      cfbLedgerTable([oNick, 'Pass Offense', 'NFL Rank'],
+        [dNick, 'Pass Defense Allowed', 'NFL Rank'], groups) + '</section>';
+  }
+
   function nflSplitTable(heads, rows, first, numeric) {
     return '<div class="ca-lineup-scroll"><table class="ca-lineup-table ca-split-table ca-nfl-split"><thead><tr><th>' +
       esc(first || 'Unit') + '</th>' +
@@ -5991,7 +6052,7 @@ function seasonToggle(game) {
   var NFL_TABS = [
     ['units', 'Units', ['power', 'strength', 'efficiency', 'dvoa', 'predictability']],
     ['games', 'Games', ['game-log', 'regression', 'x-factor']],
-    ['passing', 'Passing', ['quarterbacks', 'coverage', 'looks']],
+    ['passing', 'Passing', ['pass-game', 'quarterbacks', 'coverage', 'looks']],
     ['rushing', 'Rushing', ['run-game', 'trenches', 'rushing']],
     ['receiving', 'Receiving', ['position-coverage', 'receivers']],
     ['redzone', 'Red Zone', ['redzone']],
@@ -6561,6 +6622,9 @@ function seasonToggle(game) {
 
       section('x-factor', 'X Factor Score', 'Rest And Schedule Spot · Fitted On 2012-2026',
         nflXFactorBody(sport, game)),
+
+      section('pass-game', 'Pass Game', 'Each Passing Offense Against The Pass Defense It Meets',
+        nflBothWindows(function () { return nflDuo(nflPassGamePanel, sport, game); })),
 
       section('quarterbacks', 'Quarterbacks', 'Season Line And Splits By Defensive Look',
         nflDuo(nflBackPanel, sport, game, 'QB')),
@@ -10690,7 +10754,7 @@ function seasonToggle(game) {
     nfl: {
       compare: 'efficiency', injuries: 'availability', games: 'game-log',
       topics: [
-        ['Passing', ['quarterbacks', 'coverage', 'looks', 'position-coverage', 'receivers']],
+        ['Passing', ['pass-game', 'quarterbacks', 'coverage', 'looks', 'position-coverage', 'receivers']],
         ['Running Game', ['trenches', 'run-game', 'rushing']]
       ]
     },
