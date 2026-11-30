@@ -33,7 +33,7 @@ PROHIBITED = re.compile(
 
 NFL_GRADING_AUDIT = r"""
 () => {
-  const SECTIONS = ['efficiency','quarterbacks','coverage','looks','rushing','trenches','receivers','redzone','tendencies'];
+  const SECTIONS = ['efficiency','pass-game','quarterbacks','coverage','looks','rushing','trenches','receivers','redzone','tendencies'];
   const COUNT_HEADS = new Set(['DB','ATT','TD','TGT','CAR','INT','INSIDE 10','INSIDE 5']);
   const bad = [];
   let checked = 0;
@@ -616,8 +616,8 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         check("NFL Regression Watch reads margin, luck by kick and fumble and one-score games, and reconciles",
               regression_ok(nfl_regression, nfl_watch, 6), str(nfl_regression))
         page.locator('a[data-nfl-tab="passing"]').click()
-        check("NFL Passing tab shows quarterbacks, coverage and looks",
-              page.evaluate(shown) == "quarterbacks,coverage,looks" and page.url.endswith("#passing"),
+        check("NFL Passing tab shows the offense-defense ledger, quarterbacks, coverage and looks",
+              page.evaluate(shown) == "pass-game,quarterbacks,coverage,looks" and page.url.endswith("#passing"),
               page.evaluate(shown) + " " + page.url)
         # Owner 2026-11-12: no purple sub-text anywhere. Provenance stays in the
         # DOM (the checks below read text_content), but none of it shows.
@@ -663,7 +663,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         def section_unpublished(selector: str) -> bool:
             return "not published" in page.locator(selector).inner_text().lower()
 
-        nfl_sections = ("#efficiency", "#dvoa", "#quarterbacks", "#coverage", "#looks", "#rushing",
+        nfl_sections = ("#efficiency", "#dvoa", "#pass-game", "#quarterbacks", "#coverage", "#looks", "#rushing",
                         "#trenches", "#receivers", "#tendencies", "#availability", "#radar",
                         "#team-context")
         check("NFL detail has factual sections",
@@ -675,6 +675,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         # The NFL desk reads in the MLB table language: every evidence section is
         # an away | home duo of one of the three MLB components.
         for sid, component in (("#efficiency", ".ca-form-panel"), ("#dvoa", ".ca-nfl-dvoa-panel"),
+                               ("#pass-game", ".ca-form-panel"),
                                ("#quarterbacks", ".ca-starter-panel"),
                                ("#coverage", ".ca-arsenal-panel"), ("#looks", ".ca-arsenal-panel"),
                                ("#rushing", ".ca-starter-panel"), ("#trenches", ".ca-form-panel"),
@@ -811,6 +812,14 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
             "el => new Set([...el.children].map(a => Math.round(a.getBoundingClientRect().top))).size")
         check("NFL section nav is a single row", nav_rows == 1, f"rows={nav_rows}")
         qb_text = page.locator("#quarterbacks").inner_text().lower()
+        pass_game_text = page.locator("#pass-game").inner_text().lower()
+        check("NFL pass-game ledgers compare each passing offense to the pass defense it meets",
+              page.locator("#pass-game .ca-form-panel").count() >= 2
+              and page.locator("#pass-game tbody tr").count() >= 16
+              and "pass offense" in pass_game_text and "pass defense allowed" in pass_game_text
+              and all(label in pass_game_text for label in
+                      ("epa/dropback", "success%", "epa vs man", "epa vs zone", "epa vs blitz",
+                       "epa without blitz", "play action epa", "epa with motion", "screen epa")))
         check("NFL quarterback panels carry the season line, splits and time to throw",
               (page.locator("#quarterbacks .ca-starter-panel .ca-stat").count() >= 6 and
                all(label in qb_text for label in ("vs man", "vs zone", "vs blitz", "pressured", "time to throw")))
