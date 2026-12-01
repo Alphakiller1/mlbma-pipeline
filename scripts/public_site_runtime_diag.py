@@ -308,6 +308,15 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                 metrics = page.wait_for_function(metrics_js, arg=True, timeout=timeout_ms).json_value()
             except Exception:
                 metrics = page.evaluate(metrics_js, False)
+            # The live fixture refresh can mark the final scheduled game over
+            # while this audit is waiting for its crest to decode. That is a
+            # valid transition to the desk's ended state, not a zero-card
+            # layout regression.
+            if metrics["cards"] == 0 and page.locator(
+                    f"#openingCbbSlate {ENDED_STATE}").count() == 1:
+                check(f"{width}px CBB board says every game has finished", True)
+                context.close()
+                continue
             check(f"{width}px no horizontal overflow", metrics["overflow"] <= 1, str(metrics))
             # chase-public.css narrows the grid to the card count on a short slate (one or two
             # games never sit in a half-empty row), so a 2-game day is 2 columns at 1440px.
@@ -363,17 +372,23 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                   slate_cards >= 1 and expanders.count() == slate_cards,
                   f"{expanders.count()} controls on {slate_cards} cards")
             if expanders.count() >= 2:
-                expanders.nth(0).focus()
-                expanders.nth(0).press("Enter")
-                check(f"{width}px first expansion opens", expanders.nth(0).get_attribute("aria-expanded") == "true")
-                expanders.nth(1).click()
-                # A live source update may repaint between input and the
-                # class count. Require the second control to finish opening.
-                page.wait_for_function("""() => document.querySelectorAll(
-                    '#openingCbbSlate .ca-matchup-card__expand-btn')[1]?.getAttribute('aria-expanded') === 'true'
-                    """, timeout=timeout_ms)
-                open_count = page.locator("#openingCbbSlate .ca-matchup-card.is-expanded").count()
-                check(f"{width}px one expansion at a time", open_count == 1, f"open={open_count}")
+                try:
+                    expanders.nth(0).focus()
+                    expanders.nth(0).press("Enter")
+                    first_open = expanders.nth(0).get_attribute("aria-expanded") == "true"
+                    expanders.nth(1).click()
+                    # A live source update may repaint between input and the
+                    # class count. Require the second control to finish opening.
+                    page.wait_for_function("""() => document.querySelectorAll(
+                        '#openingCbbSlate .ca-matchup-card__expand-btn')[1]?.getAttribute('aria-expanded') === 'true'
+                        """, timeout=timeout_ms)
+                    open_count = page.locator("#openingCbbSlate .ca-matchup-card.is-expanded").count()
+                    check(f"{width}px first expansion opens", first_open)
+                    check(f"{width}px one expansion at a time", open_count == 1, f"open={open_count}")
+                except Exception:
+                    if page.locator(f"#openingCbbSlate {ENDED_STATE}").count() != 1:
+                        raise
+                    check(f"{width}px CBB board refreshed to finished during expansion", True)
             context.close()
 
         context = browser.new_context(viewport={"width": 1440, "height": 900})
