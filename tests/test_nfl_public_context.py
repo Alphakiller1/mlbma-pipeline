@@ -469,7 +469,7 @@ class ReceiverTrackingPublicTest(unittest.TestCase):
     """Tracking crosses the public boundary allowlisted, and graded."""
 
     def _board(self):
-        def profile(pid, name, team, sep, cushion, targets):
+        def profile(pid, name, team, sep, cushion, targets, tackles):
             return {
                 "player_id": pid, "player_name": name, "team": team, "position": "WR",
                 "source_season": 2026,
@@ -478,14 +478,16 @@ class ReceiverTrackingPublicTest(unittest.TestCase):
                                    "yards_per_target": 8.1, "epa_per_target": 0.12}},
                 "tracking": {"targets": targets, "avg_separation": sep,
                              "avg_cushion": cushion, "drop_rate": 0.03,
+                              "broken_tackles": tackles,
+                              "metric_samples": {"broken_tackles": targets},
                              "passer_rating_when_targeted": 101.2,
                              "producer_only_key": "must not cross"},
             }
         return {"player_coverage_profiles": [
-            profile("a", "A One", "KC", 3.4, 7.8, 60),
-            profile("b", "B Two", "BUF", 2.6, 5.1, 55),
+            profile("a", "A One", "KC", 3.4, 7.8, 60, 5),
+            profile("b", "B Two", "BUF", 2.6, 5.1, 55, 2),
             # Under the target floor: present, but not placed in the pool.
-            profile("c", "C Three", "NYJ", 9.9, 1.0, 4),
+            profile("c", "C Three", "NYJ", 9.9, 1.0, 4, 9),
         ]}
 
     def test_unlisted_producer_keys_do_not_cross(self):
@@ -512,3 +514,11 @@ class ReceiverTrackingPublicTest(unittest.TestCase):
         self.assertNotIn("league_ranks", thin)
         # ...and it did not enter anyone else's pool.
         self.assertEqual(out["KC"][0]["tracking"]["league_ranks"]["avg_separation"]["of"], 2)
+
+    def test_broken_tackles_are_ranked_and_metric_samples_cross_the_boundary(self):
+        out = ctx.player_coverage(self._board())
+        kc = out["KC"][0]["tracking"]
+        buf = out["BUF"][0]["tracking"]
+        self.assertEqual(kc["metric_samples"]["broken_tackles"], 60)
+        self.assertEqual(kc["league_ranks"]["broken_tackles"], {"place": 1, "of": 2})
+        self.assertEqual(buf["league_ranks"]["broken_tackles"], {"place": 2, "of": 2})

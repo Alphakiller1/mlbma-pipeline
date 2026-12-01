@@ -417,7 +417,7 @@ RECEIVER_TRACKING_FIELDS = (
     "yac_above_expectation",
     "yards_before_catch_per_rec", "yards_after_catch_per_rec", "adot",
     "broken_tackles", "drops", "drop_rate", "passer_rating_when_targeted",
-    "league_ranks",
+    "metric_samples", "league_ranks",
 )
 
 
@@ -520,6 +520,7 @@ TRACKING_DIRECTION = {
     "passer_rating_when_targeted": "high",
     "yards_before_catch_per_rec": "high",
     "yards_after_catch_per_rec": "high",
+    "broken_tackles": "high",
     "share_of_intended_air_yards": "high",
     "avg_cushion": "low",
     "drop_rate": "low",
@@ -547,8 +548,10 @@ def _grade_tracking(rows: list[dict]) -> None:
                             or profile["source_season"] != season):
                         continue
                     tracking = profile.get("tracking") or {}
+                    sample = (tracking.get("metric_samples") or {}).get(
+                        metric, tracking.get("targets"))
                     if (tracking.get(metric) is None
-                            or float(tracking.get("targets") or 0) < TRACKING_FLOOR):
+                            or float(sample or 0) < TRACKING_FLOOR):
                         continue
                     pool.append((profile["player_id"] or profile["player_name"],
                                  float(tracking[metric])))

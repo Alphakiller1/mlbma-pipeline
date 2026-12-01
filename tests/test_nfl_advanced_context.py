@@ -71,6 +71,22 @@ class NflAdvancedContextTests(unittest.TestCase):
         self.assertEqual(result["attempts"], 71)
         self.assertEqual(result["avg_time_to_throw"], 2.631)
 
+    def test_ngs_receiving_keeps_other_metrics_when_separation_is_missing(self):
+        frame = pd.DataFrame({
+            "season": [2026], "season_type": ["REG"], "week": [0],
+            "player_position": ["RB"], "player_gsis_id": ["r1"], "targets": [28],
+            "avg_cushion": [None], "avg_separation": [None],
+            "avg_intended_air_yards": [-0.7],
+            "percent_share_of_intended_air_yards": [4.5],
+            "avg_yac_above_expectation": [0.8], "avg_expected_yac": [5.1], "avg_yac": [5.9],
+        })
+        with patch.object(ctx, "_frame", return_value=frame):
+            result = ctx._ngs_receiving(2026)["r1"]
+        self.assertEqual(result["adot"], -0.7)
+        self.assertEqual(result["yards_after_catch_per_rec"], 5.9)
+        self.assertEqual(result["metric_samples"]["adot"], 28)
+        self.assertNotIn("avg_separation", result["metric_samples"])
+
     def test_scheme_splits_include_per_game_volume(self):
         rows = pd.DataFrame({
             "game_id": ["g1", "g1", "g2"], "qb_dropback": [1, 1, 1],

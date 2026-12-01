@@ -3879,6 +3879,7 @@ function seasonToggle(game) {
         };
       });
     });
+    nflBackfillTrackingRanks(teams);
     return Object.keys(teams).length ? teams : null;
   }
 
@@ -5435,6 +5436,57 @@ function seasonToggle(game) {
       ['passer_rating_when_targeted', 'Rating Tgtd', 'num1']
     ]]
   ];
+  var NFL_TRACK_DIRECTION = {
+    avg_cushion: 'low', avg_separation: 'high', adot: 'high',
+    share_of_intended_air_yards: 'high', yards_before_catch_per_rec: 'high',
+    yards_after_catch_per_rec: 'high', yac_above_expectation: 'high',
+    broken_tackles: 'high', drop_rate: 'low', passer_rating_when_targeted: 'high'
+  };
+
+  function nflTrackValue(tracking, key) {
+    if (!tracking) return null;
+    var value = tracking[key];
+    if (value == null && key === 'adot') value = tracking.avg_intended_air_yards;
+    if (value == null && key === 'yards_after_catch_per_rec') value = tracking.avg_yac;
+    return nflTrackNum(value);
+  }
+
+  function nflTrackSample(tracking, key) {
+    if (!tracking) return null;
+    var samples = tracking.metric_samples || {};
+    return nflTrackNum(samples[key] == null ? tracking.targets : samples[key]);
+  }
+
+  /* Older published slates do not carry ranks for newly graded tracking
+     fields. Fill only missing ranks from the complete slate pool, using the
+     same position, season, metric-specific sample and direction as the
+     producer. This keeps a qualified value colored immediately while the
+     next scheduled data build catches up. */
+  function nflBackfillTrackingRanks(teams) {
+    var profiles = Object.values(teams || {}).flatMap(function (team) { return team.receivers || []; });
+    Object.keys(NFL_TRACK_DIRECTION).forEach(function (metric) {
+      var groups = {};
+      profiles.forEach(function (profile) {
+        var tracking = profile.tracking || {};
+        var value = nflTrackValue(tracking, metric), sample = nflTrackSample(tracking, metric);
+        if (value == null || sample == null || sample < NFL_TRACK_FLOOR) return;
+        var key = String(profile.position || '') + '|' + String(profile.source_season || '');
+        (groups[key] = groups[key] || []).push({ profile: profile, value: value });
+      });
+      Object.keys(groups).forEach(function (key) {
+        var rows = groups[key], values = rows.map(function (row) { return row.value; });
+        if (values.length < 2) return;
+        rows.forEach(function (row) {
+          var ranks = (row.profile.tracking.league_ranks = row.profile.tracking.league_ranks || {});
+          if (!ranks[metric]) {
+            var fallback = nflPlace(values, row.value,
+              NFL_TRACK_DIRECTION[metric] === 'high', 2);
+            if (fallback) ranks[metric] = { place: fallback.rank, of: fallback.of };
+          }
+        });
+      });
+    });
+  }
 
   function nflTrackNum(value) {
     if (value == null) return null;
@@ -5463,7 +5515,7 @@ function seasonToggle(game) {
     var body = '';
     NFL_TRACK_GROUPS.forEach(function (group) {
       var present = group[1].filter(function (metric) {
-        return cols.some(function (c) { return c.tracking && nflTrackNum(c.tracking[metric[0]]) != null; });
+          return cols.some(function (c) { return nflTrackValue(c.tracking, metric[0]) != null; });
       });
       if (!present.length) return;
       body += '<tr class="ca-split-group"><th colspan="' + (cols.length + 1) +
@@ -5474,33 +5526,32 @@ function seasonToggle(game) {
           // Finiteness, not just presence: `nflTrackText` falls back to an em
           // dash for anything non-numeric, and a dash cell fails the desk's
           // no-empty-cells contract. A bad value is unavailable, not a dash.
-          if (!tracking || nflTrackNum(tracking[metric[0]]) == null) {
-            // Never a bare em dash. The desk forbids empty cells outright
-            // ("NFL desk has no empty (dash) cells" in the runtime diag), and
-            // an unavailable figure carries a neutral sample pill the way the
-            // coverage matrix below does -- the target count when the player is
-            // charted at all, and "not charted" when NGS and PFR have no row
-            // for him.
-            var seen = tracking && Number(tracking.targets);
+          var value = nflTrackValue(tracking, metric[0]);
+          if (value == null) {
+            // A target count is not the missing metric. Name the missing state
+            // explicitly, then show the source sample only as context.
+            var seen = nflTrackSample(tracking, metric[0]);
             return '<td class="num is-low-cell" title="' +
               esc(metric[1] + ' is not published for this receiver') + '">' +
-              '<span class="ca-rank is-sample">' +
-              (isFinite(seen) && seen > 0 ? esc(seen) + ' tgt' : 'not charted') +
-              '</span></td>';
+              '<span class="ca-vs-none">Not Charted</span>' +
+              (isFinite(seen) && seen > 0 ? '<small class="ca-qb-volume">' + esc(seen) + ' targets</small>' : '') +
+              '</td>';
           }
           // Under the pipeline target floor the figure is printed with its
           // sample instead of ranked: `_grade_tracking` leaves it ungraded.
           var rank = (tracking.league_ranks || {})[metric[0]];
-          var targets = Number(tracking.targets);
+          var targets = nflTrackSample(tracking, metric[0]);
           var thin = !rank;
           var hint = esc(metric[1]) + ' · ' + (isFinite(targets) ? targets + ' targets' : 'targets unknown') +
             (rank ? ' · ' + rank.place + ordinal(rank.place) + ' of ' + rank.of : '') +
-            (thin ? ' · under ' + floor + ' targets, not graded' : '');
+            (thin ? (isFinite(targets) && targets < floor ? ' · under ' + floor + ' targets, not graded'
+              : ' · no comparable rank published') : '');
           return '<td class="num' + (rank ? ' ' + rankTone(rank.place, rank.of) : ' is-low-cell') +
             '" title="' + esc(hint) + '">' +
-            esc(nflTrackText(tracking[metric[0]], metric[2])) +
+            esc(nflTrackText(value, metric[2])) +
             (rank ? nflBadge(rank, 'qualified ' + ((c.profile || {}).position || '') + 's')
-              : '<span class="ca-rank is-sample">' + (isFinite(targets) ? esc(targets) + ' tgt' : 'thin') +
+              : '<span class="ca-rank is-sample">' + (isFinite(targets) && targets < floor
+                ? 'Low N · ' + esc(targets) + ' tgt' : 'Not Ranked') +
                 '</span>') + '</td>';
         }).join('');
         body += '<tr><td>' + esc(metric[1]) + '</td>' + cells + '</tr>';
