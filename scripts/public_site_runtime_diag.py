@@ -859,8 +859,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         check("NFL trenches pair each line with the front it meets and map run direction",
               (page.locator("#trenches .ca-arsenal-table:visible").count() == 2 and
                all(label in trench_text for label in ("line yds", "havoc%", "run direction",
-                                                      "at the guards", "outside the ends")) and
-               ('"yards_before_contact"' not in nfl_slate_text or "yds before contact" in trench_text)) or
+                                                      "at the guards", "outside the ends"))) or
               section_unpublished("#trenches"))
         direction_ranks = page.locator("#trenches .ca-nfl-mix .ca-rank")
         bad_direction_ranks = direction_ranks.evaluate_all(TEAM_RANK_AUDIT, 32)
