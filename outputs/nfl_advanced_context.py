@@ -248,19 +248,23 @@ def _ngs_receiving(season: int) -> dict[str, dict[str, Any]]:
     for row in frame.to_dict("records"):
         player_id = str(row.get("player_gsis_id") or "")
         targets = _finite(row.get("targets")) or 0
-        separation = _finite(row.get("avg_separation"))
-        if not player_id or targets <= 0 or separation is None:
+        if not player_id or targets <= 0:
             continue
         def rounded(key: str, places: int = 2):
             value = _finite(row.get(key))
             return None if value is None else round(value, places)
-        out[player_id] = {
+        result = {
             "season": season,
             "week": int(row.get("week") or 0),
             "targets": int(targets),
             "avg_cushion": rounded("avg_cushion"),
-            "avg_separation": round(separation, 2),
+            "avg_separation": rounded("avg_separation"),
             "avg_intended_air_yards": rounded("avg_intended_air_yards"),
+            # Canonical display aliases. PFR publishes the same concepts under
+            # these names, but a receiver must not lose aDOT or YAC merely
+            # because he has an NGS row and no PFR row yet.
+            "adot": rounded("avg_intended_air_yards"),
+            "yards_after_catch_per_rec": rounded("avg_yac"),
             # NGS publishes this as a percentage (18.4 = 18.4% of the team's
             # intended air yards), so it is stored as a rate like every other
             # share on the desk.
@@ -272,6 +276,14 @@ def _ngs_receiving(season: int) -> dict[str, dict[str, Any]]:
             "yac_above_expectation": rounded("avg_yac_above_expectation"),
             "source": "NFL Next Gen Stats via nflverse",
         }
+        result["metric_samples"] = {
+            key: int(targets) for key in (
+                "avg_cushion", "avg_separation", "adot",
+                "share_of_intended_air_yards", "yards_after_catch_per_rec",
+                "yac_above_expectation",
+            ) if result.get(key) is not None
+        }
+        out[player_id] = result
     return out
 
 
@@ -293,7 +305,7 @@ def _pfr_receiving(season: int) -> dict[str, dict[str, Any]]:
         def rounded(key: str, places: int = 2):
             value = _finite(row.get(key))
             return None if value is None else round(value, places)
-        out[_bare_name(str(row.get("player") or ""))] = {
+        result = {
             "targets": int(targets),
             "yards_before_catch_per_rec": rounded("ybc_r"),
             "yards_after_catch_per_rec": rounded("yac_r"),
@@ -305,6 +317,13 @@ def _pfr_receiving(season: int) -> dict[str, dict[str, Any]]:
             "passer_rating_when_targeted": rounded("rat", 1),
             "source": "Pro Football Reference advanced receiving via nflverse",
         }
+        result["metric_samples"] = {
+            key: int(targets) for key in (
+                "yards_before_catch_per_rec", "yards_after_catch_per_rec", "adot",
+                "broken_tackles", "drop_rate", "passer_rating_when_targeted",
+            ) if result.get(key) is not None
+        }
+        out[_bare_name(str(row.get("player") or ""))] = result
     return out
 
 
@@ -456,14 +475,20 @@ def _receiver_profiles(frame, season: int, names: dict[str, str],
             "splits": splits,
         }
         tracking: dict[str, Any] = {}
+        metric_samples: dict[str, int] = {}
         if ngs_receiving and str(player_id) in ngs_receiving:
-            tracking.update(ngs_receiving[str(player_id)])
+            tracked = ngs_receiving[str(player_id)]
+            tracking.update({key: value for key, value in tracked.items() if key != "metric_samples"})
+            metric_samples.update(tracked.get("metric_samples") or {})
         if pfr_receiving:
             # PFR keys on its own player ids, so the join is by bare name, the
             # same way `_player_profiles` joins quarterback pressure.
             charted = pfr_receiving.get(_bare_name(profile["player_name"]))
             if charted:
-                tracking.update(charted)
+                tracking.update({key: value for key, value in charted.items() if key != "metric_samples"})
+                metric_samples.update(charted.get("metric_samples") or {})
+        if metric_samples:
+            tracking["metric_samples"] = metric_samples
         if tracking:
             profile["tracking"] = tracking
         profiles.append(profile)

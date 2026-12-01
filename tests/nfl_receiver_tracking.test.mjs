@@ -10,8 +10,8 @@ import vm from 'node:vm';
    The page cannot be booted here (no local server in this environment), so the
    function is lifted out and run in a sandbox the way tests/cbb_size.test.mjs
    does. That checks the render contract: the pill on every graded figure, the
-   sample pill where the pipeline left a figure ungraded, and an em dash where
-   a receiver has no row at all. */
+   sample pill where the pipeline left a figure ungraded, and an explicit
+   Not Charted state where the receiver has no published metric. */
 
 const root = new URL('../', import.meta.url);
 const source = readFileSync(new URL('dashboard/public_game_detail.js', root), 'utf8');
@@ -26,10 +26,16 @@ function constant(name) {
   const start = source.indexOf(`  var ${name} = `);
   assert.ok(start >= 0, `${name} not found`);
   const end = source.indexOf('\n  ];', start);
-  return end > start
-    ? source.slice(start, end + 5)
+  if (end > start) return source.slice(start, end + 5);
+  const objectEnd = source.indexOf('\n  };', start);
+  return objectEnd > start
+    ? source.slice(start, objectEnd + 5)
     : source.slice(start, source.indexOf('\n', start) + 1);
 }
+
+const trackingDeclarations = [constant('NFL_TRACK_GROUPS'), declaration('nflTrackNum'),
+  declaration('nflTrackValue'), declaration('nflTrackSample'), declaration('nflTrackText'),
+  declaration('nflReceiverTracking')];
 
 function render(cols, floor = 20) {
   const sandbox = vm.createContext({
@@ -41,8 +47,7 @@ function render(cols, floor = 20) {
     nflSurname: name => String(name || '').split(/\s+/).pop(),
   });
   vm.runInContext(
-    [constant('NFL_TRACK_GROUPS'), declaration('nflTrackNum'), declaration('nflTrackText'),
-      declaration('nflReceiverTracking')].join('\n'),
+    trackingDeclarations.join('\n'),
     sandbox);
   const leaders = cols.map((_, i) => `k${i}`);
   const byName = {};
@@ -92,7 +97,7 @@ test('every graded figure carries its rank pill and tone', () => {
 test('an ungraded figure is printed with its sample, never bare', () => {
   const html = render([THIN]);
   assert.match(html, /is-low-cell/);
-  assert.match(html, /ca-rank is-sample">6 tgt/);
+  assert.match(html, /ca-rank is-sample">Low N · 6 tgt/);
   assert.match(html, /under 20 targets, not graded/);
   assert.doesNotMatch(html, /data-place=/);
 });
@@ -104,12 +109,12 @@ test('an unavailable figure never renders a bare dash cell', () => {
   // the dash is a test of the wrong contract.
   const html = render([GRADED, NONE]);
   assert.match(html, /is not published for this receiver/);
-  assert.match(html, /ca-rank is-sample">not charted</);
+  assert.match(html, /ca-vs-none">Not Charted/);
   assert.doesNotMatch(html, />—</);
   assert.doesNotMatch(html, />0\.00</);
 });
 
-test('a charted receiver missing one metric shows his sample, not "not charted"', () => {
+test('a receiver missing one metric labels it not charted and keeps sample as context', () => {
   // Two columns: a row only renders when SOME column publishes the metric, so
   // the unavailable cell needs a neighbour that has it.
   const partial = {
@@ -118,9 +123,9 @@ test('a charted receiver missing one metric shows his sample, not "not charted"'
       league_ranks: { avg_separation: { place: 44, of: 86 } } },
   };
   const html = render([GRADED, partial]);
-  // GRADED publishes drop_rate, partial does not, so partial's cell carries
-  // his target count rather than claiming he is uncharted.
-  assert.match(html, /ca-rank is-sample">31 tgt</);
+  // GRADED publishes drop_rate, partial does not. Thirty-one targets are
+  // context, not a replacement value for the missing drop rate.
+  assert.match(html, /ca-vs-none">Not Charted<\/span><small class="ca-qb-volume">31 targets/);
   assert.doesNotMatch(html, />—</);
 });
 
@@ -154,8 +159,7 @@ test('tracking is read from whichever season window published it', () => {
       nflBadge: r => `<b data-place="${r.place}"></b>`,
       nflSurname: n => String(n || '').split(/\s+/).pop(),
     });
-    vm.runInContext([constant('NFL_TRACK_GROUPS'), declaration('nflTrackNum'), declaration('nflTrackText'),
-      declaration('nflReceiverTracking')].join('\n'), ctx);
+    vm.runInContext(trackingDeclarations.join('\n'), ctx);
     return vm.runInContext('nflReceiverTracking', ctx)(['k0'], sandbox, 20);
   })();
   assert.match(html, /data-place="3"/);
@@ -171,7 +175,8 @@ test('a non-numeric tracking value is unavailable, not a dash', () => {
   };
   const html = render([GRADED, broken]);
   assert.doesNotMatch(html, />—</);
-  assert.match(html, /ca-rank is-sample">44 tgt</);
+  assert.match(html, /ca-vs-none">Not Charted/);
+  assert.match(html, /ca-qb-volume">44 targets/);
 });
 
 test('pass catchers are slotted WR1-3, RB1-2, TE1-2 by targets', () => {
@@ -193,8 +198,7 @@ test('tracking columns carry their depth slot', () => {
     esc: v => String(v == null ? '' : v), pctText: v => String(v), ordinal: () => 'th',
     rankTone: () => 'c-tone', nflBadge: () => '', nflSurname: n => String(n || '').split(/\s+/).pop(),
   });
-  vm.runInContext([constant('NFL_TRACK_GROUPS'), declaration('nflTrackNum'), declaration('nflTrackText'),
-    declaration('nflReceiverTracking')].join('\n'), sandbox);
+  vm.runInContext(trackingDeclarations.join('\n'), sandbox);
   const html = vm.runInContext('nflReceiverTracking', sandbox)(['k0'], { k0: [GRADED] }, 20, { k0: 'WR2' });
   assert.match(html, /ca-lineup-player__position">WR2</);
 });
@@ -205,4 +209,32 @@ test('a group whose only values are malformed is omitted, not rendered empty', (
     tracking: { season: 2026, targets: 44, drop_rate: 'oops' },
   };
   assert.equal(render([broken]), '');
+});
+
+test('qualified missing ranks are backfilled by position, season and metric sample', () => {
+  const ctx = vm.createContext({
+    nflPlace: (values, raw, high) => ({
+      rank: values.filter(value => high ? value > raw : value < raw).length + 1,
+      of: values.length,
+    }),
+  });
+  vm.runInContext([
+    'var NFL_TRACK_FLOOR = 20;', constant('NFL_TRACK_DIRECTION'),
+    declaration('nflTrackNum'), declaration('nflTrackValue'), declaration('nflTrackSample'),
+    declaration('nflBackfillTrackingRanks'),
+  ].join('\n'), ctx);
+  const receiver = (id, tackles, sample) => ({
+    player_id: id, position: 'WR', source_season: 2026,
+    tracking: { targets: 60, broken_tackles: tackles, metric_samples: { broken_tackles: sample } },
+  });
+  const teams = {
+    A: { receivers: [receiver('a', 5, 60)] },
+    B: { receivers: [receiver('b', 2, 55)] },
+    // A large general target count cannot qualify a two-target metric sample.
+    C: { receivers: [receiver('c', 9, 2)] },
+  };
+  vm.runInContext('nflBackfillTrackingRanks', ctx)(teams);
+  assert.deepEqual({ ...teams.A.receivers[0].tracking.league_ranks.broken_tackles }, { place: 1, of: 2 });
+  assert.deepEqual({ ...teams.B.receivers[0].tracking.league_ranks.broken_tackles }, { place: 2, of: 2 });
+  assert.equal(teams.C.receivers[0].tracking.league_ranks, undefined);
 });
