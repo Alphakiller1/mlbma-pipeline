@@ -282,10 +282,10 @@
         return html + '<div class="mc-game__visuals">' + projectedScore(sport, g) +
           '<section class="mc-line"><span class="mc-line__label">Model vs market</span>' +
           gauge(sport, g.model_margin, g.market_margin) + '</section></div>' +
-          totalRead(g) + readRow(g, false) +
+          totalRead(g) + cbbFirstHalf(g) + readRow(g, false) +
           '<footer class="mc-game__actions">' + cbbResearchLink(g) + '</footer></article>';
       }
-      return html + projectedScore(sport, g) + cbbScoreSummary(g) +
+      return html + projectedScore(sport, g) + cbbScoreSummary(g) + cbbFirstHalf(g) +
         '<footer class="mc-game__actions">' + cbbResearchLink(g) + '</footer></article>';
     }
     var key = modelGameKey(sport, g);
@@ -322,6 +322,22 @@
       esc(read) + '</dd></div></dl>';
   }
 
+  /* The first half (cbb-model halves.py): a fitted share of the full-game
+     total and margin, so it is shown beside the game, never instead of it.
+     A board without one prints nothing rather than "Not published" on every
+     card. */
+  function cbbFirstHalf(g) {
+    var h = g.first_half;
+    if (!h || num(h.projected_away) == null || num(h.projected_home) == null) return '';
+    var margin = num(h.model_margin);
+    var read = Math.abs(margin) < 0.05 ? 'Even' : (margin > 0 ? g.home : g.away) + ' by ' + Math.abs(margin).toFixed(1);
+    return '<dl class="mc-cbb-summary mc-cbb-half" aria-label="First-half projection"><div>' +
+      '<dt class="mc-total__label">First half</dt><dd>' + esc(g.away + ' ' + fixed(h.projected_away, 1) + ' – ' +
+        fixed(h.projected_home, 1) + ' ' + g.home) + '</dd></div>' +
+      '<div><dt class="mc-total__label">1H total</dt><dd>' + esc(fixed(h.projected_total, 1)) + '</dd></div>' +
+      '<div><dt class="mc-total__label">1H margin</dt><dd>' + esc(read) + '</dd></div></dl>';
+  }
+
   function detailView(sport, g) {
     var html = '<section class="mc-panel"><p class="mc-eyebrow">' +
       esc(sport.toUpperCase()) + ' · Game detail</p><div class="mc-hero">' +
@@ -342,7 +358,8 @@
     if (sport === 'cbb') {
       var market = cbbPriced(g) ? '<section class="mc-panel"><h2 class="mc-panel__title">Model versus market</h2>' +
         gauge(sport, g.model_margin, g.market_margin) + totalRead(g) + readRow(g, true) + '</section>' : '';
-      return html + market + '<section class="mc-panel">' + cbbScoreSummary(g) + cbbResearchLink(g) + '</section>';
+      return html + market + '<section class="mc-panel">' + cbbScoreSummary(g) + cbbFirstHalf(g) +
+        cbbResearchLink(g) + '</section>';
     }
 
     html += '<section class="mc-panel"><h2 class="mc-panel__title">Model versus market</h2>' +

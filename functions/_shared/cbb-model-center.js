@@ -18,6 +18,19 @@ function marketFields(row) {
     book: { name: 'DraftKings', margin, total, source: 'Chase CBB model' } };
 }
 
+// The producer's first-half estimate (cbb-model cbb_model/sharp/halves.py): a
+// share of the full-game total and margin. It must add up, sit below the full
+// game, and point the same way, or it is dropped - the full-game row stands.
+function firstHalf(row) {
+  const h = row.first_half;
+  if (!h || typeof h !== 'object') return null;
+  const { projected_away: away, projected_home: home, projected_total: total, model_margin: margin } = h;
+  if (![away, home, total, margin].every(Number.isFinite) || !(away > 0 && home > 0 && total < row.projected_total) ||
+      Math.abs(total - away - home) > 1e-7 || Math.abs(margin - home + away) > 1e-7 ||
+      (margin !== 0 && row.model_margin !== 0 && Math.sign(margin) !== Math.sign(row.model_margin))) return null;
+  return { projected_away: away, projected_home: home, projected_total: total, model_margin: margin };
+}
+
 export function validateScoreBoard(board, fallback, now = Date.now()) {
   if (!board || board.schema !== 'chase-board/1' || board.sport !== 'cbb' || board.may_bet !== false ||
       !DAY.test(board.as_of_date || '') || !Array.isArray(board.games) || board.games.length > 1000) return null;
@@ -43,6 +56,8 @@ export function validateScoreBoard(board, fallback, now = Date.now()) {
     const game = { id, slate_date, kickoff_utc, projected_away, projected_home,
       projected_total: row.projected_total, model_margin: row.model_margin, priced: false, evidence: note,
       ...marketFields(row) };
+    const half = firstHalf(row);
+    if (half) game.first_half = half;
     const lean = text(row.lean, 140), edgeNote = text(row.edge_note, 160);
     if (lean) game.lean = lean;
     if (edgeNote) game.edge_withheld_reason = edgeNote;

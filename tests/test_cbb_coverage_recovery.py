@@ -133,6 +133,35 @@ console.log(JSON.stringify(validateScoreBoard(raw,fallback,now)));
         self.assertEqual(bad["edge_withheld_reason"], "Total moved to 152.5, toward the model.")
         self.assertNotIn("lean", plain)
 
+    def test_scheduled_board_carries_a_consistent_first_half_only(self):
+        # Owner 2026-12-01: first-half projections on the CBB dashboard.
+        source = (ROOT / "functions/_shared/cbb-model-center.js").read_text(encoding="utf-8")
+        harness = """
+const now=Date.parse('2026-12-01T19:00Z');
+const fallback={as_of_date:'2026-11-08',generated_at_utc:'2026-11-08T19:00Z'};
+const base={slate_date:'2026-12-01',kickoff_utc:'2026-12-02T00:00Z',projected_away:70,projected_home:80,
+    projected_total:150,model_margin:10,away:'A',home:'B',away_name:'Away',home_name:'Home'};
+const half=(away,home,extra)=>({projected_away:away,projected_home:home,projected_total:away+home,
+    model_margin:home-away,...extra});
+const games=[
+  {...base,id:'1',first_half:half(32.53,38.11,{private_share:0.47})},
+  {...base,id:'2',first_half:{...half(32,38),projected_total:99}},   // does not add up
+  {...base,id:'3',first_half:half(40,30)},                            // points the other way
+  {...base,id:'4',first_half:half(80,90)},                            // larger than the game
+  {...base,id:'5'}];
+const raw={schema:'chase-board/1',sport:'cbb',as_of_date:'2026-12-01',generated_at_utc:'2026-12-01T18:00Z',
+    data_through_utc:'2026-12-01T05:00Z',method:'chase-cbb-score-sharp-v4',may_bet:false,games};
+console.log(JSON.stringify(validateScoreBoard(raw,fallback,now)));
+"""
+        process = subprocess.run(["node", "--input-type=module", "-e", source + harness],
+                                 text=True, capture_output=True, check=True)
+        good, sums, flipped, larger, plain = json.loads(process.stdout)["games"]
+        self.assertEqual(good["first_half"]["projected_home"], 38.11)
+        self.assertNotIn("private_share", good["first_half"])
+        for row in (sums, flipped, larger, plain):
+            self.assertNotIn("first_half", row)
+            self.assertEqual(row["model_margin"], 10)   # the full game still stands
+
 
 class RecentRotationTests(unittest.TestCase):
     """Minutes over the team's last five games, beside the season rate."""
