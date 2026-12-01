@@ -147,13 +147,16 @@
     var fast = percentile > .5;
     var tail = fast ? 1 - percentile : percentile;
     var count = tail <= .1 ? 3 : tail <= .2 ? 2 : tail < 1 / 3 ? 1 : 0;
-    if (!count) return '';
-    var words = [(fast ? 'Fast' : 'Slow') + ' pace', count + ' of 3 ' + (fast ? 'lightning' : 'snail') + ' icons',
+    // The middle third carries a gauge rather than nothing (owner 2026-12-01:
+    // a blank beside the number read as a symbol that failed to load).
+    var direction = count ? (fast ? 'fast' : 'slow') : 'average';
+    var words = [count ? (fast ? 'Fast' : 'Slow') + ' pace' : 'Average pace',
+      count ? count + ' of 3 ' + (fast ? 'lightning' : 'snail') + ' icons' : 'middle third of the pool',
       (percentile * 100).toFixed(1) + 'th speed percentile', of + ' ' + cohort, sample].filter(Boolean).join(' · ');
     words = words.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    return '<span class="ca-pace-icons" data-pace-direction="' + (fast ? 'fast' : 'slow') + '" data-pace-tier="' + count +
+    return '<span class="ca-pace-icons" data-pace-direction="' + direction + '" data-pace-tier="' + count +
       '" role="img" aria-label="' + words + '" title="' + words + '">' +
-      icon(fast ? 'zap' : 'snail', '', 12).repeat(count) + '</span>';
+      (count ? icon(fast ? 'zap' : 'snail', '', 12).repeat(count) : icon('gauge', '', 12)) + '</span>';
   }
 
   function rankedPace(rank, of, lowerIsFaster, cohort, sample) {
@@ -170,8 +173,8 @@
 
   function paceLegend() {
     // A key, not an explanation: the site carries no section explanations.
-    return '<p class="ca-cbb-note ca-pace-legend">' + icon('zap', '', 12) + ' Faster · ' + icon('snail', '', 12) +
-      ' Slower</p>';
+    return '<p class="ca-cbb-note ca-pace-legend">' + icon('zap', '', 12) + ' Faster · ' + icon('gauge', '', 12) +
+      ' Average · ' + icon('snail', '', 12) + ' Slower</p>';
   }
 
   global.ChaseIcons = {

@@ -94,6 +94,14 @@ class ScheduleLoadTests(unittest.TestCase):
         self.assertEqual(venues.rest_label(home), "First Game")
         self.assertFalse(home["altitude"])                  # the home side lives there
 
+    def test_no_game_in_the_last_week_is_zero_miles_not_unknown(self):
+        # It printed "Not Published" for a team coming off a week's rest (2026-12-01).
+        schedule = [self.game("2026-11-01", 1, 2, "Rock Hill", "SC"),
+                    self.game("2026-11-14", 3, 1, "Laramie", "WY", final=False)]
+        load = venues.schedule_load(venues.team_finals(schedule), self.PLACES, 1, schedule[1])
+        self.assertEqual((load["games_last_7"], load["miles_last_7"]), (0, 0))
+        self.assertTrue(load["travel_miles"] > 1000)  # the trip in is still measured
+
     def test_geocoder_keeps_to_the_state(self):
         payload = {"results": [{"latitude": 1, "longitude": 2, "elevation": 100, "timezone": "X", "admin1": "Ohio"},
                                {"latitude": 34.9, "longitude": -81.0, "elevation": 207, "timezone": "America/New_York",

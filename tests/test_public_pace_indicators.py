@@ -42,11 +42,13 @@ const pace = (r, of = 101, lower = false) => rankedPace(r, of, lower, 'teams', '
 assert.match(pace(1), /data-pace-direction="fast" data-pace-tier="3"/);
 assert.match(pace(15), /data-pace-direction="fast" data-pace-tier="2"/);
 assert.match(pace(27), /data-pace-direction="fast" data-pace-tier="1"/);
-assert.equal(pace(50), '');
+// The middle third carries a gauge, not a blank (owner 2026-12-01).
+assert.match(pace(50), /data-pace-direction="average" data-pace-tier="0"/);
 assert.match(pace(101), /data-pace-direction="slow" data-pace-tier="3"/);
 assert.match(pace(101, 101, true), /data-pace-direction="fast" data-pace-tier="3"/);
 assert.equal(pace(1, 4), '');
-assert.equal(observedPace(70, Array(12).fill(70), 'D-I teams'), '');
+assert.match(observedPace(70, Array(12).fill(70), 'D-I teams'), /data-pace-direction="average"/);
+assert.equal(observedPace(71, Array(12).fill(70), 'D-I teams'), '');  // not in the pool: no place to read
 assert.match(observedPace(80, [61,63,64,65,66,67,68,69,70,80], 'D-I teams'),
   /data-pace-direction="fast" data-pace-tier="3"/);
 """], cwd=ROOT, capture_output=True, text=True, timeout=15)
