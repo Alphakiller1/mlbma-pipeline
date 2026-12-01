@@ -161,8 +161,10 @@ def schedule_load(index: dict[int, list[dict]], places: dict, team: int, game: d
         week = [g for g in before if (date.fromisoformat(day) - date.fromisoformat(g["game_date"])).days <= 7]
         legs = [places.get(place_key(g.get("venue_address_city"), g.get("venue_address_state"))) for g in week] + [here]
         hops = [miles(a, b) for a, b in zip(legs, legs[1:])]
-        out["miles_last_7"] = round(sum(h for h in hops if h is not None)) if hops and all(
-            h is not None for h in hops) else None
+        # No game in the window is no travel in it: zero, not unknown (it
+        # printed "Not Published" for a team coming off a week's rest).
+        out["miles_last_7"] = 0 if not week else (round(sum(hops)) if all(
+            h is not None for h in hops) else None)
         then, now = utc_hours(there, last["game_date"]), utc_hours(here, day)
         out["tz_shift"] = int(round(now - then)) if then is not None and now is not None else None
     home_side = game.get("home_id") == team and not game.get("neutral_site")

@@ -7613,13 +7613,19 @@ function seasonToggle(game) {
         xFactorUnitCell(block, 'defense', 'Points it allows against what its defense was expected to') +
         '</tr>';
     });
-    var built = ['away', 'home'].map(function (side) {
-      var block = game[side + '_x_factor'];
-      var parts = (block && block.inputs) || [];
-      var byLabel = {};
-      parts.forEach(function (part) { byLabel[part.label] = part; });
+    var byLabel = blocks.map(function (block) {
+      var out = {};
+      ((block && block.inputs) || []).forEach(function (part) { out[part.label] = part; });
+      return out;
+    });
+    // An input neither side has a value for is a column of "Not Measured":
+    // CBB never measures the opponent gaps, and every game printed two of them.
+    var shown = X_FACTOR_INPUTS.filter(function (label) {
+      return byLabel.some(function (parts) { return parts[label] && parts[label].value != null; });
+    });
+    var built = ['away', 'home'].map(function (side, i) {
       return '<tr><td>' + esc(nameOf(sport, game, side)) + '</td>' +
-        X_FACTOR_INPUTS.map(function (label) { return xFactorInputCell(byLabel[label], sport); }).join('') +
+        shown.map(function (label) { return xFactorInputCell(byLabel[i][label], sport); }).join('') +
         '</tr>';
     });
     return '<div class="ca-detail-stack-inner">' + head +
@@ -7627,7 +7633,7 @@ function seasonToggle(game) {
       esc(deskCase(xFactorDaily(sport) ? 'Tonight’s Spot' : 'This Week’s Spot')) + '</h4>' +
       nflSplitTable(['X Factor', 'Scores', 'Allows'], spot, rowLabel) + '</div>' +
       '<div class="ca-split-block"><h4>' + esc(deskCase('What It Is Built From')) + '</h4>' +
-      nflSplitTable(X_FACTOR_INPUTS, built, rowLabel) + '</div></section></div>';
+      nflSplitTable(shown, built, rowLabel) + '</div></section></div>';
   }
 
   function cfbScheduleBody(sport, game) {
@@ -9872,10 +9878,13 @@ function seasonToggle(game) {
           var tagged = plays.filter(function (play) { return kind === 'press' ? play.press_observed === true : play.kind === kind; });
           if (!tagged.length) return;
           var points = tagged.reduce(function (total, play) { return total + play.points; },0);
-          rows.push(['<strong>'+esc(labels[kind])+'</strong><br><small>'+esc(sample[side].team_name+' O vs '+sample[other].team_name+' D')+'</small>',
-            '<span class="ca-basketball-value ca-film-volume">'+tagged.length+'</span>',
-            kind === 'unclassified' ? '—' : '<span class="ca-basketball-value">'+points+'</span>',
-            kind === 'unclassified' ? '—' : '<span class="ca-basketball-value">'+(points/tagged.length).toFixed(2)+'</span>']);
+          var label = '<strong>'+esc(labels[kind])+'</strong><br><small>'+esc(sample[side].team_name+' O vs '+sample[other].team_name+' D')+'</small>';
+          var volume = '<span class="ca-basketball-value ca-film-volume">'+tagged.length+'</span>';
+          // Unclassified possessions have no coverage to credit the points to:
+          // one labelled cell, never two bare dashes (the desk's no-dash rule).
+          rows.push(kind === 'unclassified' ? [label, volume, {span: 2, html: 'Not Attributed'}] :
+            [label, volume, '<span class="ca-basketball-value">'+points+'</span>',
+              '<span class="ca-basketball-value">'+(points/tagged.length).toFixed(2)+'</span>']);
         });
       });
       if (!rows.length) return '';
@@ -10410,37 +10419,28 @@ function seasonToggle(game) {
   }
   function cbbObservedPpp(game, family, row) {
     if (!row || !Number.isFinite(row.ppp)) return cbbMissing('No sample');
-    var text = cbbNumber(row.ppp, 3), grade = row.ppp_grade, low = false;
-    var higher = row.side === 'offense';
-    if (!grade) {
-      var comparison = global.ChaseSportCBB.comparison(cbbYear(game), family, row);
-      var baseline = comparison && comparison.ppp_baseline;
-      // A start event too rare for its own cohort reads against team PPP.
-      if (!baseline || !(baseline.sample_size >= 20))
-        baseline = global.ChaseSportCBB.baseline(cbbYear(game), 'team', higher ? 'ppp_off_all' : 'ppp_def_all');
-      var tone = '';
-      if (row.possessions > 0 && baseline && baseline.sample_size >= 20) {
-        var adjusted = baseline.mean + (row.ppp - baseline.mean) * row.possessions / (row.possessions + 40);
-        tone = global.MLBMAAssets.baselineChipClass(adjusted, baseline, higher);
+    var text = cbbNumber(row.ppp, 3), higher = row.side === 'offense';
+    var low = !(row.possessions >= 10);
+    // One cohort per column, and the colour read from the same place as the
+    // pill (2026-12-01). The pipeline's ppp_grade ranks only teams with 100+
+    // possessions over 5+ games - 95 of 365 in transition in late November -
+    // so a graded row read "66th" of 95 beside an ungraded one placed "347th"
+    // of 365, and the graded path printed its pill twice. Every row with 10+
+    // possessions is now placed among the same-season D-I teams in that look.
+    var spot = null, pool = 'same-season D-I teams in this look';
+    if (!low) {
+      spot = cbbComparison(game, family, row, row.ppp, higher, 20, true);
+      if (!spot) {
+        // A look too rare for its own pool is placed among team season PPP.
+        spot = cbbPlace(row.ppp, global.ChaseSportCBB.rankSamples(cbbYear(game), 'team',
+          higher ? 'ppp_off_all' : 'ppp_def_all'), higher, 10, true);
+        pool = 'D-I team season points per possession';
       }
-      if (tone) {
-        low = row.possessions < 10;
-        text = global.ChaseCbbCharts.value(text, tone, baseline.sample_size+
-          ' same-season teams · sample-weighted toward the D-I average');
-        var spot = cbbComparison(game, family, row, row.ppp, higher, 20, true);
-        var pool = 'placed among same-season D-I teams with 10+ possessions';
-        if (!spot) {
-          // An event too rare for its own pool is placed among team season PPP.
-          spot = cbbPlace(row.ppp, global.ChaseSportCBB.rankSamples(cbbYear(game), 'team',
-            higher ? 'ppp_off_all' : 'ppp_def_all'), higher, 10, true);
-          pool = 'placed among D-I team season points per possession';
-        }
-        text = cbbRanked(text, spot, pool);
-      } else {
-        low = row.possessions < 10;
-        text = nbaGraded(text, null);
-      }
-    } else text = cbbRanked(nbaGraded(text, grade), grade, 'qualified same-season D-I teams');
+    }
+    var tone = spot ? rankTone(spot.rank, spot.of) : '';
+    text = cbbRanked(global.ChaseCbbCharts.value(text, tone,
+      spot ? (higher ? 'Higher' : 'Lower') + ' is favorable' : 'Under 10 possessions: printed, not ranked'),
+      spot, pool + ' · ' + (higher ? 'higher' : 'lower') + ' is favorable', tone);
     return text+'<small class="ca-cbb-count'+(low?' is-low':'')+'">'+row.possessions+' poss'+
       (low?' · Low n':'')+'</small>';
   }

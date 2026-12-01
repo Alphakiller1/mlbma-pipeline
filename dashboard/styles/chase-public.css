@@ -6199,6 +6199,7 @@ body[data-sport="nfl"] .ca-detail-nav {
 .ca-pace-icons{display:inline-flex;align-items:center;gap:1px;margin-inline-start:var(--space-1);vertical-align:middle;white-space:nowrap}
 .ca-pace-icons[data-pace-direction="fast"]{color:var(--accent-text)}
 .ca-pace-icons[data-pace-direction="slow"]{color:var(--series-6)}
+.ca-pace-icons[data-pace-direction="average"]{color:var(--text-3)}
 .ca-pace-legend{margin-block:var(--space-2)}
 .ca-pace-legend .ca-ico{vertical-align:middle}
 .ca-cbb-usage{display:inline-flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px}
