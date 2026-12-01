@@ -672,6 +672,11 @@ body[data-ca-product="research"]:has(#mcBoard) {
 
 .mc-cbb-summary > div:last-child { text-align: right; }
 
+/* First half: the score line across, total and margin beneath it. */
+.mc-cbb-half { margin-top: var(--space-3); }
+.mc-cbb-half > div:first-child { grid-column: 1 / -1; }
+.mc-cbb-half dd { font-size: var(--type-16); }
+
 .mc-cbb-summary dd {
   margin: var(--space-1) 0 0;
   color: var(--text-primary);

@@ -112,6 +112,8 @@
       away_projected: awayProj,
       home_projected: homeProj,
       total_projected: pickScore(g.total_projected, g.total_proj, g.projected_total),
+      // CBB first-half estimate (cbb-model halves.py), validated server-side.
+      first_half: g.first_half || null,
       market_total: pickScore(g.market_total, g.book && g.book.total),
       win_probability: g.win_probability != null ? g.win_probability
         : (g.win_prob != null ? g.win_prob : g.home_win_prob),
