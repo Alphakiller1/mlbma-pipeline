@@ -5238,11 +5238,19 @@ function seasonToggle(game) {
     var head = '<section class="ca-form-panel"><h3>' + esc(nflVs(sport, game, offSide, 'O-Line', 'D-Line')) +
       '</h3>' + nflSeasonNote(game);
     if (!oLine && !dLine.defense) return head + pending('Line data is not published yet.') + '</section>';
-    var html = head + nflSplitTable(NFL_TRENCH_COLS.map(function (c) { return c[1]; }), [
-      [oNick + ' OL', oLine || {}], [dNick + ' DL', dLine.defense || {}]
-    ].map(function (row) {
-      return '<tr><td>' + esc(row[0]) + '</td>' + NFL_TRENCH_COLS.map(function (col) {
-        return nflGradedCell(row[1][col[0]], col[2]);
+    var trenchRows = [[oNick + ' OL', oLine || {}], [dNick + ' DL', dLine.defense || {}]];
+    // A source can omit one trench metric for an entire slate (YBC was absent
+    // in the 2026-12-01 refresh). Do not print a column made entirely of
+    // dashes; omit it. If only one unit is uncharted, name that state instead
+    // of making the dash look like a zero or a failed render.
+    var trenchCols = NFL_TRENCH_COLS.filter(function (col) {
+      return trenchRows.some(function (row) { return row[1][col[0]] != null; });
+    });
+    var html = head + nflSplitTable(trenchCols.map(function (c) { return c[1]; }), trenchRows.map(function (row) {
+      return '<tr><td>' + esc(row[0]) + '</td>' + trenchCols.map(function (col) {
+        return row[1][col[0]] == null
+          ? '<td class="num is-low-cell"><span class="ca-vs-none">Not Charted</span></td>'
+          : nflGradedCell(row[1][col[0]], col[2]);
       }).join('') + '</tr>';
     }));
 
