@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 import gzip,json,math,sys
 from .data import ZONES,read,write,table
 from .. import power, predictability
-from . import pressure, resume, venues
+from . import pressure, resume, tempo, venues
 REPO = Path(__file__).resolve().parents[2]
 
 RATE_FIELDS=['games_all','efg_o_all','efg_d_all','tov_pct_o_all','tov_pct_d_all','orb_pct_all','drb_pct_all',
@@ -382,7 +382,7 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
         if r.get('espn_team_id') is None:continue
         tid=int(r['espn_team_id'])
         if tid not in identity or not r.get('is_alias'):identity[tid]=r
-    all_context={};index={};schedules={};coverage=[]
+    all_context={};index={};schedules={};coverage=[];tempo_summary={}
     for year in (2026,2027):
         stats=table(snapshot,'mbb_team_seasons',year);cohort={r['team_id'] for r in stats};ratings={r['team_id']:r for r in table(snapshot,'mbb_team_ratings',year)}
         players=table(snapshot,'basketball_players',year);schedules[year]=table(snapshot,'mbb_sched',year)
@@ -513,6 +513,10 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
             scored=predictability.score(events,predictability.CBB)
             for tid,c in season.items():
                 if str(tid) in scored:c['predictability']=scored[str(tid)]
+        # Each team's tempo beside the tempo it met (pipeline/cbb_public/tempo.py).
+        # It runs on the finished season so every logged opponent already has
+        # the season tempo the response is measured against.
+        tempo_summary[str(year)]=tempo.attach(season)
         # The selection lens and the luck figures (pipeline/cbb_public/resume.py).
         try:
             resume.attach(season,cross,year)
@@ -583,6 +587,8 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
               'games':games}
     assert_public(manifest);write(out/'slate.json',manifest)
     baselines={str(y):grade_baselines(all_context,y) for y in [2026,2027]}
+    for y,block in tempo_summary.items():
+        if block:baselines[y]['tempo']=block
     write(out/'matchup-ranks.json',split_matchup_ranks(baselines))
     write(out/'teams.json',{'teams':index,'grade_baselines':baselines})
     write(out/'manifest.json',{k:v for k,v in manifest.items() if k!='games'})

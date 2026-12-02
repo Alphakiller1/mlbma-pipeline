@@ -641,6 +641,18 @@ def box_pace(games):
             "games": len(values), "data_through": games[-1][0]}
 
 
+def pace_log(rows):
+    """Each game's tempo and the opponent it was played against, oldest first.
+
+    The season figure is the mean of these, on the same definition, so the log
+    is the evidence behind it rather than a second measurement: it is what
+    shows whether a team's tempo moved with the opponent's or held its own.
+    """
+    return [{"date": day, "opponent": opp,
+             "per40": (own["poss"] + against["poss"]) * 20 / minutes}
+            for day, minutes, own, against, _, _, opp in rows]
+
+
 def supplement(contexts, schedule, year, as_of, cache, *, season_through=None, refresh_rates=False, rate_days=None):
     """Box-score facts for every team, plus fills where a source has nothing.
 
@@ -717,7 +729,7 @@ def supplement(contexts, schedule, year, as_of, cache, *, season_through=None, r
                     continue
                 matches = [p for tid, p in exact[(day, side, own, h_score, a_score)] if tid is None or tid == opp]
                 observations[own].append((day, box["minutes"], box["teams"][own], box["teams"][opp],
-                                          matches[0] if len(matches) == 1 else None, opp in division))
+                                          matches[0] if len(matches) == 1 else None, opp in division, opp))
     filled = Counter()
     lineups = {}
     quality = {}  # team -> eFG and xeFG so far, both directions (shot_quality.py)
@@ -756,13 +768,14 @@ def supplement(contexts, schedule, year, as_of, cache, *, season_through=None, r
             filled["pressure"] += 1
     for team, context in ((str(t), c) for t, c in contexts.items()):
         rows = sorted(observations[team], key=lambda row: row[0])
-        measured = [row[:5] for row in rows if team in everything or row[5]]
+        kept = [row for row in rows if team in everything or row[5]]
         if refresh_rates and rate_days is not None and team not in everything and rate_days.get(team):
-            measured = [row for row in measured if row[0] in rate_days[team]]
+            kept = [row for row in kept if row[0] in rate_days[team]]
+        measured = [row[:5] for row in kept]
         if not measured:
             continue
         box = {"source": BOX_SOURCE, "data_through": measured[-1][0], "games": len(measured),
-               "pace": box_pace(measured)}
+               "pace": {**box_pace(measured), "log": pace_log(kept)}}
         filled["box pace"] += 1
         add_player_context(box, measured)
         filled["rotation"] += bool(box.get("rotation"))

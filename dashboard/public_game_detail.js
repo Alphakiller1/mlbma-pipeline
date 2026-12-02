@@ -9536,7 +9536,7 @@ function seasonToggle(game) {
      where the shots come from, how possessions start and end, how each defense
      lines up, who is available to play, then the schedule. */
   var CBB_TABS = [
-    ['units','Units',['cbb-power','cbb-pace','cbb-efficiency','cbb-sos','cbb-predictability']],
+    ['units','Units',['cbb-power','cbb-pace','cbb-tempo-shift','cbb-efficiency','cbb-sos','cbb-predictability']],
     ['halves','Halves',['cbb-halves']],
     ['shooting','Shot Profile',['cbb-shot-chart','cbb-player-shots']],
     ['possessions','Possessions',['cbb-transition','cbb-situations','cbb-restarts','cbb-second-chances']],
@@ -10501,6 +10501,16 @@ function seasonToggle(game) {
   /* Pace prefers the source that counts the most of a team's games: ESPN final
      boxes cover every D-I final, NCAA possession counts only the games it holds. */
   function cbbPace(game) {
+    /* Tempo reads as the time a possession takes, because that is what a
+       viewer watches: 17.7s is a slower game than 17.2s (owner 2026-12-02).
+       Both teams get the same count of possessions in a game, so the two
+       sides share one clock - 40 regulation minutes over the possessions
+       both teams used. It is a strictly decreasing transform of pace, so the
+       ordering, the pool and every rank are the ones pace already earned;
+       only the unit and the direction of the icons change. Possessions per
+       40 stays underneath, unranked, so the figure is not lost and the same
+       ordering is not printed as two competing scales. */
+    function seconds(pace) { return pace > 0 ? 1200 / pace : null; }
     function read(teamSide) {
       var t=cbbTactics(game,teamSide), team=cbbTeam(game,teamSide), box=team&&team.official_box, bp=box&&box.pace;
       var counted=t&&t.pace&&t.pace.games||0, estimated=bp?(bp.games||box.games||0):0;
@@ -10515,13 +10525,17 @@ function seasonToggle(game) {
     function cell(team, recent) {
       if (!team.games) return cbbMissing('No D-I game');
       if (recent && !(team.games > 5)) return cbbMissing('Under 6 games');
-      var n = recent ? team.recent : team.pace;
+      var n = seconds(recent ? team.recent : team.pace);
       var key = team.keys[recent ? 1 : 0];
-      var peers = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', key);
+      // A key with no published pool must leave the figure unranked, not
+      // throw: a render-time error here takes the whole desk down with it.
+      var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', key);
+      var peers = Array.isArray(pool)
+        ? pool.map(seconds).filter(function (v) { return v != null; }) : null;
       var games = recent ? Math.min(team.games, 5) : team.games;
-      var display = cbbNumber(n) + (global.ChaseIcons ? ChaseIcons.observedPace(n, peers, 'D-I teams on the same method',
-        cbbPlural(games,'game')+' · '+team.source) : '');
-      var spot = cbbPlace(n, peers, true);
+      var display = cbbNumber(n) + 's' + (global.ChaseIcons ? ChaseIcons.observedPace(n, peers, 'D-I teams on the same method',
+        cbbPlural(games,'game')+' · '+team.source, true) : '');
+      var spot = cbbPlace(n, peers, false);
       /* The two rows rank in different pools: every D-I team has a season
          pace, but only a team with six games has a last-five. In November
          that is 169 teams against 365, so a bare "103rd" above a bare
@@ -10533,12 +10547,165 @@ function seasonToggle(game) {
         'same-season D-I teams · fastest first · '+team.source) +
         '<small class="ca-cbb-count">'+note+'</small>';
     }
-    var rows=[['Season pace',cell(away,false),cell(home,false)]];
-    if(away.games>5||home.games>5)rows.push(['Last 5 pace',cell(away,true),cell(home,true)]);
+    var rows=[['Seconds per possession',cell(away,false),cell(home,false)],
+      ['Possessions per 40',cbbNumber(away.pace),cbbNumber(home.pace)]];
+    if(away.games>5||home.games>5)rows.push(['Last 5 seconds per possession',cell(away,true),cell(home,true)]);
     rows.push(['D-I games',String(away.games||0),String(home.games||0)]);
     var sources=[away.source,home.source].filter(Boolean).filter(function(s,i,all){return all.indexOf(s)===i;});
     return cbbPanel('Team pace',cbbSeason(game)+' · '+sources.join(' / '),
       cbbTable(['Metric',cbbSchool(game,'away'),cbbSchool(game,'home')],rows,'ca-cbb-factor-table')+paceKey());
+  }
+  /* Tempo against the tempo it met.
+
+     A season tempo cannot say whether a team set that pace or took the one it
+     was handed: a 17.7s team that only played walk-it-up opponents and a
+     17.7s team that dragged sprinters down to its speed print the same
+     number. Each dot is one game - the opponent's own tempo across, the tempo
+     the game actually ran up. Two measured lines bound the read: the team's
+     own season tempo (a team that plays its own game whatever it meets sits
+     flat on it) and the league's own response slope over the same games (a
+     team that plays the tempo its opponent wanted sits on that). Where the
+     dots fall between them is the answer, and the reader draws it - the desk
+     ranks nobody here and names no favourite. */
+  function cbbTempoShift(game) {
+    function seconds(pace) { return pace > 0 ? 1200 / pace : null; }
+    function read(side) {
+      var team = cbbTeam(game, side), box = team && team.official_box, pace = box && box.pace;
+      var block = pace && pace.interaction;
+      return block && (block.games_logged || []).length ? block : null;
+    }
+    var sides = ['away', 'home'], blocks = {};
+    sides.forEach(function (side) { blocks[side] = read(side); });
+    if (!blocks.away && !blocks.home) {
+      return cbbPanel('Tempo against the tempo it met', cbbSeason(game),
+        pending('A tempo log publishes once each team has a completed D-I game.'));
+    }
+    var every = sides.reduce(function (all, side) {
+      return all.concat(blocks[side] ? blocks[side].games_logged : []);
+    }, []);
+    var anchorBlock = blocks.away || blocks.home;
+    // The league's own response and the projection's measured error are one
+    // figure for the whole division, so they are published once in the
+    // baselines rather than copied onto all 365 teams.
+    function leagueFigure(key) { return global.ChaseSportCBB.baseline(cbbYear(game), 'tempo', key); }
+    var league = anchorBlock.league_per40, leagueFollow = leagueFigure('league_follow');
+    // One pair of scales for both charts, so the two sides are comparable.
+    var xs = every.map(function (p) { return p.opponent_per40; }).concat([league]);
+    var ys = every.map(function (p) { return p.per40; })
+      .concat(sides.map(function (s) { return blocks[s] && blocks[s].base; }).filter(Boolean));
+    function span(values) {
+      var lo = Math.min.apply(null, values), hi = Math.max.apply(null, values);
+      var pad = Math.max((hi - lo) * .12, .8);
+      return [lo - pad, hi + pad];
+    }
+    function ends(values) {
+      var pair = span(values).map(seconds);
+      return [Math.min(pair[0], pair[1]), Math.max(pair[0], pair[1])];
+    }
+    var xd = ends(xs), yd = ends(ys);
+    var W = 430, H = 268, L = 46, R = 14, T = 20, B = 44;
+    function sx(sec) { return L + (sec - xd[0]) / (xd[1] - xd[0]) * (W - L - R); }
+    function sy(sec) { return H - B - (sec - yd[0]) / (yd[1] - yd[0]) * (H - T - B); }
+    function tick(sec) { return Number(sec).toFixed(1); }
+    function chart(side) {
+      var block = blocks[side], school = cbbSchool(game, side);
+      if (!block) {
+        return '<figure class="ca-tempo-shift"><figcaption>' + esc(school) + '</figcaption>' +
+          cbbMissing('No D-I game') + '</figure>';
+      }
+      var points = block.games_logged, base = block.base;
+      var mx = points.reduce(function (t, p) { return t + p.opponent_per40; }, 0) / points.length;
+      /* A fitted line lives in possessions, where the slope was measured.
+         Seconds are a reciprocal of that, so the line is sampled in
+         possessions and every sample converted - exact, and it keeps the
+         curve honest instead of drawing a straight line through a transform
+         that is not linear. */
+      function fitted(slope) {
+        if (slope == null) return '';
+        var lo = Math.min.apply(null, xs), hi = Math.max.apply(null, xs), pts = [];
+        for (var i = 0; i <= 24; i += 1) {
+          var x = lo + (hi - lo) * i / 24, y = base + slope * (x - mx);
+          if (y > 0) pts.push(sx(seconds(x)).toFixed(1) + ',' + sy(seconds(y)).toFixed(1));
+        }
+        return pts.join(' ');
+      }
+      var own = sy(seconds(base));
+      var grid = [xd[0], (xd[0] + xd[1]) / 2, xd[1]].map(function (sec) {
+        return '<line class="ca-tempo-shift__grid" x1="' + sx(sec).toFixed(1) + '" y1="' + T + '" x2="' +
+          sx(sec).toFixed(1) + '" y2="' + (H - B) + '"></line><text class="ca-tempo-shift__tick" x="' +
+          sx(sec).toFixed(1) + '" y="' + (H - B + 15) + '">' + tick(sec) + 's</text>';
+      }).join('');
+      var yticks = [yd[0], yd[1]].map(function (sec) {
+        return '<text class="ca-tempo-shift__tick is-y" x="' + (L - 6) + '" y="' + (sy(sec) + 3).toFixed(1) + '">' +
+          tick(sec) + 's</text>';
+      }).join('');
+      var leagueLine = fitted(leagueFollow), ownFit = fitted(block.follow);
+      var dots = points.map(function (p) {
+        var words = (p.opponent_name || 'Opponent') + ' · ' + p.date + ' · game ' +
+          seconds(p.per40).toFixed(1) + 's · opponent season ' + seconds(p.opponent_per40).toFixed(1) + 's';
+        return '<circle class="ca-tempo-shift__dot is-' + side + '" cx="' +
+          sx(seconds(p.opponent_per40)).toFixed(1) + '" cy="' + sy(seconds(p.per40)).toFixed(1) +
+          '" r="4.2"><title>' + esc(words) + '</title></circle>';
+      }).join('');
+      return '<figure class="ca-tempo-shift"><svg style="max-width:' + W + 'px" viewBox="0 0 ' + W + ' ' + H +
+        '" role="img" aria-label="' + esc(school + ' game tempo against each opponent own tempo, seconds per ' +
+          'possession, ' + points.length + ' logged games') + '">' + grid + yticks +
+        '<line class="ca-tempo-shift__own" x1="' + L + '" y1="' + own.toFixed(1) + '" x2="' + (W - R) +
+        '" y2="' + own.toFixed(1) + '"><title>' + esc(school + ' own season tempo, ' +
+          seconds(base).toFixed(1) + 's') + '</title></line>' +
+        (leagueLine ? '<polyline class="ca-tempo-shift__league" points="' + leagueLine + '"><title>' +
+          esc('The league own response over these games') + '</title></polyline>' : '') +
+        (ownFit ? '<polyline class="ca-tempo-shift__fit is-' + side + '" points="' + ownFit + '"></polyline>' : '') +
+        dots + '</svg><figcaption>' + esc(school) + ' · ' +
+        cbbPlural(points.length, 'logged game') + '</figcaption></figure>';
+    }
+    function follow(side) {
+      var block = blocks[side];
+      if (!block) return cbbMissing('No D-I game');
+      if (block.follow == null) return cbbMissing(block.games < 6 ? 'Under 6 games' : 'Schedule too flat');
+      return '<span class="ca-basketball-value">' + cbbNumber(block.follow, 2) + '</span>' +
+        '<small class="ca-cbb-count' + (block.games < 10 ? ' is-low' : '') + '">' +
+        cbbPlural(block.games, 'game') + '</small>';
+    }
+    function split(side, which) {
+      var block = blocks[side], part = block && block[which];
+      if (!part || part.per40 == null) return cbbMissing('No game');
+      return '<span class="ca-basketball-value">' + cbbNumber(seconds(part.per40)) + 's</span>' +
+        '<small class="ca-cbb-count' + (part.games < 3 ? ' is-low' : '') + '">' +
+        cbbPlural(part.games, 'game') + '</small>';
+    }
+    function own(side) {
+      return blocks[side] ? '<span class="ca-basketball-value">' + cbbNumber(seconds(blocks[side].base)) +
+        's</span>' : cbbMissing('No D-I game');
+    }
+    var mae = leagueFigure('projection_mae') || {};
+    var rows = [['Own season tempo'].concat(sides.map(own)),
+      ['Opponent tempo passed through'].concat(sides.map(follow)),
+      ['Vs faster-than-average opponents'].concat(sides.map(function (s) { return split(s, 'vs_faster'); })),
+      ['Vs slower-than-average opponents'].concat(sides.map(function (s) { return split(s, 'vs_slower'); }))];
+    if (blocks.away && blocks.home && league) {
+      // Both tempos, less the league's: one figure for the game, so it spans
+      // the two club columns rather than being printed twice.
+      var pred = blocks.away.base + blocks.home.base - league;
+      rows.push(['Projected game tempo', {span: 2, html: '<span class="ca-basketball-value">' +
+        cbbNumber(seconds(pred)) + 's</span><small class="ca-cbb-count">' + cbbNumber(pred) +
+        ' possessions per 40</small>'}]);
+      if (mae.additive != null) {
+        rows.push(['Projection miss, this season', {span: 2, html: '<span class="ca-basketball-value">' +
+          cbbNumber(mae.additive, 2) + '</span><small class="ca-cbb-count">possessions a game · ' +
+          cbbPlural(leagueFigure('games') || 0, 'logged game') + '</small>'}]);
+      }
+    }
+    var key = '<p class="ca-tempo-shift__key">' +
+      '<span><i class="ca-tempo-shift__swatch is-own" aria-hidden="true"></i>Its own season tempo</span>' +
+      '<span><i class="ca-tempo-shift__swatch is-league" aria-hidden="true"></i>The league response' +
+      (leagueFollow != null ? ' (' + cbbNumber(leagueFollow, 2) + ')' : '') + '</span>' +
+      '<span><i class="ca-tempo-shift__swatch is-fit" aria-hidden="true"></i>Its own response</span>' +
+      '<span>Across: the opponent own tempo · left faster, right slower</span></p>';
+    return cbbPanel('Tempo against the tempo it met',
+      cbbSeason(game) + ' · ESPN final boxes · D-I opponents with a published tempo',
+      '<div class="ca-tempo-shift__pair">' + sides.map(chart).join('') + '</div>' + key +
+      cbbTable(['Measure', cbbSchool(game, 'away'), cbbSchool(game, 'home')], rows, 'ca-cbb-factor-table'));
   }
   function cbbSituations(sport,game,side) {
     var a=cbbTactics(game,side),other=side==='home'?'away':'home',b=cbbTactics(game,other);
@@ -10762,7 +10929,8 @@ function seasonToggle(game) {
         powerPanel(cbbSchool(game,'away')+' vs '+cbbSchool(game,'home')+' Power Ranking',
           [[cbbSchool(game,'away'),cbbAdjusted(game,'away')],[cbbSchool(game,'home'),cbbAdjusted(game,'home')]],
           {cohort:'D-I teams',digits:1,first:'School',units:'Points per 100 possessions'},true))+
-      part('cbb-pace','Pace','Possessions Per 40 Minutes · Both Teams · Overtime Normalized',cbbPace(game))+
+      part('cbb-pace','Pace','Seconds Per Possession · Both Teams · Overtime Normalized',cbbPace(game))+
+      part('cbb-tempo-shift','Tempo Shift','Each Game Tempo Against The Opponent Own Tempo',cbbTempoShift(game))+
       part('cbb-efficiency','Efficiency','Each Offense Against The Defense It Meets',nflDuo(cbbEfficiency,sport,game))+
       part('cbb-sos','Strength Of Schedule','D-I Opponents Played · Opponent-Adjusted Ratings',cbbSos(game))+
       part('cbb-predictability','Predictability','How Often Each Offense Lands Off The D-I Curve',
