@@ -6870,3 +6870,48 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   #matchupDetail[data-phone-view] table:not(.is-phone-expanded) .ca-phone-stat-extra { display: none; }
   #matchupDetail[data-phone-view] .ca-phone-stats { display: block; margin: var(--space-2) 0 0 auto; cursor: pointer; }
 }
+
+/* Tempo against the tempo it met (dashboard/public_game_detail.js cbbTempoShift).
+   Two small scatters share one pair of scales; the lines are the read, so they
+   outrank the dots in weight. Tokens only - no literal colours. */
+.ca-tempo-shift__pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-4, 16px);
+}
+.ca-tempo-shift { margin: 0; min-width: 0; }
+.ca-tempo-shift svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+.ca-tempo-shift figcaption {
+  color: var(--text-meta);
+  font-size: var(--type-13, 13px);
+  padding-top: var(--space-1, 4px);
+  text-align: center;
+}
+.ca-tempo-shift__grid { stroke: var(--border-subtle); stroke-width: 1; }
+.ca-tempo-shift__tick { fill: var(--text-meta); font-size: 12px; text-anchor: middle; }
+.ca-tempo-shift__tick.is-y { text-anchor: end; }
+.ca-tempo-shift__own { stroke: var(--text-secondary); stroke-width: 2; stroke-dasharray: 6 4; }
+.ca-tempo-shift__league { fill: none; stroke: var(--border-strong); stroke-width: 2; stroke-dasharray: 2 4; }
+.ca-tempo-shift__fit { fill: none; stroke-width: 2.5; }
+.ca-tempo-shift__fit.is-away { stroke: var(--nba-away, var(--viz-away)); }
+.ca-tempo-shift__fit.is-home { stroke: var(--nba-home, var(--viz-home)); }
+.ca-tempo-shift__dot { stroke: var(--surface-card); stroke-width: 2; cursor: default; }
+.ca-tempo-shift__dot.is-away { fill: var(--nba-away, var(--viz-away)); }
+.ca-tempo-shift__dot.is-home { fill: var(--nba-home, var(--viz-home)); }
+.ca-tempo-shift__key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1, 4px) var(--space-3, 12px);
+  align-items: center;
+}
+.ca-tempo-shift__key span { display: inline-flex; align-items: center; gap: 6px; }
+.ca-tempo-shift__swatch {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top-width: 2px;
+  border-top-style: dashed;
+  border-top-color: var(--text-secondary);
+}
+.ca-tempo-shift__swatch.is-league { border-top-style: dotted; border-top-color: var(--border-strong); }
+.ca-tempo-shift__swatch.is-fit { border-top-style: solid; border-top-color: var(--nba-home, var(--viz-home)); }

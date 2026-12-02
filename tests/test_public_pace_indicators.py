@@ -51,5 +51,15 @@ assert.match(observedPace(70, Array(12).fill(70), 'D-I teams'), /data-pace-direc
 assert.equal(observedPace(71, Array(12).fill(70), 'D-I teams'), '');  // not in the pool: no place to read
 assert.match(observedPace(80, [61,63,64,65,66,67,68,69,70,80], 'D-I teams'),
   /data-pace-direction="fast" data-pace-tier="3"/);
+// Seconds per possession counts down with speed: the longest possession in the
+// pool is the slowest tempo, not the fastest (owner 2026-12-02).
+const secs = [16.4,16.9,17.1,17.3,17.5,17.7,17.9,18.1,18.4,18.9];
+assert.match(observedPace(18.9, secs, 'D-I teams', '7 games', true),
+  /data-pace-direction="slow" data-pace-tier="3"/);
+assert.match(observedPace(16.4, secs, 'D-I teams', '7 games', true),
+  /data-pace-direction="fast" data-pace-tier="3"/);
+// Without the flag the same pool reads the other way, so the two are not aliases.
+assert.match(observedPace(18.9, secs, 'D-I teams', '7 games'),
+  /data-pace-direction="fast" data-pace-tier="3"/);
 """], cwd=ROOT, capture_output=True, text=True, timeout=15)
         self.assertEqual(process.returncode, 0, process.stderr)
