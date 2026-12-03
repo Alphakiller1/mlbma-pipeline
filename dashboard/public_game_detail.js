@@ -10526,25 +10526,32 @@ function seasonToggle(game) {
       if (!team.games) return cbbMissing('No D-I game');
       if (recent && !(team.games > 5)) return cbbMissing('Under 6 games');
       var n = seconds(recent ? team.recent : team.pace);
-      var key = team.keys[recent ? 1 : 0];
+      /* Both rows rank on ONE scale: the season tempo of every D-I team
+         (owner 2026-12-02). They used to rank in their own pools - 365 teams
+         for the season, 330 for the last five - so a slower last-five figure
+         could print a better rank than the season above it and the column
+         could not be read downwards. A five-game mean is not itself a member
+         of the season pool, so it is placed against it rather than found in
+         it; it is the same question either way, which season tempo this
+         stretch would sit beside. */
       // A key with no published pool must leave the figure unranked, not
       // throw: a render-time error here takes the whole desk down with it.
-      var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', key);
+      var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', team.keys[0]);
       var peers = Array.isArray(pool)
         ? pool.map(seconds).filter(function (v) { return v != null; }) : null;
       var games = recent ? Math.min(team.games, 5) : team.games;
-      var display = cbbNumber(n) + 's' + (global.ChaseIcons ? ChaseIcons.observedPace(n, peers, 'D-I teams on the same method',
-        cbbPlural(games,'game')+' · '+team.source, true) : '');
-      var spot = cbbPlace(n, peers, false);
-      /* The two rows rank in different pools: every D-I team has a season
-         pace, but only a team with six games has a last-five. In November
-         that is 169 teams against 365, so a bare "103rd" above a bare
-         "145th" reads as the faster of the two when it is the slower. The
-         pool is printed with the sample so the rows cannot be read as one
-         scale. */
+      var spot = cbbPlace(n, peers, false, null, recent);
+      /* The icons read the rank the pill already shows, so the two can never
+         disagree about which way a team plays. */
+      var display = cbbNumber(n) + 's' + (spot && global.ChaseIcons
+        ? ChaseIcons.rankedPace(spot.rank, spot.of, false, 'D-I teams on the same method',
+          cbbPlural(games,'game') + ' · ' + team.source) : '');
       var note = cbbPlural(games,'game') + (spot ? ' · of ' + spot.of + ' teams' : '');
-      return cbbRanked('<span class="ca-basketball-value '+(spot?rankTone(spot.rank,spot.of):'c-na')+'">'+display+'</span>', spot,
-        'same-season D-I teams · fastest first · '+team.source) +
+      /* Tempo is a style, not a verdict: fast is not good and slow is not bad,
+         so the value and its pill stay neutral and the snail or lightning
+         carries the speed (owner rule, colour follows what the unit wants). */
+      return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+display+'</span>', spot,
+        'same-season D-I team tempos · fastest first · '+team.source, 'c-volume') +
         '<small class="ca-cbb-count">'+note+'</small>';
     }
     var rows=[['Seconds per possession',cell(away,false),cell(home,false)],
@@ -10678,7 +10685,7 @@ function seasonToggle(game) {
       return blocks[side] ? '<span class="ca-basketball-value">' + cbbNumber(seconds(blocks[side].base)) +
         's</span>' : cbbMissing('No D-I game');
     }
-    var mae = leagueFigure('projection_mae') || {};
+    var mae = leagueFigure('projection_mae');
     var rows = [['Own season tempo'].concat(sides.map(own)),
       ['Opponent tempo passed through'].concat(sides.map(follow)),
       ['Vs faster-than-average opponents'].concat(sides.map(function (s) { return split(s, 'vs_faster'); })),
@@ -10690,9 +10697,9 @@ function seasonToggle(game) {
       rows.push(['Projected game tempo', {span: 2, html: '<span class="ca-basketball-value">' +
         cbbNumber(seconds(pred)) + 's</span><small class="ca-cbb-count">' + cbbNumber(pred) +
         ' possessions per 40</small>'}]);
-      if (mae.additive != null) {
+      if (mae != null) {
         rows.push(['Projection miss, this season', {span: 2, html: '<span class="ca-basketball-value">' +
-          cbbNumber(mae.additive, 2) + '</span><small class="ca-cbb-count">possessions a game · ' +
+          cbbNumber(mae, 2) + '</span><small class="ca-cbb-count">possessions a game · ' +
           cbbPlural(leagueFigure('games') || 0, 'logged game') + '</small>'}]);
       }
     }
