@@ -31,9 +31,10 @@ function sandboxFor(baselines) {
     cbbTable: (head, rows) => '<<TABLE>>' + JSON.stringify({ head, rows }) + '<</TABLE>>',
     pending: text => '<p class="pending">' + text + '</p>',
     ordinal: () => 'th',
-    rankTone: () => 'c-good',
-    // Mirrors the real badge closely enough to assert the tone it is given,
-    // which is what carries 'this stat is a style, not a verdict'.
+    // Mirrors the real scale closely enough to assert direction: the top of a
+    // ranking is the good end and the bottom is the bad one.
+    rankTone: (rank, of) => (rank <= of / 3 ? 'c-elite' : rank > (2 * of) / 3 ? 'c-poor' : 'c-average'),
+    // Mirrors the real badge closely enough to assert the tone it is given.
     rankBadge: (p, tone) => `<span class="ca-rank ${tone || ''}" data-rank="${p.rank}" ` +
       `data-rank-of="${p.of}">${p.rank}</span>`
   });
@@ -134,18 +135,28 @@ test('both rows rank in one pool, so the column reads downwards', () => {
     `last five ${place(last5[1])} should trail the season ${place(season[1])}`);
 });
 
-test('tempo is a style, so the value and its pill stay neutral', () => {
-  // Fast is not good and slow is not bad: no c-elite/c-poor grading here,
-  // the snail and the lightning carry the speed instead.
+test('faster grades better and slower grades worse', () => {
+  // Owner 2026-12-03. 62 possessions is 19.4s a possession, the slow end of
+  // this pool; 73 is 16.4s, the fast end.
   const { rows } = paceTable({
     away: { official_box: { games: 5, pace: { estimated_per40: 62, games: 5 } } },
     home: { official_box: { games: 5, pace: { estimated_per40: 73, games: 5 } } }
   });
-  for (const cell of [rows[0][1], rows[0][2]]) {
-    assert.match(cell, /ca-basketball-value c-volume/);
-    assert.match(cell, /class="ca-rank c-volume"/);
-    assert.ok(!/c-(elite|great|good|poor|bad)/.test(cell), cell);
-  }
+  assert.match(rows[0][1], /ca-basketball-value c-poor/);
+  assert.match(rows[0][2], /ca-basketball-value c-elite/);
+});
+
+test('the value, its pill and its icon all carry one reading', () => {
+  // The colour comes off the rank the pill prints, so the three can never
+  // disagree about which way a team plays.
+  const { rows } = paceTable({
+    away: { official_box: { games: 5, pace: { estimated_per40: 62, games: 5 } } },
+    home: { official_box: { games: 5, pace: { estimated_per40: 73, games: 5 } } }
+  });
+  assert.match(rows[0][1], /class="ca-rank c-poor"/);
+  assert.match(rows[0][1], /data-pace-direction="slow"/);
+  assert.match(rows[0][2], /class="ca-rank c-elite"/);
+  assert.match(rows[0][2], /data-pace-direction="fast"/);
 });
 
 test('a team two thirds down the league shows a snail, not the neutral gauge', () => {
@@ -181,9 +192,9 @@ const LOG = [
   { date: '2026-11-28', opponent: '7', opponent_name: 'Grind St', opponent_per40: 64, per40: 65 }
 ];
 
-function shift(overrides = {}) {
-  const sandbox = sandboxFor({ tempo: { league_follow: 1.01, games: 1380,
-    projection_mae: 2.41, midpoint_mae: 2.98 } });
+function shift(overrides = {}, pools = { estimated_per40: POOL }) {
+  const sandbox = sandboxFor({ pace_samples: pools,
+    tempo: { league_follow: 1.01, games: 1380, projection_mae: 2.41, midpoint_mae: 2.98 } });
   const block = extra => ({ official_box: { pace: { interaction: {
     base: 67.9, league_per40: 67.5, games: LOG.length, follow: 0.82,
     vs_faster: { games: 3, per40: 69.67 }, vs_slower: { games: 3, per40: 65.5 },
@@ -216,6 +227,29 @@ test('the table carries the response, the splits and a projection with its error
   assert.match(rows[4][1].html, /68\.3 possessions per 40/);
   assert.match(rows[5][1].html, /2\.41/);
   assert.match(rows[5][1].html, /1380 logged games/);
+});
+
+test('every tempo in the table grades on the pace pool, faster is better', () => {
+  // Owner 2026-12-03: the splits and the projection carry the same reading as
+  // the Pace section above them, graded on the one season-tempo pool.
+  const { rows } = JSON.parse(shift().body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  const faster = rows[2][1], slower = rows[3][1];
+  // 69.67 possessions is 17.2s, 65.5 is 18.3s: the faster split grades better.
+  assert.match(faster, /ca-basketball-value c-elite/);
+  assert.match(slower, /ca-basketball-value c-poor/);
+  // A graded figure prints the rank it was graded on, in the one pool.
+  for (const cell of [rows[0][1], faster, slower, rows[4][1].html]) {
+    assert.match(cell, /data-rank-of="12"/, cell);
+  }
+  // The response slope is not a tempo, so faster/slower cannot grade it.
+  assert.ok(!/c-(elite|poor|average)/.test(rows[1][1]), rows[1][1]);
+});
+
+test('an unpublished pace pool leaves the tempo table ungraded, not broken', () => {
+  const { rows } = JSON.parse(shift({}, {}).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  assert.match(rows[0][1], /17\.7s/);
+  assert.ok(!rows[0][1].includes('data-rank'));
+  assert.match(rows[4][1].html, /17\.6s/);
 });
 
 test('a thin sample is marked rather than fitted, and the key names the league line', () => {
