@@ -1,5 +1,7 @@
+import json
 import shutil
 import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -53,7 +55,6 @@ class TempoInteractionTests(unittest.TestCase):
         summary = tempo.attach(season)
         self.assertEqual(summary['league_follow'], round(7 / 6, 4))
         self.assertEqual(summary['league_per40'], round(league, 3))
-        self.assertEqual(summary['teams'], 8)
         for tid in PACES:
             block = season[tid]['official_box']['pace']['interaction']
             self.assertAlmostEqual(block['follow'], 7 / 6, places=6)
@@ -92,9 +93,13 @@ class TempoInteractionTests(unittest.TestCase):
 
     def test_additive_projection_beats_the_plainer_candidates_when_it_should(self):
         season, _ = season_from(PACES, lambda own, opp, lg: own + opp - lg)
-        errors = tempo.attach(season)['projection_mae']
-        self.assertLess(errors['additive'], errors['midpoint'])
-        self.assertLess(errors['additive'], errors['league_only'])
+        summary = tempo.attach(season)
+        self.assertLess(summary['projection_mae'], summary['midpoint_mae'])
+        self.assertLess(summary['projection_mae'], summary['league_only_mae'])
+        # The boundary classifies by leaf name, so the errors stay flat and
+        # distinctively named rather than nesting generic ones.
+        self.assertNotIn('teams', summary)
+        self.assertIn('tempo_policy', summary)
 
     def test_a_short_or_flat_schedule_publishes_no_slope(self):
         few = {tid: PACES[tid] for tid in ('1', '2', '3', '4')}
@@ -126,6 +131,37 @@ class TempoInteractionTests(unittest.TestCase):
             {'date': '2026-11-20', 'opponent': '999', 'per40': 70.0}]
         tempo.attach(season)
         self.assertNotIn('interaction', season['1']['official_box']['pace'])
+
+
+class TempoBoundaryTests(unittest.TestCase):
+    """Every key tempo.py publishes must classify at the public boundary.
+
+    The first publish run failed on exactly this: ten new keys arrived
+    unclassified and scripts/validate_public_fields.py refused the whole
+    export. The gate did its job, but nothing in the test suite caught it
+    first, so this runs the real classifier over the real output.
+    """
+
+    def _classify(self, payload, label):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        try:
+            import validate_public_fields as gate
+        finally:
+            sys.path.pop(0)
+        spec = json.loads(gate.CLASSIFICATION.read_text(encoding='utf-8'))
+        return gate.classify_artifact(spec, payload, label)
+
+    def test_a_published_team_block_classifies(self):
+        season, _ = season_from(PACES, lambda own, opp, lg: own + opp - lg)
+        tempo.attach(season)
+        team = {'official_box': season['1']['official_box']}
+        self.assertEqual(self._classify(team, '2027/teams/1.json'), [])
+
+    def test_the_league_summary_classifies(self):
+        season, _ = season_from(PACES, lambda own, opp, lg: own + opp - lg)
+        summary = tempo.attach(season)
+        baselines = {'grade_baselines': {'2027': {'tempo': summary}}}
+        self.assertEqual(self._classify(baselines, 'teams.json'), [])
 
 
 class TempoRenderTests(unittest.TestCase):

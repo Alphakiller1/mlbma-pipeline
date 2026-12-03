@@ -129,14 +129,17 @@ def _summary(season, bases, league, projected):
             continue
         pooled += slope * len(points)
         weight += len(points)
+    # Flat, distinctive keys: the public boundary classifies by leaf name, so
+    # a nested {additive, midpoint, league_only} would put three very generic
+    # names into the global classification spec (scripts/validate_public_fields.py).
     errors = {}
     if projected:
-        errors['additive'] = round(mean(abs(p - a) for p, a in projected), 3)
-        errors['midpoint'] = round(mean(abs((p + league) / 2 - a) for p, a in projected), 3)
-        errors['league_only'] = round(mean(abs(league - a) for p, a in projected), 3)
-    return {'league_per40': round(league, 3), 'teams': len(bases),
+        errors['projection_mae'] = round(mean(abs(p - a) for p, a in projected), 3)
+        errors['midpoint_mae'] = round(mean(abs((p + league) / 2 - a) for p, a in projected), 3)
+        errors['league_only_mae'] = round(mean(abs(league - a) for p, a in projected), 3)
+    return {'league_per40': round(league, 3),
             'games': len(projected), 'league_follow': round(pooled / weight, 4) if weight else None,
-            'projection_mae': errors,
-            'policy': 'Game tempo is possessions per 40 over both teams, overtime normalized, '
-                      'from ESPN final boxes. A projection adds the two teams’ own tempos and '
-                      'removes the league’s; its error is measured over every logged game.'}
+            **errors,
+            'tempo_policy': 'Game tempo is possessions per 40 over both teams, overtime normalized, '
+                            'from ESPN final boxes. A projection adds the two teams’ own tempos '
+                            'and removes the league’s; its error is measured over every logged game.'}

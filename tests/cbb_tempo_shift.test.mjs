@@ -32,7 +32,10 @@ function sandboxFor(baselines) {
     pending: text => '<p class="pending">' + text + '</p>',
     ordinal: () => 'th',
     rankTone: () => 'c-good',
-    rankBadge: p => `<b data-rank="${p.rank}" data-rank-of="${p.of}">${p.rank}</b>`
+    // Mirrors the real badge closely enough to assert the tone it is given,
+    // which is what carries 'this stat is a style, not a verdict'.
+    rankBadge: (p, tone) => `<span class="ca-rank ${tone || ''}" data-rank="${p.rank}" ` +
+      `data-rank-of="${p.of}">${p.rank}</span>`
   });
   vm.runInContext(readFileSync(new URL('dashboard/chase_icons.js', root), 'utf8'), sandbox);
   // The desk reads `ChaseIcons` bare, as a browser global rather than off
@@ -103,9 +106,61 @@ test('a last-five row appears only once a team has played more than five', () =>
     away: { official_box: { games, pace: { estimated_per40: 67.9, recent5_estimated_per40: 67.7, games } } },
     home: { official_box: { games, pace: { estimated_per40: 69.5, recent5_estimated_per40: 69.0, games } } }
   });
-  const sandbox = sandboxFor({ pace_samples: { estimated_per40: POOL, recent5_estimated_per40: POOL } });
+  const sandbox = sandboxFor({ pace_samples: { estimated_per40: POOL } });
   assert.match(sandbox.cbbPace(played(7)).body, /Last 5 seconds per possession/);
   assert.ok(!sandbox.cbbPace(played(5)).body.includes('Last 5 seconds per possession'));
+});
+
+test('both rows rank in one pool, so the column reads downwards', () => {
+  // The desk used to rank the season in 365 teams and the last five in 330,
+  // which let a SLOWER last-five print a BETTER rank than the season above
+  // it. Both rows now place against the same season-tempo pool.
+  const sandbox = sandboxFor({ pace_samples: { estimated_per40: POOL, recent5_estimated_per40: [17, 18] } });
+  const { rows } = JSON.parse(sandbox.cbbPace({
+    away: { official_box: { games: 7, pace: { estimated_per40: 67.9, recent5_estimated_per40: 67.7, games: 7 } } },
+    home: { official_box: { games: 7, pace: { estimated_per40: 69.5, recent5_estimated_per40: 69.0, games: 7 } } }
+  }).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  const season = rows.find(r => r[0] === 'Seconds per possession');
+  const last5 = rows.find(r => r[0] === 'Last 5 seconds per possession');
+  const place = cell => Number(/data-rank="(\d+)"/.exec(cell)[1]);
+  const of = cell => Number(/data-rank-of="(\d+)"/.exec(cell)[1]);
+  assert.equal(of(season[1]), 12);
+  assert.equal(of(last5[1]), 12);           // not the 2-team recent pool
+  assert.match(season[1], /of 12 teams/);
+  assert.match(last5[1], /of 12 teams/);
+  // 67.7 possessions (17.73s) is slower than 67.9 (17.67s), so it must rank
+  // behind it, not ahead of it.
+  assert.ok(place(last5[1]) > place(season[1]),
+    `last five ${place(last5[1])} should trail the season ${place(season[1])}`);
+});
+
+test('tempo is a style, so the value and its pill stay neutral', () => {
+  // Fast is not good and slow is not bad: no c-elite/c-poor grading here,
+  // the snail and the lightning carry the speed instead.
+  const { rows } = paceTable({
+    away: { official_box: { games: 5, pace: { estimated_per40: 62, games: 5 } } },
+    home: { official_box: { games: 5, pace: { estimated_per40: 73, games: 5 } } }
+  });
+  for (const cell of [rows[0][1], rows[0][2]]) {
+    assert.match(cell, /ca-basketball-value c-volume/);
+    assert.match(cell, /class="ca-rank c-volume"/);
+    assert.ok(!/c-(elite|great|good|poor|bad)/.test(cell), cell);
+  }
+});
+
+test('a team two thirds down the league shows a snail, not the neutral gauge', () => {
+  // 231st of 365 read as 'average' under the old middle-third gauge, which is
+  // not how that team plays. The gauge now holds the middle fifth only.
+  const pool = Array.from({ length: 365 }, (_, i) => 60 + i * 0.04);
+  const sandbox = sandboxFor({ pace_samples: { estimated_per40: pool } });
+  const { rows } = JSON.parse(sandbox.cbbPace({
+    away: { official_box: { games: 7, pace: { estimated_per40: pool[364 - 230], games: 7 } } },
+    home: { official_box: { games: 7, pace: { estimated_per40: pool[182], games: 7 } } }
+  }).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  assert.match(rows[0][1], /data-rank="231"/);
+  assert.match(rows[0][1], /data-pace-direction="slow" data-pace-tier="1"/);
+  // Dead centre is still the gauge.
+  assert.match(rows[0][2], /data-pace-direction="average"/);
 });
 
 test('a tempo pool that has not published leaves the figure unranked, not broken', () => {
@@ -128,7 +183,7 @@ const LOG = [
 
 function shift(overrides = {}) {
   const sandbox = sandboxFor({ tempo: { league_follow: 1.01, games: 1380,
-    projection_mae: { additive: 2.41, midpoint: 2.98 } } });
+    projection_mae: 2.41, midpoint_mae: 2.98 } });
   const block = extra => ({ official_box: { pace: { interaction: {
     base: 67.9, league_per40: 67.5, games: LOG.length, follow: 0.82,
     vs_faster: { games: 3, per40: 69.67 }, vs_slower: { games: 3, per40: 65.5 },

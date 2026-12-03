@@ -146,7 +146,10 @@
     if (!(percentile >= 0 && percentile <= 1) || of < 10) return '';
     var fast = percentile > .5;
     var tail = fast ? 1 - percentile : percentile;
-    var count = tail <= .1 ? 3 : tail <= .2 ? 2 : tail < 1 / 3 ? 1 : 0;
+    // Tiers (owner 2026-12-02): the gauge holds the middle fifth only. At the
+    // old middle third a team 231st of 365 read as 'average', which is not how
+    // that team plays. One icon now starts at the 40th percentile from either end.
+    var count = tail <= .1 ? 3 : tail <= .2 ? 2 : tail <= .4 ? 1 : 0;
     // The middle third carries a gauge rather than nothing (owner 2026-12-01:
     // a blank beside the number read as a symbol that failed to load).
     var direction = count ? (fast ? 'fast' : 'slow') : 'average';
@@ -164,21 +167,11 @@
     return paceIcon((lowerIsFaster ? rank - 1 : of - rank) / (of - 1), of, cohort, sample);
   }
 
-  /**
-   * Pace icons for a measured value against its own pool.
-   *
-   * lowerIsFaster: the metric counts DOWN with speed. Seconds per possession
-   * is the clearest case - 17.2s is a faster tempo than 17.7s - so the
-   * percentile is taken from the other tail and the snail/lightning read the
-   * tempo, not the arithmetic (owner 2026-12-02).
-   */
-  function observedPace(value, peers, cohort, sample, lowerIsFaster) {
+  function observedPace(value, peers, cohort, sample) {
     if (!Number.isFinite(value) || !Array.isArray(peers)) return '';
     var lower = peers.filter(function (n) { return n < value; }).length;
     var tied = peers.filter(function (n) { return n === value; }).length;
-    if (!tied) return '';
-    var percentile = (lower + (tied - 1) / 2) / (peers.length - 1);
-    return paceIcon(lowerIsFaster ? 1 - percentile : percentile, peers.length, cohort, sample);
+    return tied ? paceIcon((lower + (tied - 1) / 2) / (peers.length - 1), peers.length, cohort, sample) : '';
   }
 
   function paceLegend() {
