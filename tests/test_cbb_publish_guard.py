@@ -69,16 +69,43 @@ class TacticalRetentionTests(unittest.TestCase):
         self.assertLessEqual(2, limit)   # the real 2026-11-25 case publishes
         self.assertLess(limit, 40)       # a source-wide break does not
 
+    @staticmethod
+    def _rebuild(staged, contexts):
+        with patch("pipeline.cbb_public.export.grade_baselines",
+                   side_effect=lambda rows, year: {
+                       "team": sorted(team for season, team in rows if season == year)}), \
+             patch("pipeline.cbb_public.export.split_matchup_ranks",
+                   side_effect=lambda values: {"grade_baselines": values}):
+            return pub.rebuild_rank_payloads(staged, contexts)
+
     def test_rank_rebuild_uses_contexts_even_when_team_files_are_skipped(self):
         contexts = {(2026, "old"): {"season": 2026}, (2027, "new"): {"season": 2027}}
         staged = [(Path("matchup-ranks.json"), {}), (Path("teams.json"), {"teams": {}})]
-        with patch("pipeline.cbb_public.export.grade_baselines",
-                   side_effect=lambda rows, year: sorted(team for season, team in rows if season == year)), \
-             patch("pipeline.cbb_public.export.split_matchup_ranks",
-                   side_effect=lambda values: {"grade_baselines": values}):
-            rebuilt = pub.rebuild_rank_payloads(staged, contexts)
-        self.assertEqual(rebuilt[0][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
-        self.assertEqual(rebuilt[1][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
+        rebuilt = self._rebuild(staged, contexts)
+        expected = {"2026": {"team": ["old"]}, "2027": {"team": ["new"]}}
+        self.assertEqual(rebuilt[0][1]["grade_baselines"], expected)
+        self.assertEqual(rebuilt[1][1]["grade_baselines"], expected)
+
+    def test_rank_rebuild_keeps_baseline_groups_it_does_not_recompute(self):
+        """A rebuild recomputes the rank groups only. The league tempo summary
+        the export publishes beside them survived nothing before this: one
+        regressed team silently emptied the Tempo Shift section site-wide."""
+        contexts = {(2027, "new"): {"season": 2027}}
+        exported = {"2026": {"team": ["stale"], "tempo": {"league_follow": 0.4}},
+                    "2027": {"team": ["stale"], "tempo": {"league_follow": 0.9}}}
+        staged = [(Path("teams.json"), {"teams": {}, "grade_baselines": exported})]
+        baselines = self._rebuild(staged, contexts)[0][1]["grade_baselines"]
+        # The group the rebuild owns is the rebuilt one, not the staged copy.
+        self.assertEqual(baselines["2027"]["team"], ["new"])
+        self.assertEqual(baselines["2026"]["team"], [])
+        # The group it does not own is carried through untouched, both seasons.
+        self.assertEqual(baselines["2027"]["tempo"], {"league_follow": 0.9})
+        self.assertEqual(baselines["2026"]["tempo"], {"league_follow": 0.4})
+
+    def test_rank_rebuild_survives_a_teams_file_with_no_baselines(self):
+        staged = [(Path("teams.json"), {"teams": {}})]
+        self.assertEqual(self._rebuild(staged, {})[0][1]["grade_baselines"],
+                         {"2026": {"team": []}, "2027": {"team": []}})
 
     def test_the_source_export_is_published_when_two_teams_regress(self):
         """End to end over a two-team export: the publication goes out, and the

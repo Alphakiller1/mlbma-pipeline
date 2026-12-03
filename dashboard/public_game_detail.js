@@ -10705,8 +10705,10 @@ function seasonToggle(game) {
     }
     var key = '<p class="ca-tempo-shift__key">' +
       '<span><i class="ca-tempo-shift__swatch is-own" aria-hidden="true"></i>Its own season tempo</span>' +
-      '<span><i class="ca-tempo-shift__swatch is-league" aria-hidden="true"></i>The league response' +
-      (leagueFollow != null ? ' (' + cbbNumber(leagueFollow, 2) + ')' : '') + '</span>' +
+      // No measured league slope means no league line is drawn, so the legend
+      // does not name one.
+      (leagueFollow != null ? '<span><i class="ca-tempo-shift__swatch is-league" aria-hidden="true"></i>' +
+        'The league response (' + cbbNumber(leagueFollow, 2) + ')</span>' : '') +
       '<span><i class="ca-tempo-shift__swatch is-fit" aria-hidden="true"></i>Its own response</span>' +
       '<span>Across: the opponent own tempo · left faster, right slower</span></p>';
     return cbbPanel('Tempo against the tempo it met',
