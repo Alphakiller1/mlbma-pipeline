@@ -49,6 +49,12 @@ least 10 attempts and a comparable shot source. Shot-share bands use the same
 cutoffs and colors for both courts and their FGA labels. The bands measure how
 often a zone is used.
 
+Possessions per 40 and seconds per possession share the same season pace rank.
+Tempo Shift places season tempo, opponent splits, and projected game tempo
+against that same source and season cohort, fastest first. Opponent tempo
+response ranks largest first among teams with a published fit over at least six
+games. Sample counts and the league-wide projection error keep their units.
+
 Size by Position uses listed center heights. When a roster lacks center
 heights, the publisher checks ESPN’s roster for the same school and season.
 It uses that roster when it supplies a center height and at least as many

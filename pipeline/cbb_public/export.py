@@ -267,6 +267,9 @@ def matchup_baselines(contexts):
     for context in contexts:
         observed = context.get('observed_tactics') or {}
         box = context.get('official_box') or {}
+        interaction = ((box.get('pace') or {}).get('interaction') or {})
+        if (interaction.get('games') or 0) >= tempo.MIN_GAMES:
+            record(pace_samples, 'follow', interaction.get('follow'))
         counted = observed.get('pace') or {}
         for pace, games, keys in (
             (counted, counted.get('games'), ('observed_per40', 'recent5_per40')),

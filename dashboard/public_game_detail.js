@@ -10498,6 +10498,15 @@ function seasonToggle(game) {
     var reports=(game.cbb_tagged_schemes||{}).reports||[],ids=[String(game.away),String(game.home)];
     return reports.some(function(r){return ids.indexOf(r.team_id)!==-1;});
   }
+  function cbbPaceRank(game, per40, method, placeOutside) {
+    if (!Number.isFinite(per40) || per40 <= 0) return null;
+    var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', method);
+    var peers = Array.isArray(pool) ? pool.filter(function (v) {
+      return Number.isFinite(v) && v > 0;
+    }) : null;
+    return cbbPlace(per40, peers, true, null, placeOutside);
+  }
+
   /* Pace prefers the source that counts the most of a team's games: ESPN final
      boxes cover every D-I final, NCAA possession counts only the games it holds. */
   function cbbPace(game) {
@@ -10506,10 +10515,8 @@ function seasonToggle(game) {
        Both teams get the same count of possessions in a game, so the two
        sides share one clock - 40 regulation minutes over the possessions
        both teams used. It is a strictly decreasing transform of pace, so the
-       ordering, the pool and every rank are the ones pace already earned;
-       only the unit and the direction of the icons change. Possessions per
-       40 stays underneath, unranked, so the figure is not lost and the same
-       ordering is not printed as two competing scales. */
+       ordering, the pool and every rank are the ones pace already earned.
+       Seconds and possessions per 40 print the same fastest-first rank. */
     function seconds(pace) { return pace > 0 ? 1200 / pace : null; }
     function read(teamSide) {
       var t=cbbTactics(game,teamSide), team=cbbTeam(game,teamSide), box=team&&team.official_box, bp=box&&box.pace;
@@ -10525,7 +10532,8 @@ function seasonToggle(game) {
     function cell(team, recent) {
       if (!team.games) return cbbMissing('No D-I game');
       if (recent && !(team.games > 5)) return cbbMissing('Under 6 games');
-      var n = seconds(recent ? team.recent : team.pace);
+      var pace = recent ? team.recent : team.pace, n = seconds(pace);
+      if (n == null) return cbbMissing('No pace sample');
       /* Both rows rank on ONE scale: the season tempo of every D-I team
          (owner 2026-12-02). They used to rank in their own pools - 365 teams
          for the season, 330 for the last five - so a slower last-five figure
@@ -10534,13 +10542,8 @@ function seasonToggle(game) {
          of the season pool, so it is placed against it rather than found in
          it; it is the same question either way, which season tempo this
          stretch would sit beside. */
-      // A key with no published pool must leave the figure unranked, not
-      // throw: a render-time error here takes the whole desk down with it.
-      var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', team.keys[0]);
-      var peers = Array.isArray(pool)
-        ? pool.map(seconds).filter(function (v) { return v != null; }) : null;
       var games = recent ? Math.min(team.games, 5) : team.games;
-      var spot = cbbPlace(n, peers, false, null, recent);
+      var spot = cbbPaceRank(game, pace, team.keys[0], recent);
       /* The icons read the rank the pill already shows, so the two can never
          disagree about which way a team plays. */
       var display = cbbNumber(n) + 's' + (spot && global.ChaseIcons
@@ -10554,8 +10557,16 @@ function seasonToggle(game) {
         'same-season D-I team tempos · fastest first · '+team.source, 'c-volume') +
         '<small class="ca-cbb-count">'+note+'</small>';
     }
+    function possessions(team) {
+      if (!team.games) return cbbMissing('No D-I game');
+      if (!(team.pace > 0)) return cbbMissing('No pace sample');
+      var spot = cbbPaceRank(game, team.pace, team.keys[0]);
+      return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+
+        cbbNumber(team.pace)+'</span>', spot,
+        'same-season D-I team tempos · fastest first · '+team.source, 'c-volume');
+    }
     var rows=[['Seconds per possession',cell(away,false),cell(home,false)],
-      ['Possessions per 40',cbbNumber(away.pace),cbbNumber(home.pace)]];
+      ['Possessions per 40',possessions(away),possessions(home)]];
     if(away.games>5||home.games>5)rows.push(['Last 5 seconds per possession',cell(away,true),cell(home,true)]);
     rows.push(['D-I games',String(away.games||0),String(home.games||0)]);
     var sources=[away.source,home.source].filter(Boolean).filter(function(s,i,all){return all.indexOf(s)===i;});
@@ -10670,20 +10681,30 @@ function seasonToggle(game) {
       var block = blocks[side];
       if (!block) return cbbMissing('No D-I game');
       if (block.follow == null) return cbbMissing(block.games < 6 ? 'Under 6 games' : 'Schedule too flat');
-      return '<span class="ca-basketball-value">' + cbbNumber(block.follow, 2) + '</span>' +
+      var peers = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', 'follow');
+      var spot = cbbPlace(block.follow, peers, true);
+      return cbbRanked('<span class="ca-basketball-value c-volume">' + cbbNumber(block.follow, 2) + '</span>',
+        spot, 'same-season D-I team responses · largest response first · ESPN final boxes', 'c-volume') +
         '<small class="ca-cbb-count' + (block.games < 10 ? ' is-low' : '') + '">' +
         cbbPlural(block.games, 'game') + '</small>';
+    }
+    function tempo(per40) {
+      var n = seconds(per40);
+      if (n == null) return cbbMissing('No game');
+      var spot = cbbPaceRank(game, per40, 'estimated_per40', true);
+      return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+
+        cbbNumber(n)+'s</span>', spot,
+        'same-season D-I team tempos · fastest first · ESPN final boxes', 'c-volume');
     }
     function split(side, which) {
       var block = blocks[side], part = block && block[which];
       if (!part || part.per40 == null) return cbbMissing('No game');
-      return '<span class="ca-basketball-value">' + cbbNumber(seconds(part.per40)) + 's</span>' +
+      return tempo(part.per40) +
         '<small class="ca-cbb-count' + (part.games < 3 ? ' is-low' : '') + '">' +
         cbbPlural(part.games, 'game') + '</small>';
     }
     function own(side) {
-      return blocks[side] ? '<span class="ca-basketball-value">' + cbbNumber(seconds(blocks[side].base)) +
-        's</span>' : cbbMissing('No D-I game');
+      return blocks[side] ? tempo(blocks[side].base) : cbbMissing('No D-I game');
     }
     var mae = leagueFigure('projection_mae');
     var rows = [['Own season tempo'].concat(sides.map(own)),
@@ -10694,8 +10715,8 @@ function seasonToggle(game) {
       // Both tempos, less the league's: one figure for the game, so it spans
       // the two club columns rather than being printed twice.
       var pred = blocks.away.base + blocks.home.base - league;
-      rows.push(['Projected game tempo', {span: 2, html: '<span class="ca-basketball-value">' +
-        cbbNumber(seconds(pred)) + 's</span><small class="ca-cbb-count">' + cbbNumber(pred) +
+      rows.push(['Projected game tempo', {span: 2, html: tempo(pred) +
+        '<small class="ca-cbb-count">' + cbbNumber(pred) +
         ' possessions per 40</small>'}]);
       if (mae != null) {
         rows.push(['Projection miss, this season', {span: 2, html: '<span class="ca-basketball-value">' +
