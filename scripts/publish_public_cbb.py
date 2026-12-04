@@ -61,7 +61,14 @@ def rebuild_rank_payloads(staged, contexts):
         if rel.name == 'matchup-ranks.json':
             staged[index] = (rel, rebuilt)
         elif rel.name == 'teams.json':
-            staged[index] = (rel, {**value, 'grade_baselines': baselines})
+            # A rebuild only recomputes the groups grade_baselines() owns. The
+            # export publishes blocks of its own beside them - the league tempo
+            # summary - so a group the rebuild does not produce is carried
+            # forward instead of being dropped. Rebuilt groups still win.
+            exported = value.get('grade_baselines') or {}
+            merged = {year: {**(exported.get(year) or {}), **groups}
+                      for year, groups in baselines.items()}
+            staged[index] = (rel, {**value, 'grade_baselines': merged})
     return staged
 
 

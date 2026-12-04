@@ -10547,11 +10547,12 @@ function seasonToggle(game) {
         ? ChaseIcons.rankedPace(spot.rank, spot.of, false, 'D-I teams on the same method',
           cbbPlural(games,'game') + ' · ' + team.source) : '');
       var note = cbbPlural(games,'game') + (spot ? ' · of ' + spot.of + ' teams' : '');
-      /* Tempo is a style, not a verdict: fast is not good and slow is not bad,
-         so the value and its pill stay neutral and the snail or lightning
-         carries the speed (owner rule, colour follows what the unit wants). */
-      return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+display+'</span>', spot,
-        'same-season D-I team tempos · fastest first · '+team.source, 'c-volume') +
+      /* Faster grades better and slower grades worse (owner 2026-12-03). The
+         colour is the standard rank scale, read off the same rank the pill
+         prints, so the value, the pill and the icon all say one thing. */
+      var tone = spot ? rankTone(spot.rank, spot.of) : 'c-na';
+      return cbbRanked('<span class="ca-basketball-value '+tone+'">'+display+'</span>', spot,
+        'same-season D-I team tempos · fastest first · '+team.source, tone) +
         '<small class="ca-cbb-count">'+note+'</small>';
     }
     var rows=[['Seconds per possession',cell(away,false),cell(home,false)],
@@ -10674,16 +10675,34 @@ function seasonToggle(game) {
         '<small class="ca-cbb-count' + (block.games < 10 ? ' is-low' : '') + '">' +
         cbbPlural(block.games, 'game') + '</small>';
     }
+    /* Every tempo in this table grades on the one pool the Pace section above
+       it uses - the season tempo of every D-I team on the same method - so the
+       column reads downwards and against that section. Faster grades better,
+       slower grades worse (owner 2026-12-03), and a graded figure always
+       prints the rank it was graded on. A split or a projection is not itself
+       a member of the season pool, so it is placed against it rather than
+       found in it. */
+    var pool = global.ChaseSportCBB.baseline(cbbYear(game), 'pace_samples', 'estimated_per40');
+    // No published pool leaves the figures ungraded rather than throwing: a
+    // render error here takes the whole desk down with it.
+    var peers = Array.isArray(pool)
+      ? pool.map(seconds).filter(function (v) { return v != null; }) : null;
+    function graded(per40, note, low) {
+      var n = seconds(per40);
+      if (n == null) return cbbMissing('No game');
+      var spot = cbbPlace(n, peers, false, null, true);
+      var tone = spot ? rankTone(spot.rank, spot.of) : 'c-na';
+      return cbbRanked('<span class="ca-basketball-value ' + tone + '">' + cbbNumber(n) + 's</span>',
+        spot, 'same-season D-I team tempos · fastest first', tone) +
+        (note ? '<small class="ca-cbb-count' + (low ? ' is-low' : '') + '">' + note + '</small>' : '');
+    }
     function split(side, which) {
       var block = blocks[side], part = block && block[which];
       if (!part || part.per40 == null) return cbbMissing('No game');
-      return '<span class="ca-basketball-value">' + cbbNumber(seconds(part.per40)) + 's</span>' +
-        '<small class="ca-cbb-count' + (part.games < 3 ? ' is-low' : '') + '">' +
-        cbbPlural(part.games, 'game') + '</small>';
+      return graded(part.per40, cbbPlural(part.games, 'game'), part.games < 3);
     }
     function own(side) {
-      return blocks[side] ? '<span class="ca-basketball-value">' + cbbNumber(seconds(blocks[side].base)) +
-        's</span>' : cbbMissing('No D-I game');
+      return blocks[side] ? graded(blocks[side].base) : cbbMissing('No D-I game');
     }
     var mae = leagueFigure('projection_mae');
     var rows = [['Own season tempo'].concat(sides.map(own)),
@@ -10694,9 +10713,8 @@ function seasonToggle(game) {
       // Both tempos, less the league's: one figure for the game, so it spans
       // the two club columns rather than being printed twice.
       var pred = blocks.away.base + blocks.home.base - league;
-      rows.push(['Projected game tempo', {span: 2, html: '<span class="ca-basketball-value">' +
-        cbbNumber(seconds(pred)) + 's</span><small class="ca-cbb-count">' + cbbNumber(pred) +
-        ' possessions per 40</small>'}]);
+      rows.push(['Projected game tempo', {span: 2,
+        html: graded(pred, cbbNumber(pred) + ' possessions per 40')}]);
       if (mae != null) {
         rows.push(['Projection miss, this season', {span: 2, html: '<span class="ca-basketball-value">' +
           cbbNumber(mae, 2) + '</span><small class="ca-cbb-count">possessions a game · ' +
@@ -10705,8 +10723,10 @@ function seasonToggle(game) {
     }
     var key = '<p class="ca-tempo-shift__key">' +
       '<span><i class="ca-tempo-shift__swatch is-own" aria-hidden="true"></i>Its own season tempo</span>' +
-      '<span><i class="ca-tempo-shift__swatch is-league" aria-hidden="true"></i>The league response' +
-      (leagueFollow != null ? ' (' + cbbNumber(leagueFollow, 2) + ')' : '') + '</span>' +
+      // No measured league slope means no league line is drawn, so the legend
+      // does not name one.
+      (leagueFollow != null ? '<span><i class="ca-tempo-shift__swatch is-league" aria-hidden="true"></i>' +
+        'The league response (' + cbbNumber(leagueFollow, 2) + ')</span>' : '') +
       '<span><i class="ca-tempo-shift__swatch is-fit" aria-hidden="true"></i>Its own response</span>' +
       '<span>Across: the opponent own tempo · left faster, right slower</span></p>';
     return cbbPanel('Tempo against the tempo it met',
