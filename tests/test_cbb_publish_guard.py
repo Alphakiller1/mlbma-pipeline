@@ -80,6 +80,15 @@ class TacticalRetentionTests(unittest.TestCase):
         self.assertEqual(rebuilt[0][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
         self.assertEqual(rebuilt[1][1]["grade_baselines"], {"2026": ["old"], "2027": ["new"]})
 
+    def test_rank_rebuild_retains_tempo_validation_from_the_retained_team_logs(self):
+        contexts = {(2027,'1'):{'season':2027}}
+        staged = [(Path('teams.json'),{'teams':{}})]
+        with patch('pipeline.cbb_public.export.grade_baselines',return_value={}), \
+             patch('pipeline.cbb_public.export.split_matchup_ranks',return_value={}), \
+             patch('pipeline.cbb_public.tempo.summary',return_value={'tempo_model':{'tempo_validation_games':322}}):
+            rebuilt = pub.rebuild_rank_payloads(staged,contexts)
+        self.assertEqual(rebuilt[0][1]['grade_baselines']['2027']['tempo']['tempo_model']['tempo_validation_games'],322)
+
     def test_the_source_export_is_published_when_two_teams_regress(self):
         """End to end over a two-team export: the publication goes out, and the
         regressed team keeps its published tactics."""

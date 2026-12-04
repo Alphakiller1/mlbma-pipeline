@@ -4218,7 +4218,7 @@ body[data-ca-product="research"] {
 .ca-bullpen-panel > h3 { display: flex; align-items: center; }
 
 /* --- conditions in the banner ------------------------------------------- */
-.ca-wx-fact { display: inline-flex; align-items: center; gap: 6px; }
+.ca-wx-fact { display: inline-flex; align-items: flex-start; gap: 6px; overflow-wrap: anywhere; }
 .ca-wx-glyph--sm { width: 18px; height: 18px; color: var(--text-accent); }
 
 /* ---------------------------------------------------------------------------
@@ -6185,6 +6185,8 @@ body[data-sport="nfl"] .ca-detail-nav {
 .ca-cbb-summary strong{color:var(--text-primary);font-variant-numeric:tabular-nums}
 .ca-cbb-count{display:block;color:var(--grade,var(--text-muted));font-size:12px;margin-top:2px}
 #cbb-pace .ca-cbb-count { white-space: normal; }
+#cbb-tempo-shift .ca-cbb-count { white-space: normal; overflow-wrap: anywhere; }
+#cbb-tempo-shift .ca-cbb-factor-table td.num { white-space: normal; }
 .ca-basketball-value{color:var(--grade,var(--text-primary));font-weight:700;font-variant-numeric:tabular-nums}
 /* Rotation: how far a player's last-five minutes sit from his season rate.
    Neutral by design - a minutes change is a fact, not a verdict on the team. */
@@ -6646,9 +6648,10 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
     padding: var(--space-2) var(--space-3);
   }
   .ca-matchup-card:is([data-sport="nfl"], [data-sport="cfb"], [data-sport="nba"], [data-sport="cbb"])
-    :is(.ca-matchup-card__venue, .ca-matchup-card__wx, .ca-matchup-card__arms, .ca-matchup-card__summary, .ca-matchup-card__detail-full) {
+    :is(.ca-matchup-card__venue, .ca-matchup-card__arms, .ca-matchup-card__summary, .ca-matchup-card__detail-full) {
     display: none;
   }
+  .ca-matchup-card__wx { flex-basis: 100%; align-items: flex-start; line-height: 1.4; }
   .ca-matchup-card__head > .ca-phone-only, .ca-matchup-card__detail-short { display: inline-flex; }
   .ca-matchup-card__head { justify-content: space-between; padding: 0; min-height: 0; }
   .ca-matchup-card__head .ca-matchup-card__kick { gap: var(--space-1); font-size: var(--type-14); }
