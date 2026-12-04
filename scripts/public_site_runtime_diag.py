@@ -1169,8 +1169,12 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         sos_published = "games played" in sos_text and "games remaining" in sos_text \
             and all(label in sos_text for label in ("opp sp+", "opp fpi", "opp win%")) \
             and page.locator("#cfb-schedule tbody .ca-rank").count() >= 6
-        check("CFB schedule strength ranks played and remaining opponents for both schools",
-              sos_published or "schedule strength is not published" in sos_text,
+        sos_power = all(label in sos_text for label in ("schedule faced", "opponent-adjusted", "next opponent",
+            "including fcs", "opponent offense", "opponent defense", "sp+ offense", "sp+ defense")) \
+            and page.locator("#cfb-schedule tbody .ca-rank").count() >= 6 \
+            and page.locator("#cfb-schedule tbody tr").count() == 4
+        check("CFB schedule strength shows ranked schedule context for both schools",
+              sos_published or sos_power or "schedule strength is not published" in sos_text,
               sos_text[:160])
         check("CFB game log lists both schools' games with a ranked season row",
               page.locator("#cfb-game-log.is-tab-on .ca-log-panel").count() == 2

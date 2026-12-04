@@ -55,7 +55,13 @@ def alignment_admissible(share, published):
 def rebuild_rank_payloads(staged, contexts):
     """Make aggregate ranks describe every validated team, including skipped files."""
     from pipeline.cbb_public.export import grade_baselines, split_matchup_ranks
+    from pipeline.cbb_public import tempo
     baselines = {str(year): grade_baselines(contexts, year) for year in (2026, 2027)}
+    for year in (2026, 2027):
+        retained = {str(tid): c for (y, tid), c in contexts.items() if y == year}
+        record = tempo.summary(retained)
+        if record:
+            baselines[str(year)]['tempo'] = record
     rebuilt = split_matchup_ranks(baselines)
     for index, (rel, value) in enumerate(staged):
         if rel.name == 'matchup-ranks.json':

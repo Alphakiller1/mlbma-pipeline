@@ -153,9 +153,13 @@
   }
 
   function conditions(game) {
-    if (game.conditions) return game.conditions;
-    return [game.weather_temp ? game.weather_temp + '°' : '', game.weather_cond, game.weather_wind]
-      .filter(Boolean).join(' · ') || 'Conditions Not Published';
+    if (game.weather_kind === 'indoor' || /^(indoor|dome|closed)/i.test(game.roof || '')) return 'Indoors · Weather Not A Factor';
+    var bits = [game.weather_temp != null && game.weather_temp !== '' ? game.weather_temp + '°F' : '',
+      game.weather_cond, game.weather_wind,
+      game.weather_precip_pct != null && game.weather_precip_pct !== '' ? game.weather_precip_pct + '% precip' : ''].filter(Boolean);
+    var label = /retractable/i.test(game.roof || '') ? 'Outside forecast · ' : game.weather_kind === 'forecast' ? 'Forecast · ' : '';
+    return bits.length ? label + bits.join(' · ') + (/retractable/i.test(game.roof || '') ? ' · Roof unconfirmed' : '')
+      : game.conditions || 'Conditions Not Published';
   }
 
   function venue(game) {
@@ -787,11 +791,8 @@
     } else {
       statusLine = game.availability_summary || 'Availability Report Pending';
     }
-    // Conditions are hydrated close to first pitch, so most of the day there is
-    // nothing to say. An empty weather slot says nothing loudly; no slot says
-    // nothing quietly, which is the right volume for a fact that is coming.
     var wxText = conditions(game);
-    var hasWx = sport !== 'nba' && sport !== 'cbb' && wxText && wxText.indexOf('not published') < 0;
+    var hasWx = wxText && !/not published/i.test(wxText);
     var roof = game.roof || (sport === 'mlb' ? null : game.surface);
     return '<article class="ca-matchup-card" id="' + esc(id) + '" data-game="' + esc(game.id) +
       '" data-sport="' + esc(sport) + '">' +
@@ -813,7 +814,7 @@
       '<header class="ca-matchup-card__head"><span class="ca-matchup-card__kick">' +
       ico('clock', 'ca-matchup-card__ico') + kickoff(game) + '</span>' +
       (!/^(live|final)$/.test(String(game.game_state || '')) ? '<span class="ca-phone-only ca-status-chip ' + state.tone + '">' + state.label + '</span>' : '') +
-      (hasWx ? '<span class="ca-matchup-card__wx">' + wxIco(wxText) + esc(wxText) + '</span>' : '') +
+      (hasWx ? '<span class="ca-matchup-card__wx">' + wxIco(game.weather_cond || wxText) + esc(wxText) + '</span>' : '') +
       '</header>' +
       '<div class="ca-matchup-card__teams">' + teamBlock(sport, game, 'away') +
       '<span class="ca-matchup-card__versus" aria-hidden="true">At</span>' + teamBlock(sport, game, 'home') + '</div>' +
@@ -888,8 +889,8 @@
       away_team_id: awayTeam.id || null, home_team_id: homeTeam.id || null,
       venue_city: [location.city, location.stateAbbrev].filter(Boolean).join(', '),
       broadcast: broadcasts(game),
-      conditions: [weather.temp ? weather.temp + '°' : '', weather.condition, weather.wind].filter(Boolean).join(' · '),
-      weather_temp: weather.temp || '', weather_cond: weather.condition || '', weather_wind: weather.wind || '',
+      conditions: [weather.temp != null ? weather.temp + '°F' : '', weather.condition, weather.wind].filter(Boolean).join(' · '),
+      weather_temp: weather.temp != null ? weather.temp : '', weather_cond: weather.condition || '', weather_wind: weather.wind || '',
       away_starter: awayStarter.fullName || '', home_starter: homeStarter.fullName || '',
       away_starter_id: awayStarter.id || null, home_starter_id: homeStarter.id || null,
       away_hand: awayStarter.pitchHand && awayStarter.pitchHand.code || '',
@@ -1020,7 +1021,55 @@
     return result;
   }
 
+  function withWeather(result, sport) {
+    if (!/^(nfl|cfb|nba|cbb)$/.test(sport) || !result) return result;
+    var days = [];
+    function addDay(day) { if (/^\d{4}-\d{2}-\d{2}$/.test(day || '') && days.indexOf(day) < 0) days.push(day); }
+    addDay(result.dateIso);
+    (result.games || []).forEach(function (game) {
+      var when = new Date(game.kickoff_utc);
+      if (Number.isFinite(when.valueOf())) addDay(easternDateIso(when));
+    });
+    if (!days.length) return result;
+    var prior = (result.statusReady || Promise.resolve(result)).catch(function () { return result; });
+    var request = loadJson('/api/game-weather?sport=' + sport + '&dates=' + days.sort().slice(0, 8)
+      .map(function (day) { return day.replace(/-/g, ''); }).join(',')).catch(function () { return null; });
+    result.weatherReady = Promise.all([prior, request]).then(function (parts) {
+      var updated = parts[0] || result, payload = parts[1], observed = false;
+      if (!payload || !Array.isArray(payload.games)) return updated;
+      updated.games.forEach(function (game) {
+        var hit = lineMatch(game, payload.games);
+        // A rescheduled fixture must not inherit a forecast for its old start.
+        if (!hit || Date.parse(hit.kickoff_utc) !== Date.parse(game.kickoff_utc)) return;
+        if (hit.roof) game.roof = hit.roof;
+        if (sport === 'cfb') {
+          if (hit.venue) game.stadium = hit.venue;
+          game.neutral = hit.neutral === true;
+          if (game.neutral) ['away','home'].forEach(function (side) {
+            var km = hit[side + '_travel_km'];
+            game[side + '_travel_km'] = km == null ? null : km;
+            game[side + '_travel'] = km == null ? 'Not Measured' : Math.round(km/1.609344).toLocaleString() + ' miles';
+            game[side + '_rest_days'] = hit[side + '_rest_days'] == null ? null : hit[side + '_rest_days'];
+          });
+        }
+        if (hit.weather_kind === 'forecast' || hit.weather_kind === 'indoor') {
+          ['weather_temp', 'weather_cond', 'weather_wind', 'weather_precip_pct', 'weather_kind',
+            'weather_source', 'weather_source_url', 'weather_updated_at_utc'].forEach(function (key) { game[key] = hit[key]; });
+          game.conditions = null;
+        }
+        observed = true;
+      });
+      if (observed) updated.weatherObservedAt = new Date().toISOString();
+      return updated;
+    });
+    return result;
+  }
+
   function loadGames(sport, adapter, dateIso) {
+    return readGames(sport, adapter, dateIso).then(function (result) { return withWeather(result, sport); });
+  }
+
+  function readGames(sport, adapter, dateIso) {
     // Sports whose producer publishes a model board instead of an ops slate
     // (CFB) own their fetch + mapping through adapter.load(); it returns the
     // same desk result shape the SLATE_URL path does.
@@ -1551,6 +1600,9 @@
         if(!(updated.statusObservedAt || updated.availabilityChecked || updated.linesObservedAt) || (updated.dateIso && host.__desk.dateIso!==updated.dateIso))return;
         host.__desk.games=updated.games;renderPreservingState(host);
       });
+      if (result.weatherReady) result.weatherReady.then(function (updated) {
+        if (updated.weatherObservedAt && host.__desk.games === updated.games) renderPreservingState(host);
+      });
       return result;
     }).catch(function (error) {
       host.setAttribute('data-state', 'error');
@@ -1674,6 +1726,8 @@
     fullMatchupUrl: fullMatchupUrl,
     teamName: teamName,
     logoHtml: logoHtml,
-    cardHtml: cardHtml
+    cardHtml: cardHtml,
+    conditions: conditions,
+    withWeather: withWeather
   };
 })(typeof window !== 'undefined' ? window : this);

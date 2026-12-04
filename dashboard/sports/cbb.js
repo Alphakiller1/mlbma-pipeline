@@ -161,7 +161,7 @@
     });
   }
   global.ChaseSportCBB = { load: load, context: context, detail: detail, SLATE_URL: ROOT + 'slate.json',
-    baseline:function(year,group,key){return ((baselines[String(year)]||{})[group]||{})[key]||null;},
+    baseline:function(year,group,key){var v=((baselines[String(year)]||{})[group]||{})[key];return v==null?null:v;},
     rankSamples:function(year,group,key){return ((ranks[String(year)]||{})[group]||{})[key]||null;},
     comparison:function(year,family,row){return comparison(baselines,year,family,row);},
     comparisonRanks:function(year,family,row){var p=comparison(ranks,year,family,row);return p&&p.rank_samples;},

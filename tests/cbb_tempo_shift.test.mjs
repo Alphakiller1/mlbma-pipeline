@@ -26,7 +26,7 @@ function sandboxFor(baselines) {
     cbbYear: () => 2027,
     cbbSeason: () => '2026–27',
     cbbSchool: (game, side) => (side === 'away' ? 'Robert Morris' : 'IU Indy'),
-    cbbTeam: (game, side) => game[side],
+    cbbTeam: (game, side) => game[side + '_context'] || game[side],
     cbbTactics: (game, side) => (game[side] || {}).observed_tactics,
     cbbPanel: (title, caption, body) => ({ title, caption, body }),
     cbbTable: (head, rows) => '<<TABLE>>' + JSON.stringify({ head, rows }) + '<</TABLE>>',
@@ -69,8 +69,8 @@ test('tempo reads as seconds a possession, and keeps possessions underneath', ()
   // 1200 / 67.9 = 17.67s; 1200 / 69.5 = 17.27s.
   assert.match(rows[0][1], /17\.7s/);
   assert.match(rows[0][2], /17\.3s/);
-  assert.match(rows[1][1], />67\.9<\/span>/);
-  assert.match(rows[1][2], />69\.5<\/span>/);
+  assert.match(rows[1][1], />67\.9<span class="ca-pace-icons"/);
+  assert.match(rows[1][2], />69\.5<span class="ca-pace-icons"/);
   const place = cell => /data-rank="(\d+)"/.exec(cell)[1];
   assert.equal(place(rows[1][1]), place(rows[0][1]));
   assert.equal(place(rows[1][2]), place(rows[0][2]));
@@ -208,12 +208,17 @@ const LOG = [
 
 function shift(overrides = {}, pools = { estimated_per40: POOL, follow: FOLLOW_POOL }) {
   const sandbox = sandboxFor({ tempo: { league_follow: 1.01, games: 1380,
-    projection_mae: 2.41, midpoint_mae: 2.98 }, pace_samples: pools });
+    tempo_model: { tempo_method: 'opponent_adjusted', data_through: '2026-12-03', tempo_center: 66.3,
+      tempo_team_effects: [{ team_id: '1', tempo_effect: 1, games: 7 }, { team_id: '2', tempo_effect: 1, games: 8 }],
+      tempo_validation_mae: 2.41, tempo_baseline_mae: 2.98, tempo_validation_games: 1380,
+      tempo_error_p80: 4.2, tempo_validation_start: '2026-11-25', tempo_validation_end: '2026-12-03' }
+    }, pace_samples: pools });
   const block = extra => ({ official_box: { pace: { interaction: {
     base: 67.9, league_per40: 67.5, games: LOG.length, follow: 0.82,
     vs_faster: { games: 3, per40: 69.67 }, vs_slower: { games: 3, per40: 65.5 },
     games_logged: LOG, ...extra } } } });
-  return sandbox.cbbTempoShift({ away: block(), home: block({ follow: 1.21 }), ...overrides });
+  return sandbox.cbbTempoShift({ away: '1', home: '2', away_context: block(), home_context: block({ follow: 1.21 }),
+    kickoff_utc: '2026-12-04T23:00Z', game_state: 'scheduled', ...overrides });
 }
 
 test('each logged game is drawn against the opponent it was played against', () => {
@@ -232,15 +237,18 @@ test('the table carries the response, the splits and a projection with its error
   const { rows } = JSON.parse(shift().body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
   assert.deepEqual(rows.map(r => r[0]), ['Own season tempo', 'Opponent tempo passed through',
     'Vs faster-than-average opponents', 'Vs slower-than-average opponents',
-    'Projected game tempo', 'Projection miss, this season']);
+    'Projected game tempo', 'Typical game range · 80%', 'Validation miss']);
   assert.match(rows[1][1], /0\.82/);
   assert.match(rows[1][2], /1\.21/);
   // 67.9 + 67.9 - 67.5 = 68.3 possessions, 1200 / 68.3 = 17.57s.
   assert.equal(rows[4][1].span, 2);
   assert.match(rows[4][1].html, /17\.6s/);
   assert.match(rows[4][1].html, /68\.3 possessions per 40/);
-  assert.match(rows[5][1].html, /2\.41/);
-  assert.match(rows[5][1].html, /1380 logged games/);
+  assert.match(rows[4][1].html, /Opponent-adjusted/);
+  assert.match(rows[4][1].html, /Early-season sample/);
+  assert.match(rows[5][1].html, /64\.1–72\.5 possessions per 40/);
+  assert.match(rows[6][1].html, /2\.41/);
+  assert.match(rows[6][1].html, /1380 held-out games/);
 });
 
 test('tempo shift ranks every tempo against the season pace pool', () => {
@@ -265,6 +273,22 @@ test('opponent tempo response ranks largest first in its own cohort', () => {
   assert.match(rows[1][2], /data-rank="3" data-rank-of="12"/);
   assert.match(rows[1][1], /same-season D-I team responses · largest response first/);
   assert.match(rows[1][1], /ca-rank c-volume/);
+  assert.ok(!rows[1][1].includes('ca-pace-icons'), 'response magnitude is not team speed');
+});
+
+test('tempo shift uses snails for slower tempos and lightning for faster tempos', () => {
+  const {rows}=JSON.parse(shift().body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  assert.match(rows[2][1],/ca-pace-icons/);
+  assert.match(rows[3][1],/data-pace-direction="slow"/);
+  assert.match(rows[4][1].html,/ca-pace-icons/);
+});
+
+test('a historical or stale model is never presented as a pregame projection', () => {
+  for (const overrides of [{game_state:'final'}, {kickoff_utc:'2026-12-02T00:00Z'}, {kickoff_utc:'2026-12-20T00:00Z'}]) {
+    const {rows}=JSON.parse(shift(overrides).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+    assert.ok(!rows[4][1].html.includes('possessions per 40'));
+    assert.equal(rows.length,5);
+  }
 });
 
 test('missing cohorts leave tempo shift figures visible without fabricated ranks', () => {
@@ -276,7 +300,7 @@ test('missing cohorts leave tempo shift figures visible without fabricated ranks
 });
 
 test('a thin sample is marked rather than fitted, and the key names the league line', () => {
-  const panel = shift({ home: { official_box: { pace: { interaction: {
+  const panel = shift({ home_context: { official_box: { pace: { interaction: {
     base: 69.5, league_per40: 67.5, games: 4, follow: null,
     vs_faster: { games: 2, per40: 70 }, vs_slower: { games: 2, per40: 69 },
     games_logged: LOG.slice(0, 4) } } } } });

@@ -32,6 +32,7 @@ they came from (`design` rule, evidence over verdicts).
 """
 
 from statistics import fmean as mean
+from . import tempo_projection
 
 
 # A slope needs a schedule that actually varied in tempo. Below this many
@@ -77,7 +78,7 @@ def attach(season, *, identity=None):
     projected = []  # (predicted, actual) over every logged game, for the error
     for tid, context in season.items():
         pace = ((context.get('official_box') or {}).get('pace') or {})
-        log = pace.pop('log', None)
+        log = pace.pop('log', None) or (pace.get('interaction') or {}).get('games_logged')
         if not log:
             continue
         own = bases.get(str(tid))
@@ -109,6 +110,21 @@ def attach(season, *, identity=None):
     return _summary(season, bases, league, projected)
 
 
+def summary(season):
+    """Rebuild the league record from retained team logs after publisher merges."""
+    bases = {str(tid): _base(c) for tid, c in season.items() if _base(c) is not None}
+    if not bases:
+        return None
+    league = mean(bases.values())
+    projected = []
+    for tid, context in season.items():
+        pace = ((context.get('official_box') or {}).get('pace') or {})
+        for p in (pace.get('interaction') or {}).get('games_logged') or []:
+            if str(tid) in bases and str(p.get('opponent')) in bases:
+                projected.append((bases[str(tid)] + bases[str(p['opponent'])] - league, p['per40']))
+    return _summary(season, bases, league, projected)
+
+
 def _summary(season, bases, league, projected):
     """The league's own slope, and how well a projection has actually done.
 
@@ -137,9 +153,12 @@ def _summary(season, bases, league, projected):
         errors['projection_mae'] = round(mean(abs(p - a) for p, a in projected), 3)
         errors['midpoint_mae'] = round(mean(abs((p + league) / 2 - a) for p, a in projected), 3)
         errors['league_only_mae'] = round(mean(abs(league - a) for p, a in projected), 3)
+    forecast = tempo_projection.build(season)
     return {'league_per40': round(league, 3),
             'games': len(projected), 'league_follow': round(pooled / weight, 4) if weight else None,
             **errors,
+            **({'tempo_model': forecast} if forecast else {}),
             'tempo_policy': 'Game tempo is possessions per 40 over both teams, overtime normalized, '
-                            'from ESPN final boxes. A projection adds the two teams’ own tempos '
-                            'and removes the league’s; its error is measured over every logged game.'}
+                            'from ESPN final boxes. The additive fit errors describe the same logged '
+                            'sample, not pregame accuracy. Pregame forecasts and chronological '
+                            'validation are published separately under tempo_model.'}

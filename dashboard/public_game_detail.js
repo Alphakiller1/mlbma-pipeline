@@ -219,8 +219,9 @@
   }
 
   function conditions(game) {
+    if (global.ChaseMatchupCard && ChaseMatchupCard.conditions) return ChaseMatchupCard.conditions(game);
     if (game.conditions) return game.conditions;
-    return [game.weather_temp ? game.weather_temp + '°' : '', game.weather_cond, game.weather_wind]
+    return [game.weather_temp != null && game.weather_temp !== '' ? game.weather_temp + '°F' : '', game.weather_cond, game.weather_wind]
       .filter(Boolean).join(' · ') || 'Not Published';
   }
 
@@ -1694,11 +1695,11 @@
     var temp = game.weather_temp;
     var cond = game.weather_cond;
     var wind = game.weather_wind;
-    if (!key && !temp && !cond && !wind) return '';
+    if (!key && temp == null && !cond && !wind) return '';
     return '<div class="ca-wx-tile">' +
       '<span class="ca-wx-tile__mark">' + wxGlyph(key) + '</span>' +
       '<span class="ca-wx-tile__read">' +
-      (temp ? '<strong>' + esc(temp) + '\u00b0</strong>' : '') +
+      (temp != null && temp !== '' ? '<strong>' + esc(temp) + '\u00b0F</strong>' : '') +
       (cond ? '<span class="ca-wx-tile__cond">' + esc(cond) + '</span>' : '') +
       (wind ? '<span class="ca-wx-tile__wind">' + windArrow(wind) + esc(wind) + '</span>' : '') +
       '</span></div>';
@@ -1723,22 +1724,19 @@
      nobody asked on a matchup page. */
   function wxFact(game) {
     var key = wxKey(game);
-    var bits = [game.weather_temp ? game.weather_temp + '\u00b0' : '',
-                game.weather_cond || '', game.weather_wind || '',
-                game.weather_precip_pct >= 20 ? game.weather_precip_pct + '% Precip' : ''].filter(Boolean);
-    if (!bits.length) {
-      var roof = String(game.roof || '');
-      if (/indoor|dome|closed|retractable/i.test(roof)) {
-        return '<div class="ca-detail-fact"><span>Conditions</span>' +
-          '<strong class="ca-wx-fact">' + wxGlyph('roof', 'ca-wx-glyph ca-wx-glyph--sm') +
-          '<span>Indoors · Weather Not A Factor</span></strong></div>';
-      }
-      return fact('Conditions', roof ? titleCase(roof) + ' · Forecast Not Published'
-                                     : 'Not Published');
+    var label = conditions(game), note = '';
+    if (game.weather_source) {
+      var stamp = Date.parse(game.weather_updated_at_utc);
+      var updated = Number.isFinite(stamp) ? ' · Checked ' + new Date(stamp).toLocaleTimeString('en-US',
+        { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET' : '';
+      var url = game.weather_source_url;
+      note = '<small class="ca-fact-note">' + (/^https:\/\/(open-meteo\.com|www\.espn\.com|www\.accuweather\.com)\//.test(url || '')
+        ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(game.weather_source) + '</a>'
+        : esc(game.weather_source)) + esc(updated) + '</small>';
     }
-    return '<div class="ca-detail-fact"><span>Conditions</span><strong class="ca-wx-fact">' +
+    return '<div class="ca-detail-fact" data-weather-fact><span>Conditions</span><strong class="ca-wx-fact">' +
       (key ? wxGlyph(key, 'ca-wx-glyph ca-wx-glyph--sm') : '') +
-      '<span>' + esc(bits.join(' \u00b7 ')) + '</span></strong></div>';
+      '<span>' + esc(label) + note + '</span></strong></div>';
   }
 
   function ballparkBody(game, venueRecord) {
@@ -7571,6 +7569,20 @@ function seasonToggle(game) {
   }
 
   function cfbXFactorBody(sport, game) {
+    if (game.neutral && !game.away_x_factor && !game.home_x_factor) {
+      var rows = ['away', 'home'].map(function (side) {
+        var days = game[side + '_rest_days'];
+        var rest = Number.isFinite(days) ? days.toFixed(1) + ' days' : 'Not Measured';
+        return '<tr><td>' + esc(cfbName(sport,game,side)) + '</td><td class="num" title="The fitted travel model covers home and away games">Not Scored' +
+          '<small class="ca-qb-volume">Neutral Site</small></td><td class="num">' +
+          esc(game[side + '_travel'] || 'Not Measured') + '</td><td class="num">' + esc(rest) + '</td></tr>';
+      });
+      return '<section class="ca-form-panel ca-cfb-panel"><h3>' +
+        esc(cfbName(sport,game,'away') + ' vs ' + cfbName(sport,game,'home') + ' X Factor Score') + '</h3>' +
+        '<p class="ca-lineup-context">Not Scored · Neutral Site. The fitted travel model covers home and away games.</p>' +
+        nflSplitTable(['X Factor','Travel From Home City','Days Between Kickoffs'],rows,'School') +
+        '<p class="ca-lineup-context">Travel is the great-circle distance from the school’s home city to the confirmed venue.</p></section>';
+    }
     return xFactorBody(sport, game, cfbName, 'School', ' ca-cfb-panel');
   }
 
@@ -7657,7 +7669,35 @@ function seasonToggle(game) {
     var head = '<section class="ca-form-panel ca-cfb-panel"><h3>' +
       esc(cfbName(sport, game, 'away') + ' vs ' + cfbName(sport, game, 'home') + ' Schedule Strength') +
       '</h3>';
-    if (!any) return head + pending('Schedule strength is not published for this matchup yet.') + '</section>';
+    if (!any) {
+      var hasPower = ['away','home'].some(function (side) { return (game[side+'_power'] || {}).schedule; });
+      if (!hasPower) return head + pending('Schedule strength is not published for this matchup yet.') + '</section>';
+      var keys = ['schedule','schedule_offense','schedule_defense'];
+      var powerRows = ['away','home'].map(function (side) {
+        var block = game[side+'_power'] || {};
+        return '<tr><td>'+esc(cfbName(sport,game,side))+'</td>'+keys.map(function (key) {
+          return cfbCell(cfbTeamMetric(block[key] && Object.assign({},block[key],
+            {format:'num',better:key==='schedule_defense'?'low':'high'}),'FBS teams'));
+        }).join('')+'</tr>';
+      });
+      var week = (game.__cfbPower || {}).through_week;
+      var nextRows = ['away','home'].map(function (side) {
+        var other = side==='away'?'home':'away', block = game[other+'_adjusted_efficiency'] || {};
+        return '<tr><td>'+esc(cfbName(sport,game,side))+'<small class="ca-qb-volume">Faces '+
+          esc(cfbName(sport,game,other))+'</small></td>'+['overall','offense','defense'].map(function (key) {
+          return cfbCell(cfbTeamMetric(block[key] && Object.assign({},block[key],
+            {format:'num',better:key==='defense'?'low':'high'}),'FBS teams'));
+        }).join('')+'</tr>';
+      });
+      return head + '<div class="ca-split-block"><h4>Schedule Faced · Opponent-Adjusted' +
+        (week?' · Through Week '+esc(week):'') + '</h4>' +
+        '<p class="ca-lineup-context">All opponents, including FCS · FBS schedule ranks' +
+        (week?' · Through week '+esc(week):'') + '</p>' +
+        nflSplitTable(['All-Opponent Strength','Opponent Offense','Opponent Defense'],powerRows,'School') + '</div>' +
+        '<div class="ca-split-block"><h4>Next Opponent · This Matchup</h4>' +
+        '<p class="ca-lineup-context">Published SP+ · Confirmed future games beyond this matchup are not included.</p>' +
+        nflSplitTable(['SP+','SP+ Offense','SP+ Defense'],nextRows,'School') + '</div></section>';
+    }
     return '<div class="ca-detail-stack-inner">' + head + table('played', 'Games Played') +
       table('remaining', 'Games Remaining') + '</section></div>';
   }
@@ -10561,8 +10601,10 @@ function seasonToggle(game) {
       if (!team.games) return cbbMissing('No D-I game');
       if (!(team.pace > 0)) return cbbMissing('No pace sample');
       var spot = cbbPaceRank(game, team.pace, team.keys[0]);
+      var speed = spot && global.ChaseIcons ? ChaseIcons.rankedPace(spot.rank, spot.of, false,
+        'D-I teams on the same method', cbbPlural(team.games,'game')) : '';
       return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+
-        cbbNumber(team.pace)+'</span>', spot,
+        cbbNumber(team.pace)+speed+'</span>', spot,
         'same-season D-I team tempos · fastest first · '+team.source, 'c-volume');
     }
     var rows=[['Seconds per possession',cell(away,false),cell(home,false)],
@@ -10692,8 +10734,10 @@ function seasonToggle(game) {
       var n = seconds(per40);
       if (n == null) return cbbMissing('No game');
       var spot = cbbPaceRank(game, per40, 'estimated_per40', true);
+      var speed = spot && global.ChaseIcons ? ChaseIcons.rankedPace(spot.rank, spot.of, false,
+        'same-season D-I team tempos', 'ESPN final boxes') : '';
       return cbbRanked('<span class="ca-basketball-value '+(spot?'c-volume':'c-na')+'">'+
-        cbbNumber(n)+'s</span>', spot,
+        cbbNumber(n)+'s'+speed+'</span>', spot,
         'same-season D-I team tempos · fastest first · ESPN final boxes', 'c-volume');
     }
     function split(side, which) {
@@ -10706,22 +10750,46 @@ function seasonToggle(game) {
     function own(side) {
       return blocks[side] ? tempo(blocks[side].base) : cbbMissing('No D-I game');
     }
-    var mae = leagueFigure('projection_mae');
     var rows = [['Own season tempo'].concat(sides.map(own)),
       ['Opponent tempo passed through'].concat(sides.map(follow)),
       ['Vs faster-than-average opponents'].concat(sides.map(function (s) { return split(s, 'vs_faster'); })),
       ['Vs slower-than-average opponents'].concat(sides.map(function (s) { return split(s, 'vs_slower'); }))];
     if (blocks.away && blocks.home && league) {
-      // Both tempos, less the league's: one figure for the game, so it spans
-      // the two club columns rather than being printed twice.
-      var pred = blocks.away.base + blocks.home.base - league;
-      rows.push(['Projected game tempo', {span: 2, html: tempo(pred) +
-        '<small class="ca-cbb-count">' + cbbNumber(pred) +
-        ' possessions per 40</small>'}]);
-      if (mae != null) {
-        rows.push(['Projection miss, this season', {span: 2, html: '<span class="ca-basketball-value">' +
-          cbbNumber(mae, 2) + '</span><small class="ca-cbb-count">possessions a game · ' +
-          cbbPlural(leagueFigure('games') || 0, 'logged game') + '</small>'}]);
+      var model = leagueFigure('tempo_model'), effects = model && model.tempo_team_effects || [];
+      var a = effects.find(function (r) { return r.team_id === String(game.away); });
+      var h = effects.find(function (r) { return r.team_id === String(game.home); });
+      var gameDay = String(game.kickoff_utc || game.slate_date || '').slice(0, 10);
+      var through = model && model.data_through;
+      var daysOld = through && gameDay ? (Date.parse(gameDay)-Date.parse(through))/86400000 : null;
+      var usable = a && h && a.games >= 3 && h.games >= 3 && Number.isFinite(model.tempo_center) &&
+        Number.isFinite(a.tempo_effect) && Number.isFinite(h.tempo_effect) &&
+        model.tempo_validation_games >= 100 && model.tempo_validation_mae > 0 &&
+        daysOld > 0 && daysOld <= 7 && !/^(final|canceled|postponed)$/.test(game.game_state || '');
+      if (usable) {
+        var pred = model.tempo_center + a.tempo_effect + h.tempo_effect;
+        var method = model.tempo_method === 'opponent_adjusted_recent' ? 'Opponent-adjusted · Recent form' :
+          model.tempo_method === 'opponent_adjusted' ? 'Opponent-adjusted' : 'Season pace';
+        rows.push(['Projected game tempo', {span: 2, html: tempo(pred) +
+          '<small class="ca-cbb-count">' + cbbNumber(pred) + ' possessions per 40</small>' +
+          '<small class="ca-cbb-count' + (Math.min(a.games,h.games)<10?' is-low':'') + '">' +
+          method + ' · ' + a.games + ' / ' + h.games + ' D-I games' +
+          (Math.min(a.games,h.games)<10?' · Early-season sample':'') + '</small>'}]);
+        var error = model.tempo_error_p80;
+        if (Number.isFinite(error) && error > 0 && pred > error) {
+          rows.push(['Typical game range · 80%', {span: 2, html: '<span class="ca-basketball-value c-volume">' +
+            cbbNumber(seconds(pred+error)) + '–' + cbbNumber(seconds(pred-error)) + 's</span>' +
+            '<small class="ca-cbb-count">' + cbbNumber(pred-error) + '–' + cbbNumber(pred+error) +
+            ' possessions per 40 · Based on held-out game errors</small>'}]);
+        }
+        rows.push(['Validation miss', {span: 2, html: '<span class="ca-basketball-value">' +
+          cbbNumber(model.tempo_validation_mae,2) + '</span><small class="ca-cbb-count">possessions per 40 · ' +
+          cbbPlural(model.tempo_validation_games,'held-out game') + ' · ' + esc(model.tempo_validation_start) +
+          ' to ' + esc(model.tempo_validation_end) + '</small><small class="ca-cbb-count">Season-average baseline: ' +
+          cbbNumber(model.tempo_baseline_mae,2) + '</small>'}]);
+      } else {
+        rows.push(['Projected game tempo', {span: 2, html: cbbMissing(!model ? 'Awaiting validated forecast' :
+          daysOld <= 0 || /^(final|canceled|postponed)$/.test(game.game_state || '') ? 'Pregame forecast not archived' :
+          daysOld > 7 ? 'Forecast sample needs updating' : 'At least 3 prior D-I games per team required')}]);
       }
     }
     var key = '<p class="ca-tempo-shift__key">' +
@@ -10733,7 +10801,7 @@ function seasonToggle(game) {
     return cbbPanel('Tempo against the tempo it met',
       cbbSeason(game) + ' · ESPN final boxes · D-I opponents with a published tempo',
       '<div class="ca-tempo-shift__pair">' + sides.map(chart).join('') + '</div>' + key +
-      cbbTable(['Measure', cbbSchool(game, 'away'), cbbSchool(game, 'home')], rows, 'ca-cbb-factor-table'));
+      cbbTable(['Measure', cbbSchool(game, 'away'), cbbSchool(game, 'home')], rows, 'ca-cbb-factor-table') + paceKey());
   }
   function cbbSituations(sport,game,side) {
     var a=cbbTactics(game,side),other=side==='home'?'away':'home',b=cbbTactics(game,other);
@@ -11259,6 +11327,13 @@ function seasonToggle(game) {
       failed = false;
       message.innerHTML = pending('Loading game evidence…');
       loader().then(function (full) {
+        if (game.weather_updated_at_utc) {
+          ['stadium','neutral','roof','conditions','weather_temp','weather_cond','weather_wind',
+            'weather_precip_pct','weather_kind','weather_source','weather_source_url','weather_updated_at_utc',
+            'away_travel','home_travel','away_travel_km','home_travel_km','away_rest_days','home_rest_days'].forEach(function (key) {
+            if (Object.prototype.hasOwnProperty.call(game,key)) full[key] = game[key];
+          });
+        }
         ['away', 'home'].forEach(function (side) {
           var key = side + '_injuries';
           // The fixture report can update while the fuller snapshot travels.
@@ -11435,7 +11510,8 @@ function seasonToggle(game) {
         regressionWatch(sport, game, { away: game.away_regression, home: game.home_regression },
           { cohort: 'FBS teams', football: true, closeLabel: 'One-Score Record',
             pending: 'The Regression Watch is not published for these schools yet.' })),
-      section('cfb-schedule', 'Strength Of Schedule', 'FBS Opponents Played And Remaining',
+      section('cfb-schedule', 'Strength Of Schedule', game.away_schedule_strength || game.home_schedule_strength ?
+        'FBS Opponents Played And Remaining' : 'All Opponents Including FCS · FBS Schedule Ranks · Next Matchup SP+',
         cfbScheduleBody(sport, game)),
       section('cfb-x-factor', 'X Factor Score', 'Travel And Schedule Spot · Fitted On 2021-2026',
         cfbXFactorBody(sport, game)),
@@ -11507,16 +11583,17 @@ function seasonToggle(game) {
       // capacities nobody came for.
       (activeDesk ? '<details class="ca-matchup-details" open><summary>Game details</summary>' : '') +
       '<div class="ca-detail-facts">' + (sport === 'cbb'
-        ? fact('Arena', venue(game)) + fact('Site', game.neutral ? 'Neutral court' : 'Home court') + fact('Broadcast', value(game.broadcast)) + fact('Status', gameStatus(game))
+        ? fact('Arena', venue(game)) + fact('Site', game.neutral ? 'Neutral court' : 'Home court') + wxFact(game) + fact('Broadcast', value(game.broadcast)) + fact('Status', gameStatus(game))
         : sport === 'nba'
         ? fact('Arena', venue(game)) +
+          wxFact(game) +
           fact('Broadcast', value(game.broadcast)) +
           fact('Rest', (game.away || '') + ' ' + value(game.away_rest_label) + ' · ' +
             (game.home || '') + ' ' + value(game.home_rest_label)) +
           fact('Status', gameStatus(game))
         : sport === 'cfb'
         ? fact('Setting', venue(game)) +
-          fact('Stadium', value(game.stadium)) +
+          fact('Stadium', value(game.stadium)).replace('class="ca-detail-fact"','class="ca-detail-fact" data-stadium-fact') +
           wxFact(game) +
           fact('Broadcast', value(game.broadcast)) +
           fact('Status', gameStatus(game))
@@ -11626,9 +11703,21 @@ function seasonToggle(game) {
       // source must never hold back the hero, and a stage that resolves late
       // repaints only its own section so the reader never loses their place.
       var extra = {};
+      // CFB's per-game evidence route can bypass the shared slate loader.
+      if (!result.weatherReady && ChaseMatchupCard.withWeather) ChaseMatchupCard.withWeather(result, sport);
       host.__requestGameEvidence = null;
       if (result.loadEvidence) prepareCfbEvidence(host, game, adapter, result.loadEvidence);
       render(host, sport, game, extra, result);
+      if (result.weatherReady) result.weatherReady.then(function (updated) {
+        var weather = host.querySelector('[data-weather-fact]');
+        if (updated.weatherObservedAt && weather) weather.outerHTML = wxFact(game);
+        if (updated.weatherObservedAt && sport === 'cfb') {
+          var stadium = host.querySelector('[data-stadium-fact]');
+          if (stadium) stadium.outerHTML = fact('Stadium',value(game.stadium)).replace('class="ca-detail-fact"',
+            'class="ca-detail-fact" data-stadium-fact');
+          paintSection(host,'cfb-x-factor',cfbXFactorBody(sport,game));
+        }
+      });
       if (sport === 'cfb') watchCfbInjuries(host, sport, game, adapter);
       if (sport === 'nfl' || sport === 'nba') watchActiveInjuries(host, sport, game, adapter, result);
       if (result.availabilityReady) result.availabilityReady.then(function() {

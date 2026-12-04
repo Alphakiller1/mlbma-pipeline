@@ -105,7 +105,7 @@
       broadcast: g.broadcast || g.tv || null,
       conditions: g.conditions || g.weather_summary || null,
       surface: g.surface || null,
-      weather_temp: g.weather_temp || null,
+      weather_temp: g.weather_temp != null && g.weather_temp !== '' ? g.weather_temp : null,
       weather_cond: g.weather_cond || null,
       weather_wind: g.weather_wind || null,
       weather_precip_pct: g.weather_precip_pct != null ? g.weather_precip_pct : null,
