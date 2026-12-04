@@ -31,6 +31,18 @@ class PublicPaceTests(unittest.TestCase):
         self.assertEqual(defense["ppp_baseline"]["sample_size"], 0)
         self.assertEqual(offense["ppp_baseline"]["mean"], 1.3)
 
+    def test_cbb_tempo_response_pool_uses_qualified_finite_slopes(self):
+        def context(games, response):
+            return {"rates": {}, "shots": {}, "official_box": {
+                "pace": {"interaction": {"games": games, "follow": response}}
+            }}
+
+        result = matchup_baselines([
+            context(8, 1.42), context(6, -.2), context(12, 0), context(5, 1.8),
+            context(9, None), context(9, float("nan")),
+        ])
+        self.assertEqual(result["pace_samples"]["follow"], [-.2, 0, 1.42])
+
     @unittest.skipUnless(NODE, "requires Node")
     def test_direction_tiers_neutral_values_and_ties(self):
         process = subprocess.run([NODE, "-e", r"""

@@ -6184,6 +6184,7 @@ body[data-sport="nfl"] .ca-detail-nav {
 .ca-cbb-summary{display:flex;justify-content:center;gap:var(--space-4);font-size:13px;color:var(--text-secondary);margin:var(--space-3) 0}
 .ca-cbb-summary strong{color:var(--text-primary);font-variant-numeric:tabular-nums}
 .ca-cbb-count{display:block;color:var(--grade,var(--text-muted));font-size:12px;margin-top:2px}
+#cbb-pace .ca-cbb-count { white-space: normal; }
 .ca-basketball-value{color:var(--grade,var(--text-primary));font-weight:700;font-variant-numeric:tabular-nums}
 /* Rotation: how far a player's last-five minutes sit from his season rate.
    Neutral by design - a minutes change is a fact, not a verdict on the team. */

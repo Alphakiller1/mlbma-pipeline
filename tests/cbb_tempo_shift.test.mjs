@@ -15,6 +15,7 @@ function declaration(name, oneLine = false) {
 
 // A pool of season tempos, in possessions per 40, as pace_samples publishes it.
 const POOL = [62, 64, 65, 66, 67, 67.9, 68, 69, 69.5, 70, 71, 73];
+const FOLLOW_POOL = [-0.3, 0, 0.2, 0.4, 0.6, 0.82, 0.9, 1, 1.1, 1.21, 1.6, 2];
 
 function sandboxFor(baselines) {
   const window = { ChaseSportCBB: {
@@ -34,7 +35,7 @@ function sandboxFor(baselines) {
     rankTone: () => 'c-good',
     // Mirrors the real badge closely enough to assert the tone it is given,
     // which is what carries 'this stat is a style, not a verdict'.
-    rankBadge: (p, tone) => `<span class="ca-rank ${tone || ''}" data-rank="${p.rank}" ` +
+    rankBadge: (p, tone, label) => `<span class="ca-rank ${tone || ''}" title="${label || ''}" data-rank="${p.rank}" ` +
       `data-rank-of="${p.of}">${p.rank}</span>`
   });
   vm.runInContext(readFileSync(new URL('dashboard/chase_icons.js', root), 'utf8'), sandbox);
@@ -44,7 +45,7 @@ function sandboxFor(baselines) {
   for (const name of ['cbbNumber', 'cbbPlural', 'cbbMissing', 'paceKey']) {
     vm.runInContext(declaration(name, true), sandbox);
   }
-  for (const name of ['cbbPlace', 'cbbRanked', 'cbbPace', 'cbbTempoShift']) {
+  for (const name of ['cbbPlace', 'cbbRanked', 'cbbPaceRank', 'cbbPace', 'cbbTempoShift']) {
     vm.runInContext(declaration(name), sandbox);
   }
   return sandbox;
@@ -68,10 +69,12 @@ test('tempo reads as seconds a possession, and keeps possessions underneath', ()
   // 1200 / 67.9 = 17.67s; 1200 / 69.5 = 17.27s.
   assert.match(rows[0][1], /17\.7s/);
   assert.match(rows[0][2], /17\.3s/);
-  // The familiar figure is still printed, and only once, unranked.
-  assert.equal(rows[1][1], '67.9');
-  assert.equal(rows[1][2], '69.5');
-  assert.ok(!rows[1][1].includes('data-rank'));
+  assert.match(rows[1][1], />67\.9<\/span>/);
+  assert.match(rows[1][2], />69\.5<\/span>/);
+  const place = cell => /data-rank="(\d+)"/.exec(cell)[1];
+  assert.equal(place(rows[1][1]), place(rows[0][1]));
+  assert.equal(place(rows[1][2]), place(rows[0][2]));
+  assert.equal((rows[1][1].match(/data-rank="/g) || []).length, 1);
 });
 
 test('the slow end takes snails, the fast end lightning, in seconds', () => {
@@ -170,6 +173,28 @@ test('a tempo pool that has not published leaves the figure unranked, not broken
   assert.match(rows[0][1], /17\.7s/);
   assert.ok(!rows[0][1].includes('data-rank'));
   assert.ok(!rows[0][1].includes('of 12 teams'));
+  assert.match(rows[1][1], /67\.9/);
+  assert.ok(!rows[1][1].includes('data-rank'));
+});
+
+test('possessions ranks use the chosen counting method, selected season and tie policy', () => {
+  const seasonPool = [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71];
+  const priorPool = [61, 62, 63, 64, 65, 66, 66, 67, 68, 69];
+  const sandbox = sandboxFor({ pace_samples: { estimated_per40: POOL, observed_per40: seasonPool } });
+  sandbox.global.ChaseSportCBB.baseline = (year, group, key) => {
+    assert.equal(group, 'pace_samples');
+    return year === 2026 ? priorPool : { estimated_per40: POOL, observed_per40: seasonPool }[key];
+  };
+  const game = { away: { observed_tactics: { pace: { games: 8, observed_per40: 66 } } },
+    home: { official_box: { games: 8, pace: { games: 8, estimated_per40: 66 } } } };
+  const rowsFor = () => JSON.parse(sandbox.cbbPace(game).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]).rows;
+  let rows = rowsFor();
+  assert.match(rows[1][1], /data-rank="6" data-rank-of="12"/);
+  assert.match(rows[1][2], /data-rank="9" data-rank-of="12"/);
+  sandbox.cbbYear = () => 2026;
+  rows = rowsFor();
+  assert.match(rows[1][1], /data-rank="4" data-rank-of="10"/);
+  assert.match(rows[1][2], /data-rank="4" data-rank-of="10"/);
 });
 
 const LOG = [
@@ -181,9 +206,9 @@ const LOG = [
   { date: '2026-11-28', opponent: '7', opponent_name: 'Grind St', opponent_per40: 64, per40: 65 }
 ];
 
-function shift(overrides = {}) {
+function shift(overrides = {}, pools = { estimated_per40: POOL, follow: FOLLOW_POOL }) {
   const sandbox = sandboxFor({ tempo: { league_follow: 1.01, games: 1380,
-    projection_mae: 2.41, midpoint_mae: 2.98 } });
+    projection_mae: 2.41, midpoint_mae: 2.98 }, pace_samples: pools });
   const block = extra => ({ official_box: { pace: { interaction: {
     base: 67.9, league_per40: 67.5, games: LOG.length, follow: 0.82,
     vs_faster: { games: 3, per40: 69.67 }, vs_slower: { games: 3, per40: 65.5 },
@@ -216,6 +241,38 @@ test('the table carries the response, the splits and a projection with its error
   assert.match(rows[4][1].html, /68\.3 possessions per 40/);
   assert.match(rows[5][1].html, /2\.41/);
   assert.match(rows[5][1].html, /1380 logged games/);
+});
+
+test('tempo shift ranks every tempo against the season pace pool', () => {
+  const { rows } = JSON.parse(shift().body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  const place = cell => Number(/data-rank="(\d+)"/.exec(cell)[1]);
+  assert.equal(place(rows[0][1]), 7);
+  assert.equal(place(rows[0][2]), 7);
+  assert.equal(place(rows[2][1]), 4);  // 69.67 possessions per 40.
+  assert.equal(place(rows[3][1]), 10);  // 65.5 possessions per 40.
+  assert.equal(place(rows[4][1].html), 6);  // Projection at 68.3.
+  for (const index of [0, 2, 3]) {
+    assert.match(rows[index][1], /data-rank-of="12"/);
+    assert.equal((rows[index][1].match(/data-rank="/g) || []).length, 1);
+  }
+  // A league-wide error has no team ranking.
+  assert.ok(!rows[5][1].html.includes('data-rank'));
+});
+
+test('opponent tempo response ranks largest first in its own cohort', () => {
+  const { rows } = JSON.parse(shift().body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  assert.match(rows[1][1], /data-rank="7" data-rank-of="12"/);
+  assert.match(rows[1][2], /data-rank="3" data-rank-of="12"/);
+  assert.match(rows[1][1], /same-season D-I team responses · largest response first/);
+  assert.match(rows[1][1], /ca-rank c-volume/);
+});
+
+test('missing cohorts leave tempo shift figures visible without fabricated ranks', () => {
+  const { rows } = JSON.parse(shift({}, {}).body.split('<<TABLE>>')[1].split('<</TABLE>>')[0]);
+  assert.match(rows[0][1], /17\.7s/);
+  assert.match(rows[1][1], /0\.82/);
+  assert.match(rows[4][1].html, /17\.6s/);
+  assert.ok(!JSON.stringify(rows).includes('data-rank'));
 });
 
 test('a thin sample is marked rather than fitted, and the key names the league line', () => {
