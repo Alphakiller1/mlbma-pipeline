@@ -3,8 +3,8 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-04",
- "generated_at_utc": "2026-12-05T02:28:32+00:00",
- "data_through_utc": "2026-12-04T03:00Z",
+ "generated_at_utc": "2026-12-05T03:08:15+00:00",
+ "data_through_utc": "2026-12-05T00:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
   "stats_nba_as_of": "2026-12-02T23:26:06+00:00",
@@ -134,8 +134,8 @@
    "home_color": "#c8102e",
    "away_record": "18-6",
    "home_record": "14-8",
-   "away_split_record": "8-2",
-   "home_split_record": "5-4",
+   "away_split_record": "8-3",
+   "home_split_record": "6-4",
    "away_score": 98,
    "home_score": 107,
    "venue": "State Farm Arena",
@@ -145,20 +145,20 @@
    "away_form": {
     "source": "espn-box",
     "season": 2027,
-    "games": 23,
-    "record": "18-5",
+    "games": 24,
+    "record": "18-6",
     "rates": {
      "off_rtg": {
       "label": "Points per 100 possessions",
-      "value": 112.7106,
+      "value": 112.2795,
       "better": "high",
-      "rank": 8,
+      "rank": 11,
       "of": 30,
       "format": "num"
      },
      "def_rtg": {
       "label": "Points allowed per 100 possessions",
-      "value": 110.6393,
+      "value": 110.6637,
       "better": "low",
       "rank": 14,
       "of": 30,
@@ -166,7 +166,7 @@
      },
      "off_ppg": {
       "label": "Points per game",
-      "value": 113.5652,
+      "value": 112.9167,
       "better": "high",
       "rank": 13,
       "of": 30,
@@ -174,7 +174,7 @@
      },
      "def_ppg": {
       "label": "Points allowed per game",
-      "value": 111.4783,
+      "value": 111.2917,
       "better": "low",
       "rank": 12,
       "of": 30,
@@ -182,23 +182,23 @@
      },
      "off_efg": {
       "label": "Effective field-goal rate",
-      "value": 0.5314,
+      "value": 0.528,
       "better": "high",
-      "rank": 18,
+      "rank": 24,
       "of": 30,
       "format": "pct"
      },
      "def_efg": {
       "label": "Effective field-goal rate allowed",
-      "value": 0.5375,
+      "value": 0.5386,
       "better": "low",
-      "rank": 13,
+      "rank": 15,
       "of": 30,
       "format": "pct"
      },
      "off_tov": {
       "label": "Turnover rate",
-      "value": 0.1195,
+      "value": 0.1189,
       "better": "low",
       "rank": 1,
       "of": 30,
@@ -206,7 +206,7 @@
      },
      "def_tov": {
       "label": "Turnover rate forced",
-      "value": 0.1394,
+      "value": 0.1396,
       "better": "high",
       "rank": 24,
       "of": 30,
@@ -214,7 +214,7 @@
      },
      "off_orb": {
       "label": "Offensive rebound rate",
-      "value": 0.2325,
+      "value": 0.229,
       "better": "high",
       "rank": 29,
       "of": 30,
@@ -222,7 +222,7 @@
      },
      "def_orb": {
       "label": "Offensive rebound rate allowed",
-      "value": 0.2545,
+      "value": 0.2555,
       "better": "low",
       "rank": 6,
       "of": 30,
@@ -230,15 +230,15 @@
      },
      "off_ftr": {
       "label": "Free throws made per field-goal attempt",
-      "value": 0.2272,
+      "value": 0.2284,
       "better": "high",
-      "rank": 9,
+      "rank": 8,
       "of": 30,
       "format": "num2"
      },
      "def_ftr": {
       "label": "Free throws allowed per field-goal attempt",
-      "value": 0.1969,
+      "value": 0.1965,
       "better": "low",
       "rank": 11,
       "of": 30,
@@ -246,7 +246,7 @@
      },
      "off_three_rate": {
       "label": "Share of shots from three",
-      "value": 0.3881,
+      "value": 0.3882,
       "better": "neutral",
       "rank": 24,
       "of": 30,
@@ -254,7 +254,7 @@
      },
      "def_three_rate": {
       "label": "Opponent share of shots from three",
-      "value": 0.4142,
+      "value": 0.412,
       "better": "neutral",
       "rank": 23,
       "of": 30,
@@ -262,39 +262,39 @@
      },
      "off_three_pct": {
       "label": "Three-point rate made",
-      "value": 0.3461,
+      "value": 0.3443,
       "better": "high",
-      "rank": 19,
+      "rank": 20,
       "of": 30,
       "format": "pct"
      },
      "def_three_pct": {
       "label": "Three-point rate allowed",
-      "value": 0.3461,
+      "value": 0.3438,
       "better": "low",
-      "rank": 12,
+      "rank": 9,
       "of": 30,
       "format": "pct"
      },
      "off_two_pct": {
       "label": "Two-point rate made",
-      "value": 0.5391,
+      "value": 0.5352,
       "better": "high",
-      "rank": 16,
+      "rank": 18,
       "of": 30,
       "format": "pct"
      },
      "def_two_pct": {
       "label": "Two-point rate allowed",
-      "value": 0.5504,
+      "value": 0.5547,
       "better": "low",
-      "rank": 18,
+      "rank": 21,
       "of": 30,
       "format": "pct"
      },
      "off_ft_pct": {
       "label": "Free-throw rate made",
-      "value": 0.8042,
+      "value": 0.8074,
       "better": "high",
       "rank": 5,
       "of": 30,
@@ -302,7 +302,7 @@
      },
      "def_ft_pct": {
       "label": "Opponent free-throw rate",
-      "value": 0.7491,
+      "value": 0.7505,
       "better": "low",
       "rank": 5,
       "of": 30,
@@ -310,7 +310,7 @@
      },
      "off_ast_rate": {
       "label": "Assisted field goals",
-      "value": 0.6479,
+      "value": 0.6516,
       "better": "high",
       "rank": 18,
       "of": 30,
@@ -318,7 +318,7 @@
      },
      "def_ast_rate": {
       "label": "Opponent assisted field goals",
-      "value": 0.64,
+      "value": 0.6422,
       "better": "low",
       "rank": 10,
       "of": 30,
@@ -326,15 +326,15 @@
      },
      "net_rtg": {
       "label": "Net points per 100 possessions",
-      "value": 2.0713,
+      "value": 1.6158,
       "better": "high",
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "format": "signed"
      },
      "pace": {
       "label": "Possessions per game",
-      "value": 100.7583,
+      "value": 100.5675,
       "better": "neutral",
       "rank": 23,
       "of": 30,
@@ -546,6 +546,18 @@
    "away_b2b": false,
    "away_game_log": [
     {
+     "date": "2026-12-05",
+     "event_id": "401909450",
+     "opponent": "ATL",
+     "home": false,
+     "result": "L",
+     "score": "98-107",
+     "margin": -9,
+     "possessions": 96.2,
+     "off_rtg": 101.9,
+     "def_rtg": 111.2
+    },
+    {
      "date": "2026-12-03",
      "event_id": "401910077",
      "opponent": "DEN",
@@ -652,18 +664,6 @@
      "possessions": 102.3,
      "off_rtg": 131.9,
      "def_rtg": 120.2
-    },
-    {
-     "date": "2026-11-15",
-     "event_id": "401909985",
-     "opponent": "IND",
-     "home": true,
-     "result": "W",
-     "score": "131-124",
-     "margin": 7,
-     "possessions": 103.1,
-     "off_rtg": 127.1,
-     "def_rtg": 120.3
     }
    ],
    "away_players": [
@@ -671,18 +671,18 @@
      "player_id": "4431678",
      "player_name": "Tyrese Maxey",
      "position": "G",
-     "games": 22,
-     "starts": 22,
-     "mpg": 35.3,
-     "ppg": 25.1,
+     "games": 23,
+     "starts": 23,
+     "mpg": 35.5,
+     "ppg": 24.7,
      "rpg": 3.4,
      "apg": 5.7,
-     "spg": 1.2,
+     "spg": 1.3,
      "bpg": 0.4,
-     "tpg": 2.1,
-     "three_pm": 2.3,
-     "ts_pct": 0.615,
-     "three_pct": 0.345,
+     "tpg": 2.0,
+     "three_pm": 2.2,
+     "ts_pct": 0.6,
+     "three_pct": 0.331,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
      "moved": false
     },
@@ -690,18 +690,18 @@
      "player_id": "5124612",
      "player_name": "VJ Edgecombe",
      "position": "G",
-     "games": 22,
-     "starts": 22,
-     "mpg": 34.0,
+     "games": 23,
+     "starts": 23,
+     "mpg": 34.1,
      "ppg": 14.1,
      "rpg": 6.0,
-     "apg": 4.5,
+     "apg": 4.6,
      "spg": 1.6,
-     "bpg": 0.5,
+     "bpg": 0.4,
      "tpg": 1.3,
      "three_pm": 1.7,
-     "ts_pct": 0.56,
-     "three_pct": 0.352,
+     "ts_pct": 0.554,
+     "three_pct": 0.348,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
      "moved": false
     },
@@ -709,18 +709,18 @@
      "player_id": "1966",
      "player_name": "LeBron James",
      "position": "F",
-     "games": 17,
-     "starts": 17,
-     "mpg": 32.6,
-     "ppg": 17.5,
-     "rpg": 6.9,
-     "apg": 6.8,
+     "games": 18,
+     "starts": 18,
+     "mpg": 32.8,
+     "ppg": 18.1,
+     "rpg": 6.8,
+     "apg": 6.7,
      "spg": 1.1,
      "bpg": 0.6,
-     "tpg": 2.4,
-     "three_pm": 1.4,
-     "ts_pct": 0.591,
-     "three_pct": 0.348,
+     "tpg": 2.3,
+     "three_pm": 1.6,
+     "ts_pct": 0.605,
+     "three_pct": 0.384,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
      "moved": false
     },
@@ -728,19 +728,38 @@
      "player_id": "2581018",
      "player_name": "Kentavious Caldwell-Pope",
      "position": "G",
-     "games": 23,
+     "games": 24,
      "starts": 5,
      "mpg": 24.0,
-     "ppg": 6.3,
-     "rpg": 2.7,
-     "apg": 1.6,
-     "spg": 0.7,
+     "ppg": 6.2,
+     "rpg": 2.6,
+     "apg": 1.5,
+     "spg": 0.8,
      "bpg": 0.3,
-     "tpg": 0.4,
+     "tpg": 0.5,
      "three_pm": 1.4,
-     "ts_pct": 0.634,
-     "three_pct": 0.446,
+     "ts_pct": 0.612,
+     "three_pct": 0.436,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
+     "moved": false
+    },
+    {
+     "player_id": "3059318",
+     "player_name": "Joel Embiid",
+     "position": "C",
+     "games": 17,
+     "starts": 17,
+     "mpg": 32.1,
+     "ppg": 19.9,
+     "rpg": 9.1,
+     "apg": 4.6,
+     "spg": 1.0,
+     "bpg": 1.1,
+     "tpg": 2.8,
+     "three_pm": 0.5,
+     "ts_pct": 0.525,
+     "three_pct": 0.176,
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
      "moved": false
     },
     {
@@ -763,40 +782,21 @@
      "moved": false
     },
     {
-     "player_id": "3059318",
-     "player_name": "Joel Embiid",
-     "position": "C",
-     "games": 16,
-     "starts": 16,
-     "mpg": 31.9,
-     "ppg": 19.6,
-     "rpg": 9.2,
-     "apg": 4.4,
-     "spg": 0.9,
-     "bpg": 1.1,
-     "tpg": 2.7,
-     "three_pm": 0.4,
-     "ts_pct": 0.517,
-     "three_pct": 0.149,
-     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
-     "moved": false
-    },
-    {
      "player_id": "4351851",
      "player_name": "Anfernee Simons",
      "position": "G",
-     "games": 23,
+     "games": 24,
      "starts": 1,
-     "mpg": 22.0,
-     "ppg": 10.4,
-     "rpg": 1.6,
+     "mpg": 21.9,
+     "ppg": 10.0,
+     "rpg": 1.5,
      "apg": 1.2,
-     "spg": 0.4,
+     "spg": 0.5,
      "bpg": 0.1,
      "tpg": 0.5,
-     "three_pm": 2.3,
-     "ts_pct": 0.594,
-     "three_pct": 0.406,
+     "three_pm": 2.2,
+     "ts_pct": 0.582,
+     "three_pct": 0.394,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
      "moved": false
     },
@@ -823,18 +823,18 @@
      "player_id": "4432446",
      "player_name": "Jabari Walker",
      "position": "F",
-     "games": 19,
+     "games": 20,
      "starts": 5,
-     "mpg": 15.7,
-     "ppg": 6.5,
+     "mpg": 15.5,
+     "ppg": 6.4,
      "rpg": 4.6,
      "apg": 0.9,
      "spg": 0.4,
      "bpg": 0.1,
      "tpg": 0.5,
      "three_pm": 0.5,
-     "ts_pct": 0.564,
-     "three_pct": 0.27,
+     "ts_pct": 0.568,
+     "three_pct": 0.263,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png",
      "moved": false
     },
@@ -842,15 +842,15 @@
      "player_id": "5105637",
      "player_name": "Adem Bona",
      "position": "C",
-     "games": 15,
+     "games": 16,
      "starts": 3,
-     "mpg": 14.9,
-     "ppg": 3.0,
-     "rpg": 4.8,
+     "mpg": 14.8,
+     "ppg": 2.8,
+     "rpg": 4.6,
      "apg": 0.8,
      "spg": 0.4,
-     "bpg": 1.0,
-     "tpg": 0.7,
+     "bpg": 1.1,
+     "tpg": 0.6,
      "three_pm": 0.0,
      "ts_pct": 0.468,
      "three_pct": 0.0,
@@ -880,17 +880,17 @@
      "player_id": "4870562",
      "player_name": "Dominick Barlow",
      "position": "F",
-     "games": 5,
-     "starts": 2,
-     "mpg": 18.2,
-     "ppg": 11.0,
-     "rpg": 6.2,
-     "apg": 0.6,
-     "spg": 1.0,
-     "bpg": 1.2,
-     "tpg": 0.6,
+     "games": 6,
+     "starts": 3,
+     "mpg": 19.3,
+     "ppg": 10.5,
+     "rpg": 6.0,
+     "apg": 0.5,
+     "spg": 0.8,
+     "bpg": 1.3,
+     "tpg": 0.5,
      "three_pm": 0.2,
-     "ts_pct": 0.682,
+     "ts_pct": 0.68,
      "three_pct": 0.5,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png",
      "moved": false
@@ -1135,7 +1135,7 @@
        "label": "At The Rim",
        "share": {
         "label": "At The Rim Share Of Shots",
-        "value": 0.3113,
+        "value": 0.311,
         "better": "neutral",
         "rank": 9,
         "of": 30,
@@ -1143,14 +1143,14 @@
        },
        "fg": {
         "label": "At The Rim FG%",
-        "value": 0.6528,
+        "value": 0.6513,
         "better": "high",
-        "rank": 18,
+        "rank": 19,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 625,
-       "made": 408
+       "attempts": 651,
+       "made": 424
       },
       "paint": {
        "label": "Paint (Non-RA)",
@@ -1164,20 +1164,20 @@
        },
        "fg": {
         "label": "Paint (Non-RA) FG%",
-        "value": 0.429,
+        "value": 0.4232,
         "better": "high",
-        "rank": 16,
+        "rank": 19,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 331,
-       "made": 142
+       "attempts": 345,
+       "made": 146
       },
       "mid": {
        "label": "Mid-Range",
        "share": {
         "label": "Mid-Range Share Of Shots",
-        "value": 0.1365,
+        "value": 0.1366,
         "better": "neutral",
         "rank": 2,
         "of": 30,
@@ -1185,41 +1185,41 @@
        },
        "fg": {
         "label": "Mid-Range FG%",
-        "value": 0.4124,
+        "value": 0.4056,
         "better": "high",
-        "rank": 10,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 274,
-       "made": 113
+       "attempts": 286,
+       "made": 116
       },
       "corner3": {
        "label": "Corner Three",
        "share": {
         "label": "Corner Three Share Of Shots",
-        "value": 0.0767,
+        "value": 0.0774,
         "better": "neutral",
-        "rank": 24,
+        "rank": 23,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Corner Three FG%",
-        "value": 0.3831,
+        "value": 0.3889,
         "better": "high",
-        "rank": 6,
+        "rank": 5,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 154,
-       "made": 59
+       "attempts": 162,
+       "made": 63
       },
       "above3": {
        "label": "Above-The-Break Three",
        "share": {
         "label": "Above-The-Break Three Share Of Shots",
-        "value": 0.3108,
+        "value": 0.3101,
         "better": "neutral",
         "rank": 24,
         "of": 30,
@@ -1227,14 +1227,14 @@
        },
        "fg": {
         "label": "Above-The-Break Three FG%",
-        "value": 0.3349,
+        "value": 0.3313,
         "better": "high",
-        "rank": 26,
+        "rank": 28,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 624,
-       "made": 209
+       "attempts": 649,
+       "made": 215
       }
      },
      "defense": {
@@ -1242,7 +1242,7 @@
        "label": "At The Rim",
        "share": {
         "label": "At The Rim Share Of Shots Allowed",
-        "value": 0.3513,
+        "value": 0.3487,
         "better": "neutral",
         "rank": 2,
         "of": 30,
@@ -1250,20 +1250,20 @@
        },
        "fg": {
         "label": "At The Rim FG% Allowed",
-        "value": 0.6728,
+        "value": 0.6736,
         "better": "low",
         "rank": 21,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 703,
-       "made": 473
+       "attempts": 726,
+       "made": 489
       },
       "paint": {
        "label": "Paint (Non-RA)",
        "share": {
         "label": "Paint (Non-RA) Share Of Shots Allowed",
-        "value": 0.1534,
+        "value": 0.158,
         "better": "neutral",
         "rank": 26,
         "of": 30,
@@ -1271,62 +1271,62 @@
        },
        "fg": {
         "label": "Paint (Non-RA) FG% Allowed",
-        "value": 0.3779,
+        "value": 0.3921,
         "better": "low",
         "rank": 4,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 307,
-       "made": 116
+       "attempts": 329,
+       "made": 129
       },
       "mid": {
        "label": "Mid-Range",
        "share": {
         "label": "Mid-Range Share Of Shots Allowed",
-        "value": 0.082,
+        "value": 0.0821,
         "better": "neutral",
-        "rank": 25,
+        "rank": 26,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Mid-Range FG% Allowed",
-        "value": 0.3476,
+        "value": 0.3626,
         "better": "low",
-        "rank": 3,
+        "rank": 5,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 164,
-       "made": 57
+       "attempts": 171,
+       "made": 62
       },
       "corner3": {
        "label": "Corner Three",
        "share": {
         "label": "Corner Three Share Of Shots Allowed",
-        "value": 0.0705,
+        "value": 0.0692,
         "better": "neutral",
-        "rank": 24,
+        "rank": 26,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Corner Three FG% Allowed",
-        "value": 0.3121,
+        "value": 0.3056,
         "better": "low",
         "rank": 2,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 141,
+       "attempts": 144,
        "made": 44
       },
       "above3": {
        "label": "Above-The-Break Three",
        "share": {
         "label": "Above-The-Break Three Share Of Shots Allowed",
-        "value": 0.3428,
+        "value": 0.342,
         "better": "neutral",
         "rank": 16,
         "of": 30,
@@ -1334,14 +1334,14 @@
        },
        "fg": {
         "label": "Above-The-Break Three FG% Allowed",
-        "value": 0.3542,
+        "value": 0.3525,
         "better": "low",
-        "rank": 16,
+        "rank": 15,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 686,
-       "made": 243
+       "attempts": 712,
+       "made": 251
       }
      }
     },
@@ -1350,7 +1350,7 @@
       "label": "Drives",
       "share": {
        "label": "Drives Share Of Shots",
-       "value": 0.2012,
+       "value": 0.2014,
        "better": "neutral",
        "rank": 6,
        "of": 30,
@@ -1358,7 +1358,7 @@
       },
       "efg": {
        "label": "Drives Effective FG%",
-       "value": 0.633,
+       "value": 0.6297,
        "better": "high",
        "rank": 3,
        "of": 30,
@@ -1369,15 +1369,15 @@
       "label": "Rim Finishes",
       "share": {
        "label": "Rim Finishes Share Of Shots",
-       "value": 0.0273,
+       "value": 0.0266,
        "better": "neutral",
-       "rank": 14,
+       "rank": 16,
        "of": 30,
        "format": "pct"
       },
       "efg": {
        "label": "Rim Finishes Effective FG%",
-       "value": 0.7273,
+       "value": 0.7143,
        "better": "high",
        "rank": 7,
        "of": 30,
@@ -1388,17 +1388,17 @@
       "label": "Cuts",
       "share": {
        "label": "Cuts Share Of Shots",
-       "value": 0.0436,
+       "value": 0.0447,
        "better": "neutral",
-       "rank": 27,
+       "rank": 26,
        "of": 30,
        "format": "pct"
       },
       "efg": {
        "label": "Cuts Effective FG%",
-       "value": 0.7273,
+       "value": 0.734,
        "better": "high",
-       "rank": 26,
+       "rank": 24,
        "of": 30,
        "format": "pct"
       }
@@ -1407,9 +1407,9 @@
       "label": "Putbacks",
       "share": {
        "label": "Putbacks Share Of Shots",
-       "value": 0.0391,
+       "value": 0.0375,
        "better": "neutral",
-       "rank": 27,
+       "rank": 29,
        "of": 30,
        "format": "pct"
       },
@@ -1417,7 +1417,7 @@
        "label": "Putbacks Effective FG%",
        "value": 0.5443,
        "better": "high",
-       "rank": 23,
+       "rank": 24,
        "of": 30,
        "format": "pct"
       }
@@ -1426,7 +1426,7 @@
       "label": "Post Moves",
       "share": {
        "label": "Post Moves Share Of Shots",
-       "value": 0.0684,
+       "value": 0.0694,
        "better": "neutral",
        "rank": 5,
        "of": 30,
@@ -1434,9 +1434,9 @@
       },
       "efg": {
        "label": "Post Moves Effective FG%",
-       "value": 0.4565,
+       "value": 0.4452,
        "better": "high",
-       "rank": 10,
+       "rank": 13,
        "of": 30,
        "format": "pct"
       }
@@ -1445,7 +1445,7 @@
       "label": "Floaters",
       "share": {
        "label": "Floaters Share Of Shots",
-       "value": 0.0605,
+       "value": 0.0613,
        "better": "neutral",
        "rank": 26,
        "of": 30,
@@ -1453,7 +1453,7 @@
       },
       "efg": {
        "label": "Floaters Effective FG%",
-       "value": 0.377,
+       "value": 0.3876,
        "better": "high",
        "rank": 27,
        "of": 30,
@@ -1464,7 +1464,7 @@
       "label": "Pull-Ups",
       "share": {
        "label": "Pull-Ups Share Of Shots",
-       "value": 0.1269,
+       "value": 0.1264,
        "better": "neutral",
        "rank": 15,
        "of": 30,
@@ -1472,9 +1472,9 @@
       },
       "efg": {
        "label": "Pull-Ups Effective FG%",
-       "value": 0.4707,
+       "value": 0.4568,
        "better": "high",
-       "rank": 15,
+       "rank": 19,
        "of": 30,
        "format": "pct"
       }
@@ -1483,7 +1483,7 @@
       "label": "Step-Backs",
       "share": {
        "label": "Step-Backs Share Of Shots",
-       "value": 0.0664,
+       "value": 0.0665,
        "better": "neutral",
        "rank": 6,
        "of": 30,
@@ -1491,9 +1491,9 @@
       },
       "efg": {
        "label": "Step-Backs Effective FG%",
-       "value": 0.5,
+       "value": 0.4893,
        "better": "high",
-       "rank": 18,
+       "rank": 21,
        "of": 30,
        "format": "pct"
       }
@@ -1502,7 +1502,7 @@
       "label": "Other Jumpers",
       "share": {
        "label": "Other Jumpers Share Of Shots",
-       "value": 0.3667,
+       "value": 0.3663,
        "better": "neutral",
        "rank": 16,
        "of": 30,
@@ -1510,9 +1510,9 @@
       },
       "efg": {
        "label": "Other Jumpers Effective FG%",
-       "value": 0.4966,
+       "value": 0.4955,
        "better": "high",
-       "rank": 25,
+       "rank": 26,
        "of": 30,
        "format": "pct"
       }
@@ -1521,17 +1521,17 @@
       "label": "Transition",
       "share": {
        "label": "Transition Share Of Shots",
-       "value": 0.1328,
+       "value": 0.134,
        "better": "neutral",
-       "rank": 15,
+       "rank": 14,
        "of": 30,
        "format": "pct"
       },
       "efg": {
        "label": "Transition Effective FG%",
-       "value": 0.653,
+       "value": 0.6472,
        "better": "high",
-       "rank": 2,
+       "rank": 3,
        "of": 30,
        "format": "pct"
       }
@@ -1540,7 +1540,7 @@
       "label": "Assisted",
       "share": {
        "label": "Share Of Made Shots Assisted",
-       "value": 0.6484,
+       "value": 0.6522,
        "better": "neutral",
        "rank": 18,
        "of": 30,
@@ -2126,7 +2126,7 @@
     "size": {
      "height": {
       "label": "Rotation Height (in, minutes-weighted)",
-      "value": 78.981,
+      "value": 78.9884,
       "better": "neutral",
       "rank": 11,
       "of": 30,
@@ -2134,15 +2134,15 @@
      },
      "weight": {
       "label": "Rotation Weight (lb, minutes-weighted)",
-      "value": 223.072,
+      "value": 223.0909,
       "better": "neutral",
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "format": "num"
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 28.2168,
+      "value": 28.2104,
       "better": "neutral",
       "rank": 5,
       "of": 30,
@@ -2389,7 +2389,7 @@
       "key": "mid_share",
       "tag": "Mid-Range Heavy",
       "label": "Mid-Range Share Of Shots",
-      "value": 0.1365,
+      "value": 0.1366,
       "rank": 2,
       "of": 30
      },
@@ -2413,7 +2413,7 @@
       "key": "oreb",
       "tag": "Gets Back Instead Of Crashing",
       "label": "Offensive rebound rate",
-      "value": 0.2325,
+      "value": 0.229,
       "rank": 29,
       "of": 30
      },
@@ -2421,7 +2421,7 @@
       "key": "rim_allowed",
       "tag": "Concedes The Rim",
       "label": "At The Rim Share Of Shots Allowed",
-      "value": 0.3513,
+      "value": 0.3487,
       "rank": 2,
       "of": 30
      }
@@ -2504,23 +2504,23 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0065,
+      "value": -0.0087,
       "better": "low",
-      "rank": 12,
+      "rank": 9,
       "of": 30,
       "format": "pct"
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0066,
+      "value": -0.0082,
       "better": "high",
-      "rank": 19,
+      "rank": 20,
       "of": 30,
       "format": "pct"
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0279,
+      "value": -0.0266,
       "better": "low",
       "rank": 5,
       "of": 30,
@@ -2536,13 +2536,13 @@
      },
      "wins_over_pythag": {
       "label": "Wins Above Point-Differential Wins",
-      "value": 5.0152,
+      "value": 4.7865,
       "better": "high",
       "rank": 1,
       "of": 30,
       "format": "signed"
      },
-     "games": 23,
+     "games": 24,
      "close_record": "5-0"
     },
     "regression_basis": "2026-27",
@@ -2553,8 +2553,8 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
       "status": null,
-      "mpg": 35.3,
-      "ppg": 25.1,
+      "mpg": 35.5,
+      "ppg": 24.7,
       "height_in": 74.0,
       "height": "6-2",
       "weight_lb": 200.0,
@@ -2570,37 +2570,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 5.09,
-        "share": 0.2932,
-        "fg": 0.7321
+        "fga": 5.26,
+        "share": 0.3002,
+        "fg": 0.7107
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 3.0,
-        "share": 0.1728,
-        "fg": 0.3939
+        "fga": 2.96,
+        "share": 0.1687,
+        "fg": 0.3971
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 2.55,
-        "share": 0.1466,
-        "fg": 0.4107
+        "fga": 2.61,
+        "share": 0.1489,
+        "fg": 0.3833
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.59,
-        "share": 0.034,
-        "fg": 0.0769
+        "fga": 0.61,
+        "share": 0.0347,
+        "fg": 0.0714
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 6.14,
-        "share": 0.3534,
-        "fg": 0.363
+        "fga": 6.09,
+        "share": 0.3474,
+        "fg": 0.35
        }
       ],
       "play_types": [
@@ -2705,29 +2705,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6555,
-        "fg_off": 0.7179,
-        "diff": -0.0624,
-        "attempts_on": 508,
-        "attempts_off": 195
+        "fg_on": 0.6597,
+        "fg_off": 0.71,
+        "diff": -0.0503,
+        "attempts_on": 526,
+        "attempts_off": 200
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.4028,
-        "fg_off": 0.3187,
-        "diff": 0.0841,
-        "attempts_on": 216,
-        "attempts_off": 91
+        "fg_on": 0.412,
+        "fg_off": 0.3438,
+        "diff": 0.0683,
+        "attempts_on": 233,
+        "attempts_off": 96
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.348,
-        "fg_off": 0.345,
-        "diff": 0.003,
-        "attempts_on": 569,
-        "attempts_off": 258
+        "fg_on": 0.3445,
+        "fg_off": 0.3448,
+        "diff": -0.0003,
+        "attempts_on": 595,
+        "attempts_off": 261
        }
       ]
      },
@@ -2737,7 +2737,7 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
       "status": null,
-      "mpg": 34.0,
+      "mpg": 34.1,
       "ppg": 14.1,
       "height_in": 77.0,
       "height": "6-5",
@@ -2754,37 +2754,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 3.77,
-        "share": 0.3242,
-        "fg": 0.6988
+        "fga": 3.83,
+        "share": 0.3235,
+        "fg": 0.7045
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 1.82,
-        "share": 0.1562,
-        "fg": 0.425
+        "fga": 1.87,
+        "share": 0.1581,
+        "fg": 0.3953
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 1.32,
-        "share": 0.1133,
-        "fg": 0.2414
+        "fga": 1.3,
+        "share": 0.1103,
+        "fg": 0.2333
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.86,
-        "share": 0.0742,
-        "fg": 0.3158
+        "fga": 0.96,
+        "share": 0.0809,
+        "fg": 0.3636
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 3.86,
-        "share": 0.332,
-        "fg": 0.3529
+        "fga": 3.87,
+        "share": 0.3272,
+        "fg": 0.3371
        }
       ],
       "play_types": [
@@ -2889,29 +2889,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6908,
-        "fg_off": 0.6368,
-        "diff": 0.0541,
-        "attempts_on": 469,
-        "attempts_off": 234
+        "fg_on": 0.6914,
+        "fg_off": 0.6375,
+        "diff": 0.0539,
+        "attempts_on": 486,
+        "attempts_off": 240
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3547,
-        "fg_off": 0.4231,
-        "diff": -0.0684,
-        "attempts_on": 203,
-        "attempts_off": 104
+        "fg_on": 0.3716,
+        "fg_off": 0.4324,
+        "diff": -0.0609,
+        "attempts_on": 218,
+        "attempts_off": 111
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3472,
-        "fg_off": 0.3466,
-        "diff": 0.0006,
-        "attempts_on": 576,
-        "attempts_off": 251
+        "fg_on": 0.3463,
+        "fg_off": 0.3409,
+        "diff": 0.0054,
+        "attempts_on": 592,
+        "attempts_off": 264
        }
       ]
      },
@@ -2921,8 +2921,8 @@
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
       "status": null,
-      "mpg": 32.6,
-      "ppg": 17.5,
+      "mpg": 32.8,
+      "ppg": 18.1,
       "height_in": 81.0,
       "height": "6-9",
       "weight_lb": 250.0,
@@ -2938,37 +2938,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 5.24,
-        "share": 0.4027,
-        "fg": 0.6854
+        "fga": 5.17,
+        "share": 0.3924,
+        "fg": 0.6989
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 2.35,
-        "share": 0.181,
-        "fg": 0.45
+        "fga": 2.28,
+        "share": 0.173,
+        "fg": 0.439
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 1.65,
-        "share": 0.1267,
-        "fg": 0.3929
+        "fga": 1.78,
+        "share": 0.135,
+        "fg": 0.375
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.47,
-        "share": 0.0362,
-        "fg": 0.75
+        "fga": 0.56,
+        "share": 0.0422,
+        "fg": 0.8
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 3.29,
-        "share": 0.2534,
-        "fg": 0.3036
+        "fga": 3.39,
+        "share": 0.2574,
+        "fg": 0.3279
        }
       ],
       "play_types": [
@@ -3073,38 +3073,38 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6566,
-        "fg_off": 0.6903,
-        "diff": -0.0337,
-        "attempts_on": 364,
-        "attempts_off": 339
+        "fg_on": 0.6597,
+        "fg_off": 0.689,
+        "diff": -0.0293,
+        "attempts_on": 382,
+        "attempts_off": 344
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3865,
-        "fg_off": 0.3681,
-        "diff": 0.0184,
-        "attempts_on": 163,
-        "attempts_off": 144
+        "fg_on": 0.3989,
+        "fg_off": 0.3841,
+        "diff": 0.0148,
+        "attempts_on": 178,
+        "attempts_off": 151
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fg_on": 0.3412,
-        "fg_off": 0.3544,
-        "diff": -0.0133,
-        "attempts_on": 85,
-        "attempts_off": 79
+        "fg_on": 0.3667,
+        "fg_off": 0.358,
+        "diff": 0.0086,
+        "attempts_on": 90,
+        "attempts_off": 81
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3318,
-        "fg_off": 0.3632,
-        "diff": -0.0314,
-        "attempts_on": 425,
-        "attempts_off": 402
+        "fg_on": 0.3326,
+        "fg_off": 0.3575,
+        "diff": -0.0249,
+        "attempts_on": 442,
+        "attempts_off": 414
        }
       ]
      },
@@ -3115,7 +3115,7 @@
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
       "status": null,
       "mpg": 24.0,
-      "ppg": 6.3,
+      "ppg": 6.2,
       "height_in": 77.0,
       "height": "6-5",
       "weight_lb": 204.0,
@@ -3131,37 +3131,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 0.26,
-        "share": 0.0556,
-        "fg": 0.5
+        "fga": 0.33,
+        "share": 0.0696,
+        "fg": 0.375
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 0.61,
-        "share": 0.1296,
+        "fga": 0.58,
+        "share": 0.1217,
         "fg": 0.3571
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 0.61,
-        "share": 0.1296,
-        "fg": 0.6429
+        "fga": 0.62,
+        "share": 0.1304,
+        "fg": 0.6
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 1.3,
-        "share": 0.2778,
-        "fg": 0.4667
+        "fga": 1.29,
+        "share": 0.2696,
+        "fg": 0.4516
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 1.91,
-        "share": 0.4074,
-        "fg": 0.4318
+        "fga": 1.96,
+        "share": 0.4087,
+        "fg": 0.4255
        }
       ],
       "play_types": [
@@ -3242,38 +3242,231 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6847,
-        "fg_off": 0.661,
-        "diff": 0.0237,
-        "attempts_on": 352,
-        "attempts_off": 351
+        "fg_on": 0.6804,
+        "fg_off": 0.6667,
+        "diff": 0.0138,
+        "attempts_on": 363,
+        "attempts_off": 363
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.4048,
-        "fg_off": 0.3453,
-        "diff": 0.0594,
-        "attempts_on": 168,
-        "attempts_off": 139
+        "fg_on": 0.4278,
+        "fg_off": 0.349,
+        "diff": 0.0788,
+        "attempts_on": 180,
+        "attempts_off": 149
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fg_on": 0.4096,
-        "fg_off": 0.284,
-        "diff": 0.1257,
-        "attempts_on": 83,
-        "attempts_off": 81
+        "fg_on": 0.4253,
+        "fg_off": 0.2976,
+        "diff": 0.1277,
+        "attempts_on": 87,
+        "attempts_off": 84
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3454,
-        "fg_off": 0.3485,
-        "diff": -0.0032,
-        "attempts_on": 388,
-        "attempts_off": 439
+        "fg_on": 0.3391,
+        "fg_off": 0.3497,
+        "diff": -0.0106,
+        "attempts_on": 407,
+        "attempts_off": 449
+       }
+      ]
+     },
+     {
+      "player_id": "3059318",
+      "player_name": "Joel Embiid",
+      "position": "C",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+      "status": null,
+      "mpg": 32.1,
+      "ppg": 19.9,
+      "height_in": 84.0,
+      "height": "7-0",
+      "weight_lb": 270.0,
+      "age": 32.0,
+      "usage": 0.285,
+      "ts": 0.517,
+      "age_change": {
+       "offense": -0.418,
+       "defense": -0.076,
+       "about": "League history: average change in box impact from this age to the next"
+      },
+      "zones": [
+       {
+        "zone": "rim",
+        "label": "At The Rim",
+        "fga": 4.47,
+        "share": 0.2912,
+        "fg": 0.5263
+       },
+       {
+        "zone": "paint",
+        "label": "Paint (Non-RA)",
+        "fga": 3.71,
+        "share": 0.2414,
+        "fg": 0.4127
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fga": 4.18,
+        "share": 0.272,
+        "fg": 0.4085
+       },
+       {
+        "zone": "corner3",
+        "label": "Corner Three",
+        "fga": 0.12,
+        "share": 0.0077,
+        "fg": 0.5
+       },
+       {
+        "zone": "above3",
+        "label": "Above-The-Break Three",
+        "fga": 2.88,
+        "share": 0.1877,
+        "fg": 0.1633
+       }
+      ],
+      "play_types": [
+       {
+        "play_type": "PRRollman",
+        "label": "Pick-And-Roll Roll Man",
+        "freq": 0.225,
+        "ppp": 1.026,
+        "percentile": 0.411,
+        "poss": 4.9
+       },
+       {
+        "play_type": "Postup",
+        "label": "Post-Up",
+        "freq": 0.222,
+        "ppp": 0.935,
+        "percentile": 0.371,
+        "poss": 4.8
+       },
+       {
+        "play_type": "Isolation",
+        "label": "Isolation",
+        "freq": 0.104,
+        "ppp": 0.667,
+        "percentile": 0.109,
+        "poss": 2.3
+       },
+       {
+        "play_type": "Cut",
+        "label": "Cut",
+        "freq": 0.101,
+        "ppp": 1.114,
+        "percentile": 0.245,
+        "poss": 2.2
+       },
+       {
+        "play_type": "Spotup",
+        "label": "Spot-Up",
+        "freq": 0.098,
+        "ppp": 0.765,
+        "percentile": 0.125,
+        "poss": 2.1
+       }
+      ],
+      "tracking": {
+       "speed": 3.76,
+       "speed_off": 3.82,
+       "speed_def": 3.66,
+       "miles": 2.0,
+       "drives": 6.0,
+       "drive_fg": 0.5
+      },
+      "defense_zones": [
+       {
+        "zone": "Less Than 6Ft",
+        "label": "Within 6 Ft",
+        "fg_against": 0.55,
+        "normal_fg": 0.623,
+        "diff": -0.073,
+        "attempts_pg": 7.5
+       },
+       {
+        "zone": "Less Than 10Ft",
+        "label": "Within 10 Ft",
+        "fg_against": 0.506,
+        "normal_fg": 0.588,
+        "diff": -0.082,
+        "attempts_pg": 9.63
+       },
+       {
+        "zone": "Greater Than 15Ft",
+        "label": "Beyond 15 Ft",
+        "fg_against": 0.375,
+        "normal_fg": 0.374,
+        "diff": 0.001,
+        "attempts_pg": 4.5
+       },
+       {
+        "zone": "3 Pointers",
+        "label": "Three-Pointers",
+        "fg_against": 0.377,
+        "normal_fg": 0.373,
+        "diff": 0.004,
+        "attempts_pg": 3.81
+       },
+       {
+        "zone": "Overall",
+        "label": "All Shots",
+        "fg_against": 0.449,
+        "normal_fg": 0.481,
+        "diff": -0.032,
+        "attempts_pg": 15.88
+       }
+      ],
+      "three_track_record": {
+       "made": 196,
+       "attempts": 575,
+       "pct": 0.3409,
+       "about": "Three-point record over the previous seasons in the box-score cache"
+      },
+      "defense_onfloor": [
+       {
+        "zone": "rim",
+        "label": "At The Rim",
+        "fg_on": 0.689,
+        "fg_off": 0.6608,
+        "diff": 0.0282,
+        "attempts_on": 328,
+        "attempts_off": 398
+       },
+       {
+        "zone": "paint",
+        "label": "Paint",
+        "fg_on": 0.3556,
+        "fg_off": 0.4362,
+        "diff": -0.0807,
+        "attempts_on": 180,
+        "attempts_off": 149
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.3483,
+        "fg_off": 0.378,
+        "diff": -0.0297,
+        "attempts_on": 89,
+        "attempts_off": 82
+       },
+       {
+        "zone": "three",
+        "label": "Three-Pointers",
+        "fg_on": 0.3374,
+        "fg_off": 0.3511,
+        "diff": -0.0137,
+        "attempts_on": 406,
+        "attempts_off": 450
        }
       ]
      },
@@ -3436,230 +3629,37 @@
         "zone": "rim",
         "label": "At The Rim",
         "fg_on": 0.6901,
-        "fg_off": 0.6565,
-        "diff": 0.0335,
+        "fg_off": 0.6589,
+        "diff": 0.0312,
         "attempts_on": 342,
-        "attempts_off": 361
+        "attempts_off": 384
        },
        {
         "zone": "paint",
         "label": "Paint",
         "fg_on": 0.3582,
-        "fg_off": 0.3931,
-        "diff": -0.0349,
+        "fg_off": 0.4154,
+        "diff": -0.0572,
         "attempts_on": 134,
-        "attempts_off": 173
+        "attempts_off": 195
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
         "fg_on": 0.2824,
-        "fg_off": 0.4177,
-        "diff": -0.1354,
+        "fg_off": 0.4419,
+        "diff": -0.1595,
         "attempts_on": 85,
-        "attempts_off": 79
+        "attempts_off": 86
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
         "fg_on": 0.335,
-        "fg_off": 0.358,
-        "diff": -0.0229,
+        "fg_off": 0.3528,
+        "diff": -0.0178,
         "attempts_on": 394,
-        "attempts_off": 433
-       }
-      ]
-     },
-     {
-      "player_id": "3059318",
-      "player_name": "Joel Embiid",
-      "position": "C",
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
-      "status": null,
-      "mpg": 31.9,
-      "ppg": 19.6,
-      "height_in": 84.0,
-      "height": "7-0",
-      "weight_lb": 270.0,
-      "age": 32.0,
-      "usage": 0.285,
-      "ts": 0.517,
-      "age_change": {
-       "offense": -0.418,
-       "defense": -0.076,
-       "about": "League history: average change in box impact from this age to the next"
-      },
-      "zones": [
-       {
-        "zone": "rim",
-        "label": "At The Rim",
-        "fga": 4.69,
-        "share": 0.3036,
-        "fg": 0.52
-       },
-       {
-        "zone": "paint",
-        "label": "Paint (Non-RA)",
-        "fga": 3.5,
-        "share": 0.2267,
-        "fg": 0.4286
-       },
-       {
-        "zone": "mid",
-        "label": "Mid-Range",
-        "fga": 4.31,
-        "share": 0.2794,
-        "fg": 0.3913
-       },
-       {
-        "zone": "corner3",
-        "label": "Corner Three",
-        "fga": 0.12,
-        "share": 0.0081,
-        "fg": 0.5
-       },
-       {
-        "zone": "above3",
-        "label": "Above-The-Break Three",
-        "fga": 2.81,
-        "share": 0.1822,
-        "fg": 0.1333
-       }
-      ],
-      "play_types": [
-       {
-        "play_type": "PRRollman",
-        "label": "Pick-And-Roll Roll Man",
-        "freq": 0.225,
-        "ppp": 1.026,
-        "percentile": 0.411,
-        "poss": 4.9
-       },
-       {
-        "play_type": "Postup",
-        "label": "Post-Up",
-        "freq": 0.222,
-        "ppp": 0.935,
-        "percentile": 0.371,
-        "poss": 4.8
-       },
-       {
-        "play_type": "Isolation",
-        "label": "Isolation",
-        "freq": 0.104,
-        "ppp": 0.667,
-        "percentile": 0.109,
-        "poss": 2.3
-       },
-       {
-        "play_type": "Cut",
-        "label": "Cut",
-        "freq": 0.101,
-        "ppp": 1.114,
-        "percentile": 0.245,
-        "poss": 2.2
-       },
-       {
-        "play_type": "Spotup",
-        "label": "Spot-Up",
-        "freq": 0.098,
-        "ppp": 0.765,
-        "percentile": 0.125,
-        "poss": 2.1
-       }
-      ],
-      "tracking": {
-       "speed": 3.76,
-       "speed_off": 3.82,
-       "speed_def": 3.66,
-       "miles": 2.0,
-       "drives": 6.0,
-       "drive_fg": 0.5
-      },
-      "defense_zones": [
-       {
-        "zone": "Less Than 6Ft",
-        "label": "Within 6 Ft",
-        "fg_against": 0.55,
-        "normal_fg": 0.623,
-        "diff": -0.073,
-        "attempts_pg": 7.5
-       },
-       {
-        "zone": "Less Than 10Ft",
-        "label": "Within 10 Ft",
-        "fg_against": 0.506,
-        "normal_fg": 0.588,
-        "diff": -0.082,
-        "attempts_pg": 9.63
-       },
-       {
-        "zone": "Greater Than 15Ft",
-        "label": "Beyond 15 Ft",
-        "fg_against": 0.375,
-        "normal_fg": 0.374,
-        "diff": 0.001,
-        "attempts_pg": 4.5
-       },
-       {
-        "zone": "3 Pointers",
-        "label": "Three-Pointers",
-        "fg_against": 0.377,
-        "normal_fg": 0.373,
-        "diff": 0.004,
-        "attempts_pg": 3.81
-       },
-       {
-        "zone": "Overall",
-        "label": "All Shots",
-        "fg_against": 0.449,
-        "normal_fg": 0.481,
-        "diff": -0.032,
-        "attempts_pg": 15.88
-       }
-      ],
-      "three_track_record": {
-       "made": 196,
-       "attempts": 575,
-       "pct": 0.3409,
-       "about": "Three-point record over the previous seasons in the box-score cache"
-      },
-      "defense_onfloor": [
-       {
-        "zone": "rim",
-        "label": "At The Rim",
-        "fg_on": 0.6859,
-        "fg_off": 0.6624,
-        "diff": 0.0235,
-        "attempts_on": 312,
-        "attempts_off": 391
-       },
-       {
-        "zone": "paint",
-        "label": "Paint",
-        "fg_on": 0.3415,
-        "fg_off": 0.4196,
-        "diff": -0.0781,
-        "attempts_on": 164,
-        "attempts_off": 143
-       },
-       {
-        "zone": "mid",
-        "label": "Mid-Range",
-        "fg_on": 0.3333,
-        "fg_off": 0.3625,
-        "diff": -0.0292,
-        "attempts_on": 84,
-        "attempts_off": 80
-       },
-       {
-        "zone": "three",
-        "label": "Three-Pointers",
-        "fg_on": 0.3411,
-        "fg_off": 0.3521,
-        "diff": -0.011,
-        "attempts_on": 384,
-        "attempts_off": 443
+        "attempts_off": 462
        }
       ]
      },
@@ -3669,8 +3669,8 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
       "status": null,
-      "mpg": 22.0,
-      "ppg": 10.4,
+      "mpg": 21.9,
+      "ppg": 10.0,
       "height_in": 76.0,
       "height": "6-4",
       "weight_lb": 200.0,
@@ -3686,37 +3686,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 0.96,
-        "share": 0.1164,
+        "fga": 0.92,
+        "share": 0.114,
         "fg": 0.5
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 0.65,
-        "share": 0.0794,
+        "fga": 0.62,
+        "share": 0.0777,
         "fg": 0.4
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 0.83,
-        "share": 0.1005,
+        "fga": 0.79,
+        "share": 0.0984,
         "fg": 0.5789
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.91,
-        "share": 0.1111,
+        "fga": 0.88,
+        "share": 0.1088,
         "fg": 0.4762
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 4.87,
-        "share": 0.5926,
-        "fg": 0.3929
+        "fga": 4.83,
+        "share": 0.601,
+        "fg": 0.3793
        }
       ],
       "play_types": [
@@ -3821,38 +3821,38 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6485,
-        "fg_off": 0.6944,
-        "diff": -0.0459,
-        "attempts_on": 330,
-        "attempts_off": 373
+        "fg_on": 0.6452,
+        "fg_off": 0.6987,
+        "diff": -0.0535,
+        "attempts_on": 341,
+        "attempts_off": 385
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.366,
-        "fg_off": 0.3896,
-        "diff": -0.0236,
-        "attempts_on": 153,
-        "attempts_off": 154
+        "fg_on": 0.3879,
+        "fg_off": 0.3963,
+        "diff": -0.0085,
+        "attempts_on": 165,
+        "attempts_off": 164
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fg_on": 0.4054,
-        "fg_off": 0.3,
-        "diff": 0.1054,
-        "attempts_on": 74,
-        "attempts_off": 90
+        "fg_on": 0.4156,
+        "fg_off": 0.3191,
+        "diff": 0.0964,
+        "attempts_on": 77,
+        "attempts_off": 94
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3425,
-        "fg_off": 0.3506,
-        "diff": -0.0082,
-        "attempts_on": 365,
-        "attempts_off": 462
+        "fg_on": 0.3404,
+        "fg_off": 0.348,
+        "diff": -0.0076,
+        "attempts_on": 379,
+        "attempts_off": 477
        }
       ]
      },
@@ -3991,28 +3991,28 @@
         "zone": "rim",
         "label": "At The Rim",
         "fg_on": 0.6279,
-        "fg_off": 0.6989,
-        "diff": -0.071,
+        "fg_off": 0.6987,
+        "diff": -0.0708,
         "attempts_on": 258,
-        "attempts_off": 445
+        "attempts_off": 468
        },
        {
         "zone": "paint",
         "label": "Paint",
         "fg_on": 0.3981,
-        "fg_off": 0.3676,
-        "diff": 0.0304,
+        "fg_off": 0.3894,
+        "diff": 0.0087,
         "attempts_on": 103,
-        "attempts_off": 204
+        "attempts_off": 226
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
         "fg_on": 0.3651,
-        "fg_off": 0.3365,
-        "diff": 0.0286,
+        "fg_off": 0.3333,
+        "diff": 0.0318,
         "attempts_on": 304,
-        "attempts_off": 523
+        "attempts_off": 552
        }
       ]
      },
@@ -4022,8 +4022,8 @@
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png",
       "status": null,
-      "mpg": 15.7,
-      "ppg": 6.5,
+      "mpg": 15.5,
+      "ppg": 6.4,
       "height_in": 79.0,
       "height": "6-7",
       "weight_lb": 237.0,
@@ -4039,36 +4039,36 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 3.22,
-        "share": 0.6105,
+        "fga": 3.05,
+        "share": 0.6042,
         "fg": 0.6379
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 0.06,
-        "share": 0.0105,
+        "fga": 0.05,
+        "share": 0.0104,
         "fg": 1.0
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 0.06,
-        "share": 0.0105,
+        "fga": 0.05,
+        "share": 0.0104,
         "fg": 0.0
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.61,
-        "share": 0.1158,
-        "fg": 0.2727
+        "fga": 0.63,
+        "share": 0.125,
+        "fg": 0.25
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 1.33,
-        "share": 0.2526,
+        "fga": 1.26,
+        "share": 0.25,
         "fg": 0.25
        }
       ],
@@ -4174,29 +4174,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.738,
-        "fg_off": 0.6492,
-        "diff": 0.0887,
-        "attempts_on": 187,
-        "attempts_off": 516
+        "fg_on": 0.7344,
+        "fg_off": 0.6517,
+        "diff": 0.0827,
+        "attempts_on": 192,
+        "attempts_off": 534
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3438,
-        "fg_off": 0.3868,
-        "diff": -0.0431,
-        "attempts_on": 64,
-        "attempts_off": 243
+        "fg_on": 0.3803,
+        "fg_off": 0.3953,
+        "diff": -0.0151,
+        "attempts_on": 71,
+        "attempts_off": 258
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3498,
-        "fg_off": 0.346,
-        "diff": 0.0037,
-        "attempts_on": 223,
-        "attempts_off": 604
+        "fg_on": 0.339,
+        "fg_off": 0.3468,
+        "diff": -0.0078,
+        "attempts_on": 236,
+        "attempts_off": 620
        }
       ]
      }
@@ -4225,6 +4225,20 @@
      "off_rating": 104.1,
      "def_rating": 104.8,
      "net_rating": -0.7
+    },
+    {
+     "players": [
+      "LeBron James",
+      "Joel Embiid",
+      "Tyrese Maxey",
+      "Dominick Barlow",
+      "VJ Edgecombe"
+     ],
+     "minutes": 51.8,
+     "off_poss": 105,
+     "off_rating": 120.7,
+     "def_rating": 82.3,
+     "net_rating": 38.4
     },
     {
      "players": [
@@ -4262,33 +4276,19 @@
       "Tyrese Maxey",
       "VJ Edgecombe"
      ],
-     "minutes": 34.6,
-     "off_poss": 74,
-     "off_rating": 110.1,
-     "def_rating": 116.2,
-     "net_rating": -6.1
-    },
-    {
-     "players": [
-      "LeBron James",
-      "Joel Embiid",
-      "Tyrese Maxey",
-      "Dominick Barlow",
-      "VJ Edgecombe"
-     ],
-     "minutes": 32.0,
-     "off_poss": 66,
-     "off_rating": 120.2,
-     "def_rating": 69.6,
-     "net_rating": 50.6
+     "minutes": 35.4,
+     "off_poss": 78,
+     "off_rating": 108.4,
+     "def_rating": 118.6,
+     "net_rating": -10.2
     }
    ],
    "away_splits": {
     "games": {
      "at_home": 13,
-     "on_road": 10,
+     "on_road": 11,
      "back_to_back": 6,
-     "rested": 16
+     "rested": 17
     },
     "at_home": {
      "label": "Net Rating At Home",
@@ -4300,9 +4300,9 @@
     },
     "on_road": {
      "label": "Net Rating On The Road",
-     "value": 0.7,
+     "value": -0.2,
      "better": "high",
-     "rank": 11,
+     "rank": 13,
      "of": 30,
      "format": "signed"
     },
@@ -4316,23 +4316,28 @@
     },
     "rested": {
      "label": "Net Rating With Rest",
-     "value": 3.6,
+     "value": 2.9,
      "better": "high",
-     "rank": 11,
+     "rank": 12,
      "of": 30,
      "format": "signed"
     }
    },
    "away_player_values": [
     {
-     "player_id": "4431678",
-     "player_name": "Tyrese Maxey",
-     "value": 2.36
-    },
-    {
      "player_id": "1966",
      "player_name": "LeBron James",
-     "value": 2.14
+     "value": 2.44
+    },
+    {
+     "player_id": "4431678",
+     "player_name": "Tyrese Maxey",
+     "value": 2.15
+    },
+    {
+     "player_id": "3059318",
+     "player_name": "Joel Embiid",
+     "value": 2.11
     },
     {
      "player_id": "3917376",
@@ -4340,14 +4345,9 @@
      "value": 2.1
     },
     {
-     "player_id": "3059318",
-     "player_name": "Joel Embiid",
-     "value": 2.05
-    },
-    {
      "player_id": "5124612",
      "player_name": "VJ Edgecombe",
-     "value": 1.91
+     "value": 1.96
     },
     {
      "player_id": "4870562",
@@ -4357,7 +4357,7 @@
     {
      "player_id": "2581018",
      "player_name": "Kentavious Caldwell-Pope",
-     "value": 1.0
+     "value": 0.96
     },
     {
      "player_id": "3912848",
@@ -4372,17 +4372,17 @@
     {
      "player_id": "4351851",
      "player_name": "Anfernee Simons",
-     "value": 0.88
+     "value": 0.86
     },
     {
      "player_id": "4432446",
      "player_name": "Jabari Walker",
-     "value": 0.78
+     "value": 0.71
     },
     {
      "player_id": "5105637",
      "player_name": "Adem Bona",
-     "value": 0.59
+     "value": 0.6
     },
     {
      "player_id": "5099752",
@@ -4402,8 +4402,8 @@
      "date": "2026-12-03T22:04Z",
      "return_date": "2026-12-08",
      "value": 2.1,
-     "value_recent": 1.93,
-     "missed": 4
+     "value_recent": 1.77,
+     "missed": 5
     },
     {
      "player_id": "3912848",
@@ -4416,8 +4416,8 @@
      "date": "2026-12-03T22:07Z",
      "return_date": "2026-12-08",
      "value": 0.95,
-     "value_recent": 1.17,
-     "missed": 4
+     "value_recent": 0.99,
+     "missed": 5
     },
     {
      "player_id": "4871141",
@@ -4437,12 +4437,12 @@
    "home_form": {
     "source": "espn-box",
     "season": 2027,
-    "games": 21,
-    "record": "13-8",
+    "games": 22,
+    "record": "14-8",
     "rates": {
      "off_rtg": {
       "label": "Points per 100 possessions",
-      "value": 110.3176,
+      "value": 110.3567,
       "better": "high",
       "rank": 17,
       "of": 30,
@@ -4450,15 +4450,15 @@
      },
      "def_rtg": {
       "label": "Points allowed per 100 possessions",
-      "value": 107.3569,
+      "value": 107.1276,
       "better": "low",
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "format": "num"
      },
      "off_ppg": {
       "label": "Points per game",
-      "value": 115.3333,
+      "value": 114.9545,
       "better": "high",
       "rank": 10,
       "of": 30,
@@ -4466,31 +4466,31 @@
      },
      "def_ppg": {
       "label": "Points allowed per game",
-      "value": 112.2381,
+      "value": 111.5909,
       "better": "low",
-      "rank": 17,
+      "rank": 14,
       "of": 30,
       "format": "num"
      },
      "off_efg": {
       "label": "Effective field-goal rate",
-      "value": 0.5257,
+      "value": 0.5274,
       "better": "high",
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "format": "pct"
      },
      "def_efg": {
       "label": "Effective field-goal rate allowed",
-      "value": 0.5399,
+      "value": 0.5358,
       "better": "low",
-      "rank": 15,
+      "rank": 12,
       "of": 30,
       "format": "pct"
      },
      "off_tov": {
       "label": "Turnover rate",
-      "value": 0.1458,
+      "value": 0.1457,
       "better": "low",
       "rank": 13,
       "of": 30,
@@ -4498,15 +4498,15 @@
      },
      "def_tov": {
       "label": "Turnover rate forced",
-      "value": 0.1744,
+      "value": 0.1715,
       "better": "high",
-      "rank": 3,
+      "rank": 4,
       "of": 30,
       "format": "pct"
      },
      "off_orb": {
       "label": "Offensive rebound rate",
-      "value": 0.2903,
+      "value": 0.2902,
       "better": "high",
       "rank": 9,
       "of": 30,
@@ -4514,15 +4514,15 @@
      },
      "def_orb": {
       "label": "Offensive rebound rate allowed",
-      "value": 0.2692,
+      "value": 0.2636,
       "better": "low",
-      "rank": 14,
+      "rank": 11,
       "of": 30,
       "format": "pct"
      },
      "off_ftr": {
       "label": "Free throws made per field-goal attempt",
-      "value": 0.1705,
+      "value": 0.1711,
       "better": "high",
       "rank": 30,
       "of": 30,
@@ -4530,7 +4530,7 @@
      },
      "def_ftr": {
       "label": "Free throws allowed per field-goal attempt",
-      "value": 0.2095,
+      "value": 0.2117,
       "better": "low",
       "rank": 16,
       "of": 30,
@@ -4538,31 +4538,31 @@
      },
      "off_three_rate": {
       "label": "Share of shots from three",
-      "value": 0.4531,
+      "value": 0.4493,
       "better": "neutral",
-      "rank": 9,
+      "rank": 12,
       "of": 30,
       "format": "pct"
      },
      "def_three_rate": {
       "label": "Opponent share of shots from three",
-      "value": 0.4229,
+      "value": 0.4213,
       "better": "neutral",
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "format": "pct"
      },
      "off_three_pct": {
       "label": "Three-point rate made",
-      "value": 0.3363,
+      "value": 0.3344,
       "better": "high",
-      "rank": 25,
+      "rank": 26,
       "of": 30,
       "format": "pct"
      },
      "def_three_pct": {
       "label": "Three-point rate allowed",
-      "value": 0.3338,
+      "value": 0.3325,
       "better": "low",
       "rank": 5,
       "of": 30,
@@ -4570,23 +4570,23 @@
      },
      "off_two_pct": {
       "label": "Two-point rate made",
-      "value": 0.5434,
+      "value": 0.5484,
       "better": "high",
-      "rank": 14,
+      "rank": 13,
       "of": 30,
       "format": "pct"
      },
      "def_two_pct": {
       "label": "Two-point rate allowed",
-      "value": 0.5687,
+      "value": 0.5628,
       "better": "low",
-      "rank": 27,
+      "rank": 25,
       "of": 30,
       "format": "pct"
      },
      "off_ft_pct": {
       "label": "Free-throw rate made",
-      "value": 0.7752,
+      "value": 0.7758,
       "better": "high",
       "rank": 18,
       "of": 30,
@@ -4594,15 +4594,15 @@
      },
      "def_ft_pct": {
       "label": "Opponent free-throw rate",
-      "value": 0.7691,
+      "value": 0.7744,
       "better": "low",
-      "rank": 10,
+      "rank": 12,
       "of": 30,
       "format": "pct"
      },
      "off_ast_rate": {
       "label": "Assisted field goals",
-      "value": 0.6958,
+      "value": 0.6956,
       "better": "high",
       "rank": 3,
       "of": 30,
@@ -4610,15 +4610,15 @@
      },
      "def_ast_rate": {
       "label": "Opponent assisted field goals",
-      "value": 0.6702,
+      "value": 0.6734,
       "better": "low",
-      "rank": 21,
+      "rank": 22,
       "of": 30,
       "format": "pct"
      },
      "net_rtg": {
       "label": "Net points per 100 possessions",
-      "value": 2.9606,
+      "value": 3.2291,
       "better": "high",
       "rank": 10,
       "of": 30,
@@ -4626,9 +4626,9 @@
      },
      "pace": {
       "label": "Possessions per game",
-      "value": 104.5467,
+      "value": 104.1664,
       "better": "neutral",
-      "rank": 3,
+      "rank": 4,
       "of": 30,
       "format": "num"
      }
@@ -4838,6 +4838,18 @@
    "home_b2b": false,
    "home_game_log": [
     {
+     "date": "2026-12-05",
+     "event_id": "401909450",
+     "opponent": "PHI",
+     "home": true,
+     "result": "W",
+     "score": "107-98",
+     "margin": 9,
+     "possessions": 96.2,
+     "off_rtg": 111.2,
+     "def_rtg": 101.9
+    },
+    {
      "date": "2026-12-03",
      "event_id": "401910085",
      "opponent": "IND",
@@ -4944,18 +4956,6 @@
      "possessions": 117.5,
      "off_rtg": 99.6,
      "def_rtg": 106.4
-    },
-    {
-     "date": "2026-11-10",
-     "event_id": "401909952",
-     "opponent": "LAL",
-     "home": true,
-     "result": "L",
-     "score": "114-124",
-     "margin": -10,
-     "possessions": 104.6,
-     "off_rtg": 109.0,
-     "def_rtg": 118.5
     }
    ],
    "home_players": [
@@ -4963,18 +4963,18 @@
      "player_id": "4869342",
      "player_name": "Dyson Daniels",
      "position": "G",
-     "games": 21,
-     "starts": 21,
-     "mpg": 32.1,
-     "ppg": 9.4,
-     "rpg": 8.0,
-     "apg": 5.8,
-     "spg": 3.0,
+     "games": 22,
+     "starts": 22,
+     "mpg": 32.4,
+     "ppg": 9.7,
+     "rpg": 8.1,
+     "apg": 5.7,
+     "spg": 2.8,
      "bpg": 0.4,
-     "tpg": 1.4,
+     "tpg": 1.5,
      "three_pm": 0.4,
-     "ts_pct": 0.517,
-     "three_pct": 0.229,
+     "ts_pct": 0.534,
+     "three_pct": 0.237,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
      "moved": false
     },
@@ -4982,18 +4982,18 @@
      "player_id": "4278039",
      "player_name": "Nickeil Alexander-Walker",
      "position": "G",
-     "games": 21,
-     "starts": 21,
+     "games": 22,
+     "starts": 22,
      "mpg": 31.4,
-     "ppg": 20.3,
+     "ppg": 20.4,
      "rpg": 3.3,
-     "apg": 2.9,
-     "spg": 1.2,
-     "bpg": 0.3,
+     "apg": 2.8,
+     "spg": 1.1,
+     "bpg": 0.4,
      "tpg": 1.7,
      "three_pm": 3.2,
-     "ts_pct": 0.545,
-     "three_pct": 0.333,
+     "ts_pct": 0.554,
+     "three_pct": 0.338,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
      "moved": false
     },
@@ -5001,18 +5001,18 @@
      "player_id": "4431680",
      "player_name": "Onyeka Okongwu",
      "position": "F",
-     "games": 21,
-     "starts": 21,
-     "mpg": 31.0,
-     "ppg": 13.7,
-     "rpg": 8.0,
+     "games": 22,
+     "starts": 22,
+     "mpg": 30.8,
+     "ppg": 13.5,
+     "rpg": 7.9,
      "apg": 2.4,
-     "spg": 1.0,
-     "bpg": 0.9,
+     "spg": 0.9,
+     "bpg": 1.0,
      "tpg": 1.4,
-     "three_pm": 1.7,
-     "ts_pct": 0.581,
-     "three_pct": 0.307,
+     "three_pm": 1.6,
+     "ts_pct": 0.576,
+     "three_pct": 0.297,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
      "moved": false
     },
@@ -5020,75 +5020,75 @@
      "player_id": "4701230",
      "player_name": "Jalen Johnson",
      "position": "F",
-     "games": 18,
-     "starts": 18,
+     "games": 19,
+     "starts": 19,
      "mpg": 34.1,
-     "ppg": 20.7,
+     "ppg": 20.8,
      "rpg": 9.4,
-     "apg": 6.6,
-     "spg": 0.9,
-     "bpg": 0.6,
+     "apg": 6.5,
+     "spg": 0.8,
+     "bpg": 0.5,
      "tpg": 3.3,
-     "three_pm": 1.0,
-     "ts_pct": 0.556,
-     "three_pct": 0.243,
+     "three_pm": 0.9,
+     "ts_pct": 0.562,
+     "three_pct": 0.237,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
-     "moved": false
-    },
-    {
-     "player_id": "4397020",
-     "player_name": "Luguentz Dort",
-     "position": "G",
-     "games": 21,
-     "starts": 3,
-     "mpg": 25.4,
-     "ppg": 10.1,
-     "rpg": 3.2,
-     "apg": 1.3,
-     "spg": 1.3,
-     "bpg": 0.2,
-     "tpg": 1.0,
-     "three_pm": 1.7,
-     "ts_pct": 0.529,
-     "three_pct": 0.343,
-     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
      "moved": false
     },
     {
      "player_id": "4397183",
      "player_name": "Aaron Wiggins",
      "position": "G",
-     "games": 21,
+     "games": 22,
      "starts": 2,
-     "mpg": 25.3,
-     "ppg": 13.8,
-     "rpg": 3.3,
+     "mpg": 25.5,
+     "ppg": 14.0,
+     "rpg": 3.5,
      "apg": 2.3,
      "spg": 0.9,
-     "bpg": 0.2,
+     "bpg": 0.3,
      "tpg": 1.5,
-     "three_pm": 2.8,
-     "ts_pct": 0.586,
-     "three_pct": 0.408,
+     "three_pm": 2.7,
+     "ts_pct": 0.58,
+     "three_pct": 0.405,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png",
+     "moved": false
+    },
+    {
+     "player_id": "4397020",
+     "player_name": "Luguentz Dort",
+     "position": "G",
+     "games": 22,
+     "starts": 3,
+     "mpg": 24.5,
+     "ppg": 9.8,
+     "rpg": 3.0,
+     "apg": 1.3,
+     "spg": 1.2,
+     "bpg": 0.2,
+     "tpg": 1.0,
+     "three_pm": 1.6,
+     "ts_pct": 0.534,
+     "three_pct": 0.35,
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
      "moved": false
     },
     {
      "player_id": "5149077",
      "player_name": "Kingston Flemings",
      "position": "G",
-     "games": 17,
-     "starts": 10,
-     "mpg": 22.7,
-     "ppg": 7.2,
-     "rpg": 2.9,
-     "apg": 4.2,
-     "spg": 0.6,
-     "bpg": 0.2,
+     "games": 18,
+     "starts": 11,
+     "mpg": 23.2,
+     "ppg": 7.0,
+     "rpg": 3.1,
+     "apg": 4.4,
+     "spg": 0.7,
+     "bpg": 0.3,
      "tpg": 2.1,
      "three_pm": 0.6,
-     "ts_pct": 0.516,
-     "three_pct": 0.333,
+     "ts_pct": 0.503,
+     "three_pct": 0.323,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
      "moved": false
     },
@@ -5115,18 +5115,18 @@
      "player_id": "5106262",
      "player_name": "Zuby Ejiofor",
      "position": "F",
-     "games": 15,
+     "games": 16,
      "starts": 0,
-     "mpg": 13.5,
-     "ppg": 5.1,
+     "mpg": 13.9,
+     "ppg": 4.9,
      "rpg": 3.3,
-     "apg": 1.3,
-     "spg": 0.5,
-     "bpg": 0.3,
+     "apg": 1.4,
+     "spg": 0.4,
+     "bpg": 0.2,
      "tpg": 0.6,
      "three_pm": 0.5,
-     "ts_pct": 0.599,
-     "three_pct": 0.364,
+     "ts_pct": 0.574,
+     "three_pct": 0.348,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
      "moved": false
     },
@@ -5134,18 +5134,18 @@
      "player_id": "4280151",
      "player_name": "Corey Kispert",
      "position": "F",
-     "games": 14,
+     "games": 15,
      "starts": 0,
-     "mpg": 13.3,
-     "ppg": 9.1,
-     "rpg": 1.9,
+     "mpg": 13.7,
+     "ppg": 9.0,
+     "rpg": 2.2,
      "apg": 1.1,
      "spg": 0.2,
-     "bpg": 0.1,
+     "bpg": 0.2,
      "tpg": 0.7,
      "three_pm": 1.9,
-     "ts_pct": 0.712,
-     "three_pct": 0.45,
+     "ts_pct": 0.69,
+     "three_pct": 0.431,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
      "moved": false
     },
@@ -5153,17 +5153,17 @@
      "player_id": "3146557",
      "player_name": "Jock Landale",
      "position": "C",
-     "games": 9,
+     "games": 10,
      "starts": 0,
-     "mpg": 15.4,
-     "ppg": 6.8,
-     "rpg": 4.9,
-     "apg": 1.7,
+     "mpg": 14.3,
+     "ppg": 6.3,
+     "rpg": 4.4,
+     "apg": 1.5,
      "spg": 0.2,
-     "bpg": 0.6,
-     "tpg": 1.6,
-     "three_pm": 0.6,
-     "ts_pct": 0.545,
+     "bpg": 0.5,
+     "tpg": 1.4,
+     "three_pm": 0.5,
+     "ts_pct": 0.553,
      "three_pct": 0.227,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
      "moved": false
@@ -5427,7 +5427,7 @@
        "label": "At The Rim",
        "share": {
         "label": "At The Rim Share Of Shots",
-        "value": 0.2952,
+        "value": 0.2947,
         "better": "neutral",
         "rank": 13,
         "of": 30,
@@ -5435,41 +5435,41 @@
        },
        "fg": {
         "label": "At The Rim FG%",
-        "value": 0.6509,
+        "value": 0.6526,
         "better": "high",
-        "rank": 19,
+        "rank": 18,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 570,
-       "made": 371
+       "attempts": 593,
+       "made": 387
       },
       "paint": {
        "label": "Paint (Non-RA)",
        "share": {
         "label": "Paint (Non-RA) Share Of Shots",
-        "value": 0.1875,
+        "value": 0.1909,
         "better": "neutral",
-        "rank": 16,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Paint (Non-RA) FG%",
-        "value": 0.4282,
+        "value": 0.4375,
         "better": "high",
-        "rank": 17,
+        "rank": 15,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 362,
-       "made": 155
+       "attempts": 384,
+       "made": 168
       },
       "mid": {
        "label": "Mid-Range",
        "share": {
         "label": "Mid-Range Share Of Shots",
-        "value": 0.0637,
+        "value": 0.0646,
         "better": "neutral",
         "rank": 26,
         "of": 30,
@@ -5477,56 +5477,56 @@
        },
        "fg": {
         "label": "Mid-Range FG%",
-        "value": 0.3902,
+        "value": 0.4077,
         "better": "high",
-        "rank": 16,
+        "rank": 11,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 123,
-       "made": 48
+       "attempts": 130,
+       "made": 53
       },
       "corner3": {
        "label": "Corner Three",
        "share": {
         "label": "Corner Three Share Of Shots",
-        "value": 0.0803,
+        "value": 0.0785,
         "better": "neutral",
-        "rank": 20,
+        "rank": 21,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Corner Three FG%",
-        "value": 0.3548,
+        "value": 0.3481,
         "better": "high",
-        "rank": 20,
+        "rank": 21,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 155,
+       "attempts": 158,
        "made": 55
       },
       "above3": {
        "label": "Above-The-Break Three",
        "share": {
         "label": "Above-The-Break Three Share Of Shots",
-        "value": 0.3734,
+        "value": 0.3713,
         "better": "neutral",
-        "rank": 7,
+        "rank": 8,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Above-The-Break Three FG%",
-        "value": 0.3356,
+        "value": 0.3347,
         "better": "high",
         "rank": 25,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 721,
-       "made": 242
+       "attempts": 747,
+       "made": 250
       }
      },
      "defense": {
@@ -5534,7 +5534,7 @@
        "label": "At The Rim",
        "share": {
         "label": "At The Rim Share Of Shots Allowed",
-        "value": 0.3423,
+        "value": 0.3407,
         "better": "neutral",
         "rank": 3,
         "of": 30,
@@ -5542,62 +5542,62 @@
        },
        "fg": {
         "label": "At The Rim FG% Allowed",
-        "value": 0.6787,
+        "value": 0.6761,
         "better": "low",
         "rank": 22,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 610,
-       "made": 414
+       "attempts": 636,
+       "made": 430
       },
       "paint": {
        "label": "Paint (Non-RA)",
        "share": {
         "label": "Paint (Non-RA) Share Of Shots Allowed",
-        "value": 0.1526,
+        "value": 0.1532,
         "better": "neutral",
-        "rank": 28,
+        "rank": 27,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Paint (Non-RA) FG% Allowed",
-        "value": 0.375,
+        "value": 0.3706,
         "better": "low",
         "rank": 3,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 272,
-       "made": 102
+       "attempts": 286,
+       "made": 106
       },
       "mid": {
        "label": "Mid-Range",
        "share": {
         "label": "Mid-Range Share Of Shots Allowed",
-        "value": 0.0808,
+        "value": 0.0836,
         "better": "neutral",
-        "rank": 26,
+        "rank": 25,
         "of": 30,
         "format": "pct"
        },
        "fg": {
         "label": "Mid-Range FG% Allowed",
-        "value": 0.4444,
+        "value": 0.4295,
         "better": "low",
-        "rank": 25,
+        "rank": 24,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 144,
-       "made": 64
+       "attempts": 156,
+       "made": 67
       },
       "corner3": {
        "label": "Corner Three",
        "share": {
         "label": "Corner Three Share Of Shots Allowed",
-        "value": 0.0836,
+        "value": 0.0841,
         "better": "neutral",
         "rank": 20,
         "of": 30,
@@ -5605,20 +5605,20 @@
        },
        "fg": {
         "label": "Corner Three FG% Allowed",
-        "value": 0.3356,
+        "value": 0.3439,
         "better": "low",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 149,
-       "made": 50
+       "attempts": 157,
+       "made": 54
       },
       "above3": {
        "label": "Above-The-Break Three",
        "share": {
         "label": "Above-The-Break Three Share Of Shots Allowed",
-        "value": 0.3406,
+        "value": 0.3385,
         "better": "neutral",
         "rank": 17,
         "of": 30,
@@ -5626,14 +5626,14 @@
        },
        "fg": {
         "label": "Above-The-Break Three FG% Allowed",
-        "value": 0.3311,
+        "value": 0.3275,
         "better": "low",
         "rank": 5,
         "of": 30,
         "format": "pct"
        },
-       "attempts": 607,
-       "made": 201
+       "attempts": 632,
+       "made": 207
       }
      }
     },
@@ -5642,7 +5642,7 @@
       "label": "Drives",
       "share": {
        "label": "Drives Share Of Shots",
-       "value": 0.1887,
+       "value": 0.1885,
        "better": "neutral",
        "rank": 12,
        "of": 30,
@@ -5650,7 +5650,7 @@
       },
       "efg": {
        "label": "Drives Effective FG%",
-       "value": 0.612,
+       "value": 0.6142,
        "better": "high",
        "rank": 7,
        "of": 30,
@@ -5661,7 +5661,7 @@
       "label": "Rim Finishes",
       "share": {
        "label": "Rim Finishes Share Of Shots",
-       "value": 0.016,
+       "value": 0.0153,
        "better": "neutral",
        "rank": 30,
        "of": 30,
@@ -5680,7 +5680,7 @@
       "label": "Cuts",
       "share": {
        "label": "Cuts Share Of Shots",
-       "value": 0.0505,
+       "value": 0.0515,
        "better": "neutral",
        "rank": 23,
        "of": 30,
@@ -5688,9 +5688,9 @@
       },
       "efg": {
        "label": "Cuts Effective FG%",
-       "value": 0.7551,
+       "value": 0.75,
        "better": "high",
-       "rank": 16,
+       "rank": 17,
        "of": 30,
        "format": "pct"
       }
@@ -5699,7 +5699,7 @@
       "label": "Putbacks",
       "share": {
        "label": "Putbacks Share Of Shots",
-       "value": 0.0402,
+       "value": 0.0406,
        "better": "neutral",
        "rank": 25,
        "of": 30,
@@ -5707,9 +5707,9 @@
       },
       "efg": {
        "label": "Putbacks Effective FG%",
-       "value": 0.5385,
+       "value": 0.561,
        "better": "high",
-       "rank": 25,
+       "rank": 20,
        "of": 30,
        "format": "pct"
       }
@@ -5718,17 +5718,17 @@
       "label": "Post Moves",
       "share": {
        "label": "Post Moves Share Of Shots",
-       "value": 0.0552,
+       "value": 0.0544,
        "better": "neutral",
-       "rank": 13,
+       "rank": 14,
        "of": 30,
        "format": "pct"
       },
       "efg": {
        "label": "Post Moves Effective FG%",
-       "value": 0.4953,
+       "value": 0.4909,
        "better": "high",
-       "rank": 6,
+       "rank": 7,
        "of": 30,
        "format": "pct"
       }
@@ -5737,7 +5737,7 @@
       "label": "Floaters",
       "share": {
        "label": "Floaters Share Of Shots",
-       "value": 0.1005,
+       "value": 0.1029,
        "better": "neutral",
        "rank": 8,
        "of": 30,
@@ -5745,7 +5745,7 @@
       },
       "efg": {
        "label": "Floaters Effective FG%",
-       "value": 0.5231,
+       "value": 0.5337,
        "better": "high",
        "rank": 3,
        "of": 30,
@@ -5756,15 +5756,15 @@
       "label": "Pull-Ups",
       "share": {
        "label": "Pull-Ups Share Of Shots",
-       "value": 0.1186,
+       "value": 0.1188,
        "better": "neutral",
-       "rank": 21,
+       "rank": 20,
        "of": 30,
        "format": "pct"
       },
       "efg": {
        "label": "Pull-Ups Effective FG%",
-       "value": 0.4196,
+       "value": 0.4292,
        "better": "high",
        "rank": 26,
        "of": 30,
@@ -5775,9 +5775,9 @@
       "label": "Step-Backs",
       "share": {
        "label": "Step-Backs Share Of Shots",
-       "value": 0.0423,
+       "value": 0.0406,
        "better": "neutral",
-       "rank": 22,
+       "rank": 23,
        "of": 30,
        "format": "pct"
       },
@@ -5794,7 +5794,7 @@
       "label": "Other Jumpers",
       "share": {
        "label": "Other Jumpers Share Of Shots",
-       "value": 0.3881,
+       "value": 0.3874,
        "better": "neutral",
        "rank": 7,
        "of": 30,
@@ -5802,7 +5802,7 @@
       },
       "efg": {
        "label": "Other Jumpers Effective FG%",
-       "value": 0.4821,
+       "value": 0.4783,
        "better": "high",
        "rank": 29,
        "of": 30,
@@ -5813,7 +5813,7 @@
       "label": "Transition",
       "share": {
        "label": "Transition Share Of Shots",
-       "value": 0.1649,
+       "value": 0.1643,
        "better": "neutral",
        "rank": 1,
        "of": 30,
@@ -5821,7 +5821,7 @@
       },
       "efg": {
        "label": "Transition Effective FG%",
-       "value": 0.5734,
+       "value": 0.5693,
        "better": "high",
        "rank": 23,
        "of": 30,
@@ -5832,9 +5832,9 @@
       "label": "Assisted",
       "share": {
        "label": "Share Of Made Shots Assisted",
-       "value": 0.6969,
+       "value": 0.6966,
        "better": "neutral",
-       "rank": 4,
+       "rank": 5,
        "of": 30,
        "format": "pct"
       },
@@ -6418,7 +6418,7 @@
     "size": {
      "height": {
       "label": "Rotation Height (in, minutes-weighted)",
-      "value": 78.1327,
+      "value": 78.1156,
       "better": "neutral",
       "rank": 26,
       "of": 30,
@@ -6426,17 +6426,17 @@
      },
      "weight": {
       "label": "Rotation Weight (lb, minutes-weighted)",
-      "value": 212.2301,
+      "value": 212.015,
       "better": "neutral",
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "format": "num"
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 25.9898,
+      "value": 25.9504,
       "better": "neutral",
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "format": "num"
      },
@@ -6676,15 +6676,15 @@
       "key": "pace",
       "tag": "Plays Fast",
       "label": "Possessions per game",
-      "value": 104.5467,
-      "rank": 3,
+      "value": 104.1664,
+      "rank": 4,
       "of": 30
      },
      {
       "key": "mid_share",
       "tag": "Avoids The Mid-Range",
       "label": "Mid-Range Share Of Shots",
-      "value": 0.0637,
+      "value": 0.0646,
       "rank": 26,
       "of": 30
      },
@@ -6716,15 +6716,15 @@
       "key": "assisted",
       "tag": "Ball Movement Offense",
       "label": "Share Of Made Shots Assisted",
-      "value": 0.6969,
-      "rank": 4,
+      "value": 0.6966,
+      "rank": 5,
       "of": 30
      },
      {
       "key": "rim_allowed",
       "tag": "Concedes The Rim",
       "label": "At The Rim Share Of Shots Allowed",
-      "value": 0.3423,
+      "value": 0.3407,
       "rank": 3,
       "of": 30
      }
@@ -6819,7 +6819,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0189,
+      "value": -0.02,
       "better": "low",
       "rank": 5,
       "of": 30,
@@ -6827,17 +6827,17 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0163,
+      "value": -0.0181,
       "better": "high",
-      "rank": 25,
+      "rank": 26,
       "of": 30,
       "format": "pct"
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0078,
+      "value": -0.0027,
       "better": "low",
-      "rank": 10,
+      "rank": 12,
       "of": 30,
       "format": "pct"
      },
@@ -6851,13 +6851,13 @@
      },
      "wins_over_pythag": {
       "label": "Wins Above Point-Differential Wins",
-      "value": 0.5243,
+      "value": 0.7457,
       "better": "high",
       "rank": 9,
       "of": 30,
       "format": "signed"
      },
-     "games": 21,
+     "games": 22,
      "close_record": "5-1"
     },
     "regression_basis": "2026-27",
@@ -6868,8 +6868,8 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
       "status": null,
-      "mpg": 32.1,
-      "ppg": 9.4,
+      "mpg": 32.4,
+      "ppg": 9.7,
       "height_in": 79.0,
       "height": "6-7",
       "weight_lb": 199.0,
@@ -6886,36 +6886,36 @@
         "zone": "rim",
         "label": "At The Rim",
         "fga": 3.86,
-        "share": 0.4682,
-        "fg": 0.6296
+        "share": 0.4645,
+        "fg": 0.6471
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 2.57,
-        "share": 0.3121,
-        "fg": 0.463
+        "fga": 2.59,
+        "share": 0.3115,
+        "fg": 0.4912
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 0.19,
-        "share": 0.0231,
+        "fga": 0.18,
+        "share": 0.0219,
         "fg": 0.5
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.33,
-        "share": 0.0405,
-        "fg": 0.2857
+        "fga": 0.36,
+        "share": 0.0437,
+        "fg": 0.25
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 1.29,
-        "share": 0.1561,
-        "fg": 0.2222
+        "fga": 1.32,
+        "share": 0.1585,
+        "fg": 0.2414
        }
       ],
       "play_types": [
@@ -7020,29 +7020,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6614,
-        "fg_off": 0.7069,
-        "diff": -0.0455,
-        "attempts_on": 378,
-        "attempts_off": 232
+        "fg_on": 0.6583,
+        "fg_off": 0.7059,
+        "diff": -0.0476,
+        "attempts_on": 398,
+        "attempts_off": 238
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3296,
-        "fg_off": 0.4624,
-        "diff": -0.1328,
-        "attempts_on": 179,
-        "attempts_off": 93
+        "fg_on": 0.328,
+        "fg_off": 0.4536,
+        "diff": -0.1256,
+        "attempts_on": 189,
+        "attempts_off": 97
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3266,
-        "fg_off": 0.3423,
-        "diff": -0.0157,
-        "attempts_on": 496,
-        "attempts_off": 260
+        "fg_on": 0.3225,
+        "fg_off": 0.347,
+        "diff": -0.0246,
+        "attempts_on": 521,
+        "attempts_off": 268
        }
       ]
      },
@@ -7053,7 +7053,7 @@
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
       "status": null,
       "mpg": 31.4,
-      "ppg": 20.3,
+      "ppg": 20.4,
       "height_in": 77.0,
       "height": "6-5",
       "weight_lb": 205.0,
@@ -7069,37 +7069,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 3.9,
-        "share": 0.2343,
-        "fg": 0.561
+        "fga": 3.82,
+        "share": 0.2327,
+        "fg": 0.5714
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 1.86,
-        "share": 0.1114,
-        "fg": 0.3846
+        "fga": 1.82,
+        "share": 0.1108,
+        "fg": 0.4
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 1.24,
-        "share": 0.0743,
-        "fg": 0.3846
+        "fga": 1.27,
+        "share": 0.0776,
+        "fg": 0.3929
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 2.38,
-        "share": 0.1429,
+        "fga": 2.27,
+        "share": 0.1385,
         "fg": 0.38
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 7.29,
-        "share": 0.4371,
-        "fg": 0.3203
+        "fga": 7.23,
+        "share": 0.4404,
+        "fg": 0.327
        }
       ],
       "play_types": [
@@ -7204,29 +7204,38 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.7143,
-        "fg_off": 0.6078,
-        "diff": 0.1064,
-        "attempts_on": 406,
-        "attempts_off": 204
+        "fg_on": 0.7129,
+        "fg_off": 0.6019,
+        "diff": 0.111,
+        "attempts_on": 425,
+        "attempts_off": 211
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3681,
-        "fg_off": 0.3889,
-        "diff": -0.0208,
-        "attempts_on": 182,
-        "attempts_off": 90
+        "fg_on": 0.3646,
+        "fg_off": 0.383,
+        "diff": -0.0184,
+        "attempts_on": 192,
+        "attempts_off": 94
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.4688,
+        "fg_off": 0.3667,
+        "diff": 0.1021,
+        "attempts_on": 96,
+        "attempts_off": 60
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3291,
-        "fg_off": 0.3369,
-        "diff": -0.0078,
-        "attempts_on": 477,
-        "attempts_off": 279
+        "fg_on": 0.328,
+        "fg_off": 0.3356,
+        "diff": -0.0076,
+        "attempts_on": 497,
+        "attempts_off": 292
        }
       ]
      },
@@ -7236,8 +7245,8 @@
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
       "status": null,
-      "mpg": 31.0,
-      "ppg": 13.7,
+      "mpg": 30.8,
+      "ppg": 13.5,
       "height_in": 82.0,
       "height": "6-10",
       "weight_lb": 240.0,
@@ -7253,30 +7262,30 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 3.1,
+        "fga": 3.09,
         "share": 0.3009,
-        "fg": 0.7231
+        "fg": 0.7353
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 1.95,
-        "share": 0.1898,
-        "fg": 0.5854
+        "fga": 2.0,
+        "share": 0.1947,
+        "fg": 0.5682
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.48,
-        "share": 0.0463,
-        "fg": 0.2
+        "fga": 0.5,
+        "share": 0.0487,
+        "fg": 0.1818
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 4.76,
-        "share": 0.463,
-        "fg": 0.33
+        "fga": 4.68,
+        "share": 0.4558,
+        "fg": 0.3204
        }
       ],
       "play_types": [
@@ -7381,29 +7390,38 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6941,
-        "fg_off": 0.6538,
-        "diff": 0.0403,
-        "attempts_on": 376,
-        "attempts_off": 234
+        "fg_on": 0.6962,
+        "fg_off": 0.6432,
+        "diff": 0.053,
+        "attempts_on": 395,
+        "attempts_off": 241
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3787,
-        "fg_off": 0.3689,
-        "diff": 0.0098,
-        "attempts_on": 169,
-        "attempts_off": 103
+        "fg_on": 0.3785,
+        "fg_off": 0.3578,
+        "diff": 0.0207,
+        "attempts_on": 177,
+        "attempts_off": 109
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.4583,
+        "fg_off": 0.3833,
+        "diff": 0.075,
+        "attempts_on": 96,
+        "attempts_off": 60
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3388,
-        "fg_off": 0.3197,
-        "diff": 0.0191,
-        "attempts_on": 487,
-        "attempts_off": 269
+        "fg_on": 0.3373,
+        "fg_off": 0.3191,
+        "diff": 0.0181,
+        "attempts_on": 507,
+        "attempts_off": 282
        }
       ]
      },
@@ -7414,7 +7432,7 @@
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
       "status": null,
       "mpg": 34.1,
-      "ppg": 20.7,
+      "ppg": 20.8,
       "height_in": 80.0,
       "height": "6-8",
       "weight_lb": 219.0,
@@ -7430,37 +7448,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 6.11,
-        "share": 0.3873,
-        "fg": 0.7182
+        "fga": 5.84,
+        "share": 0.3737,
+        "fg": 0.7207
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 4.72,
-        "share": 0.2993,
-        "fg": 0.3882
+        "fga": 4.84,
+        "share": 0.3098,
+        "fg": 0.413
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 1.0,
-        "share": 0.0634,
-        "fg": 0.3333
+        "fga": 1.11,
+        "share": 0.0707,
+        "fg": 0.381
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.33,
-        "share": 0.0211,
+        "fga": 0.32,
+        "share": 0.0202,
         "fg": 0.3333
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 3.61,
-        "share": 0.2289,
-        "fg": 0.2308
+        "fga": 3.53,
+        "share": 0.2256,
+        "fg": 0.2239
        }
       ],
       "play_types": [
@@ -7565,206 +7583,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6858,
-        "fg_off": 0.668,
-        "diff": 0.0178,
-        "attempts_on": 366,
-        "attempts_off": 244
+        "fg_on": 0.6848,
+        "fg_off": 0.6627,
+        "diff": 0.0221,
+        "attempts_on": 387,
+        "attempts_off": 249
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.4067,
-        "fg_off": 0.3361,
-        "diff": 0.0706,
-        "attempts_on": 150,
-        "attempts_off": 122
+        "fg_on": 0.4037,
+        "fg_off": 0.328,
+        "diff": 0.0757,
+        "attempts_on": 161,
+        "attempts_off": 125
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.332,
-        "fg_off": 0.3321,
-        "diff": -0.0002,
-        "attempts_on": 482,
-        "attempts_off": 274
-       }
-      ]
-     },
-     {
-      "player_id": "4397020",
-      "player_name": "Luguentz Dort",
-      "position": "G",
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
-      "status": "Out",
-      "mpg": 25.4,
-      "ppg": 10.1,
-      "height_in": 76.0,
-      "height": "6-4",
-      "weight_lb": 220.0,
-      "age": 27.0,
-      "usage": 0.162,
-      "ts": 0.536,
-      "age_change": {
-       "offense": -0.184,
-       "defense": -0.041,
-       "about": "League history: average change in box impact from this age to the next"
-      },
-      "zones": [
-       {
-        "zone": "rim",
-        "label": "At The Rim",
-        "fga": 2.52,
-        "share": 0.3011,
-        "fg": 0.5283
-       },
-       {
-        "zone": "paint",
-        "label": "Paint (Non-RA)",
-        "fga": 0.81,
-        "share": 0.0966,
-        "fg": 0.2353
-       },
-       {
-        "zone": "mid",
-        "label": "Mid-Range",
-        "fga": 0.33,
-        "share": 0.0398,
-        "fg": 0.4286
-       },
-       {
-        "zone": "corner3",
-        "label": "Corner Three",
-        "fga": 0.67,
-        "share": 0.0795,
-        "fg": 0.2857
-       },
-       {
-        "zone": "above3",
-        "label": "Above-The-Break Three",
-        "fga": 4.05,
-        "share": 0.483,
-        "fg": 0.3412
-       }
-      ],
-      "play_types": [
-       {
-        "play_type": "Spotup",
-        "label": "Spot-Up",
-        "freq": 0.445,
-        "ppp": 0.892,
-        "percentile": 0.252,
-        "poss": 4.7
-       },
-       {
-        "play_type": "Transition",
-        "label": "Transition",
-        "freq": 0.301,
-        "ppp": 1.159,
-        "percentile": 0.538,
-        "poss": 3.2
-       },
-       {
-        "play_type": "Cut",
-        "label": "Cut",
-        "freq": 0.057,
-        "ppp": 1.083,
-        "percentile": 0.211,
-        "poss": 0.6
-       }
-      ],
-      "tracking": {
-       "speed": 4.27,
-       "speed_off": 4.58,
-       "speed_def": 3.99,
-       "miles": 1.8,
-       "drives": 5.4,
-       "drive_fg": 0.317
-      },
-      "defense_zones": [
-       {
-        "zone": "Less Than 6Ft",
-        "label": "Within 6 Ft",
-        "fg_against": 0.674,
-        "normal_fg": 0.643,
-        "diff": 0.031,
-        "attempts_pg": 2.15
-       },
-       {
-        "zone": "Less Than 10Ft",
-        "label": "Within 10 Ft",
-        "fg_against": 0.685,
-        "normal_fg": 0.589,
-        "diff": 0.096,
-        "attempts_pg": 2.7
-       },
-       {
-        "zone": "Greater Than 15Ft",
-        "label": "Beyond 15 Ft",
-        "fg_against": 0.363,
-        "normal_fg": 0.359,
-        "diff": 0.004,
-        "attempts_pg": 5.1
-       },
-       {
-        "zone": "3 Pointers",
-        "label": "Three-Pointers",
-        "fg_against": 0.33,
-        "normal_fg": 0.351,
-        "diff": -0.021,
-        "attempts_pg": 4.55
-       },
-       {
-        "zone": "Overall",
-        "label": "All Shots",
-        "fg_against": 0.488,
-        "normal_fg": 0.449,
-        "diff": 0.039,
-        "attempts_pg": 8.3
-       }
-      ],
-      "three_track_record": {
-       "made": 589,
-       "attempts": 1594,
-       "pct": 0.3695,
-       "about": "Three-point record over the previous seasons in the box-score cache"
-      },
-      "defense_onfloor": [
-       {
-        "zone": "rim",
-        "label": "At The Rim",
-        "fg_on": 0.6769,
-        "fg_off": 0.6807,
-        "diff": -0.0038,
-        "attempts_on": 325,
-        "attempts_off": 285
-       },
-       {
-        "zone": "paint",
-        "label": "Paint",
-        "fg_on": 0.3493,
-        "fg_off": 0.4048,
-        "diff": -0.0554,
-        "attempts_on": 146,
-        "attempts_off": 126
-       },
-       {
-        "zone": "mid",
-        "label": "Mid-Range",
-        "fg_on": 0.4691,
-        "fg_off": 0.4127,
-        "diff": 0.0564,
-        "attempts_on": 81,
-        "attempts_off": 63
-       },
-       {
-        "zone": "three",
-        "label": "Three-Pointers",
-        "fg_on": 0.3593,
-        "fg_off": 0.3017,
-        "diff": 0.0576,
-        "attempts_on": 398,
-        "attempts_off": 358
+        "fg_on": 0.3287,
+        "fg_off": 0.3345,
+        "diff": -0.0058,
+        "attempts_on": 505,
+        "attempts_off": 284
        }
       ]
      },
@@ -7774,8 +7615,8 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png",
       "status": null,
-      "mpg": 25.3,
-      "ppg": 13.8,
+      "mpg": 25.5,
+      "ppg": 14.0,
       "height_in": 77.0,
       "height": "6-5",
       "weight_lb": 190.0,
@@ -7791,37 +7632,37 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 1.57,
-        "share": 0.141,
-        "fg": 0.7273
+        "fga": 1.59,
+        "share": 0.14,
+        "fg": 0.7429
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 1.9,
-        "share": 0.1709,
-        "fg": 0.475
+        "fga": 2.14,
+        "share": 0.188,
+        "fg": 0.4468
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
         "fga": 1.14,
-        "share": 0.1026,
-        "fg": 0.3333
+        "share": 0.1,
+        "fg": 0.36
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 1.14,
-        "share": 0.1026,
+        "fga": 1.09,
+        "share": 0.096,
         "fg": 0.375
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 5.38,
-        "share": 0.4829,
-        "fg": 0.4248
+        "fga": 5.41,
+        "share": 0.476,
+        "fg": 0.4202
        }
       ],
       "play_types": [
@@ -7926,29 +7767,215 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6626,
-        "fg_off": 0.6975,
-        "diff": -0.0349,
-        "attempts_on": 329,
-        "attempts_off": 281
+        "fg_on": 0.655,
+        "fg_off": 0.7007,
+        "diff": -0.0457,
+        "attempts_on": 342,
+        "attempts_off": 294
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.3944,
-        "fg_off": 0.3538,
-        "diff": 0.0405,
-        "attempts_on": 142,
-        "attempts_off": 130
+        "fg_on": 0.3907,
+        "fg_off": 0.3481,
+        "diff": 0.0426,
+        "attempts_on": 151,
+        "attempts_off": 135
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.4149,
+        "fg_off": 0.4516,
+        "diff": -0.0367,
+        "attempts_on": 94,
+        "attempts_off": 62
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3351,
-        "fg_off": 0.3289,
-        "diff": 0.0062,
-        "attempts_on": 382,
-        "attempts_off": 374
+        "fg_on": 0.33,
+        "fg_off": 0.3316,
+        "diff": -0.0015,
+        "attempts_on": 406,
+        "attempts_off": 383
+       }
+      ]
+     },
+     {
+      "player_id": "4397020",
+      "player_name": "Luguentz Dort",
+      "position": "G",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
+      "status": "Out",
+      "mpg": 24.5,
+      "ppg": 9.8,
+      "height_in": 76.0,
+      "height": "6-4",
+      "weight_lb": 220.0,
+      "age": 27.0,
+      "usage": 0.162,
+      "ts": 0.536,
+      "age_change": {
+       "offense": -0.184,
+       "defense": -0.041,
+       "about": "League history: average change in box impact from this age to the next"
+      },
+      "zones": [
+       {
+        "zone": "rim",
+        "label": "At The Rim",
+        "fga": 2.41,
+        "share": 0.2994,
+        "fg": 0.5283
+       },
+       {
+        "zone": "paint",
+        "label": "Paint (Non-RA)",
+        "fga": 0.77,
+        "share": 0.096,
+        "fg": 0.2353
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fga": 0.32,
+        "share": 0.0395,
+        "fg": 0.4286
+       },
+       {
+        "zone": "corner3",
+        "label": "Corner Three",
+        "fga": 0.64,
+        "share": 0.0791,
+        "fg": 0.2857
+       },
+       {
+        "zone": "above3",
+        "label": "Above-The-Break Three",
+        "fga": 3.91,
+        "share": 0.4859,
+        "fg": 0.3488
+       }
+      ],
+      "play_types": [
+       {
+        "play_type": "Spotup",
+        "label": "Spot-Up",
+        "freq": 0.445,
+        "ppp": 0.892,
+        "percentile": 0.252,
+        "poss": 4.7
+       },
+       {
+        "play_type": "Transition",
+        "label": "Transition",
+        "freq": 0.301,
+        "ppp": 1.159,
+        "percentile": 0.538,
+        "poss": 3.2
+       },
+       {
+        "play_type": "Cut",
+        "label": "Cut",
+        "freq": 0.057,
+        "ppp": 1.083,
+        "percentile": 0.211,
+        "poss": 0.6
+       }
+      ],
+      "tracking": {
+       "speed": 4.27,
+       "speed_off": 4.58,
+       "speed_def": 3.99,
+       "miles": 1.8,
+       "drives": 5.4,
+       "drive_fg": 0.317
+      },
+      "defense_zones": [
+       {
+        "zone": "Less Than 6Ft",
+        "label": "Within 6 Ft",
+        "fg_against": 0.674,
+        "normal_fg": 0.643,
+        "diff": 0.031,
+        "attempts_pg": 2.15
+       },
+       {
+        "zone": "Less Than 10Ft",
+        "label": "Within 10 Ft",
+        "fg_against": 0.685,
+        "normal_fg": 0.589,
+        "diff": 0.096,
+        "attempts_pg": 2.7
+       },
+       {
+        "zone": "Greater Than 15Ft",
+        "label": "Beyond 15 Ft",
+        "fg_against": 0.363,
+        "normal_fg": 0.359,
+        "diff": 0.004,
+        "attempts_pg": 5.1
+       },
+       {
+        "zone": "3 Pointers",
+        "label": "Three-Pointers",
+        "fg_against": 0.33,
+        "normal_fg": 0.351,
+        "diff": -0.021,
+        "attempts_pg": 4.55
+       },
+       {
+        "zone": "Overall",
+        "label": "All Shots",
+        "fg_against": 0.488,
+        "normal_fg": 0.449,
+        "diff": 0.039,
+        "attempts_pg": 8.3
+       }
+      ],
+      "three_track_record": {
+       "made": 589,
+       "attempts": 1594,
+       "pct": 0.3695,
+       "about": "Three-point record over the previous seasons in the box-score cache"
+      },
+      "defense_onfloor": [
+       {
+        "zone": "rim",
+        "label": "At The Rim",
+        "fg_on": 0.6789,
+        "fg_off": 0.6731,
+        "diff": 0.0058,
+        "attempts_on": 327,
+        "attempts_off": 309
+       },
+       {
+        "zone": "paint",
+        "label": "Paint",
+        "fg_on": 0.3514,
+        "fg_off": 0.3913,
+        "diff": -0.04,
+        "attempts_on": 148,
+        "attempts_off": 138
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.4691,
+        "fg_off": 0.3867,
+        "diff": 0.0825,
+        "attempts_on": 81,
+        "attempts_off": 75
+       },
+       {
+        "zone": "three",
+        "label": "Three-Pointers",
+        "fg_on": 0.3582,
+        "fg_off": 0.3023,
+        "diff": 0.0559,
+        "attempts_on": 402,
+        "attempts_off": 387
        }
       ]
      },
@@ -7958,8 +7985,8 @@
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
       "status": null,
-      "mpg": 22.7,
-      "ppg": 7.2,
+      "mpg": 23.2,
+      "ppg": 7.0,
       "height_in": 75.0,
       "height": "6-3",
       "weight_lb": 190.0,
@@ -7975,36 +8002,36 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 2.12,
-        "share": 0.3564,
-        "fg": 0.7222
+        "fga": 2.28,
+        "share": 0.3796,
+        "fg": 0.6585
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 1.53,
-        "share": 0.2574,
+        "fga": 1.44,
+        "share": 0.2407,
         "fg": 0.2308
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
-        "fga": 0.71,
-        "share": 0.1188,
-        "fg": 0.3333
+        "fga": 0.72,
+        "share": 0.1204,
+        "fg": 0.3846
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 0.35,
-        "share": 0.0594,
-        "fg": 0.1667
+        "fga": 0.39,
+        "share": 0.0648,
+        "fg": 0.1429
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 1.24,
-        "share": 0.2079,
+        "fga": 1.17,
+        "share": 0.1944,
         "fg": 0.381
        }
       ],
@@ -8094,29 +8121,38 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6926,
-        "fg_off": 0.6694,
-        "diff": 0.0232,
-        "attempts_on": 244,
-        "attempts_off": 366
+        "fg_on": 0.692,
+        "fg_off": 0.6649,
+        "diff": 0.0271,
+        "attempts_on": 263,
+        "attempts_off": 373
        },
        {
         "zone": "paint",
         "label": "Paint",
-        "fg_on": 0.4286,
-        "fg_off": 0.3413,
-        "diff": 0.0873,
-        "attempts_on": 105,
-        "attempts_off": 167
+        "fg_on": 0.4123,
+        "fg_off": 0.343,
+        "diff": 0.0693,
+        "attempts_on": 114,
+        "attempts_off": 172
+       },
+       {
+        "zone": "mid",
+        "label": "Mid-Range",
+        "fg_on": 0.4921,
+        "fg_off": 0.3871,
+        "diff": 0.105,
+        "attempts_on": 63,
+        "attempts_off": 93
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.3584,
-        "fg_off": 0.3166,
-        "diff": 0.0419,
-        "attempts_on": 279,
-        "attempts_off": 477
+        "fg_on": 0.3612,
+        "fg_off": 0.3122,
+        "diff": 0.049,
+        "attempts_on": 299,
+        "attempts_off": 490
        }
       ]
      },
@@ -8279,28 +8315,28 @@
         "zone": "rim",
         "label": "At The Rim",
         "fg_on": 0.7048,
-        "fg_off": 0.665,
-        "diff": 0.0398,
+        "fg_off": 0.662,
+        "diff": 0.0428,
         "attempts_on": 210,
-        "attempts_off": 400
+        "attempts_off": 426
        },
        {
         "zone": "paint",
         "label": "Paint",
         "fg_on": 0.3366,
-        "fg_off": 0.3977,
-        "diff": -0.061,
+        "fg_off": 0.3892,
+        "diff": -0.0526,
         "attempts_on": 101,
-        "attempts_off": 171
+        "attempts_off": 185
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
         "fg_on": 0.3357,
-        "fg_off": 0.3299,
-        "diff": 0.0059,
+        "fg_off": 0.3281,
+        "diff": 0.0076,
         "attempts_on": 277,
-        "attempts_off": 479
+        "attempts_off": 512
        }
       ]
      },
@@ -8310,8 +8346,8 @@
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
       "status": null,
-      "mpg": 13.5,
-      "ppg": 5.1,
+      "mpg": 13.9,
+      "ppg": 4.9,
       "height_in": 80.0,
       "height": "6-8",
       "weight_lb": 240.0,
@@ -8327,30 +8363,30 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fga": 2.46,
-        "share": 0.5714,
-        "fg": 0.625
+        "fga": 2.43,
+        "share": 0.5667,
+        "fg": 0.5882
        },
        {
         "zone": "paint",
         "label": "Paint (Non-RA)",
-        "fga": 0.15,
-        "share": 0.0357,
-        "fg": 0.0
+        "fga": 0.21,
+        "share": 0.05,
+        "fg": 0.3333
        },
        {
         "zone": "corner3",
         "label": "Corner Three",
-        "fga": 1.0,
-        "share": 0.2321,
+        "fga": 0.93,
+        "share": 0.2167,
         "fg": 0.3077
        },
        {
         "zone": "above3",
         "label": "Above-The-Break Three",
-        "fga": 0.69,
-        "share": 0.1607,
-        "fg": 0.4444
+        "fga": 0.71,
+        "share": 0.1667,
+        "fg": 0.4
        }
       ],
       "play_types": [
@@ -8439,20 +8475,29 @@
        {
         "zone": "rim",
         "label": "At The Rim",
-        "fg_on": 0.6031,
-        "fg_off": 0.6994,
-        "diff": -0.0963,
-        "attempts_on": 131,
-        "attempts_off": 479
+        "fg_on": 0.587,
+        "fg_off": 0.7008,
+        "diff": -0.1138,
+        "attempts_on": 138,
+        "attempts_off": 498
+       },
+       {
+        "zone": "paint",
+        "label": "Paint",
+        "fg_on": 0.3548,
+        "fg_off": 0.375,
+        "diff": -0.0202,
+        "attempts_on": 62,
+        "attempts_off": 224
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
-        "fg_on": 0.2895,
-        "fg_off": 0.3427,
-        "diff": -0.0532,
-        "attempts_on": 152,
-        "attempts_off": 604
+        "fg_on": 0.2909,
+        "fg_off": 0.3413,
+        "diff": -0.0504,
+        "attempts_on": 165,
+        "attempts_off": 624
        }
       ]
      }
@@ -8490,11 +8535,25 @@
       "Dyson Daniels",
       "Kingston Flemings"
      ],
-     "minutes": 102.0,
-     "off_poss": 217,
-     "off_rating": 96.8,
-     "def_rating": 107.2,
-     "net_rating": -10.4
+     "minutes": 115.7,
+     "off_poss": 247,
+     "off_rating": 98.1,
+     "def_rating": 109.2,
+     "net_rating": -11.1
+    },
+    {
+     "players": [
+      "Nickeil Alexander-Walker",
+      "Aaron Wiggins",
+      "Onyeka Okongwu",
+      "Jalen Johnson",
+      "Dyson Daniels"
+     ],
+     "minutes": 70.9,
+     "off_poss": 164,
+     "off_rating": 109.1,
+     "def_rating": 96.4,
+     "net_rating": 12.7
     },
     {
      "players": [
@@ -8507,22 +8566,8 @@
      "minutes": 65.2,
      "off_poss": 141,
      "off_rating": 113.7,
-     "def_rating": 95.2,
-     "net_rating": 18.5
-    },
-    {
-     "players": [
-      "Nickeil Alexander-Walker",
-      "Aaron Wiggins",
-      "Onyeka Okongwu",
-      "Jalen Johnson",
-      "Dyson Daniels"
-     ],
-     "minutes": 62.1,
-     "off_poss": 148,
-     "off_rating": 109.1,
-     "def_rating": 96.2,
-     "net_rating": 12.9
+     "def_rating": 94.5,
+     "net_rating": 19.2
     },
     {
      "players": [
@@ -8541,14 +8586,14 @@
    ],
    "home_splits": {
     "games": {
-     "at_home": 9,
+     "at_home": 10,
      "on_road": 12,
      "back_to_back": 6,
-     "rested": 14
+     "rested": 15
     },
     "at_home": {
      "label": "Net Rating At Home",
-     "value": 0.0,
+     "value": 0.9,
      "better": "high",
      "rank": 17,
      "of": 30,
@@ -8572,7 +8617,7 @@
     },
     "rested": {
      "label": "Net Rating With Rest",
-     "value": 4.3,
+     "value": 4.6,
      "better": "high",
      "rank": 9,
      "of": 30,
@@ -8583,12 +8628,12 @@
     {
      "player_id": "4701230",
      "player_name": "Jalen Johnson",
-     "value": 2.26
+     "value": 2.39
     },
     {
      "player_id": "4869342",
      "player_name": "Dyson Daniels",
-     "value": 1.84
+     "value": 1.83
     },
     {
      "player_id": "4278039",
@@ -8598,7 +8643,7 @@
     {
      "player_id": "4431680",
      "player_name": "Onyeka Okongwu",
-     "value": 1.56
+     "value": 1.49
     },
     {
      "player_id": "4712863",
@@ -8618,32 +8663,32 @@
     {
      "player_id": "4397183",
      "player_name": "Aaron Wiggins",
-     "value": 1.02
+     "value": 1.07
     },
     {
      "player_id": "4397020",
      "player_name": "Luguentz Dort",
-     "value": 1.01
+     "value": 0.97
     },
     {
      "player_id": "5149077",
      "player_name": "Kingston Flemings",
-     "value": 0.89
+     "value": 0.9
     },
     {
      "player_id": "4280151",
      "player_name": "Corey Kispert",
-     "value": 0.69
+     "value": 0.72
     },
     {
      "player_id": "3146557",
      "player_name": "Jock Landale",
-     "value": 0.61
+     "value": 0.56
     },
     {
      "player_id": "5106262",
      "player_name": "Zuby Ejiofor",
-     "value": 0.55
+     "value": 0.54
     },
     {
      "player_id": "4873201",
@@ -8677,8 +8722,8 @@
      "date": "2026-11-17T21:08Z",
      "return_date": "2026-12-19",
      "value": 1.23,
-     "value_recent": 2.03,
-     "missed": 7
+     "value_recent": 0.0,
+     "missed": 8
     },
     {
      "player_id": "4431714",
@@ -8704,8 +8749,8 @@
      "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
      "date": "2026-12-05T01:32Z",
      "return_date": "2026-12-12",
-     "value": 1.01,
-     "value_recent": 1.01,
+     "value": 0.97,
+     "value_recent": 0.97,
      "missed": 0
     },
     {
@@ -8720,7 +8765,7 @@
      "return_date": "2027-03-17",
      "value": 0.38,
      "value_recent": 0.0,
-     "missed": 12
+     "missed": 13
     },
     {
      "player_id": "5105571",
@@ -8924,8 +8969,8 @@
    "id": "401909451",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "10:42 - 1st",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-05T02:30Z",
    "away": "SA",
    "home": "DAL",
@@ -8935,12 +8980,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
    "away_color": "#c4ced4",
    "home_color": "#0064b1",
-   "away_record": "18-5",
-   "home_record": "12-9",
+   "away_record": "19-5",
+   "home_record": "12-10",
    "away_split_record": "8-2",
    "home_split_record": "7-4",
-   "away_score": 2,
-   "home_score": 0,
+   "away_score": 129,
+   "home_score": 122,
    "venue": "American Airlines Center",
    "venue_city": "Dallas, TX",
    "broadcast": "Prime Video / DAZN SAS",
@@ -11270,7 +11315,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0135,
+      "value": 0.0137,
       "better": "low",
       "rank": 25,
       "of": 30,
@@ -11278,7 +11323,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0096,
+      "value": -0.0095,
       "better": "high",
       "rank": 23,
       "of": 30,
@@ -11286,7 +11331,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0014,
+      "value": 0.0012,
       "better": "low",
       "rank": 15,
       "of": 30,
@@ -13231,7 +13276,7 @@
       "label": "Points allowed per game",
       "value": 111.9524,
       "better": "low",
-      "rank": 16,
+      "rank": 17,
       "of": 30,
       "format": "num"
      },
@@ -13239,7 +13284,7 @@
       "label": "Effective field-goal rate",
       "value": 0.5306,
       "better": "high",
-      "rank": 21,
+      "rank": 20,
       "of": 30,
       "format": "pct"
      },
@@ -13319,7 +13364,7 @@
       "label": "Three-point rate made",
       "value": 0.3355,
       "better": "high",
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "format": "pct"
      },
@@ -14213,7 +14258,7 @@
         "label": "Paint (Non-RA) Share Of Shots",
         "value": 0.1906,
         "better": "neutral",
-        "rank": 12,
+        "rank": 13,
         "of": 30,
         "format": "pct"
        },
@@ -14242,7 +14287,7 @@
         "label": "Mid-Range FG%",
         "value": 0.3902,
         "better": "high",
-        "rank": 16,
+        "rank": 17,
         "of": 30,
         "format": "pct"
        },
@@ -14284,7 +14329,7 @@
         "label": "Above-The-Break Three FG%",
         "value": 0.3322,
         "better": "high",
-        "rank": 28,
+        "rank": 27,
         "of": 30,
         "format": "pct"
        },
@@ -15307,7 +15352,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0054,
+      "value": -0.0052,
       "better": "low",
       "rank": 13,
       "of": 30,
@@ -15315,15 +15360,15 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0171,
+      "value": -0.017,
       "better": "high",
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "format": "pct"
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0383,
+      "value": -0.0385,
       "better": "low",
       "rank": 1,
       "of": 30,
@@ -17430,7 +17475,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_15PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_10_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -17563,5 +17608,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-05T02:48:02+00:00"
+ "published_at_utc": "2026-12-05T10:33:16+00:00"
 }
