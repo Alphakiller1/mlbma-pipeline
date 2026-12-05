@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-04",
- "generated_at_utc": "2026-12-04T10:50:53+00:00",
+ "generated_at_utc": "2026-12-04T19:05:30+00:00",
  "data_through_utc": "2026-12-04T03:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401909450",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/4 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "10:29 - 2nd",
    "kickoff_utc": "2026-12-05T00:00Z",
    "away": "PHI",
    "home": "ATL",
@@ -136,8 +136,8 @@
    "home_record": "13-8",
    "away_split_record": "8-2",
    "home_split_record": "5-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 37,
+   "home_score": 31,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "Prime Video",
@@ -13163,8 +13163,8 @@
      "source": "official",
      "reason": "Injury/Illness - Left Calf Strain",
      "detail": "Left Calf Strain",
-     "comment": "Harris (calf) is out for Friday's game against the Mavericks.",
-     "date": "2026-12-03T23:19Z",
+     "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+     "date": "2026-12-04T15:06Z",
      "return_date": "2026-12-13",
      "value": 1.56,
      "value_recent": 0.0,
@@ -17122,13 +17122,13 @@
      "value": 1.04
     },
     {
-     "player_id": "4278049",
-     "player_name": "Daniel Gafford",
+     "player_id": "4278594",
+     "player_name": "Naji Marshall",
      "value": 0.98
     },
     {
-     "player_id": "4278594",
-     "player_name": "Naji Marshall",
+     "player_id": "4278049",
+     "player_name": "Daniel Gafford",
      "value": 0.98
     },
     {
@@ -17430,7 +17430,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_02_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -17563,5 +17563,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-04T16:54:31+00:00"
+ "published_at_utc": "2026-12-05T00:52:25+00:00"
 }
