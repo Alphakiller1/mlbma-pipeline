@@ -23,7 +23,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
+      # The whole file, as every other sport's publisher installs it. Hand-picking
+      # requests and beautifulsoup4 left the CBB X Factor Score out of all 6,076
+      # games: it prices opponents with the fit's own ridge ratings, the fit needs
+      # numpy, and the import failed into "x factor unavailable" on every run.
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
       - run: python scripts/publish_public_cbb_availability.py
       - run: python scripts/validate_public_fields.py
       - name: Commit CBB availability

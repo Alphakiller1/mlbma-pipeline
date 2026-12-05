@@ -2,6 +2,7 @@
 import re
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
 from statistics import mean
 
 import requests
@@ -16,6 +17,7 @@ from .data import classify_zone, read, write
 from .espn_roster import fetch_roster
 
 BOX_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary"
+SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard"
 BOX_SOURCE = "ESPN final box scores"
 COUNT_SOURCE = "SportsDataverse NCAA possessions matched to ESPN finals"
 START_SOURCE = "ESPN starting lineups and rosters"
@@ -349,6 +351,84 @@ def parse_box(payload, game):
 # publication guard rightly refused the whole run).
 ARCHIVED_BOX_FIELDS = ("player_lines", "box_context", "stl", "kinds", "classes", "halves")
 ADDED_BOX_FIELDS = ("player_shots", "second_chance")
+
+
+def espn_results(day: str, fetch=None) -> dict[str, tuple[dict[str, int], str]]:
+    """({ESPN team id: points}, status name) per ESPN event id for a D-I day.
+
+    The second source on game state. Basketball Quant's own schedule is the
+    desk's calendar, and it backfills a finished game's result days late and
+    unevenly: on 2026-12-05 its rows for December 2 were still "pre" and were
+    stamped final at 10:34 that morning, so 71 played games sat on the slate
+    as scheduled with no score and were missing from every game log, while
+    ESPN had carried the finals since the night they were played.
+
+    ESPN is joined on the event id, which is the id Basketball Quant keys its
+    own schedule by, so nothing here matches on a name.
+    """
+    get = fetch or (lambda url, params: requests.get(url, params=params, timeout=20))
+    response = get(SCOREBOARD_URL, {"dates": day.replace("-", ""), "groups": "50", "limit": "500"})
+    response.raise_for_status()
+    out = {}
+    for event in response.json().get("events") or []:
+        status = ((event.get("status") or {}).get("type") or {})
+        competitors = ((event.get("competitions") or [{}])[0].get("competitors") or [])
+        points = {}
+        for side in competitors:
+            try:
+                points[str((side.get("team") or {}).get("id"))] = int(side["score"])
+            except (KeyError, TypeError, ValueError):
+                points = {}
+                break
+        if points and status.get("name"):
+            out[str(event.get("id"))] = (points, status["name"])
+    return out
+
+
+def fill_late_finals(schedule: list[dict], as_of: str, days: int = 7, fetch=None) -> dict[str, int]:
+    """Stamp a played game's result on the rows the schedule source has not
+    caught up on yet; returns {day: games filled}.
+
+    Only ever promotes a game whose own date has passed and which ESPN calls
+    final, only when ESPN's two team ids are the row's own two sides, and only
+    with both scores present. A row the source already calls final is never
+    touched, and no row is invented: this fills the calendar the source gave.
+    """
+    pending = defaultdict(list)
+    first = (date.fromisoformat(as_of) - timedelta(days=days)).isoformat()
+    for game in schedule:
+        day = str(game.get("game_date") or "")
+        if (game.get("status_type_name") not in ("STATUS_FINAL", "STATUS_POSTPONED", "STATUS_CANCELED")
+                and first <= day < as_of):
+            pending[day].append(game)
+    filled = {}
+    for day in sorted(pending):
+        try:
+            results = espn_results(day, fetch)
+        except Exception as error:  # noqa: BLE001 - the slate publishes on the source's own rows
+            print(f"::warning::ESPN results for {day} unavailable: {error}")
+            continue
+        count = 0
+        for game in pending[day]:
+            found = results.get(str(game.get("game_id")))
+            if not found:
+                continue
+            points, status = found
+            sides = {str(game.get("home_id")): "home", str(game.get("away_id")): "away"}
+            if status != "STATUS_FINAL" or set(points) != set(sides):
+                continue
+            for team, side in sides.items():
+                game[side + "_score"] = points[team]
+            game["status_type_name"] = "STATUS_FINAL"
+            game["status_type_state"] = "post"
+            game["status_type_completed"] = True
+            count += 1
+        if count:
+            filled[day] = count
+    if filled:
+        print("  ESPN filled finals the schedule source had not: "
+              + ", ".join(f"{day} {n}" for day, n in sorted(filled.items())))
+    return filled
 
 
 def fetch_box(game):
