@@ -1201,6 +1201,12 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
               and "injury report" in injury_text and any(note in injury_text for note in (
                   "checked", "saved report", "checking for a current report", "current report unavailable",
                   "not published", "refresh temporarily unavailable",
+                  # A conference that has scheduled its game-day report renders
+                  # "Official report due <time>" and no designations until it
+                  # posts. That is the panel working. Without this the gate was
+                  # red on every championship-week run between the slate roll
+                  # and 11:00 ET, and one red check holds every desk's deploy.
+                  "official report due",
               )),
               injury_text[:160])
         cfb_text = page.locator("main").inner_text()
