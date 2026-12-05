@@ -420,12 +420,32 @@ def parse_scheme_matchup(page: str, season: int) -> dict[str, dict]:
 
 
 def load_scheme_profiles(season: int, week: int) -> dict[str, dict]:
-    index = fetch_text(SCHEME_WEEK_URL.format(season=season, week=week))
+    """The week's staff-scheme profiles, or {} when the source has no usable
+    week.
+
+    This block is one optional section of the desk, and it must never be able
+    to stop the publish. It did: the source serves only the weeks it has
+    charted and answers 503 for the rest, so when it skipped week 14 entirely
+    and opened week 15 with a single matchup, the unguarded index fetch raised
+    and every CFB publish from 2026-11-29 to 2026-12-05 died on it -- eight
+    straight runs, six days of a frozen desk, while the schedule, scores, game
+    logs and injuries behind it were all fine. A school keeps the profile last
+    published for it (DEPTH_KEYS), so an empty pull leaves last week's staff
+    scheme standing rather than blanking the section.
+    """
+    try:
+        index = fetch_text(SCHEME_WEEK_URL.format(season=season, week=week))
+    except Exception as error:  # noqa: BLE001
+        print(f"  scheme: week {week} is not published ({type(error).__name__}); "
+              f"carrying the published profiles")
+        return {}
     paths = sorted(set(re.findall(
         rf'href="(/college-football/{season}/scheme-matchup/[^"]+-week-{week})"', index
     )))
     if len(paths) < 40:
-        raise RuntimeError(f"CFB scheme index is incomplete: found {len(paths)} matchups")
+        print(f"  scheme: week {week} index holds {len(paths)} matchups, under the floor of 40; "
+              f"carrying the published profiles")
+        return {}
 
     def load(path: str) -> dict[str, dict]:
         # One truncated page (IncompleteRead, 2026-11-18) failed the whole
@@ -444,7 +464,10 @@ def load_scheme_profiles(season: int, week: int) -> dict[str, dict]:
         for parsed in pool.map(load, paths):
             profiles.update(parsed)
     if len(profiles) < 100:
-        raise RuntimeError(f"CFB scheme pull is incomplete: parsed {len(profiles)} team profiles")
+        print(f"  scheme: parsed {len(profiles)} team profiles, under the floor of 100; "
+              f"carrying the published profiles")
+        return {}
+    print(f"  scheme: {len(profiles)} team profiles from week {week}")
     return profiles
 
 
@@ -1131,9 +1154,23 @@ def load_depth(season: int, week: int, games_in: list[dict], adjusted: dict | No
 
 DEPTH_KEYS = ("_run_game", "_scheme_stats", "_charting", "_strength", "_penalties", "_run_lanes", "_qbs", "_defense_splits", "_rushers", "_receivers",
               "_defenders",
-              "_schedule_strength", "_power", "_predictability", "_regression", "_value_table", "_pace")
+              "_schedule_strength", "_power", "_predictability", "_regression", "_value_table", "_pace",
+              # A staff's scheme is a season read keyed by school, not a
+              # matchup split, so it carries when the source skips a week.
+              "_scheme_profile")
 # The X Factor Score is this week's spot, not a season figure: a school that
 # was not priced this run must not keep last week's trip.
+
+
+def published_games(season: int, path: Path | None = None) -> list[dict]:
+    """The games in the slate last published this season, or []."""
+    try:
+        previous = json.loads((path or OUT).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if int(previous.get("season") or 0) != season:
+        return []
+    return previous.get("games") or []
 
 
 def previous_power(season: int, path: Path | None = None) -> dict | None:
@@ -1312,10 +1349,23 @@ def main() -> int:
         print(f"refusing to write {OUT}: SP+ profiles missing for {missing}; "
               "keeping the published slate")
         return 1
-    if with_scheme < 0.9 * len(games):
-        print(f"refusing to write {OUT}: only {with_scheme} of {len(games)} games carry "
-              "both CFB scheme profiles; keeping the published slate")
+    # The staff-scheme block is one optional section fed by a third party that
+    # charts the schools it chooses, so its coverage is not evidence about the
+    # rest of the desk. A 90% floor here froze everything for championship week
+    # 2026: the source skipped the week, carry-forward restored 8 of 10 games,
+    # and the two it could not cover were schools it had never charted. Refuse
+    # only a total loss -- nothing pulled and nothing carried -- which is what a
+    # parser break or a dead source actually looks like.
+    if not with_scheme and any(game.get(side + "_scheme_profile")
+                               for game in published_games(season) for side in ("away", "home")):
+        print(f"refusing to write {OUT}: no game carries a CFB scheme profile and the "
+              "published slate had them; keeping the published slate")
         return 1
+    if with_scheme < len(games):
+        short = [game.get("id") for game in games if not game.get("away_scheme_profile")
+                 or not game.get("home_scheme_profile")]
+        print(f"  scheme: {with_scheme} of {len(games)} games carry both profiles; "
+              f"the source has not charted {short}")
     print(f"  {cfb_depth.allowance_line()}")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
