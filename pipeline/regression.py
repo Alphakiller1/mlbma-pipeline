@@ -20,7 +20,7 @@ Luck, its parts and close-game wins rank fewest first, the way the power
 ranking grades Wins Above (owner, 2026-11-11): first is the team furthest
 behind its play, last the one furthest ahead of it.
 
-Pure Python: the CBB publisher installs no numpy.
+Pure Python, so it runs wherever the slate is built.
 """
 from __future__ import annotations
 

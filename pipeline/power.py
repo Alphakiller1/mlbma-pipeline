@@ -47,7 +47,7 @@ wins per game ran +0.010 after) and mostly did not in the NBA (r = +0.30;
 +0.079 ran +0.026). A first-half rating predicted second-half win% better than
 first-half win% in both (CBB r 0.70 vs 0.51; NBA 0.74 vs 0.72).
 
-Pure Python (the CBB publisher installs no numpy). The ridge is solved by
+Pure Python, so it runs wherever the slate is built. The ridge is solved by
 block coordinate descent, exact for this quadratic.
 """
 from __future__ import annotations

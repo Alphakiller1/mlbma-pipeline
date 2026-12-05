@@ -390,6 +390,13 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
         stats=table(snapshot,'mbb_team_seasons',year);cohort={r['team_id'] for r in stats};ratings={r['team_id']:r for r in table(snapshot,'mbb_team_ratings',year)}
         players=table(snapshot,'basketball_players',year);schedules[year]=table(snapshot,'mbb_sched',year)
         correct_final_scores(schedules[year])
+        # A second source on game state. Basketball Quant backfills a finished
+        # game's result days late, which left played games on the slate as
+        # "scheduled" with no score and out of every game log until it caught
+        # up (espn_boxes.fill_late_finals). Last season needs no pass: nothing
+        # in its window is unfinished.
+        from .espn_boxes import fill_late_finals
+        fill_late_finals(schedules[year],as_of)
         live=date.fromisoformat(live_cutoff(stats,schedules[year],as_of) if year==2027 else as_of).isoformat()
         rates_through=None
         if year==2027 and box_rates and observed_tactics and box_cache:
@@ -572,13 +579,18 @@ def export_public(snapshot,conn,out,as_of,observed_tactics=None,archived_coordin
                 row[side+'_schedule']=load
                 row[side+'_rest_label']=venues.rest_label(load)
         assert_public(row);games.append(row)
-    # The X Factor Score per side (scripts/cbb_trip.py); the slate publishes without it.
+    # The X Factor Score per side (scripts/cbb_trip.py); the slate publishes
+    # without it. Zero sides priced is a warning, not a quiet line: the section
+    # went missing from every game for weeks because the import failed on a
+    # dependency the publisher did not install and nobody read the log.
     try:
         sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'scripts'))
         import cbb_trip
-        print(f'  x factor: {cbb_trip.attach(games,str(as_of)[:10])} sides priced')
+        priced=cbb_trip.attach(games,str(as_of)[:10])
+        print(f'  x factor: {priced} sides priced'if priced else
+              '::warning::CBB x factor priced no sides; the section is missing from every game')
     except Exception as error:  # noqa: BLE001
-        print(f'  x factor unavailable: {error}')
+        print(f'::warning::CBB x factor unavailable: {error}')
     through=max((c['data_through'] for (y,_),c in all_context.items() if y==current and c['data_through']),default=None)
     cutoff = min(generated, datetime.combine(date.fromisoformat(through), time(23,59,59),
                                              ZoneInfo('America/New_York'))) if through else None
