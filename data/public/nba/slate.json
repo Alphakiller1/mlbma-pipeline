@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-04",
- "generated_at_utc": "2026-12-04T19:05:30+00:00",
+ "generated_at_utc": "2026-12-05T02:28:32+00:00",
  "data_through_utc": "2026-12-04T03:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401909450",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "10:29 - 2nd",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-05T00:00Z",
    "away": "PHI",
    "home": "ATL",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
    "away_color": "#1d428a",
    "home_color": "#c8102e",
-   "away_record": "18-5",
-   "home_record": "13-8",
+   "away_record": "18-6",
+   "home_record": "14-8",
    "away_split_record": "8-2",
    "home_split_record": "5-4",
-   "away_score": 37,
-   "home_score": 31,
+   "away_score": 98,
+   "home_score": 107,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "Prime Video",
@@ -7596,7 +7596,7 @@
       "player_name": "Luguentz Dort",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
-      "status": null,
+      "status": "Out",
       "mpg": 25.4,
       "ppg": 10.1,
       "height_in": 76.0,
@@ -8681,6 +8681,34 @@
      "missed": 7
     },
     {
+     "player_id": "4431714",
+     "player_name": "Jalen Wilson",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 1.1,
+     "value_recent": 0.0,
+     "missed": null
+    },
+    {
+     "player_id": "4397020",
+     "player_name": "Luguentz Dort",
+     "status": "Out",
+     "source": "espn",
+     "reason": null,
+     "detail": "Left Shoulder Bruise",
+     "comment": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+     "date": "2026-12-05T01:32Z",
+     "return_date": "2026-12-12",
+     "value": 1.01,
+     "value_recent": 1.01,
+     "missed": 0
+    },
+    {
      "player_id": "4873201",
      "player_name": "Asa Newell",
      "status": "Out",
@@ -8707,23 +8735,9 @@
      "value": null
     },
     {
-     "player_id": "4431714",
-     "player_name": "Jalen Wilson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 1.1,
-     "value_recent": 0.0,
-     "missed": null
-    },
-    {
      "player_id": "4684443",
      "player_name": "Rafael Castro",
-     "status": "Questionable",
+     "status": "Out",
      "source": "official",
      "reason": "G League - Two-Way",
      "detail": null,
@@ -8910,8 +8924,8 @@
    "id": "401909451",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/4 - 9:30 PM EST",
+   "game_state": "live",
+   "status_detail": "10:42 - 1st",
    "kickoff_utc": "2026-12-05T02:30Z",
    "away": "SA",
    "home": "DAL",
@@ -8925,8 +8939,8 @@
    "home_record": "12-9",
    "away_split_record": "8-2",
    "home_split_record": "7-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 0,
    "venue": "American Airlines Center",
    "venue_city": "Dallas, TX",
    "broadcast": "Prime Video / DAZN SAS",
@@ -16817,7 +16831,7 @@
       "player_name": "Caleb Martin",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 22.0,
       "ppg": 6.5,
       "height_in": 77.0,
@@ -17122,13 +17136,13 @@
      "value": 1.04
     },
     {
-     "player_id": "4278594",
-     "player_name": "Naji Marshall",
+     "player_id": "4278049",
+     "player_name": "Daniel Gafford",
      "value": 0.98
     },
     {
-     "player_id": "4278049",
-     "player_name": "Daniel Gafford",
+     "player_id": "4278594",
+     "player_name": "Naji Marshall",
      "value": 0.98
     },
     {
@@ -17174,6 +17188,20 @@
    ],
    "home_injuries": [
     {
+     "player_id": "3138160",
+     "player_name": "Caleb Martin",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
+     "detail": "Left Ankle Sprain",
+     "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+     "date": "2026-12-05T01:43Z",
+     "return_date": "2026-12-14",
+     "value": 1.09,
+     "value_recent": 1.26,
+     "missed": 2
+    },
+    {
      "player_id": "4683688",
      "player_name": "Dereck Lively II",
      "status": "Out",
@@ -17202,6 +17230,20 @@
      "missed": 17
     },
     {
+     "player_id": "4432107",
+     "player_name": "Marcus Sasser",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Tibialis Posterior Tendinopathy",
+     "detail": "Left Leg",
+     "comment": "Sasser (leg) won't play Friday against the Spurs.",
+     "date": "2026-12-05T01:44Z",
+     "return_date": "2026-12-14",
+     "value": 0.33,
+     "value_recent": 0.25,
+     "missed": 1
+    },
+    {
      "player_id": "5148538",
      "player_name": "Tarik Biberovic",
      "status": "Out",
@@ -17212,48 +17254,6 @@
      "date": "2026-12-01T23:22Z",
      "return_date": "2026-12-19",
      "value": null
-    },
-    {
-     "player_id": "3138160",
-     "player_name": "Caleb Martin",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Left Ankle Sprain",
-     "detail": "Left Ankle Sprain",
-     "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-     "date": "2026-12-03T22:50Z",
-     "return_date": "2026-12-04",
-     "value": 1.09,
-     "value_recent": 1.26,
-     "missed": 2
-    },
-    {
-     "player_id": "4432107",
-     "player_name": "Marcus Sasser",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Left Tibialis Posterior Tendinopathy",
-     "detail": "Left Leg",
-     "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-     "date": "2026-12-03T22:51Z",
-     "return_date": "2026-12-04",
-     "value": 0.33,
-     "value_recent": 0.25,
-     "missed": 1
-    },
-    {
-     "player_id": "5106040",
-     "player_name": "Tobi Lawal",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Groin Strain",
-     "detail": "Right Groin Strain",
-     "comment": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-     "date": "2026-12-03T22:48Z",
-     "return_date": "2026-12-04",
-     "value": 0.15,
-     "value_recent": 0.0,
-     "missed": 7
     }
    ],
    "away_x_factor": {
@@ -17430,7 +17430,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_02_00PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -17563,5 +17563,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-05T00:52:25+00:00"
+ "published_at_utc": "2026-12-05T02:48:02+00:00"
 }
