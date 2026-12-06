@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-06",
- "generated_at_utc": "2026-12-06T10:58:03+00:00",
+ "generated_at_utc": "2026-12-06T13:31:44+00:00",
  "data_through_utc": "2026-12-06T03:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401937096",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 3:30 PM EST",
+   "game_state": "live",
+   "status_detail": "Halftime",
    "kickoff_utc": "2026-12-06T20:30Z",
    "away": "PHX",
    "home": "HOU",
@@ -136,8 +136,8 @@
    "home_record": "17-5",
    "away_split_record": "4-5",
    "home_split_record": "12-1",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 51,
+   "home_score": 72,
    "venue": "Toyota Center (Houston)",
    "venue_city": "Houston, TX",
    "broadcast": "Arizona's Family 3TV / Suns Live",
@@ -34685,13 +34685,13 @@
      "value": 0.43
     },
     {
-     "player_id": "4433225",
-     "player_name": "Tyler Kolek",
+     "player_id": "2528426",
+     "player_name": "Jordan Clarkson",
      "value": 0.41
     },
     {
-     "player_id": "2528426",
-     "player_name": "Jordan Clarkson",
+     "player_id": "4433225",
+     "player_name": "Tyler Kolek",
      "value": 0.41
     },
     {
@@ -43442,13 +43442,13 @@
      "value": 1.0
     },
     {
-     "player_id": "3136196",
-     "player_name": "Trey Lyles",
+     "player_id": "5279133",
+     "player_name": "Joan Beringer",
      "value": 0.87
     },
     {
-     "player_id": "5279133",
-     "player_name": "Joan Beringer",
+     "player_id": "3136196",
+     "player_name": "Trey Lyles",
      "value": 0.87
     },
     {
@@ -52078,13 +52078,13 @@
      "value": 0.63
     },
     {
-     "player_id": "5105800",
-     "player_name": "Josh Dix",
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
      "value": 0.56
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
+     "player_id": "5105800",
+     "player_name": "Josh Dix",
      "value": 0.56
     },
     {
@@ -56526,13 +56526,13 @@
      "value": 0.6
     },
     {
-     "player_id": "4433174",
-     "player_name": "Dylan Cardwell",
+     "player_id": "5107897",
+     "player_name": "Jonathan Mogbo",
      "value": 0.48
     },
     {
-     "player_id": "5107897",
-     "player_name": "Jonathan Mogbo",
+     "player_id": "4433174",
+     "player_name": "Dylan Cardwell",
      "value": 0.48
     },
     {
@@ -61063,7 +61063,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_30AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -61196,5 +61196,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-06T13:16:56+00:00"
+ "published_at_utc": "2026-12-06T21:47:39+00:00"
 }
