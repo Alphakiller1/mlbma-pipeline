@@ -3,11 +3,11 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-05",
- "generated_at_utc": "2026-12-05T16:44:45+00:00",
+ "generated_at_utc": "2026-12-05T21:55:50+00:00",
  "data_through_utc": "2026-12-05T02:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
-  "stats_nba_as_of": "2026-12-05T16:41:55+00:00",
+  "stats_nba_as_of": "2026-12-05T21:16:13+00:00",
   "aging_curve": [
    {
     "age": 19,
@@ -121,8 +121,8 @@
    "id": "401909452",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/5 - 7:30 PM EST",
+   "game_state": "live",
+   "status_detail": "6:45 - 3rd",
    "kickoff_utc": "2026-12-06T00:30Z",
    "away": "BOS",
    "home": "DET",
@@ -136,8 +136,8 @@
    "home_record": "14-7",
    "away_split_record": "7-6",
    "home_split_record": "6-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 66,
+   "home_score": 70,
    "venue": "Little Caesars Arena",
    "venue_city": "Detroit, MI",
    "broadcast": "Prime Video",
@@ -8697,6 +8697,20 @@
      "missed": 9
     },
     {
+     "player_id": "5107818",
+     "player_name": "Isaac Jones",
+     "status": "Out",
+     "source": "official",
+     "reason": "Coach's Decision",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.1,
+     "value_recent": 0.0,
+     "missed": 9
+    },
+    {
      "player_id": "5037878",
      "player_name": "Ugonna Onyenso",
      "status": "Out",
@@ -8707,34 +8721,6 @@
      "date": null,
      "return_date": null,
      "value": null
-    },
-    {
-     "player_id": "5258459",
-     "player_name": "Ebuka Okorie",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Oblique Strain",
-     "detail": "Left Oblique Strain",
-     "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-     "date": "2026-12-04T22:19Z",
-     "return_date": "2026-12-05",
-     "value": 0.14,
-     "value_recent": 0.0,
-     "missed": 11
-    },
-    {
-     "player_id": "5107818",
-     "player_name": "Isaac Jones",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.1,
-     "value_recent": 0.0,
-     "missed": 9
     }
    ],
    "away_x_factor": {
@@ -15812,7 +15798,7 @@
       "player_name": "Jrue Holiday",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 28.1,
       "ppg": 13.8,
       "height_in": 76.0,
@@ -16761,7 +16747,7 @@
       "player_name": "Robert Williams III",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066211.png",
-      "status": "Out",
+      "status": null,
       "mpg": 16.6,
       "ppg": 6.5,
       "height_in": 81.0,
@@ -17327,6 +17313,20 @@
      "missed": 4
     },
     {
+     "player_id": "3995",
+     "player_name": "Jrue Holiday",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+     "detail": "Left Shoulder Soreness",
+     "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+     "date": "2026-12-05T21:00Z",
+     "return_date": "2026-12-08",
+     "value": 1.49,
+     "value_recent": 1.49,
+     "missed": 0
+    },
+    {
      "player_id": "4578893",
      "player_name": "Vit Krejci",
      "status": "Out",
@@ -17353,34 +17353,6 @@
      "value": 0.28,
      "value_recent": 0.22,
      "missed": 4
-    },
-    {
-     "player_id": "3995",
-     "player_name": "Jrue Holiday",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
-     "detail": "Left Shoulder Soreness",
-     "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
-     "date": "2026-12-05T01:09Z",
-     "return_date": "2026-12-05",
-     "value": 1.49,
-     "value_recent": 1.49,
-     "missed": 0
-    },
-    {
-     "player_id": "4066211",
-     "player_name": "Robert Williams III",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Gastrointestinal Illness",
-     "detail": "Illness",
-     "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-     "date": "2026-12-05T01:10Z",
-     "return_date": "2026-12-05",
-     "value": 0.76,
-     "value_recent": 0.76,
-     "missed": 3
     }
    ],
    "away_x_factor": {
@@ -17557,7 +17529,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_11_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -17690,5 +17662,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-05T20:20:49+00:00"
+ "published_at_utc": "2026-12-06T02:07:41+00:00"
 }
