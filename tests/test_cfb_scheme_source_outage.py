@@ -6,6 +6,7 @@ died on it. The desk froze on the week-13 board for six days -- stale game
 logs, no championship games -- while every other source behind it was fine.
 """
 import importlib.util
+import re
 import sys
 import unittest
 import urllib.error
@@ -48,6 +49,63 @@ class CfbSchemeSourceOutageTests(unittest.TestCase):
         # The block is a season read keyed by school, not a matchup split, so
         # it carries exactly like the CFBD blocks when a week is missing.
         self.assertIn("_scheme_profile", self.publisher.DEPTH_KEYS)
+
+    def _index_source(self, weeks):
+        """Serve a scheme index per week and echo each matchup path back."""
+        def fetch(url):
+            matchup = re.search(r"/scheme-matchup/(\S+)$", url)
+            if matchup:
+                return "MATCHUP:" + matchup.group(1)
+            week = int(re.search(r"/scheme-matchups/week-(\d+)$", url).group(1))
+            if week not in weeks:
+                raise urllib.error.HTTPError(url, 503, "Service Unavailable", {}, None)
+            return "".join(
+                f'<a href="/college-football/2026/scheme-matchup/{slug}-week-{week}">x</a>'
+                for slug in weeks[week])
+        self._with_fetch(fetch)
+
+        def parse(html, season):
+            slug = html.split("MATCHUP:", 1)[1]
+            away, home = re.sub(r"-week-\d+$", "", slug).split("-at-")
+            return {"name:" + side.replace("-", ""): {"defense_scheme": {"front": "4-2-5"}}
+                    for side in (away, home)}
+        original = self.publisher.parse_scheme_matchup
+        self.publisher.parse_scheme_matchup = parse
+        self.addCleanup(setattr, self.publisher, "parse_scheme_matchup", original)
+
+    def test_a_one_game_week_is_complete_when_its_one_game_is_charted(self):
+        """2026-12-06: week 15 held one charted matchup, Navy at Army, and the
+        slate held that one game. The floor of 40 threw the only profiles the
+        week needed away, so no game carried a scheme, and the total-loss guard
+        then refused the write -- the publisher failed on a week it had
+        complete data for and froze the desk on championship week."""
+        self._index_source({15: ["navy-at-army"]})
+        profiles = self.publisher.load_scheme_profiles(2026, 15, {"navy", "army"})
+        self.assertEqual(set(profiles), {"name:navy", "name:army"})
+
+    def test_a_thin_week_is_still_thin_when_it_misses_the_slate(self):
+        # The relative floor must not turn every thin index into a week: one
+        # charted matchup out of a ten-game slate is still not a week.
+        self._index_source({15: ["navy-at-army"]})
+        self.assertEqual(
+            self.publisher.load_scheme_profiles(2026, 15, {"navy", "army", "texas", "georgia"}),
+            {})
+
+    def test_a_skipped_week_steps_back_to_the_charted_week_before_it(self):
+        """The source had week 13 charted in full while 14 answered 503. A
+        staff scheme is a season read keyed by school, so last week's pull beats
+        carrying a store entry of unknown age -- and it is the only thing that
+        gives a school new to the slate a profile at all."""
+        full = [f"away{n}-at-home{n}" for n in range(55)]
+        self._index_source({13: full})
+        profiles = self.publisher.load_scheme_profiles(2026, 14, {"away1", "home1"})
+        self.assertEqual(len(profiles), 110)
+        self.assertIn("name:away1", profiles)
+
+    def test_the_step_back_does_not_reach_past_the_lookback(self):
+        full = [f"away{n}-at-home{n}" for n in range(55)]
+        self._index_source({10: full})
+        self.assertEqual(self.publisher.load_scheme_profiles(2026, 14, {"away1"}), {})
 
     def test_a_total_scheme_loss_still_refuses_the_write(self):
         source = (ROOT / "scripts" / "publish_public_cfb_slate.py").read_text(encoding="utf-8")

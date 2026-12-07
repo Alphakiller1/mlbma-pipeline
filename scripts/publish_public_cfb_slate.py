@@ -419,38 +419,47 @@ def parse_scheme_matchup(page: str, season: int) -> dict[str, dict]:
     return out
 
 
-def load_scheme_profiles(season: int, week: int) -> dict[str, dict]:
-    """The week's staff-scheme profiles, or {} when the source has no usable
-    week.
+SCHEME_INDEX_FLOOR = 40
+SCHEME_PROFILE_FLOOR = 100
+# How many weeks the pull may reach back over, this week included: a staff
+# scheme is a season read keyed by school, so a charted week shortly before this
+# one is a better answer than a carry-store entry of unknown age.
+SCHEME_LOOKBACK = 3
 
-    This block is one optional section of the desk, and it must never be able
-    to stop the publish. It did: the source serves only the weeks it has
-    charted and answers 503 for the rest, so when it skipped week 14 entirely
-    and opened week 15 with a single matchup, the unguarded index fetch raised
-    and every CFB publish from 2026-11-29 to 2026-12-05 died on it -- eight
-    straight runs, six days of a frozen desk, while the schedule, scores, game
-    logs and injuries behind it were all fine. A school keeps the profile last
-    published for it (DEPTH_KEYS), so an empty pull leaves last week's staff
-    scheme standing rather than blanking the section.
-    """
+
+def scheme_index_paths(season: int, week: int) -> list[str] | None:
+    """The matchup paths the source charted for a week, or None when it has no
+    such week. The index fetch is guarded: the source answers 503 for a week it
+    skipped, and an unguarded raise here froze the desk for six days."""
     try:
         index = fetch_text(SCHEME_WEEK_URL.format(season=season, week=week))
     except Exception as error:  # noqa: BLE001
-        print(f"  scheme: week {week} is not published ({type(error).__name__}); "
-              f"carrying the published profiles")
-        return {}
-    paths = sorted(set(re.findall(
+        print(f"  scheme: week {week} is not published ({type(error).__name__})")
+        return None
+    return sorted(set(re.findall(
         rf'href="(/college-football/{season}/scheme-matchup/[^"]+-week-{week})"', index
     )))
-    if len(paths) < 40:
-        print(f"  scheme: week {week} index holds {len(paths)} matchups, under the floor of 40; "
-              f"carrying the published profiles")
-        return {}
 
+
+def schools_in_scheme_paths(paths: list[str], week: int) -> set[str]:
+    """The schools a week's matchup slugs name, normalised like the slate's."""
+    schools: set[str] = set()
+    for path in paths:
+        slug = re.sub(rf"-week-{week}$", "", path.rsplit("/", 1)[-1])
+        for side in slug.split("-at-"):
+            school = normalize_school(side)
+            if school:
+                schools.add(school)
+    return schools
+
+
+def parse_scheme_matchups(paths: list[str], season: int) -> dict[str, dict]:
+    """Every school profile these matchup pages carry."""
     def load(path: str) -> dict[str, dict]:
         # One truncated page (IncompleteRead, 2026-11-18) failed the whole
         # publish. Each page gets a second try and is otherwise skipped; the
-        # completeness floor below still refuses a pull that lost too many.
+        # completeness floor in the caller still refuses a pull that lost too
+        # many.
         for attempt in (1, 2):
             try:
                 return parse_scheme_matchup(fetch_text(SCHEME_ORIGIN + path), season)
@@ -463,11 +472,95 @@ def load_scheme_profiles(season: int, week: int) -> dict[str, dict]:
     with ThreadPoolExecutor(max_workers=8) as pool:
         for parsed in pool.map(load, paths):
             profiles.update(parsed)
-    if len(profiles) < 100:
-        print(f"  scheme: parsed {len(profiles)} team profiles, under the floor of 100; "
+    return profiles
+
+
+def load_scheme_profiles(season: int, week: int,
+                         needed: set[str] | None = None) -> dict[str, dict]:
+    """The staff-scheme profiles for this slate, or {} when the source has no
+    usable week within SCHEME_LOOKBACK of this one.
+
+    This block is one optional section of the desk, and it must never be able
+    to stop the publish. It did: the source serves only the weeks it has
+    charted and answers 503 for the rest, so when it skipped week 14 entirely
+    and opened week 15 with a single matchup, the unguarded index fetch raised
+    and every CFB publish from 2026-11-29 to 2026-12-05 died on it -- eight
+    straight runs, six days of a frozen desk, while the schedule, scores, game
+    logs and injuries behind it were all fine. A school keeps the profile last
+    published for it (DEPTH_KEYS), so an empty pull leaves last week's staff
+    scheme standing rather than blanking the section.
+
+    Two things the first guard still got wrong, both on 2026-12-06:
+
+    * A week is thin relative to the slate, not to a constant. Week 15 held one
+      charted matchup, Navy at Army -- and the slate held that one game and
+      nothing else. The floor of 40 threw away the only profiles the week
+      needed, left no game with a scheme, and the total-loss guard below then
+      refused the write: the publisher failed on a week it had complete data
+      for, and the desk froze on championship week.
+    * A skipped week is not a reason to ignore the charted week before it. The
+      source had week 13 published in full (63 matchups, 126 schools) while 14
+      and 16 answered 503. A profile from last week is a season read keyed by
+      school -- the same thing DEPTH_KEYS carries -- so stepping back one week
+      beats serving a store entry of unknown age, and it is what gives a school
+      new to the slate (San Diego State and Boise State in the Pac-12 title
+      game) a profile at all.
+    """
+    needed = {s for s in (needed or set()) if s}
+    profiles: dict[str, dict] = {}
+    charted_week: int | None = None
+    for candidate in range(week, max(week - SCHEME_LOOKBACK, 0), -1):
+        paths = scheme_index_paths(season, candidate)
+        if paths is None:
+            continue
+
+        if profiles:
+            # A week the source charted is in hand. Older weeks are read only
+            # to fill the schools it did not name: San Diego State and Boise
+            # State met in the Pac-12 title game having last been charted in
+            # week 12, because championship week follows a bye. Fetch only the
+            # matchups that name a school still missing.
+            missing = {school for school in needed if "name:" + school not in profiles}
+            if not missing:
+                break
+            wanted = [path for path in paths
+                      if schools_in_scheme_paths([path], candidate) & missing]
+            if not wanted:
+                continue
+            found = {key: value for key, value in parse_scheme_matchups(wanted, season).items()
+                     if key not in profiles}
+            if found:
+                profiles.update(found)
+                print(f"  scheme: {len(found)} more team profiles from week {candidate} for "
+                      f"schools week {charted_week} did not chart")
+            continue
+
+        if len(paths) >= SCHEME_INDEX_FLOOR:
+            minimum = SCHEME_PROFILE_FLOOR
+        elif needed and needed <= schools_in_scheme_paths(paths, candidate):
+            # Not a thin index: the source charted every school this slate
+            # holds. Army-Navy week is one game, and one game is the week.
+            minimum = len(needed)
+        else:
+            print(f"  scheme: week {candidate} index holds {len(paths)} matchups, under the "
+                  f"floor of {SCHEME_INDEX_FLOOR} and short of this slate")
+            continue
+
+        parsed = parse_scheme_matchups(paths, season)
+        if len(parsed) < minimum:
+            print(f"  scheme: parsed {len(parsed)} team profiles from week {candidate}, "
+                  f"under the floor of {minimum}")
+            continue
+        profiles, charted_week = parsed, candidate
+        if candidate == week:
+            print(f"  scheme: {len(parsed)} team profiles from week {candidate}")
+        else:
+            print(f"  scheme: week {week} is not charted; {len(parsed)} team profiles "
+                  f"from week {candidate}")
+
+    if not profiles:
+        print(f"  scheme: no charted week within {SCHEME_LOOKBACK} of week {week}; "
               f"carrying the published profiles")
-        return {}
-    print(f"  scheme: {len(profiles)} team profiles from week {week}")
     return profiles
 
 
@@ -1296,7 +1389,11 @@ def main() -> int:
             if value is not None:
                 pools[key].append(value)
     adjusted = load_sp_plus(season)
-    schemes = load_scheme_profiles(season, week)
+    # The scheme pull is judged against the schools this slate actually needs:
+    # a one-game week is a complete week when its one game is charted.
+    needed_schools = {normalize_school((raw.get(side) or {}).get("school"))
+                      for raw in games_in for side in ("away", "home")}
+    schemes = load_scheme_profiles(season, week, needed_schools)
     depth = load_depth(season, week, games_in, adjusted)
     games = [public_game(raw, stats, events, pools, adjusted, schemes, season, depth)
              for raw in games_in]
