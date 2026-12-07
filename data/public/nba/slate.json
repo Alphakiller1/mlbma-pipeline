@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-06",
- "generated_at_utc": "2026-12-06T13:31:44+00:00",
+ "generated_at_utc": "2026-12-06T21:54:53+00:00",
  "data_through_utc": "2026-12-06T03:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401937096",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "Halftime",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-06T20:30Z",
    "away": "PHX",
    "home": "HOU",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
    "away_color": "#29127a",
    "home_color": "#ce1141",
-   "away_record": "10-11",
-   "home_record": "17-5",
+   "away_record": "10-12",
+   "home_record": "18-5",
    "away_split_record": "4-5",
    "home_split_record": "12-1",
-   "away_score": 51,
-   "home_score": 72,
+   "away_score": 110,
+   "home_score": 121,
    "venue": "Toyota Center (Houston)",
    "venue_city": "Houston, TX",
    "broadcast": "Arizona's Family 3TV / Suns Live",
@@ -4357,6 +4357,11 @@
      "player_id": "5105977",
      "player_name": "Rasheer Fleming",
      "value": 0.22
+    },
+    {
+     "player_id": "4592714",
+     "player_name": "Pat Spencer",
+     "value": 0.13
     }
    ],
    "away_injuries": [
@@ -4377,16 +4382,44 @@
     {
      "player_id": "3907497",
      "player_name": "Dejounte Murray",
-     "status": "Questionable",
+     "status": "Out",
      "source": "official",
      "reason": "Return to Competition Reconditioning",
      "detail": "Not Injury Related",
-     "comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
-     "date": "2026-12-05T23:29Z",
-     "return_date": "2026-12-06",
+     "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+     "date": "2026-12-06T19:12Z",
+     "return_date": "2026-12-10",
      "value": 1.48,
      "value_recent": 0.0,
      "missed": null
+    },
+    {
+     "player_id": "4431695",
+     "player_name": "Drew Timme",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.62,
+     "value_recent": 0.0,
+     "missed": null
+    },
+    {
+     "player_id": "4592714",
+     "player_name": "Pat Spencer",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.13,
+     "value_recent": 0.0,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -7700,7 +7733,7 @@
       "player_name": "Tari Eason",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 23.8,
       "ppg": 10.1,
       "height_in": 80.0,
@@ -8658,34 +8691,6 @@
      "date": null,
      "return_date": null,
      "value": null
-    },
-    {
-     "player_id": "4433192",
-     "player_name": "Tari Eason",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Illness",
-     "detail": "Illness",
-     "comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
-     "date": "2026-12-05T23:21Z",
-     "return_date": "2026-12-06",
-     "value": 1.14,
-     "value_recent": 1.14,
-     "missed": 0
-    },
-    {
-     "player_id": "4592857",
-     "player_name": "Isaiah Crawford",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Knee Hyperextension",
-     "detail": "Left Knee",
-     "comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-     "date": "2026-12-05T23:18Z",
-     "return_date": "2026-12-06",
-     "value": 0.24,
-     "value_recent": 0.4,
-     "missed": 2
     }
    ],
    "away_x_factor": {
@@ -8865,8 +8870,8 @@
    "id": "401937097",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 5:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-06T22:00Z",
    "away": "MIL",
    "home": "UTAH",
@@ -8876,12 +8881,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
    "away_color": "#00471b",
    "home_color": "#4e008e",
-   "away_record": "5-18",
-   "home_record": "5-18",
+   "away_record": "5-19",
+   "home_record": "6-18",
    "away_split_record": "1-9",
    "home_split_record": "2-10",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 109,
+   "home_score": 136,
    "venue": "Delta Center",
    "venue_city": "Salt Lake City, UT",
    "broadcast": "KJZZ-TV / Jazz+ / MyMi / Bucks App",
@@ -13125,13 +13130,13 @@
      "value": 0.7
     },
     {
-     "player_id": "5214640",
-     "player_name": "Kasparas Jakucionis",
+     "player_id": "4397233",
+     "player_name": "Pete Nance",
      "value": 0.66
     },
     {
-     "player_id": "4397233",
-     "player_name": "Pete Nance",
+     "player_id": "5214640",
+     "player_name": "Kasparas Jakucionis",
      "value": 0.66
     },
     {
@@ -13201,20 +13206,6 @@
      "value": 0.14,
      "value_recent": 0.0,
      "missed": 11
-    },
-    {
-     "player_id": "5214640",
-     "player_name": "Kasparas Jakucionis",
-     "status": "Probable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Ankle Tenosynovitis",
-     "detail": "Coach's Decision",
-     "comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-     "date": "2026-12-05T23:55Z",
-     "return_date": "2026-12-06",
-     "value": 0.66,
-     "value_recent": 0.91,
-     "missed": 4
     }
    ],
    "home_form": {
@@ -17703,8 +17694,8 @@
    "id": "401937098",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 6:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-06T23:00Z",
    "away": "ORL",
    "home": "CLE",
@@ -17714,12 +17705,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
    "away_color": "#0077c0",
    "home_color": "#860038",
-   "away_record": "10-10",
-   "home_record": "10-12",
+   "away_record": "11-10",
+   "home_record": "10-13",
    "away_split_record": "9-4",
    "home_split_record": "7-5",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 118,
+   "home_score": 105,
    "venue": "Rocket Arena",
    "venue_city": "Cleveland, OH",
    "broadcast": "DAZN CLE",
@@ -21710,13 +21701,13 @@
      "value": 0.64
     },
     {
-     "player_id": "3133635",
-     "player_name": "Jevon Carter",
+     "player_id": "4065654",
+     "player_name": "Jonathan Isaac",
      "value": 0.6
     },
     {
-     "player_id": "4065654",
-     "player_name": "Jonathan Isaac",
+     "player_id": "3133635",
+     "player_name": "Jevon Carter",
      "value": 0.6
     },
     {
@@ -24933,7 +24924,7 @@
       "player_name": "Meleek Thomas",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 22.8,
       "ppg": 12.3,
       "height_in": 75.0,
@@ -26079,6 +26070,20 @@
      "value": 1.77,
      "value_recent": 1.74,
      "missed": 0
+    },
+    {
+     "player_id": "5041951",
+     "player_name": "Meleek Thomas",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+     "date": "2026-12-06T17:49Z",
+     "return_date": "2026-12-06",
+     "value": 0.99,
+     "value_recent": 0.99,
+     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -26258,8 +26263,8 @@
    "id": "401937099",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 6:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-06T23:00Z",
    "away": "WSH",
    "home": "NY",
@@ -26269,12 +26274,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
    "away_color": "#e31837",
    "home_color": "#1d428a",
-   "away_record": "7-15",
-   "home_record": "12-10",
+   "away_record": "8-15",
+   "home_record": "12-11",
    "away_split_record": "4-8",
    "home_split_record": "7-5",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 115,
+   "home_score": 112,
    "venue": "Madison Square Garden",
    "venue_city": "New York, NY",
    "broadcast": "MNMT",
@@ -30089,7 +30094,7 @@
       "player_name": "Deandre Ayton",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 12.3,
       "ppg": 3.5,
       "height_in": 84.0,
@@ -30490,6 +30495,20 @@
      "missed": 18
     },
     {
+     "player_id": "4278129",
+     "player_name": "Deandre Ayton",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+     "date": "2026-12-06T17:18Z",
+     "return_date": "2026-12-10",
+     "value": 0.33,
+     "value_recent": 0.33,
+     "missed": 0
+    },
+    {
      "player_id": "5105841",
      "player_name": "Felix Okpara",
      "status": "Out",
@@ -30516,20 +30535,6 @@
      "value": 0.03,
      "value_recent": 0.0,
      "missed": 20
-    },
-    {
-     "player_id": "4278129",
-     "player_name": "Deandre Ayton",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Illness",
-     "detail": "Illness",
-     "comment": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-     "date": "2026-12-05T21:48Z",
-     "return_date": "2026-12-06",
-     "value": 0.33,
-     "value_recent": 0.33,
-     "missed": 0
     }
    ],
    "home_form": {
@@ -33442,7 +33447,7 @@
       "player_name": "OG Anunoby",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 34.1,
       "ppg": 16.2,
       "height_in": 79.0,
@@ -34645,13 +34650,13 @@
      "value": 1.76
     },
     {
-     "player_id": "3147657",
-     "player_name": "Mikal Bridges",
+     "player_id": "3914044",
+     "player_name": "Landry Shamet",
      "value": 1.41
     },
     {
-     "player_id": "3914044",
-     "player_name": "Landry Shamet",
+     "player_id": "3147657",
+     "player_name": "Mikal Bridges",
      "value": 1.41
     },
     {
@@ -34702,6 +34707,20 @@
    ],
    "home_injuries": [
     {
+     "player_id": "3934719",
+     "player_name": "OG Anunoby",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Tightness",
+     "detail": "Right Hamstring Soreness",
+     "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+     "date": "2026-12-06T21:31Z",
+     "return_date": "2026-12-10",
+     "value": 1.76,
+     "value_recent": 2.05,
+     "missed": 0
+    },
+    {
      "player_id": "2528426",
      "player_name": "Jordan Clarkson",
      "status": "Out",
@@ -34714,20 +34733,6 @@
      "value": 0.41,
      "value_recent": 0.24,
      "missed": 2
-    },
-    {
-     "player_id": "3934719",
-     "player_name": "OG Anunoby",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Hamstring Tightness",
-     "detail": "Right Hamstring Soreness",
-     "comment": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-     "date": "2026-12-05T22:06Z",
-     "return_date": "2026-12-06",
-     "value": 1.76,
-     "value_recent": 2.05,
-     "missed": 0
     },
     {
      "player_id": "4683730",
@@ -34921,8 +34926,8 @@
    "id": "401937100",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "3:52 - 4th",
    "kickoff_utc": "2026-12-07T00:00Z",
    "away": "LAC",
    "home": "MIN",
@@ -34936,8 +34941,8 @@
    "home_record": "17-6",
    "away_split_record": "1-10",
    "home_split_record": "9-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 98,
+   "home_score": 97,
    "venue": "Target Center",
    "venue_city": "Minneapolis, MN",
    "broadcast": "DAZN MIN / ClipperVision",
@@ -41638,7 +41643,7 @@
       "player_name": "Jaden McDaniels",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 33.7,
       "ppg": 17.9,
       "height_in": 81.0,
@@ -43442,13 +43447,13 @@
      "value": 1.0
     },
     {
-     "player_id": "5279133",
-     "player_name": "Joan Beringer",
+     "player_id": "3136196",
+     "player_name": "Trey Lyles",
      "value": 0.87
     },
     {
-     "player_id": "3136196",
-     "player_name": "Trey Lyles",
+     "player_id": "5279133",
+     "player_name": "Joan Beringer",
      "value": 0.87
     },
     {
@@ -43518,6 +43523,20 @@
      "value": 0.58,
      "value_recent": 0.0,
      "missed": 10
+    },
+    {
+     "player_id": "4431671",
+     "player_name": "Jaden McDaniels",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+     "date": "2026-12-06T17:27Z",
+     "return_date": "2026-12-06",
+     "value": 2.14,
+     "value_recent": 2.14,
+     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -43697,8 +43716,8 @@
    "id": "401937101",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "29.5 - 4th",
    "kickoff_utc": "2026-12-07T00:00Z",
    "away": "LAL",
    "home": "OKC",
@@ -43712,8 +43731,8 @@
    "home_record": "11-11",
    "away_split_record": "9-3",
    "home_split_record": "6-3",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 115,
+   "home_score": 113,
    "venue": "Paycom Center",
    "venue_city": "Oklahoma City, OK",
    "broadcast": "KSBI / Thunder App / Spectrum Sports Net / Spectrum Sports Net +",
@@ -52093,6 +52112,11 @@
      "value": 0.52
     },
     {
+     "player_id": "5159925",
+     "player_name": "Nikola Topic",
+     "value": 0.36
+    },
+    {
      "player_id": "4684208",
      "player_name": "Brooks Barnhizer",
      "value": 0.28
@@ -52156,6 +52180,20 @@
      "missed": 6
     },
     {
+     "player_id": "5159925",
+     "player_name": "Nikola Topic",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.36,
+     "value_recent": 0.36,
+     "missed": 7
+    },
+    {
      "player_id": "5061603",
      "player_name": "Thomas Sorber",
      "status": "Out",
@@ -52180,20 +52218,6 @@
      "value": 0.56,
      "value_recent": 0.6,
      "missed": 2
-    },
-    {
-     "player_id": "4702384",
-     "player_name": "Nique Clifford",
-     "status": "Probable",
-     "source": "official",
-     "reason": "G League - On Assignment",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.52,
-     "value_recent": 0.52,
-     "missed": 0
     },
     {
      "player_id": "4684208",
@@ -52387,8 +52411,8 @@
    "id": "401937102",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/6 - 9:00 PM EST",
+   "game_state": "live",
+   "status_detail": "6:44 - 1st",
    "kickoff_utc": "2026-12-07T02:00Z",
    "away": "SAC",
    "home": "DEN",
@@ -52402,8 +52426,8 @@
    "home_record": "11-9",
    "away_split_record": "1-7",
    "home_split_record": "4-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 10,
+   "home_score": 12,
    "venue": "Ball Arena",
    "venue_city": "Denver, CO",
    "broadcast": "",
@@ -56526,13 +56550,13 @@
      "value": 0.6
     },
     {
-     "player_id": "5107897",
-     "player_name": "Jonathan Mogbo",
+     "player_id": "4433174",
+     "player_name": "Dylan Cardwell",
      "value": 0.48
     },
     {
-     "player_id": "4433174",
-     "player_name": "Dylan Cardwell",
+     "player_id": "5107897",
+     "player_name": "Jonathan Mogbo",
      "value": 0.48
     },
     {
@@ -61063,7 +61087,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -61196,5 +61220,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-06T21:47:39+00:00"
+ "published_at_utc": "2026-12-07T02:19:35+00:00"
 }
