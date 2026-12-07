@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-06",
- "generated_at_utc": "2026-12-07T02:55:25+00:00",
+ "generated_at_utc": "2026-12-07T03:31:50+00:00",
  "data_through_utc": "2026-12-07T00:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -25097,7 +25097,7 @@
       "player_name": "Meleek Thomas",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 22.8,
       "ppg": 12.3,
       "height_in": 75.0,
@@ -26047,7 +26047,7 @@
      "reason": "Injury/Illness - Illness",
      "detail": "Illness",
      "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-     "date": "2026-12-06T22:12Z",
+     "date": "2026-12-07T03:09Z",
      "return_date": "2026-12-10",
      "value": 0.99,
      "value_recent": 0.99,
@@ -30077,7 +30077,7 @@
       "player_name": "Deandre Ayton",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 12.3,
       "ppg": 3.5,
       "height_in": 84.0,
@@ -30485,7 +30485,7 @@
      "reason": "Injury/Illness - Illness",
      "detail": "Illness",
      "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-     "date": "2026-12-06T17:18Z",
+     "date": "2026-12-07T03:10Z",
      "return_date": "2026-12-10",
      "value": 0.33,
      "value_recent": 0.33,
@@ -33623,7 +33623,7 @@
       "player_name": "OG Anunoby",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 34.1,
       "ppg": 16.2,
       "height_in": 79.0,
@@ -34677,6 +34677,11 @@
      "value": 0.45
     },
     {
+     "player_id": "4433225",
+     "player_name": "Tyler Kolek",
+     "value": 0.41
+    },
+    {
      "player_id": "2528426",
      "player_name": "Jordan Clarkson",
      "value": 0.41
@@ -34684,11 +34689,6 @@
     {
      "player_id": "5289900",
      "player_name": "Mohamed Diawara",
-     "value": 0.41
-    },
-    {
-     "player_id": "4433225",
-     "player_name": "Tyler Kolek",
      "value": 0.41
     },
     {
@@ -34706,7 +34706,7 @@
      "reason": "Injury/Illness - Right Hamstring Tightness",
      "detail": "Right Hamstring Soreness",
      "comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-     "date": "2026-12-06T21:31Z",
+     "date": "2026-12-07T03:10Z",
      "return_date": "2026-12-10",
      "value": 1.76,
      "value_recent": 1.95,
@@ -39135,13 +39135,13 @@
      "value": 0.42
     },
     {
-     "player_id": "4845363",
-     "player_name": "Cam Christie",
+     "player_id": "5105832",
+     "player_name": "Nick Martinelli",
      "value": 0.15
     },
     {
-     "player_id": "5105832",
-     "player_name": "Nick Martinelli",
+     "player_id": "4845363",
+     "player_name": "Cam Christie",
      "value": 0.15
     }
    ],
@@ -41819,7 +41819,7 @@
       "player_name": "Jaden McDaniels",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 33.7,
       "ppg": 17.9,
       "height_in": 81.0,
@@ -43509,7 +43509,7 @@
      "reason": "Injury/Illness - Illness",
      "detail": "Illness",
      "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-     "date": "2026-12-06T22:25Z",
+     "date": "2026-12-07T03:11Z",
      "return_date": "2026-12-10",
      "value": 2.14,
      "value_recent": 2.21,
@@ -52115,13 +52115,13 @@
      "value": 0.61
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
+     "player_id": "5105800",
+     "player_name": "Josh Dix",
      "value": 0.56
     },
     {
-     "player_id": "5105800",
-     "player_name": "Josh Dix",
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
      "value": 0.56
     },
     {
@@ -52415,8 +52415,8 @@
    "id": "401937102",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "9:35 - 3rd",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-07T02:00Z",
    "away": "SAC",
    "home": "DEN",
@@ -52426,12 +52426,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
    "away_color": "#5a2d81",
    "home_color": "#0e2240",
-   "away_record": "2-19",
-   "home_record": "11-9",
+   "away_record": "2-20",
+   "home_record": "12-9",
    "away_split_record": "1-7",
    "home_split_record": "4-4",
-   "away_score": 44,
-   "home_score": 60,
+   "away_score": 102,
+   "home_score": 115,
    "venue": "Ball Arena",
    "venue_city": "Denver, CO",
    "broadcast": "",
@@ -61091,7 +61091,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_45PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_10_30PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -61224,5 +61224,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-07T03:20:56+00:00"
+ "published_at_utc": "2026-12-07T11:56:17+00:00"
 }
