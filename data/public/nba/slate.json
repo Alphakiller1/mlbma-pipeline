@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-07",
- "generated_at_utc": "2026-12-07T14:16:45+00:00",
+ "generated_at_utc": "2026-12-07T15:23:26+00:00",
  "data_through_utc": "2026-12-07T02:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401937103",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/7 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-08T00:00Z",
    "away": "MIA",
    "home": "IND",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
    "away_color": "#98002e",
    "home_color": "#002d62",
-   "away_record": "14-7",
-   "home_record": "8-14",
+   "away_record": "14-8",
+   "home_record": "9-14",
    "away_split_record": "6-4",
    "home_split_record": "3-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 110,
+   "home_score": 138,
    "venue": "Gainbridge Fieldhouse",
    "venue_city": "Indianapolis, IN",
    "broadcast": "NBCSN / Peacock / DAZN IND",
@@ -8941,8 +8941,8 @@
    "id": "401937104",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/7 - 7:30 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-08T00:30Z",
    "away": "CHA",
    "home": "TOR",
@@ -8952,12 +8952,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
    "away_color": "#008ca8",
    "home_color": "#d91244",
-   "away_record": "5-15",
-   "home_record": "8-13",
+   "away_record": "5-16",
+   "home_record": "9-13",
    "away_split_record": "1-8",
    "home_split_record": "4-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 111,
+   "home_score": 117,
    "venue": "Scotiabank Arena",
    "venue_city": "Toronto, ON",
    "broadcast": "NBA League Pass",
@@ -17683,8 +17683,8 @@
    "id": "401937105",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/7 - 8:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-08T01:00Z",
    "away": "BKN",
    "home": "CHI",
@@ -17694,12 +17694,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
    "away_color": "#000000",
    "home_color": "#ce1141",
-   "away_record": "6-15",
-   "home_record": "8-13",
+   "away_record": "7-15",
+   "home_record": "8-14",
    "away_split_record": "5-8",
    "home_split_record": "4-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 118,
+   "home_score": 91,
    "venue": "United Center",
    "venue_city": "Chicago, IL",
    "broadcast": "DAZN (YES)",
@@ -21857,13 +21857,13 @@
      "value": 1.02
     },
     {
-     "player_id": "5175643",
-     "player_name": "Egor Demin",
+     "player_id": "5107173",
+     "player_name": "Danny Wolf",
      "value": 0.88
     },
     {
-     "player_id": "5107173",
-     "player_name": "Danny Wolf",
+     "player_id": "5175643",
+     "player_name": "Egor Demin",
      "value": 0.88
     },
     {
@@ -26545,8 +26545,8 @@
    "id": "401937106",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/7 - 8:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-08T01:00Z",
    "away": "GS",
    "home": "NO",
@@ -26556,12 +26556,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
    "away_color": "#fdb927",
    "home_color": "#0a2240",
-   "away_record": "11-10",
-   "home_record": "7-16",
+   "away_record": "12-10",
+   "home_record": "7-17",
    "away_split_record": "2-8",
    "home_split_record": "4-9",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 120,
+   "home_score": 119,
    "venue": "Smoothie King Center",
    "venue_city": "New Orleans, LA",
    "broadcast": "GCSEN / Pelicans.com",
@@ -30894,10 +30894,10 @@
      "status": "Out",
      "source": "official",
      "reason": "Injury/Illness - Left Knee Effusion / Swelling",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
+     "detail": "Left Knee",
+     "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+     "date": "2026-12-07T14:59Z",
+     "return_date": "2026-12-10",
      "value": 0.53,
      "value_recent": 0.55,
      "missed": 0
@@ -35128,13 +35128,13 @@
      "value": 1.01
     },
     {
-     "player_id": "4431675",
-     "player_name": "Trendon Watford",
+     "player_id": "5061589",
+     "player_name": "Yves Missi",
      "value": 0.77
     },
     {
-     "player_id": "5061589",
-     "player_name": "Yves Missi",
+     "player_id": "4431675",
+     "player_name": "Trendon Watford",
      "value": 0.77
     },
     {
@@ -35216,7 +35216,7 @@
      "detail": "Right Knee",
      "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
      "date": "2026-11-25T16:11Z",
-     "return_date": "2026-12-06",
+     "return_date": "2026-12-11",
      "value": 0.17,
      "value_recent": 0.0,
      "missed": 8
@@ -35438,7 +35438,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_15AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_10_15AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -35571,5 +35571,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-07T15:03:43+00:00"
+ "published_at_utc": "2026-12-08T04:57:34+00:00"
 }
