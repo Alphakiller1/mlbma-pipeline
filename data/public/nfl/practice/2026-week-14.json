@@ -1,0 +1,583 @@
+{
+  "schema": "chase-public-nfl-practice/1",
+  "sport": "nfl",
+  "season": 2026,
+  "week": 14,
+  "generated_at_utc": "2026-12-08T04:34:08.934598+00:00",
+  "teams": {
+    "MIN": {
+      "mylesprice": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-07"
+      },
+      "isaiahrodgers": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-07"
+      },
+      "andrewvanginkel": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-07"
+      },
+      "jordanaddison": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "blakecashman": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "christiandarrisaw": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "charlesdemmings": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "joehuber": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      }
+    },
+    "NE": {
+      "drakemaye": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-07"
+      },
+      "christianbarmore": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "carltondavis": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "demariodouglas": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "christianelliss": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "reggiegilliam": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "marcusjones": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "morganmoses": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "rhamondrestevenson": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      },
+      "charleswoods": {
+        "season": 2026,
+        "week": 14,
+        "source_url": "https://www.patriots.com/team/injury-report/week/REG-14",
+        "checked_at_utc": "2026-12-08T04:34:07.423206+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-07",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-08",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-09",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-07"
+      }
+    }
+  },
+  "warnings": [
+    "CIN practice report: No official club practice tables found",
+    "KC practice report: No official club practice tables found",
+    "CLE practice report: No official club practice tables found",
+    "ATL practice report: No official club practice tables found",
+    "DET practice report: No official club practice tables found",
+    "TEN practice report: No official club practice tables found",
+    "MIA practice report: No official club practice tables found",
+    "CHI practice report: No official club practice tables found",
+    "NYJ practice report: No official club practice tables found",
+    "DEN practice report: No official club practice tables found",
+    "PHI practice report: No official club practice tables found",
+    "IND practice report: No official club practice tables found",
+    "WSH practice report: No official club practice tables found",
+    "HOU practice report: No official club practice tables found",
+    "CAR practice report: No official club practice tables found",
+    "NO practice report: No official club practice tables found",
+    "BAL practice report: No official club practice tables found",
+    "TB practice report: No official club practice tables found",
+    "LV practice report: No official club practice tables found",
+    "LAC practice report: No official club practice tables found",
+    "SF practice report: No official club practice tables found",
+    "LAR practice report: No official club practice tables found",
+    "SEA practice report: No official club practice tables found",
+    "NYG practice report: No official club practice tables found",
+    "GB practice report: No official club practice tables found",
+    "BUF practice report: No official club practice tables found",
+    "JAX practice report: No official club practice tables found",
+    "PIT practice report: No official club practice tables found"
+  ]
+}
