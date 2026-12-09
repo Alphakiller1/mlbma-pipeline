@@ -3,11 +3,11 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-08",
- "generated_at_utc": "2026-12-08T07:19:12+00:00",
+ "generated_at_utc": "2026-12-08T23:51:11+00:00",
  "data_through_utc": "2026-12-08T01:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
-  "stats_nba_as_of": "2026-12-08T05:07:19+00:00",
+  "stats_nba_as_of": "2026-12-08T21:06:47+00:00",
   "aging_curve": [
    {
     "age": 19,
@@ -121,8 +121,8 @@
    "id": "401937079",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/8 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-09T00:00Z",
    "away": "BOS",
    "home": "ATL",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
    "away_color": "#008348",
    "home_color": "#c8102e",
-   "away_record": "15-8",
-   "home_record": "14-8",
+   "away_record": "16-8",
+   "home_record": "14-9",
    "away_split_record": "8-6",
    "home_split_record": "6-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 111,
+   "home_score": 97,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "Prime Video",
@@ -1620,7 +1620,7 @@
         "label": "Pick-And-Roll Roll Man Frequency",
         "value": 0.066,
         "better": "neutral",
-        "rank": 7,
+        "rank": 8,
         "of": 30,
         "format": "pct"
        },
@@ -1649,7 +1649,7 @@
         "label": "Post-Up Points Per Possession",
         "value": 1.0,
         "better": "high",
-        "rank": 12,
+        "rank": 11,
         "of": 30,
         "format": "num2"
        },
@@ -1670,7 +1670,7 @@
         "label": "Spot-Up Points Per Possession",
         "value": 1.064,
         "better": "high",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "num2"
        },
@@ -1691,7 +1691,7 @@
         "label": "Handoff Points Per Possession",
         "value": 0.935,
         "better": "high",
-        "rank": 11,
+        "rank": 9,
         "of": 30,
         "format": "num2"
        },
@@ -1704,7 +1704,7 @@
         "label": "Cut Frequency",
         "value": 0.067,
         "better": "neutral",
-        "rank": 15,
+        "rank": 14,
         "of": 30,
         "format": "pct"
        },
@@ -1746,7 +1746,7 @@
         "label": "Putbacks Frequency",
         "value": 0.056,
         "better": "neutral",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "pct"
        },
@@ -1840,7 +1840,7 @@
         "label": "Pick-And-Roll Ball Handler Points Per Possession Allowed",
         "value": 0.819,
         "better": "low",
-        "rank": 6,
+        "rank": 7,
         "of": 30,
         "format": "num2"
        },
@@ -1853,7 +1853,7 @@
         "label": "Pick-And-Roll Roll Man Frequency Faced",
         "value": 0.048,
         "better": "neutral",
-        "rank": 26,
+        "rank": 27,
         "of": 30,
         "format": "pct"
        },
@@ -1874,7 +1874,7 @@
         "label": "Post-Up Frequency Faced",
         "value": 0.028,
         "better": "neutral",
-        "rank": 21,
+        "rank": 20,
         "of": 30,
         "format": "pct"
        },
@@ -1882,7 +1882,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 0.884,
         "better": "low",
-        "rank": 9,
+        "rank": 8,
         "of": 30,
         "format": "num2"
        },
@@ -1966,7 +1966,7 @@
         "label": "Off Screen Points Per Possession Allowed",
         "value": 0.94,
         "better": "low",
-        "rank": 9,
+        "rank": 10,
         "of": 30,
         "format": "num2"
        },
@@ -1987,7 +1987,7 @@
         "label": "Putbacks Points Per Possession Allowed",
         "value": 1.06,
         "better": "low",
-        "rank": 12,
+        "rank": 13,
         "of": 30,
         "format": "num2"
        },
@@ -2078,7 +2078,7 @@
       "label": "Catch-And-Shoot Attempts",
       "value": 29.0,
       "better": "neutral",
-      "rank": 11,
+      "rank": 13,
       "of": 30,
       "format": "num"
      },
@@ -2118,7 +2118,7 @@
       "label": "Offensive Rebound Chance Conversion",
       "value": 0.459,
       "better": "high",
-      "rank": 19,
+      "rank": 21,
       "of": 30,
       "format": "pct"
      }
@@ -2624,7 +2624,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.302,
         "ppp": 0.994,
-        "percentile": 0.763,
+        "percentile": 0.766,
         "poss": 8.0
        },
        {
@@ -2632,7 +2632,7 @@
         "label": "Isolation",
         "freq": 0.2,
         "ppp": 0.868,
-        "percentile": 0.427,
+        "percentile": 0.432,
         "poss": 5.3
        },
        {
@@ -2640,7 +2640,7 @@
         "label": "Spot-Up",
         "freq": 0.092,
         "ppp": 1.061,
-        "percentile": 0.555,
+        "percentile": 0.556,
         "poss": 2.5
        },
        {
@@ -2648,7 +2648,7 @@
         "label": "Transition",
         "freq": 0.087,
         "ppp": 1.261,
-        "percentile": 0.724,
+        "percentile": 0.732,
         "poss": 2.3
        },
        {
@@ -2656,7 +2656,7 @@
         "label": "Post-Up",
         "freq": 0.081,
         "ppp": 1.023,
-        "percentile": 0.554,
+        "percentile": 0.538,
         "poss": 2.2
        }
       ],
@@ -2681,16 +2681,16 @@
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.507,
-        "normal_fg": 0.578,
-        "diff": -0.071,
+        "normal_fg": 0.577,
+        "diff": -0.07,
         "attempts_pg": 3.29
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.364,
-        "normal_fg": 0.333,
-        "diff": 0.031,
+        "normal_fg": 0.332,
+        "diff": 0.032,
         "attempts_pg": 5.62
        },
        {
@@ -2705,8 +2705,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.404,
-        "normal_fg": 0.443,
-        "diff": -0.039,
+        "normal_fg": 0.442,
+        "diff": -0.038,
         "attempts_pg": 9.43
        }
       ],
@@ -2817,7 +2817,7 @@
         "label": "Spot-Up",
         "freq": 0.346,
         "ppp": 1.04,
-        "percentile": 0.505,
+        "percentile": 0.51,
         "poss": 4.8
        },
        {
@@ -2825,7 +2825,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.225,
         "ppp": 0.738,
-        "percentile": 0.253,
+        "percentile": 0.255,
         "poss": 3.1
        },
        {
@@ -2833,7 +2833,7 @@
         "label": "Transition",
         "freq": 0.125,
         "ppp": 0.833,
-        "percentile": 0.107,
+        "percentile": 0.103,
         "poss": 1.7
        },
        {
@@ -2841,7 +2841,7 @@
         "label": "Handoff",
         "freq": 0.111,
         "ppp": 0.969,
-        "percentile": 0.667,
+        "percentile": 0.677,
         "poss": 1.5
        },
        {
@@ -2849,7 +2849,7 @@
         "label": "Miscellaneous",
         "freq": 0.062,
         "ppp": 0.944,
-        "percentile": 0.913,
+        "percentile": 0.91,
         "poss": 0.9
        }
       ],
@@ -2866,16 +2866,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.683,
-        "normal_fg": 0.626,
-        "diff": 0.057,
+        "normal_fg": 0.625,
+        "diff": 0.058,
         "attempts_pg": 2.73
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.589,
-        "normal_fg": 0.578,
-        "diff": 0.011,
+        "normal_fg": 0.575,
+        "diff": 0.014,
         "attempts_pg": 4.32
        },
        {
@@ -2898,8 +2898,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.411,
-        "normal_fg": 0.444,
-        "diff": -0.033,
+        "normal_fg": 0.442,
+        "diff": -0.031,
         "attempts_pg": 11.5
        }
       ],
@@ -3010,7 +3010,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.251,
         "ppp": 1.0,
-        "percentile": 0.808,
+        "percentile": 0.81,
         "poss": 3.4
        },
        {
@@ -3018,7 +3018,7 @@
         "label": "Spot-Up",
         "freq": 0.227,
         "ppp": 0.896,
-        "percentile": 0.261,
+        "percentile": 0.254,
         "poss": 3.0
        },
        {
@@ -3026,7 +3026,7 @@
         "label": "Transition",
         "freq": 0.159,
         "ppp": 0.809,
-        "percentile": 0.087,
+        "percentile": 0.09,
         "poss": 2.1
        },
        {
@@ -3034,7 +3034,7 @@
         "label": "Isolation",
         "freq": 0.139,
         "ppp": 1.171,
-        "percentile": 0.872,
+        "percentile": 0.881,
         "poss": 1.9
        },
        {
@@ -3042,7 +3042,7 @@
         "label": "Handoff",
         "freq": 0.095,
         "ppp": 0.964,
-        "percentile": 0.634,
+        "percentile": 0.653,
         "poss": 1.3
        }
       ],
@@ -3059,16 +3059,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.632,
-        "normal_fg": 0.66,
-        "diff": -0.028,
+        "normal_fg": 0.657,
+        "diff": -0.025,
         "attempts_pg": 1.65
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.545,
-        "normal_fg": 0.595,
-        "diff": -0.05,
+        "normal_fg": 0.593,
+        "diff": -0.048,
         "attempts_pg": 2.39
        },
        {
@@ -3091,8 +3091,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.402,
-        "normal_fg": 0.446,
-        "diff": -0.044,
+        "normal_fg": 0.445,
+        "diff": -0.043,
         "attempts_pg": 8.22
        }
       ],
@@ -3203,7 +3203,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.263,
         "ppp": 0.879,
-        "percentile": 0.548,
+        "percentile": 0.559,
         "poss": 5.1
        },
        {
@@ -3211,7 +3211,7 @@
         "label": "Spot-Up",
         "freq": 0.171,
         "ppp": 1.068,
-        "percentile": 0.568,
+        "percentile": 0.566,
         "poss": 3.3
        },
        {
@@ -3219,7 +3219,7 @@
         "label": "Isolation",
         "freq": 0.121,
         "ppp": 0.619,
-        "percentile": 0.06,
+        "percentile": 0.059,
         "poss": 2.3
        },
        {
@@ -3227,7 +3227,7 @@
         "label": "Transition",
         "freq": 0.09,
         "ppp": 1.194,
-        "percentile": 0.621,
+        "percentile": 0.623,
         "poss": 1.7
        },
        {
@@ -3235,7 +3235,7 @@
         "label": "Handoff",
         "freq": 0.084,
         "ppp": 1.0,
-        "percentile": 0.743,
+        "percentile": 0.744,
         "poss": 1.6
        }
       ],
@@ -3252,16 +3252,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.672,
-        "normal_fg": 0.629,
-        "diff": 0.043,
+        "normal_fg": 0.628,
+        "diff": 0.044,
         "attempts_pg": 3.21
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.662,
-        "normal_fg": 0.577,
-        "diff": 0.085,
+        "normal_fg": 0.576,
+        "diff": 0.086,
         "attempts_pg": 3.89
        },
        {
@@ -3284,8 +3284,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.45,
-        "normal_fg": 0.459,
-        "diff": -0.009,
+        "normal_fg": 0.457,
+        "diff": -0.007,
         "attempts_pg": 11.11
        }
       ],
@@ -3396,7 +3396,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.255,
         "ppp": 1.018,
-        "percentile": 0.41,
+        "percentile": 0.403,
         "poss": 2.6
        },
        {
@@ -3412,7 +3412,7 @@
         "label": "Putbacks",
         "freq": 0.167,
         "ppp": 1.083,
-        "percentile": 0.47,
+        "percentile": 0.482,
         "poss": 1.7
        },
        {
@@ -3420,7 +3420,7 @@
         "label": "Miscellaneous",
         "freq": 0.134,
         "ppp": 0.414,
-        "percentile": 0.339,
+        "percentile": 0.34,
         "poss": 1.4
        },
        {
@@ -3428,7 +3428,7 @@
         "label": "Transition",
         "freq": 0.093,
         "ppp": 1.25,
-        "percentile": 0.713,
+        "percentile": 0.721,
         "poss": 1.0
        }
       ],
@@ -3445,16 +3445,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.484,
-        "normal_fg": 0.623,
-        "diff": -0.139,
+        "normal_fg": 0.622,
+        "diff": -0.138,
         "attempts_pg": 4.14
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.482,
-        "normal_fg": 0.585,
-        "diff": -0.103,
+        "normal_fg": 0.584,
+        "diff": -0.102,
         "attempts_pg": 5.18
        },
        {
@@ -3469,16 +3469,16 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.301,
-        "normal_fg": 0.332,
-        "diff": -0.031,
+        "normal_fg": 0.333,
+        "diff": -0.032,
         "attempts_pg": 3.32
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.432,
-        "normal_fg": 0.468,
-        "diff": -0.036,
+        "normal_fg": 0.467,
+        "diff": -0.035,
         "attempts_pg": 10.41
        }
       ],
@@ -3589,7 +3589,7 @@
         "label": "Spot-Up",
         "freq": 0.469,
         "ppp": 1.232,
-        "percentile": 0.835,
+        "percentile": 0.833,
         "poss": 3.1
        },
        {
@@ -3597,7 +3597,7 @@
         "label": "Transition",
         "freq": 0.218,
         "ppp": 1.344,
-        "percentile": 0.845,
+        "percentile": 0.856,
         "poss": 1.5
        },
        {
@@ -3630,32 +3630,32 @@
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.582,
-        "normal_fg": 0.593,
-        "diff": -0.011,
+        "normal_fg": 0.591,
+        "diff": -0.009,
         "attempts_pg": 2.39
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.337,
-        "normal_fg": 0.361,
-        "diff": -0.024,
+        "normal_fg": 0.36,
+        "diff": -0.023,
         "attempts_pg": 3.87
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.325,
-        "normal_fg": 0.36,
-        "diff": -0.035,
+        "normal_fg": 0.359,
+        "diff": -0.034,
         "attempts_pg": 3.48
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.445,
-        "normal_fg": 0.449,
-        "diff": -0.004,
+        "normal_fg": 0.448,
+        "diff": -0.003,
         "attempts_pg": 6.74
        }
       ],
@@ -3774,7 +3774,7 @@
         "label": "Transition",
         "freq": 0.237,
         "ppp": 1.182,
-        "percentile": 0.593,
+        "percentile": 0.603,
         "poss": 1.5
        },
        {
@@ -3782,7 +3782,7 @@
         "label": "Handoff",
         "freq": 0.086,
         "ppp": 0.583,
-        "percentile": 0.107,
+        "percentile": 0.114,
         "poss": 0.5
        },
        {
@@ -3790,7 +3790,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.072,
         "ppp": 0.7,
-        "percentile": 0.21,
+        "percentile": 0.213,
         "poss": 0.5
        },
        {
@@ -3798,7 +3798,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.072,
         "ppp": 0.9,
-        "percentile": 0.284,
+        "percentile": 0.282,
         "poss": 0.5
        }
       ],
@@ -3815,16 +3815,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.692,
-        "normal_fg": 0.608,
-        "diff": 0.084,
+        "normal_fg": 0.609,
+        "diff": 0.083,
         "attempts_pg": 1.7
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.691,
-        "normal_fg": 0.566,
-        "diff": 0.125,
+        "normal_fg": 0.564,
+        "diff": 0.127,
         "attempts_pg": 2.39
        },
        {
@@ -3952,7 +3952,7 @@
         "label": "Spot-Up",
         "freq": 0.434,
         "ppp": 0.837,
-        "percentile": 0.197,
+        "percentile": 0.193,
         "poss": 2.0
        },
        {
@@ -3960,7 +3960,7 @@
         "label": "Transition",
         "freq": 0.192,
         "ppp": 0.947,
-        "percentile": 0.221,
+        "percentile": 0.213,
         "poss": 0.9
        },
        {
@@ -3968,7 +3968,7 @@
         "label": "Miscellaneous",
         "freq": 0.111,
         "ppp": 0.545,
-        "percentile": 0.525,
+        "percentile": 0.519,
         "poss": 0.5
        }
       ],
@@ -3993,32 +3993,32 @@
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.545,
-        "normal_fg": 0.588,
-        "diff": -0.043,
+        "normal_fg": 0.586,
+        "diff": -0.041,
         "attempts_pg": 1.5
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.372,
-        "normal_fg": 0.344,
-        "diff": 0.028,
+        "normal_fg": 0.347,
+        "diff": 0.025,
         "attempts_pg": 3.55
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.408,
-        "normal_fg": 0.339,
-        "diff": 0.069,
+        "normal_fg": 0.342,
+        "diff": 0.066,
         "attempts_pg": 3.23
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.43,
-        "normal_fg": 0.443,
-        "diff": -0.013,
+        "normal_fg": 0.445,
+        "diff": -0.015,
         "attempts_pg": 5.5
        }
       ],
@@ -4120,7 +4120,7 @@
         "label": "Spot-Up",
         "freq": 0.467,
         "ppp": 0.791,
-        "percentile": 0.165,
+        "percentile": 0.161,
         "poss": 2.2
        },
        {
@@ -4128,7 +4128,7 @@
         "label": "Transition",
         "freq": 0.174,
         "ppp": 1.438,
-        "percentile": 0.919,
+        "percentile": 0.92,
         "poss": 0.8
        }
       ],
@@ -4145,40 +4145,40 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.7,
-        "normal_fg": 0.632,
-        "diff": 0.068,
+        "normal_fg": 0.629,
+        "diff": 0.071,
         "attempts_pg": 1.0
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.552,
-        "normal_fg": 0.575,
-        "diff": -0.023,
+        "normal_fg": 0.572,
+        "diff": -0.02,
         "attempts_pg": 1.45
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.393,
-        "normal_fg": 0.361,
-        "diff": 0.032,
+        "normal_fg": 0.362,
+        "diff": 0.031,
         "attempts_pg": 3.05
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.38,
-        "normal_fg": 0.359,
-        "diff": 0.021,
+        "normal_fg": 0.36,
+        "diff": 0.02,
         "attempts_pg": 2.5
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.448,
-        "normal_fg": 0.45,
-        "diff": -0.002,
+        "normal_fg": 0.449,
+        "diff": -0.001,
         "attempts_pg": 5.25
        }
       ],
@@ -5874,7 +5874,7 @@
         "label": "Pick-And-Roll Ball Handler Points Per Possession",
         "value": 0.853,
         "better": "high",
-        "rank": 17,
+        "rank": 18,
         "of": 30,
         "format": "num2"
        },
@@ -6013,7 +6013,7 @@
         "label": "Putbacks Frequency",
         "value": 0.056,
         "better": "neutral",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "pct"
        },
@@ -6021,7 +6021,7 @@
         "label": "Putbacks Points Per Possession",
         "value": 0.993,
         "better": "high",
-        "rank": 23,
+        "rank": 22,
         "of": 30,
         "format": "num2"
        },
@@ -6034,7 +6034,7 @@
         "label": "Miscellaneous Frequency",
         "value": 0.058,
         "better": "neutral",
-        "rank": 21,
+        "rank": 22,
         "of": 30,
         "format": "pct"
        },
@@ -6057,7 +6057,7 @@
         "label": "Isolation Frequency Faced",
         "value": 0.07,
         "better": "neutral",
-        "rank": 10,
+        "rank": 11,
         "of": 30,
         "format": "pct"
        },
@@ -6149,7 +6149,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 0.991,
         "better": "low",
-        "rank": 21,
+        "rank": 20,
         "of": 30,
         "format": "num2"
        },
@@ -6162,7 +6162,7 @@
         "label": "Spot-Up Frequency Faced",
         "value": 0.234,
         "better": "neutral",
-        "rank": 18,
+        "rank": 19,
         "of": 30,
         "format": "pct"
        },
@@ -6183,7 +6183,7 @@
         "label": "Handoff Frequency Faced",
         "value": 0.051,
         "better": "neutral",
-        "rank": 12,
+        "rank": 11,
         "of": 30,
         "format": "pct"
        },
@@ -6246,7 +6246,7 @@
         "label": "Putbacks Frequency Faced",
         "value": 0.05,
         "better": "neutral",
-        "rank": 22,
+        "rank": 23,
         "of": 30,
         "format": "pct"
        },
@@ -6254,7 +6254,7 @@
         "label": "Putbacks Points Per Possession Allowed",
         "value": 1.242,
         "better": "low",
-        "rank": 30,
+        "rank": 29,
         "of": 30,
         "format": "num2"
        },
@@ -6267,7 +6267,7 @@
         "label": "Miscellaneous Frequency Faced",
         "value": 0.071,
         "better": "neutral",
-        "rank": 7,
+        "rank": 8,
         "of": 30,
         "format": "pct"
        },
@@ -6345,7 +6345,7 @@
       "label": "Catch-And-Shoot Attempts",
       "value": 32.5,
       "better": "neutral",
-      "rank": 1,
+      "rank": 3,
       "of": 30,
       "format": "num"
      },
@@ -6361,7 +6361,7 @@
       "label": "Pull-Up Attempts",
       "value": 18.8,
       "better": "neutral",
-      "rank": 21,
+      "rank": 23,
       "of": 30,
       "format": "num"
      },
@@ -6369,7 +6369,7 @@
       "label": "Pull-Up eFG%",
       "value": 0.425,
       "better": "high",
-      "rank": 25,
+      "rank": 26,
       "of": 30,
       "format": "pct"
      },
@@ -6724,7 +6724,7 @@
       },
       "roll_allowed": {
        "label": "Roll-Man Looks Allowed",
-       "percentile": 69.0,
+       "percentile": 72.4,
        "value": 0.062
       },
       "mid_funnel": {
@@ -6774,7 +6774,7 @@
       {
        "scheme": "Aggressive On The Ball (Hedge/Blitz)",
        "strength": "strong",
-       "score": 89.7,
+       "score": 90.8,
        "evidence": [
         {
          "label": "Pick-And-Roll Pressure (Ball-Handler Turnovers Forced)",
@@ -6782,7 +6782,7 @@
         },
         {
          "label": "Roll-Man Looks Allowed",
-         "percentile": 69.0
+         "percentile": 72.4
         }
        ],
        "note": "Ball handlers are pressured into turnovers; the roll man is the release valve."
@@ -6899,7 +6899,7 @@
         "label": "Spot-Up",
         "freq": 0.305,
         "ppp": 0.776,
-        "percentile": 0.145,
+        "percentile": 0.141,
         "poss": 3.2
        },
        {
@@ -6907,7 +6907,7 @@
         "label": "Transition",
         "freq": 0.195,
         "ppp": 1.0,
-        "percentile": 0.287,
+        "percentile": 0.293,
         "poss": 2.0
        },
        {
@@ -6915,7 +6915,7 @@
         "label": "Cut",
         "freq": 0.155,
         "ppp": 1.029,
-        "percentile": 0.144,
+        "percentile": 0.138,
         "poss": 1.6
        },
        {
@@ -6923,7 +6923,7 @@
         "label": "Putbacks",
         "freq": 0.118,
         "ppp": 0.808,
-        "percentile": 0.128,
+        "percentile": 0.13,
         "poss": 1.2
        },
        {
@@ -6931,7 +6931,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.077,
         "ppp": 1.588,
-        "percentile": 0.949,
+        "percentile": 0.95,
         "poss": 0.8
        }
       ],
@@ -6948,16 +6948,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.711,
-        "normal_fg": 0.637,
-        "diff": 0.074,
+        "normal_fg": 0.636,
+        "diff": 0.075,
         "attempts_pg": 3.45
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.618,
-        "normal_fg": 0.581,
-        "diff": 0.037,
+        "normal_fg": 0.58,
+        "diff": 0.038,
         "attempts_pg": 4.64
        },
        {
@@ -6972,8 +6972,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.295,
-        "normal_fg": 0.357,
-        "diff": -0.062,
+        "normal_fg": 0.358,
+        "diff": -0.063,
         "attempts_pg": 5.09
        },
        {
@@ -7083,7 +7083,7 @@
         "label": "Transition",
         "freq": 0.227,
         "ppp": 0.969,
-        "percentile": 0.248,
+        "percentile": 0.253,
         "poss": 4.6
        },
        {
@@ -7091,7 +7091,7 @@
         "label": "Spot-Up",
         "freq": 0.22,
         "ppp": 1.277,
-        "percentile": 0.874,
+        "percentile": 0.865,
         "poss": 4.5
        },
        {
@@ -7099,7 +7099,7 @@
         "label": "Off Screen",
         "freq": 0.145,
         "ppp": 0.919,
-        "percentile": 0.348,
+        "percentile": 0.337,
         "poss": 3.0
        },
        {
@@ -7115,7 +7115,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.124,
         "ppp": 0.774,
-        "percentile": 0.306,
+        "percentile": 0.298,
         "poss": 2.5
        }
       ],
@@ -7132,32 +7132,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.846,
-        "normal_fg": 0.651,
-        "diff": 0.195,
+        "normal_fg": 0.649,
+        "diff": 0.197,
         "attempts_pg": 2.95
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.706,
-        "normal_fg": 0.603,
-        "diff": 0.103,
+        "normal_fg": 0.601,
+        "diff": 0.105,
         "attempts_pg": 3.86
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.33,
-        "normal_fg": 0.356,
-        "diff": -0.026,
+        "normal_fg": 0.357,
+        "diff": -0.027,
         "attempts_pg": 4.14
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.316,
-        "normal_fg": 0.352,
-        "diff": -0.036,
+        "normal_fg": 0.353,
+        "diff": -0.037,
         "attempts_pg": 3.59
        },
        {
@@ -7269,7 +7269,7 @@
         "label": "Spot-Up",
         "freq": 0.305,
         "ppp": 0.988,
-        "percentile": 0.413,
+        "percentile": 0.405,
         "poss": 4.0
        },
        {
@@ -7277,7 +7277,7 @@
         "label": "Transition",
         "freq": 0.215,
         "ppp": 1.0,
-        "percentile": 0.287,
+        "percentile": 0.293,
         "poss": 2.8
        },
        {
@@ -7285,7 +7285,7 @@
         "label": "Cut",
         "freq": 0.105,
         "ppp": 1.552,
-        "percentile": 0.879,
+        "percentile": 0.885,
         "poss": 1.4
        },
        {
@@ -7293,7 +7293,7 @@
         "label": "Miscellaneous",
         "freq": 0.095,
         "ppp": 0.538,
-        "percentile": 0.511,
+        "percentile": 0.503,
         "poss": 1.2
        },
        {
@@ -7301,7 +7301,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.08,
         "ppp": 1.455,
-        "percentile": 0.889,
+        "percentile": 0.891,
         "poss": 1.0
        }
       ],
@@ -7318,32 +7318,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.62,
-        "normal_fg": 0.658,
-        "diff": -0.038,
+        "normal_fg": 0.657,
+        "diff": -0.037,
         "attempts_pg": 5.86
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.554,
-        "normal_fg": 0.614,
-        "diff": -0.06,
+        "normal_fg": 0.613,
+        "diff": -0.059,
         "attempts_pg": 7.14
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.333,
-        "normal_fg": 0.361,
-        "diff": -0.028,
+        "normal_fg": 0.362,
+        "diff": -0.029,
         "attempts_pg": 5.32
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.305,
-        "normal_fg": 0.353,
-        "diff": -0.048,
+        "normal_fg": 0.354,
+        "diff": -0.049,
         "attempts_pg": 4.32
        },
        {
@@ -7470,7 +7470,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.194,
         "ppp": 0.776,
-        "percentile": 0.317,
+        "percentile": 0.314,
         "poss": 4.2
        },
        {
@@ -7478,7 +7478,7 @@
         "label": "Spot-Up",
         "freq": 0.145,
         "ppp": 0.842,
-        "percentile": 0.2,
+        "percentile": 0.196,
         "poss": 3.2
        },
        {
@@ -7494,7 +7494,7 @@
         "label": "Isolation",
         "freq": 0.071,
         "ppp": 0.643,
-        "percentile": 0.085,
+        "percentile": 0.076,
         "poss": 1.6
        }
       ],
@@ -7511,32 +7511,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.729,
-        "normal_fg": 0.667,
-        "diff": 0.062,
+        "normal_fg": 0.665,
+        "diff": 0.064,
         "attempts_pg": 4.47
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.657,
-        "normal_fg": 0.616,
-        "diff": 0.041,
+        "normal_fg": 0.614,
+        "diff": 0.043,
         "attempts_pg": 5.53
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.388,
-        "normal_fg": 0.349,
-        "diff": 0.039,
+        "normal_fg": 0.35,
+        "diff": 0.038,
         "attempts_pg": 5.16
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.382,
-        "normal_fg": 0.344,
-        "diff": 0.038,
+        "normal_fg": 0.345,
+        "diff": 0.037,
         "attempts_pg": 4.68
        },
        {
@@ -7646,7 +7646,7 @@
         "label": "Spot-Up",
         "freq": 0.256,
         "ppp": 1.197,
-        "percentile": 0.794,
+        "percentile": 0.788,
         "poss": 3.4
        },
        {
@@ -7654,7 +7654,7 @@
         "label": "Transition",
         "freq": 0.206,
         "ppp": 1.175,
-        "percentile": 0.574,
+        "percentile": 0.587,
         "poss": 2.7
        },
        {
@@ -7662,7 +7662,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.159,
         "ppp": 0.682,
-        "percentile": 0.188,
+        "percentile": 0.191,
         "poss": 2.1
        },
        {
@@ -7670,7 +7670,7 @@
         "label": "Handoff",
         "freq": 0.137,
         "ppp": 0.868,
-        "percentile": 0.455,
+        "percentile": 0.452,
         "poss": 1.8
        },
        {
@@ -7695,16 +7695,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.596,
-        "normal_fg": 0.643,
-        "diff": -0.047,
+        "normal_fg": 0.642,
+        "diff": -0.046,
         "attempts_pg": 2.36
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.534,
-        "normal_fg": 0.582,
-        "diff": -0.048,
+        "normal_fg": 0.579,
+        "diff": -0.045,
         "attempts_pg": 3.32
        },
        {
@@ -7719,8 +7719,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.351,
-        "normal_fg": 0.346,
-        "diff": 0.005,
+        "normal_fg": 0.347,
+        "diff": 0.004,
         "attempts_pg": 4.27
        },
        {
@@ -7839,7 +7839,7 @@
         "label": "Spot-Up",
         "freq": 0.43,
         "ppp": 0.874,
-        "percentile": 0.239,
+        "percentile": 0.238,
         "poss": 4.5
        },
        {
@@ -7855,7 +7855,7 @@
         "label": "Cut",
         "freq": 0.054,
         "ppp": 1.083,
-        "percentile": 0.181,
+        "percentile": 0.187,
         "poss": 0.6
        },
        {
@@ -7863,7 +7863,7 @@
         "label": "Off Screen",
         "freq": 0.05,
         "ppp": 1.0,
-        "percentile": 0.452,
+        "percentile": 0.458,
         "poss": 0.5
        }
       ],
@@ -7880,32 +7880,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.696,
-        "normal_fg": 0.646,
-        "diff": 0.05,
+        "normal_fg": 0.645,
+        "diff": 0.051,
         "attempts_pg": 2.09
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.702,
-        "normal_fg": 0.593,
-        "diff": 0.109,
+        "normal_fg": 0.592,
+        "diff": 0.11,
         "attempts_pg": 2.59
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.358,
-        "normal_fg": 0.362,
-        "diff": -0.004,
+        "normal_fg": 0.363,
+        "diff": -0.005,
         "attempts_pg": 4.95
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.327,
-        "normal_fg": 0.354,
-        "diff": -0.027,
+        "normal_fg": 0.356,
+        "diff": -0.029,
         "attempts_pg": 4.45
        },
        {
@@ -8024,7 +8024,7 @@
         "label": "Transition",
         "freq": 0.289,
         "ppp": 0.818,
-        "percentile": 0.104,
+        "percentile": 0.1,
         "poss": 2.6
        },
        {
@@ -8032,7 +8032,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.289,
         "ppp": 0.659,
-        "percentile": 0.167,
+        "percentile": 0.165,
         "poss": 2.6
        },
        {
@@ -8040,7 +8040,7 @@
         "label": "Spot-Up",
         "freq": 0.178,
         "ppp": 1.111,
-        "percentile": 0.649,
+        "percentile": 0.653,
         "poss": 1.6
        }
       ],
@@ -8057,16 +8057,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.643,
-        "normal_fg": 0.632,
-        "diff": 0.011,
+        "normal_fg": 0.63,
+        "diff": 0.013,
         "attempts_pg": 2.33
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.623,
-        "normal_fg": 0.579,
-        "diff": 0.044,
+        "normal_fg": 0.576,
+        "diff": 0.047,
         "attempts_pg": 2.94
        },
        {
@@ -8089,8 +8089,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.475,
-        "normal_fg": 0.453,
-        "diff": 0.022,
+        "normal_fg": 0.452,
+        "diff": 0.023,
         "attempts_pg": 6.56
        }
       ],
@@ -8201,7 +8201,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.305,
         "ppp": 1.078,
-        "percentile": 0.898,
+        "percentile": 0.894,
         "poss": 4.6
        },
        {
@@ -8209,7 +8209,7 @@
         "label": "Transition",
         "freq": 0.19,
         "ppp": 0.85,
-        "percentile": 0.117,
+        "percentile": 0.113,
         "poss": 2.9
        },
        {
@@ -8217,7 +8217,7 @@
         "label": "Spot-Up",
         "freq": 0.157,
         "ppp": 1.242,
-        "percentile": 0.852,
+        "percentile": 0.846,
         "poss": 2.4
        },
        {
@@ -8225,7 +8225,7 @@
         "label": "Handoff",
         "freq": 0.1,
         "ppp": 1.0,
-        "percentile": 0.743,
+        "percentile": 0.744,
         "poss": 1.5
        },
        {
@@ -8250,16 +8250,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.654,
-        "normal_fg": 0.578,
-        "diff": 0.076,
+        "normal_fg": 0.577,
+        "diff": 0.077,
         "attempts_pg": 1.86
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.526,
-        "normal_fg": 0.538,
-        "diff": -0.012,
+        "normal_fg": 0.535,
+        "diff": -0.009,
         "attempts_pg": 2.71
        },
        {
@@ -8274,8 +8274,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.405,
-        "normal_fg": 0.355,
-        "diff": 0.05,
+        "normal_fg": 0.356,
+        "diff": 0.049,
         "attempts_pg": 5.29
        },
        {
@@ -8378,7 +8378,7 @@
         "label": "Spot-Up",
         "freq": 0.301,
         "ppp": 1.182,
-        "percentile": 0.767,
+        "percentile": 0.768,
         "poss": 1.5
        },
        {
@@ -8386,7 +8386,7 @@
         "label": "Transition",
         "freq": 0.219,
         "ppp": 1.188,
-        "percentile": 0.603,
+        "percentile": 0.612,
         "poss": 1.1
        },
        {
@@ -8394,7 +8394,7 @@
         "label": "Cut",
         "freq": 0.164,
         "ppp": 1.083,
-        "percentile": 0.181,
+        "percentile": 0.187,
         "poss": 0.8
        },
        {
@@ -8402,7 +8402,7 @@
         "label": "Putbacks",
         "freq": 0.164,
         "ppp": 0.917,
-        "percentile": 0.258,
+        "percentile": 0.27,
         "poss": 0.8
        }
       ],
@@ -8419,24 +8419,24 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.54,
-        "normal_fg": 0.635,
-        "diff": -0.095,
+        "normal_fg": 0.634,
+        "diff": -0.094,
         "attempts_pg": 3.33
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.532,
-        "normal_fg": 0.597,
-        "diff": -0.065,
+        "normal_fg": 0.596,
+        "diff": -0.064,
         "attempts_pg": 4.13
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.375,
-        "normal_fg": 0.35,
-        "diff": 0.025,
+        "normal_fg": 0.351,
+        "diff": 0.024,
         "attempts_pg": 2.67
        },
        {
@@ -8451,8 +8451,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.461,
-        "normal_fg": 0.465,
-        "diff": -0.004,
+        "normal_fg": 0.464,
+        "diff": -0.003,
         "attempts_pg": 7.67
        }
       ],
@@ -8755,6 +8755,18 @@
      "date": "2026-09-21T19:50Z",
      "return_date": "2027-07-01",
      "value": null
+    },
+    {
+     "player_id": "4684443",
+     "player_name": "Rafael Castro",
+     "status": "Out",
+     "source": "official",
+     "reason": "Coach's Decision",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": null
     }
    ],
    "away_x_factor": {
@@ -8934,8 +8946,8 @@
    "id": "401937080",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/8 - 9:30 PM EST",
+   "game_state": "live",
+   "status_detail": "1:33 - 3rd",
    "kickoff_utc": "2026-12-09T02:30Z",
    "away": "SA",
    "home": "MEM",
@@ -8949,8 +8961,8 @@
    "home_record": "16-8",
    "away_split_record": "9-2",
    "home_split_record": "5-5",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 84,
+   "home_score": 68,
    "venue": "FedExForum",
    "venue_city": "Memphis, TN",
    "broadcast": "Prime Video",
@@ -10462,7 +10474,7 @@
         "label": "Post-Up Points Per Possession",
         "value": 1.015,
         "better": "high",
-        "rank": 11,
+        "rank": 10,
         "of": 30,
         "format": "num2"
        },
@@ -10483,7 +10495,7 @@
         "label": "Spot-Up Points Per Possession",
         "value": 1.033,
         "better": "high",
-        "rank": 15,
+        "rank": 16,
         "of": 30,
         "format": "num2"
        },
@@ -10737,7 +10749,7 @@
         "label": "Handoff Points Per Possession Allowed",
         "value": 0.879,
         "better": "low",
-        "rank": 15,
+        "rank": 14,
         "of": 30,
         "format": "num2"
        },
@@ -10750,7 +10762,7 @@
         "label": "Cut Frequency Faced",
         "value": 0.074,
         "better": "neutral",
-        "rank": 7,
+        "rank": 6,
         "of": 30,
         "format": "pct"
        },
@@ -10771,7 +10783,7 @@
         "label": "Off Screen Frequency Faced",
         "value": 0.031,
         "better": "neutral",
-        "rank": 24,
+        "rank": 23,
         "of": 30,
         "format": "pct"
        },
@@ -10835,7 +10847,7 @@
       "label": "Average Speed (mph)",
       "value": 4.42,
       "better": "neutral",
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "format": "num2"
      },
@@ -10875,7 +10887,7 @@
       "label": "FG% On Drives",
       "value": 0.501,
       "better": "high",
-      "rank": 14,
+      "rank": 13,
       "of": 30,
       "format": "pct"
      },
@@ -10891,7 +10903,7 @@
       "label": "Catch-And-Shoot Attempts",
       "value": 32.2,
       "better": "neutral",
-      "rank": 2,
+      "rank": 4,
       "of": 30,
       "format": "num"
      },
@@ -10907,7 +10919,7 @@
       "label": "Pull-Up Attempts",
       "value": 17.3,
       "better": "neutral",
-      "rank": 27,
+      "rank": 28,
       "of": 30,
       "format": "num"
      },
@@ -10915,7 +10927,7 @@
       "label": "Pull-Up eFG%",
       "value": 0.415,
       "better": "high",
-      "rank": 27,
+      "rank": 29,
       "of": 30,
       "format": "pct"
      },
@@ -11217,7 +11229,7 @@
       },
       "rim_protection": {
        "label": "Rim Protection (Opponent FG% Within 3 Ft, Inverted)",
-       "percentile": 79.3,
+       "percentile": 82.8,
        "value": 0.658
       },
       "iso_faced": {
@@ -11238,6 +11250,22 @@
      },
      "reads": [
       {
+       "scheme": "Elite Rim Protection",
+       "strength": "clear",
+       "score": 82.8,
+       "evidence": [
+        {
+         "label": "Rim Protection (Opponent FG% Within 3 Ft, Inverted)",
+         "percentile": 82.8
+        },
+        {
+         "label": "Opponents Kept Off The Rim",
+         "percentile": 65.5
+        }
+       ],
+       "note": "Opponents finish poorly at the rim against this defense."
+      },
+      {
        "scheme": "Drop Coverage",
        "strength": "clear",
        "score": 79.3,
@@ -11256,22 +11284,6 @@
         }
        ],
        "note": "Ball handlers are kept in front and conceded the mid-range while the rim is protected."
-      },
-      {
-       "scheme": "Elite Rim Protection",
-       "strength": "clear",
-       "score": 79.3,
-       "evidence": [
-        {
-         "label": "Rim Protection (Opponent FG% Within 3 Ft, Inverted)",
-         "percentile": 79.3
-        },
-        {
-         "label": "Opponents Kept Off The Rim",
-         "percentile": 65.5
-        }
-       ],
-       "note": "Opponents finish poorly at the rim against this defense."
       }
      ],
      "measured_under": "Mitch Johnson",
@@ -11385,7 +11397,7 @@
         "label": "Spot-Up",
         "freq": 0.286,
         "ppp": 1.079,
-        "percentile": 0.597,
+        "percentile": 0.598,
         "poss": 5.2
        },
        {
@@ -11393,7 +11405,7 @@
         "label": "Transition",
         "freq": 0.248,
         "ppp": 1.091,
-        "percentile": 0.43,
+        "percentile": 0.433,
         "poss": 4.5
        },
        {
@@ -11401,7 +11413,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.218,
         "ppp": 0.862,
-        "percentile": 0.516,
+        "percentile": 0.522,
         "poss": 4.0
        },
        {
@@ -11409,7 +11421,7 @@
         "label": "Isolation",
         "freq": 0.083,
         "ppp": 0.909,
-        "percentile": 0.509,
+        "percentile": 0.504,
         "poss": 1.5
        }
       ],
@@ -11426,16 +11438,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.683,
-        "normal_fg": 0.628,
-        "diff": 0.055,
+        "normal_fg": 0.627,
+        "diff": 0.056,
         "attempts_pg": 2.74
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.605,
-        "normal_fg": 0.577,
-        "diff": 0.028,
+        "normal_fg": 0.575,
+        "diff": 0.03,
         "attempts_pg": 3.74
        },
        {
@@ -11570,7 +11582,7 @@
         "label": "Transition",
         "freq": 0.178,
         "ppp": 1.26,
-        "percentile": 0.718,
+        "percentile": 0.727,
         "poss": 4.8
        },
        {
@@ -11578,7 +11590,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.15,
         "ppp": 1.238,
-        "percentile": 0.718,
+        "percentile": 0.714,
         "poss": 4.0
        },
        {
@@ -11586,7 +11598,7 @@
         "label": "Spot-Up",
         "freq": 0.118,
         "ppp": 1.121,
-        "percentile": 0.661,
+        "percentile": 0.666,
         "poss": 3.1
        },
        {
@@ -11594,7 +11606,7 @@
         "label": "Isolation",
         "freq": 0.107,
         "ppp": 0.717,
-        "percentile": 0.214,
+        "percentile": 0.212,
         "poss": 2.9
        },
        {
@@ -11602,7 +11614,7 @@
         "label": "Cut",
         "freq": 0.105,
         "ppp": 1.441,
-        "percentile": 0.736,
+        "percentile": 0.73,
         "poss": 2.8
        }
       ],
@@ -11635,16 +11647,16 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.308,
-        "normal_fg": 0.354,
-        "diff": -0.046,
+        "normal_fg": 0.353,
+        "diff": -0.045,
         "attempts_pg": 6.05
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.347,
-        "normal_fg": 0.359,
-        "diff": -0.012,
+        "normal_fg": 0.358,
+        "diff": -0.011,
         "attempts_pg": 5.36
        },
        {
@@ -11763,7 +11775,7 @@
         "label": "Spot-Up",
         "freq": 0.333,
         "ppp": 1.222,
-        "percentile": 0.828,
+        "percentile": 0.82,
         "poss": 3.9
        },
        {
@@ -11771,7 +11783,7 @@
         "label": "Transition",
         "freq": 0.222,
         "ppp": 1.148,
-        "percentile": 0.53,
+        "percentile": 0.533,
         "poss": 2.6
        },
        {
@@ -11787,7 +11799,7 @@
         "label": "Handoff",
         "freq": 0.078,
         "ppp": 0.632,
-        "percentile": 0.171,
+        "percentile": 0.153,
         "poss": 0.9
        },
        {
@@ -11795,7 +11807,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.053,
         "ppp": 0.923,
-        "percentile": 0.647,
+        "percentile": 0.651,
         "poss": 0.6
        }
       ],
@@ -11812,16 +11824,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.569,
-        "normal_fg": 0.635,
-        "diff": -0.066,
+        "normal_fg": 0.636,
+        "diff": -0.067,
         "attempts_pg": 2.32
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.494,
-        "normal_fg": 0.576,
-        "diff": -0.082,
+        "normal_fg": 0.575,
+        "diff": -0.081,
         "attempts_pg": 3.59
        },
        {
@@ -11964,7 +11976,7 @@
         "label": "Transition",
         "freq": 0.239,
         "ppp": 1.151,
-        "percentile": 0.534,
+        "percentile": 0.537,
         "poss": 2.3
        },
        {
@@ -11972,7 +11984,7 @@
         "label": "Off Screen",
         "freq": 0.108,
         "ppp": 1.333,
-        "percentile": 0.843,
+        "percentile": 0.852,
         "poss": 1.0
        },
        {
@@ -11980,7 +11992,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.059,
         "ppp": 0.692,
-        "percentile": 0.088,
+        "percentile": 0.094,
         "poss": 0.6
        },
        {
@@ -11988,7 +12000,7 @@
         "label": "Handoff",
         "freq": 0.059,
         "ppp": 1.308,
-        "percentile": 0.951,
+        "percentile": 0.952,
         "poss": 0.6
        }
       ],
@@ -12005,16 +12017,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.651,
-        "normal_fg": 0.619,
-        "diff": 0.032,
+        "normal_fg": 0.618,
+        "diff": 0.033,
         "attempts_pg": 2.63
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.602,
-        "normal_fg": 0.567,
-        "diff": 0.035,
+        "normal_fg": 0.566,
+        "diff": 0.036,
         "attempts_pg": 4.08
        },
        {
@@ -12029,16 +12041,16 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.333,
-        "normal_fg": 0.352,
-        "diff": -0.019,
+        "normal_fg": 0.351,
+        "diff": -0.018,
         "attempts_pg": 4.0
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.48,
-        "normal_fg": 0.453,
-        "diff": 0.027,
+        "normal_fg": 0.452,
+        "diff": 0.028,
         "attempts_pg": 10.33
        }
       ],
@@ -12149,7 +12161,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.328,
         "ppp": 0.862,
-        "percentile": 0.516,
+        "percentile": 0.522,
         "poss": 4.4
        },
        {
@@ -12157,7 +12169,7 @@
         "label": "Transition",
         "freq": 0.219,
         "ppp": 1.103,
-        "percentile": 0.446,
+        "percentile": 0.457,
         "poss": 2.9
        },
        {
@@ -12165,7 +12177,7 @@
         "label": "Spot-Up",
         "freq": 0.177,
         "ppp": 0.894,
-        "percentile": 0.258,
+        "percentile": 0.251,
         "poss": 2.4
        },
        {
@@ -12173,7 +12185,7 @@
         "label": "Isolation",
         "freq": 0.079,
         "ppp": 0.667,
-        "percentile": 0.107,
+        "percentile": 0.097,
         "poss": 1.1
        },
        {
@@ -12181,7 +12193,7 @@
         "label": "Handoff",
         "freq": 0.064,
         "ppp": 1.235,
-        "percentile": 0.919,
+        "percentile": 0.935,
         "poss": 0.9
        }
       ],
@@ -12198,16 +12210,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.655,
-        "normal_fg": 0.626,
-        "diff": 0.029,
+        "normal_fg": 0.622,
+        "diff": 0.033,
         "attempts_pg": 1.38
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.517,
-        "normal_fg": 0.574,
-        "diff": -0.057,
+        "normal_fg": 0.572,
+        "diff": -0.055,
         "attempts_pg": 2.86
        },
        {
@@ -12342,7 +12354,7 @@
         "label": "Transition",
         "freq": 0.281,
         "ppp": 1.227,
-        "percentile": 0.681,
+        "percentile": 0.683,
         "poss": 4.9
        },
        {
@@ -12350,7 +12362,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.265,
         "ppp": 1.012,
-        "percentile": 0.823,
+        "percentile": 0.824,
         "poss": 4.6
        },
        {
@@ -12358,7 +12370,7 @@
         "label": "Spot-Up",
         "freq": 0.192,
         "ppp": 1.05,
-        "percentile": 0.534,
+        "percentile": 0.542,
         "poss": 3.3
        },
        {
@@ -12366,7 +12378,7 @@
         "label": "Isolation",
         "freq": 0.067,
         "ppp": 0.476,
-        "percentile": 0.009,
+        "percentile": 0.008,
         "poss": 1.2
        }
       ],
@@ -12383,8 +12395,8 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.808,
-        "normal_fg": 0.636,
-        "diff": 0.172,
+        "normal_fg": 0.637,
+        "diff": 0.171,
         "attempts_pg": 1.37
        },
        {
@@ -12527,7 +12539,7 @@
         "label": "Spot-Up",
         "freq": 0.346,
         "ppp": 0.767,
-        "percentile": 0.139,
+        "percentile": 0.135,
         "poss": 3.2
        },
        {
@@ -12535,7 +12547,7 @@
         "label": "Transition",
         "freq": 0.275,
         "ppp": 1.017,
-        "percentile": 0.322,
+        "percentile": 0.33,
         "poss": 2.5
        },
        {
@@ -12543,7 +12555,7 @@
         "label": "Putbacks",
         "freq": 0.118,
         "ppp": 1.16,
-        "percentile": 0.639,
+        "percentile": 0.638,
         "poss": 1.1
        },
        {
@@ -12551,7 +12563,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.057,
         "ppp": 0.833,
-        "percentile": 0.451,
+        "percentile": 0.454,
         "poss": 0.5
        },
        {
@@ -12559,7 +12571,7 @@
         "label": "Cut",
         "freq": 0.052,
         "ppp": 1.364,
-        "percentile": 0.572,
+        "percentile": 0.566,
         "poss": 0.5
        }
       ],
@@ -12576,8 +12588,8 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.778,
-        "normal_fg": 0.623,
-        "diff": 0.155,
+        "normal_fg": 0.624,
+        "diff": 0.154,
         "attempts_pg": 1.5
        },
        {
@@ -12608,8 +12620,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.521,
-        "normal_fg": 0.451,
-        "diff": 0.07,
+        "normal_fg": 0.45,
+        "diff": 0.071,
         "attempts_pg": 5.83
        }
       ],
@@ -12663,7 +12675,7 @@
       "player_name": "Luke Kornet",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png",
-      "status": null,
+      "status": "Out",
       "mpg": 15.0,
       "ppg": 3.9,
       "height_in": 85.0,
@@ -12706,7 +12718,7 @@
         "label": "Putbacks",
         "freq": 0.333,
         "ppp": 1.0,
-        "percentile": 0.344,
+        "percentile": 0.346,
         "poss": 1.2
        },
        {
@@ -12730,7 +12742,7 @@
         "label": "Transition",
         "freq": 0.136,
         "ppp": 1.455,
-        "percentile": 0.936,
+        "percentile": 0.94,
         "poss": 0.5
        }
       ],
@@ -12747,8 +12759,8 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.515,
-        "normal_fg": 0.605,
-        "diff": -0.09,
+        "normal_fg": 0.606,
+        "diff": -0.091,
         "attempts_pg": 4.29
        },
        {
@@ -12763,8 +12775,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.467,
-        "normal_fg": 0.375,
-        "diff": 0.092,
+        "normal_fg": 0.374,
+        "diff": 0.093,
         "attempts_pg": 2.5
        },
        {
@@ -12891,7 +12903,7 @@
         "label": "Spot-Up",
         "freq": 0.561,
         "ppp": 0.964,
-        "percentile": 0.371,
+        "percentile": 0.363,
         "poss": 2.5
        },
        {
@@ -12899,7 +12911,7 @@
         "label": "Transition",
         "freq": 0.214,
         "ppp": 0.857,
-        "percentile": 0.121,
+        "percentile": 0.117,
         "poss": 1.0
        },
        {
@@ -12932,16 +12944,16 @@
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.5,
-        "normal_fg": 0.573,
-        "diff": -0.073,
+        "normal_fg": 0.572,
+        "diff": -0.072,
         "attempts_pg": 2.0
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.351,
-        "normal_fg": 0.354,
-        "diff": -0.003,
+        "normal_fg": 0.355,
+        "diff": -0.004,
         "attempts_pg": 3.36
        },
        {
@@ -13201,6 +13213,20 @@
      "value": 1.56,
      "value_recent": 0.0,
      "missed": null
+    },
+    {
+     "player_id": "3064560",
+     "player_name": "Luke Kornet",
+     "status": "Out",
+     "source": "official",
+     "reason": "Personal Reasons",
+     "detail": "Personal",
+     "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+     "date": "2026-12-08T18:19Z",
+     "return_date": "2026-12-13",
+     "value": 0.6,
+     "value_recent": 0.6,
+     "missed": 0
     },
     {
      "player_id": "5101845",
@@ -14630,7 +14656,7 @@
         "label": "Isolation Frequency",
         "value": 0.042,
         "better": "neutral",
-        "rank": 26,
+        "rank": 27,
         "of": 30,
         "format": "pct"
        },
@@ -14680,7 +14706,7 @@
         "label": "Pick-And-Roll Ball Handler Points Per Possession",
         "value": 0.95,
         "better": "high",
-        "rank": 6,
+        "rank": 5,
         "of": 30,
         "format": "num2"
        },
@@ -14701,7 +14727,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession",
         "value": 1.023,
         "better": "high",
-        "rank": 24,
+        "rank": 25,
         "of": 30,
         "format": "num2"
        },
@@ -14735,7 +14761,7 @@
         "label": "Spot-Up Frequency",
         "value": 0.251,
         "better": "neutral",
-        "rank": 10,
+        "rank": 9,
         "of": 30,
         "format": "pct"
        },
@@ -14743,7 +14769,7 @@
         "label": "Spot-Up Points Per Possession",
         "value": 1.04,
         "better": "high",
-        "rank": 14,
+        "rank": 15,
         "of": 30,
         "format": "num2"
        },
@@ -14819,7 +14845,7 @@
         "label": "Putbacks Frequency",
         "value": 0.055,
         "better": "neutral",
-        "rank": 14,
+        "rank": 16,
         "of": 30,
         "format": "pct"
        },
@@ -14947,7 +14973,7 @@
         "label": "Post-Up Frequency Faced",
         "value": 0.024,
         "better": "neutral",
-        "rank": 23,
+        "rank": 24,
         "of": 30,
         "format": "pct"
        },
@@ -15018,7 +15044,7 @@
         "label": "Cut Points Per Possession Allowed",
         "value": 1.253,
         "better": "low",
-        "rank": 10,
+        "rank": 9,
         "of": 30,
         "format": "num2"
        },
@@ -15052,7 +15078,7 @@
         "label": "Putbacks Frequency Faced",
         "value": 0.056,
         "better": "neutral",
-        "rank": 9,
+        "rank": 10,
         "of": 30,
         "format": "pct"
        },
@@ -15151,7 +15177,7 @@
       "label": "Catch-And-Shoot Attempts",
       "value": 27.3,
       "better": "neutral",
-      "rank": 19,
+      "rank": 20,
       "of": 30,
       "format": "num"
      },
@@ -15159,7 +15185,7 @@
       "label": "Catch-And-Shoot eFG%",
       "value": 0.562,
       "better": "high",
-      "rank": 6,
+      "rank": 7,
       "of": 30,
       "format": "pct"
      },
@@ -15175,7 +15201,7 @@
       "label": "Pull-Up eFG%",
       "value": 0.486,
       "better": "high",
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "format": "pct"
      },
@@ -15433,7 +15459,7 @@
       "tag": "Rarely Isolates",
       "label": "Isolation Frequency",
       "value": 0.042,
-      "rank": 26,
+      "rank": 27,
       "of": 30
      },
      {
@@ -15465,7 +15491,7 @@
       },
       "roll_allowed": {
        "label": "Roll-Man Looks Allowed",
-       "percentile": 69.0,
+       "percentile": 72.4,
        "value": 0.062
       },
       "mid_funnel": {
@@ -15480,7 +15506,7 @@
       },
       "rim_protection": {
        "label": "Rim Protection (Opponent FG% Within 3 Ft, Inverted)",
-       "percentile": 75.9,
+       "percentile": 79.3,
        "value": 0.663
       },
       "iso_faced": {
@@ -15495,7 +15521,7 @@
       },
       "assisted_threes": {
        "label": "Opponent Threes Assisted",
-       "percentile": 27.6,
+       "percentile": 31.0,
        "value": 0.833
       }
      },
@@ -15515,11 +15541,11 @@
       {
        "scheme": "Elite Rim Protection",
        "strength": "clear",
-       "score": 75.9,
+       "score": 79.3,
        "evidence": [
         {
          "label": "Rim Protection (Opponent FG% Within 3 Ft, Inverted)",
-         "percentile": 75.9
+         "percentile": 79.3
         },
         {
          "label": "Opponents Kept Off The Rim",
@@ -15640,7 +15666,7 @@
         "label": "Spot-Up",
         "freq": 0.239,
         "ppp": 1.136,
-        "percentile": 0.684,
+        "percentile": 0.691,
         "poss": 3.7
        },
        {
@@ -15648,7 +15674,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.212,
         "ppp": 0.958,
-        "percentile": 0.72,
+        "percentile": 0.718,
         "poss": 3.3
        },
        {
@@ -15656,7 +15682,7 @@
         "label": "Transition",
         "freq": 0.18,
         "ppp": 0.918,
-        "percentile": 0.198,
+        "percentile": 0.197,
         "poss": 2.8
        },
        {
@@ -15664,7 +15690,7 @@
         "label": "Off Screen",
         "freq": 0.094,
         "ppp": 1.375,
-        "percentile": 0.864,
+        "percentile": 0.875,
         "poss": 1.5
        },
        {
@@ -15672,7 +15698,7 @@
         "label": "Miscellaneous",
         "freq": 0.062,
         "ppp": 0.667,
-        "percentile": 0.661,
+        "percentile": 0.659,
         "poss": 1.0
        }
       ],
@@ -15689,32 +15715,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.576,
-        "normal_fg": 0.624,
-        "diff": -0.048,
+        "normal_fg": 0.623,
+        "diff": -0.047,
         "attempts_pg": 3.86
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.547,
-        "normal_fg": 0.577,
-        "diff": -0.03,
+        "normal_fg": 0.576,
+        "diff": -0.029,
         "attempts_pg": 4.82
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.372,
-        "normal_fg": 0.36,
-        "diff": 0.012,
+        "normal_fg": 0.361,
+        "diff": 0.011,
         "attempts_pg": 6.23
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.36,
-        "normal_fg": 0.353,
-        "diff": 0.007,
+        "normal_fg": 0.354,
+        "diff": 0.006,
         "attempts_pg": 5.68
        },
        {
@@ -15833,7 +15859,7 @@
         "label": "Spot-Up",
         "freq": 0.422,
         "ppp": 1.379,
-        "percentile": 0.948,
+        "percentile": 0.945,
         "poss": 3.8
        },
        {
@@ -15841,7 +15867,7 @@
         "label": "Transition",
         "freq": 0.325,
         "ppp": 1.313,
-        "percentile": 0.802,
+        "percentile": 0.817,
         "poss": 2.9
        },
        {
@@ -15849,7 +15875,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.073,
         "ppp": 1.0,
-        "percentile": 0.808,
+        "percentile": 0.81,
         "poss": 0.7
        },
        {
@@ -15857,7 +15883,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.053,
         "ppp": 1.091,
-        "percentile": 0.557,
+        "percentile": 0.556,
         "poss": 0.5
        }
       ],
@@ -15890,8 +15916,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.35,
-        "normal_fg": 0.369,
-        "diff": -0.019,
+        "normal_fg": 0.37,
+        "diff": -0.02,
         "attempts_pg": 5.35
        },
        {
@@ -16018,7 +16044,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.378,
         "ppp": 0.944,
-        "percentile": 0.704,
+        "percentile": 0.697,
         "poss": 3.9
        },
        {
@@ -16026,7 +16052,7 @@
         "label": "Spot-Up",
         "freq": 0.181,
         "ppp": 1.279,
-        "percentile": 0.877,
+        "percentile": 0.868,
         "poss": 1.9
        },
        {
@@ -16034,7 +16060,7 @@
         "label": "Transition",
         "freq": 0.16,
         "ppp": 1.158,
-        "percentile": 0.545,
+        "percentile": 0.555,
         "poss": 1.7
        },
        {
@@ -16050,7 +16076,7 @@
         "label": "Miscellaneous",
         "freq": 0.055,
         "ppp": 1.077,
-        "percentile": 0.951,
+        "percentile": 0.947,
         "poss": 0.6
        }
       ],
@@ -16067,16 +16093,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.814,
-        "normal_fg": 0.62,
-        "diff": 0.194,
+        "normal_fg": 0.618,
+        "diff": 0.196,
         "attempts_pg": 1.95
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.727,
-        "normal_fg": 0.572,
-        "diff": 0.155,
+        "normal_fg": 0.571,
+        "diff": 0.156,
         "attempts_pg": 3.0
        },
        {
@@ -16154,7 +16180,7 @@
       "player_name": "Ty Jerome",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 29.2,
       "ppg": 21.9,
       "height_in": 77.0,
@@ -16211,7 +16237,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.583,
         "ppp": 1.017,
-        "percentile": 0.839,
+        "percentile": 0.84,
         "poss": 12.7
        },
        {
@@ -16219,7 +16245,7 @@
         "label": "Isolation",
         "freq": 0.107,
         "ppp": 0.952,
-        "percentile": 0.564,
+        "percentile": 0.568,
         "poss": 2.3
        },
        {
@@ -16227,7 +16253,7 @@
         "label": "Transition",
         "freq": 0.099,
         "ppp": 1.0,
-        "percentile": 0.287,
+        "percentile": 0.293,
         "poss": 2.2
        },
        {
@@ -16235,7 +16261,7 @@
         "label": "Spot-Up",
         "freq": 0.099,
         "ppp": 1.051,
-        "percentile": 0.539,
+        "percentile": 0.547,
         "poss": 2.2
        }
       ],
@@ -16252,8 +16278,8 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.714,
-        "normal_fg": 0.626,
-        "diff": 0.088,
+        "normal_fg": 0.627,
+        "diff": 0.087,
         "attempts_pg": 2.21
        },
        {
@@ -16268,24 +16294,24 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.278,
-        "normal_fg": 0.353,
-        "diff": -0.075,
+        "normal_fg": 0.354,
+        "diff": -0.076,
         "attempts_pg": 4.74
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.277,
-        "normal_fg": 0.344,
-        "diff": -0.067,
+        "normal_fg": 0.346,
+        "diff": -0.069,
         "attempts_pg": 4.37
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.409,
-        "normal_fg": 0.448,
-        "diff": -0.039,
+        "normal_fg": 0.449,
+        "diff": -0.04,
         "attempts_pg": 8.63
        }
       ],
@@ -16396,7 +16422,7 @@
         "label": "Spot-Up",
         "freq": 0.227,
         "ppp": 1.015,
-        "percentile": 0.458,
+        "percentile": 0.46,
         "poss": 4.1
        },
        {
@@ -16404,7 +16430,7 @@
         "label": "Transition",
         "freq": 0.21,
         "ppp": 0.885,
-        "percentile": 0.154,
+        "percentile": 0.157,
         "poss": 3.8
        },
        {
@@ -16412,7 +16438,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.134,
         "ppp": 0.692,
-        "percentile": 0.088,
+        "percentile": 0.094,
         "poss": 2.4
        },
        {
@@ -16428,7 +16454,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.093,
         "ppp": 0.815,
-        "percentile": 0.389,
+        "percentile": 0.401,
         "poss": 1.7
        }
       ],
@@ -16445,32 +16471,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.611,
-        "normal_fg": 0.631,
-        "diff": -0.02,
+        "normal_fg": 0.63,
+        "diff": -0.019,
         "attempts_pg": 4.5
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.615,
-        "normal_fg": 0.587,
-        "diff": 0.028,
+        "normal_fg": 0.586,
+        "diff": 0.029,
         "attempts_pg": 5.69
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.394,
-        "normal_fg": 0.353,
-        "diff": 0.041,
+        "normal_fg": 0.354,
+        "diff": 0.04,
         "attempts_pg": 4.44
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.381,
-        "normal_fg": 0.348,
-        "diff": 0.033,
+        "normal_fg": 0.35,
+        "diff": 0.031,
         "attempts_pg": 3.94
        },
        {
@@ -16598,7 +16624,7 @@
         "label": "Putbacks",
         "freq": 0.16,
         "ppp": 1.381,
-        "percentile": 0.925,
+        "percentile": 0.914,
         "poss": 1.2
        },
        {
@@ -16606,7 +16632,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.153,
         "ppp": 1.45,
-        "percentile": 0.88,
+        "percentile": 0.882,
         "poss": 1.2
        },
        {
@@ -16631,16 +16657,16 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.571,
-        "normal_fg": 0.625,
-        "diff": -0.054,
+        "normal_fg": 0.624,
+        "diff": -0.053,
         "attempts_pg": 4.28
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.582,
-        "normal_fg": 0.589,
-        "diff": -0.007,
+        "normal_fg": 0.588,
+        "diff": -0.006,
         "attempts_pg": 5.06
        },
        {
@@ -16655,8 +16681,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.349,
-        "normal_fg": 0.362,
-        "diff": -0.013,
+        "normal_fg": 0.363,
+        "diff": -0.014,
         "attempts_pg": 2.39
        },
        {
@@ -16768,7 +16794,7 @@
         "label": "Spot-Up",
         "freq": 0.564,
         "ppp": 0.614,
-        "percentile": 0.032,
+        "percentile": 0.035,
         "poss": 2.3
        },
        {
@@ -16776,7 +16802,7 @@
         "label": "Transition",
         "freq": 0.256,
         "ppp": 1.45,
-        "percentile": 0.926,
+        "percentile": 0.93,
         "poss": 1.1
        }
       ],
@@ -16793,32 +16819,32 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.576,
-        "normal_fg": 0.643,
-        "diff": -0.067,
+        "normal_fg": 0.641,
+        "diff": -0.065,
         "attempts_pg": 2.2
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.468,
-        "normal_fg": 0.578,
-        "diff": -0.11,
+        "normal_fg": 0.576,
+        "diff": -0.108,
         "attempts_pg": 4.13
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.236,
-        "normal_fg": 0.371,
-        "diff": -0.135,
+        "normal_fg": 0.372,
+        "diff": -0.136,
         "attempts_pg": 3.67
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.227,
-        "normal_fg": 0.371,
-        "diff": -0.144,
+        "normal_fg": 0.373,
+        "diff": -0.146,
         "attempts_pg": 2.93
        },
        {
@@ -16936,7 +16962,7 @@
         "label": "Cut",
         "freq": 0.188,
         "ppp": 1.367,
-        "percentile": 0.586,
+        "percentile": 0.575,
         "poss": 1.8
        },
        {
@@ -16944,7 +16970,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.181,
         "ppp": 1.897,
-        "percentile": 0.991,
+        "percentile": 0.992,
         "poss": 1.7
        },
        {
@@ -16952,7 +16978,7 @@
         "label": "Putbacks",
         "freq": 0.131,
         "ppp": 0.857,
-        "percentile": 0.182,
+        "percentile": 0.176,
         "poss": 1.2
        },
        {
@@ -16960,7 +16986,7 @@
         "label": "Transition",
         "freq": 0.094,
         "ppp": 1.267,
-        "percentile": 0.728,
+        "percentile": 0.737,
         "poss": 0.9
        }
       ],
@@ -16985,16 +17011,16 @@
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.388,
-        "normal_fg": 0.586,
-        "diff": -0.198,
+        "normal_fg": 0.585,
+        "diff": -0.197,
         "attempts_pg": 3.72
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.359,
-        "normal_fg": 0.342,
-        "diff": 0.017,
+        "normal_fg": 0.341,
+        "diff": 0.018,
         "attempts_pg": 2.17
        },
        {
@@ -17009,8 +17035,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.365,
-        "normal_fg": 0.473,
-        "diff": -0.108,
+        "normal_fg": 0.471,
+        "diff": -0.106,
         "attempts_pg": 6.39
        }
       ],
@@ -17105,7 +17131,7 @@
         "label": "Spot-Up",
         "freq": 0.316,
         "ppp": 1.163,
-        "percentile": 0.716,
+        "percentile": 0.72,
         "poss": 2.4
        },
        {
@@ -17113,7 +17139,7 @@
         "label": "Transition",
         "freq": 0.132,
         "ppp": 1.222,
-        "percentile": 0.671,
+        "percentile": 0.674,
         "poss": 1.0
        },
        {
@@ -17121,7 +17147,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.132,
         "ppp": 1.0,
-        "percentile": 0.369,
+        "percentile": 0.368,
         "poss": 1.0
        },
        {
@@ -17154,40 +17180,40 @@
         "zone": "Less Than 6Ft",
         "label": "Within 6 Ft",
         "fg_against": 0.557,
-        "normal_fg": 0.629,
-        "diff": -0.072,
+        "normal_fg": 0.626,
+        "diff": -0.069,
         "attempts_pg": 3.59
        },
        {
         "zone": "Less Than 10Ft",
         "label": "Within 10 Ft",
         "fg_against": 0.528,
-        "normal_fg": 0.572,
-        "diff": -0.044,
+        "normal_fg": 0.57,
+        "diff": -0.042,
         "attempts_pg": 4.24
        },
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.422,
-        "normal_fg": 0.357,
-        "diff": 0.065,
+        "normal_fg": 0.359,
+        "diff": 0.063,
         "attempts_pg": 2.65
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.409,
-        "normal_fg": 0.348,
-        "diff": 0.061,
+        "normal_fg": 0.35,
+        "diff": 0.059,
         "attempts_pg": 2.59
        },
        {
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.487,
-        "normal_fg": 0.47,
-        "diff": 0.017,
+        "normal_fg": 0.469,
+        "diff": 0.018,
         "attempts_pg": 7.0
        }
       ],
@@ -17377,13 +17403,13 @@
      "value": 1.11
     },
     {
-     "player_id": "2991070",
-     "player_name": "Jerami Grant",
+     "player_id": "4594326",
+     "player_name": "Kris Murray",
      "value": 0.95
     },
     {
-     "player_id": "4594326",
-     "player_name": "Kris Murray",
+     "player_id": "2991070",
+     "player_name": "Jerami Grant",
      "value": 0.95
     },
     {
@@ -17443,6 +17469,20 @@
      "missed": 8
     },
     {
+     "player_id": "4065733",
+     "player_name": "Ty Jerome",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Strain",
+     "detail": "Right Hamstring Strain",
+     "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+     "date": "2026-12-08T17:55Z",
+     "return_date": "2026-12-11",
+     "value": 1.38,
+     "value_recent": 1.32,
+     "missed": 0
+    },
+    {
      "player_id": "5105550",
      "player_name": "GG Jackson",
      "status": "Out",
@@ -17494,20 +17534,6 @@
      "return_date": "2026-12-08",
      "value": 1.57,
      "value_recent": 1.57,
-     "missed": 0
-    },
-    {
-     "player_id": "4065733",
-     "player_name": "Ty Jerome",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Hamstring Soreness",
-     "detail": "Hamstring",
-     "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-     "date": "2026-12-07T23:07Z",
-     "return_date": "2026-12-08",
-     "value": 1.38,
-     "value_recent": 1.32,
      "missed": 0
     },
     {
@@ -17713,7 +17739,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_02_15AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_06_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -17846,5 +17872,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-08T18:07:07+00:00"
+ "published_at_utc": "2026-12-09T04:43:07+00:00"
 }
