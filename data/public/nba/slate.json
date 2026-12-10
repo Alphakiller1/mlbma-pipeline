@@ -3,11 +3,11 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-10",
- "generated_at_utc": "2026-12-09T15:01:33+00:00",
+ "generated_at_utc": "2026-12-09T21:19:21+00:00",
  "data_through_utc": "2026-12-09T02:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
-  "stats_nba_as_of": "2026-12-09T14:58:33+00:00",
+  "stats_nba_as_of": "2026-12-09T21:16:14+00:00",
   "aging_curve": [
    {
     "age": 19,
@@ -4327,8 +4327,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Right Foot Plantar Fasciitis",
-     "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-     "date": "2026-12-05T22:13Z",
+     "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
+     "date": "2026-12-09T17:58Z",
      "return_date": "2026-12-10",
      "value": 0.41,
      "value_recent": 0.0,
@@ -4341,8 +4341,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Right Hamstring Soreness",
-     "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
-     "date": "2026-12-08T19:45Z",
+     "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
+     "date": "2026-12-09T17:55Z",
      "return_date": "2026-12-10",
      "value": 1.76,
      "value_recent": 1.95,
@@ -12289,7 +12289,7 @@
       "player_name": "Norman Powell",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
-      "status": "Out",
+      "status": null,
       "mpg": 29.5,
       "ppg": 20.8,
       "height_in": 76.0,
@@ -13026,29 +13026,30 @@
      "player_id": "4066650",
      "player_name": "Zach Collins",
      "value": 0.48
+    },
+    {
+     "player_id": "4898010",
+     "player_name": "Jaylin Sellers",
+     "value": 0.47
+    },
+    {
+     "player_id": "5105555",
+     "player_name": "Tobe Awaka",
+     "value": 0.38
+    },
+    {
+     "player_id": "4848625",
+     "player_name": "Dailyn Swain",
+     "value": 0.32
     }
    ],
    "away_injuries": [
     {
-     "player_id": "2595516",
-     "player_name": "Norman Powell",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Hamstring Strain",
-     "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-     "date": "2026-12-07T17:36Z",
-     "return_date": "2026-12-10",
-     "value": 1.7,
-     "value_recent": 1.58,
-     "missed": 7
-    },
-    {
      "player_id": "5095151",
      "player_name": "Caleb Wilson",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Metacarpal Fracture",
      "detail": "Right Hand",
      "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
      "date": "2026-11-12T21:35Z",
@@ -13058,14 +13059,56 @@
      "missed": 12
     },
     {
+     "player_id": "4898010",
+     "player_name": "Jaylin Sellers",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.47,
+     "value_recent": 0.0,
+     "missed": 0
+    },
+    {
+     "player_id": "5105555",
+     "player_name": "Tobe Awaka",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.38,
+     "value_recent": 0.0,
+     "missed": 15
+    },
+    {
+     "player_id": "4848625",
+     "player_name": "Dailyn Swain",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.32,
+     "value_recent": 0.33,
+     "missed": 0
+    },
+    {
      "player_id": "4871145",
      "player_name": "Josh Giddey",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
+     "status": "Probable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
      "detail": "Hamstring",
-     "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-     "date": "2026-12-08T06:48Z",
+     "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+     "date": "2026-12-09T19:35Z",
      "return_date": "2026-12-10",
      "value": 1.5,
      "value_recent": 1.43,
@@ -17055,6 +17098,11 @@
      "player_id": "5239561",
      "player_name": "Jase Richardson",
      "value": 0.52
+    },
+    {
+     "player_id": "4397204",
+     "player_name": "Colin Castleton",
+     "value": 0.13
     }
    ],
    "home_injuries": [
@@ -17062,8 +17110,8 @@
      "player_id": "4432573",
      "player_name": "Paolo Banchero",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right High Ankle Sprain",
      "detail": "Right Ankle Sprain",
      "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
      "date": "2026-12-04T17:10Z",
@@ -17076,8 +17124,8 @@
      "player_id": "5214637",
      "player_name": "Noah Penda",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Partially torn hamstring",
      "detail": "Right Hamstring Strain",
      "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
      "date": "2026-12-05T17:15Z",
@@ -17090,8 +17138,8 @@
      "player_id": "4065654",
      "player_name": "Jonathan Isaac",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Knee Injury Management",
      "detail": "Left Knee Not Specified",
      "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
      "date": "2026-12-05T17:14Z",
@@ -17101,11 +17149,25 @@
      "missed": null
     },
     {
+     "player_id": "4397204",
+     "player_name": "Colin Castleton",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.13,
+     "value_recent": 0.0,
+     "missed": 10
+    },
+    {
      "player_id": "5107251",
      "player_name": "Izaiyah Nelson",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle injury recovery",
      "detail": "Left Ankle Surgery",
      "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
      "date": "2026-12-05T17:16Z",
@@ -21503,13 +21565,13 @@
      "value": 1.52
     },
     {
-     "player_id": "4017837",
-     "player_name": "Ivica Zubac",
+     "player_id": "4395712",
+     "player_name": "Andrew Nembhard",
      "value": 1.31
     },
     {
-     "player_id": "4395712",
-     "player_name": "Andrew Nembhard",
+     "player_id": "4017837",
+     "player_name": "Ivica Zubac",
      "value": 1.31
     },
     {
@@ -21577,7 +21639,7 @@
      "detail": "Foot Fracture",
      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
      "date": "2026-12-04T18:42Z",
-     "return_date": "2027-02-26",
+     "return_date": "2027-03-02",
      "value": 0.85,
      "value_recent": 0.9,
      "missed": 1
@@ -34614,8 +34676,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Left Hamstring",
-     "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
-     "date": "2026-12-08T17:45Z",
+     "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
+     "date": "2026-12-09T17:27Z",
      "return_date": "2026-12-10",
      "value": 2.1,
      "value_recent": 1.77,
@@ -34628,8 +34690,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Hamstring",
-     "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-     "date": "2026-12-08T17:50Z",
+     "comment": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
+     "date": "2026-12-09T17:26Z",
      "return_date": "2026-12-10",
      "value": 0.95,
      "value_recent": 0.99,
@@ -52124,18 +52186,56 @@
      "player_id": "4066993",
      "player_name": "Dru Smith",
      "value": 0.24
+    },
+    {
+     "player_id": "4700818",
+     "player_name": "Vladislav Goldin",
+     "value": 0.08
+    },
+    {
+     "player_id": "4837356",
+     "player_name": "Tre Donaldson",
+     "value": 0.05
     }
    ],
    "home_injuries": [
     {
+     "player_id": "4700818",
+     "player_name": "Vladislav Goldin",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.08,
+     "value_recent": 0.0,
+     "missed": null
+    },
+    {
+     "player_id": "4837356",
+     "player_name": "Tre Donaldson",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.05,
+     "value_recent": 0.05,
+     "missed": 7
+    },
+    {
      "player_id": "3032977",
      "player_name": "Giannis Antetokounmpo",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Toe Soreness",
      "detail": "Left Toe Soreness",
-     "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-     "date": "2026-12-08T02:33Z",
+     "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+     "date": "2026-12-09T18:26Z",
      "return_date": "2026-12-10",
      "value": 3.7,
      "value_recent": 3.76,
@@ -52144,12 +52244,12 @@
     {
      "player_id": "6475",
      "player_name": "Klay Thompson",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle",
-     "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
-     "date": "2026-12-08T02:21Z",
+     "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+     "date": "2026-12-09T18:28Z",
      "return_date": "2026-12-10",
      "value": 1.19,
      "value_recent": 1.19,
@@ -56626,9 +56726,9 @@
      "status": "Out",
      "source": "espn",
      "reason": null,
-     "detail": "Hamstring",
-     "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-     "date": "2026-12-07T22:57Z",
+     "detail": "Right Hamstring Strain",
+     "comment": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
+     "date": "2026-12-09T17:53Z",
      "return_date": "2026-12-10",
      "value": 1.87,
      "value_recent": 0.0,
@@ -56641,8 +56741,8 @@
      "source": "espn",
      "reason": null,
      "detail": "Left Knee Inflammation",
-     "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-     "date": "2026-12-04T20:43Z",
+     "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+     "date": "2026-12-09T19:14Z",
      "return_date": "2026-12-13",
      "value": 1.59,
      "value_recent": 0.0,
@@ -73732,13 +73832,13 @@
      "value": 3.37
     },
     {
-     "player_id": "4433255",
-     "player_name": "Chet Holmgren",
+     "player_id": "4900671",
+     "player_name": "Ajay Mitchell",
      "value": 1.54
     },
     {
-     "player_id": "4900671",
-     "player_name": "Ajay Mitchell",
+     "player_id": "4433255",
+     "player_name": "Chet Holmgren",
      "value": 1.54
     },
     {
@@ -73787,13 +73887,13 @@
      "value": 0.61
     },
     {
-     "player_id": "5105800",
-     "player_name": "Josh Dix",
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
      "value": 0.56
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
+     "player_id": "5105800",
+     "player_name": "Josh Dix",
      "value": 0.56
     }
    ],
@@ -78105,20 +78205,6 @@
      "date": "2026-09-11T16:03Z",
      "return_date": "2027-02-03",
      "value": 2.34,
-     "value_recent": 0.0,
-     "missed": null
-    },
-    {
-     "player_id": "3907497",
-     "player_name": "Dejounte Murray",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Not Injury Related",
-     "comment": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-     "date": "2026-12-08T21:00Z",
-     "return_date": "2026-12-10",
-     "value": 1.48,
      "value_recent": 0.0,
      "missed": null
     }
@@ -86814,13 +86900,13 @@
      "value": 0.9
     },
     {
-     "player_id": "4397040",
-     "player_name": "Brandon Williams",
+     "player_id": "4897262",
+     "player_name": "Will Richard",
      "value": 0.71
     },
     {
-     "player_id": "4897262",
-     "player_name": "Will Richard",
+     "player_id": "4397040",
+     "player_name": "Brandon Williams",
      "value": 0.71
     },
     {
@@ -112821,13 +112907,13 @@
    },
    "home_player_values": [
     {
-     "player_id": "4396907",
-     "player_name": "Darius Garland",
+     "player_id": "4396818",
+     "player_name": "Jordan Miller",
      "value": 1.63
     },
     {
-     "player_id": "4396818",
-     "player_name": "Jordan Miller",
+     "player_id": "4396907",
+     "player_name": "Darius Garland",
      "value": 1.63
     },
     {
@@ -113109,7 +113195,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_10_00AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_04_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -113242,5 +113328,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-09T19:17:03+00:00"
+ "published_at_utc": "2026-12-10T09:14:59+00:00"
 }
