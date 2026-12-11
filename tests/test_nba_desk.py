@@ -112,6 +112,22 @@ class NbaPublisherTests(unittest.TestCase):
         self.assertEqual(out["games"][0]["away_record"], "1-0")
         self.assertNotIn("away_score", out["games"][1])  # ESPN named a different pairing
 
+    def test_cup_record_uses_complete_current_form_when_scoreboard_omits_it(self):
+        slate = _slate(season=2027)
+        game = slate['games'][0]
+        game['away_form'] = {'season': 2027, 'record': '20-5', 'games': 25}
+        game['home_form'] = {'season': 2026, 'record': '16-8', 'games': 24}
+        live = {'401': {'game_state': 'scheduled', 'away_code': 'IND', 'home_code': 'NO'}}
+        with mock.patch.object(pub, 'live_state', return_value=live):
+            pub.merge_live(slate)
+        self.assertEqual(game['away_record'], '20-5')
+        self.assertNotIn('home_record', game)
+        game.pop('away_record')
+        game['away_form']['games'] = 24
+        with mock.patch.object(pub, 'live_state', return_value=live):
+            pub.merge_live(slate)
+        self.assertNotIn('away_record', game)
+
     def test_coverage_lag_does_not_replace_the_current_paired_sample(self):
         def window(count):
             return {"teams": {club: {"measured_coverage": {

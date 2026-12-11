@@ -62,6 +62,21 @@ console.log(JSON.stringify(weatherGames({events:[event('1','Ford Field',true),ev
         self.assertEqual(out[4]['weather_kind'],'unavailable')
         self.assertNotIn('win_probability',json.dumps(out))
 
+    def test_hinkle_venue_record_overrides_incorrect_outdoor_flag(self):
+        out=self.run_js("""
+const now=Date.parse('2026-12-11T23:00Z');
+const event={id:'401909456',date:'2026-12-12T01:00Z',competitions:[{
+ venue:{fullName:'Hinkle Fieldhouse',indoor:false},weather:{temperature:25,displayValue:'Snow'},
+ competitors:[{homeAway:'away',team:{abbreviation:'SA'}},{homeAway:'home',team:{abbreviation:'BOS'}}]}]};
+console.log(JSON.stringify(weatherGames({events:[event]},now)[0]));
+""")
+        self.assertEqual(out['roof'],'Indoor')
+        self.assertEqual(out['weather_kind'],'indoor')
+        self.assertIsNone(out['weather_temp'])
+        self.assertFalse(out['forecast_eligible'])
+        self.assertEqual(out['weather_source'],'Butler Athletics venue record')
+        self.assertEqual(out['weather_source_url'],'https://butlersports.com/facilities/hinkle-fieldhouse/1')
+
     def test_forecast_reads_the_kickoff_hour_in_utc_and_preserves_zero(self):
         out=self.run_js("""
 const hourly={time:['2026-12-06T18:00','2026-12-06T19:00'],temperature_2m:[0,30],
