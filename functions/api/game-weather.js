@@ -10,6 +10,11 @@ const FEEDS = {
   nba: 'basketball/nba/scoreboard?limit=100',
   cbb: 'basketball/mens-college-basketball/scoreboard?groups=50&limit=1000'
 };
+// ESPN marks the NBA Cup's Hinkle fixture outdoor. Butler's venue record
+// confirms this is its enclosed basketball arena; correct only this known venue.
+const INDOOR_VENUES = {
+  'Hinkle Fieldhouse': 'https://butlersports.com/facilities/hinkle-fieldhouse/1'
+};
 const RETRACTABLE = /^(AT&T Stadium|Lucas Oil Stadium|Mercedes-Benz Stadium|State Farm Stadium|NRG Stadium|Reliant Stadium)$/i;
 
 function number(value, low, high) {
@@ -35,7 +40,8 @@ export function weatherGames(payload, now = Date.now()) {
     const when = Date.parse(event.date), type = (event.status || comp.status)?.type || {};
     if (!away || !home || !/^\d+$/.test(String(event.id)) || !Number.isFinite(when)) return [];
     const retractable = RETRACTABLE.test(venue.fullName || '');
-    const indoor = venue.indoor === true && !retractable;
+    const indoorSource = INDOOR_VENUES[venue.fullName];
+    const indoor = (venue.indoor === true || !!indoorSource) && !retractable;
     const upcoming = type.state !== 'post' && !/CANCEL|POSTPON/.test(type.name || '') &&
       when >= now - 6 * 3600000 && when <= now + 15 * 86400000;
     const wx = upcoming && !indoor ? (comp.weather || event.weather || {}) : {};
@@ -48,9 +54,9 @@ export function weatherGames(payload, now = Date.now()) {
       venue: text(venue.fullName), roof, neutral: comp.neutralSite === true,
       weather_temp: temp, weather_cond: text(condition), weather_wind: null, weather_precip_pct: null,
       weather_kind: indoor ? 'indoor' : forecast ? 'forecast' : 'unavailable',
-      weather_source: forecast ? 'ESPN / AccuWeather' : roof ? 'ESPN venue record' : null,
-      weather_source_url: forecast ? (/^https?:\/\/www\.accuweather\.com\//.test(wx.link?.href || '')
-        ? wx.link.href.replace(/^http:/, 'https:') : 'https://www.espn.com/') : null,
+      weather_source: indoorSource ? 'Butler Athletics venue record' : forecast ? 'ESPN / AccuWeather' : roof ? 'ESPN venue record' : null,
+      weather_source_url: indoorSource || (forecast ? (/^https?:\/\/www\.accuweather\.com\//.test(wx.link?.href || '')
+        ? wx.link.href.replace(/^http:/, 'https:') : 'https://www.espn.com/') : null),
       weather_updated_at_utc: new Date(now).toISOString(),
       // Internal eligibility never leaves the endpoint.
       forecast_eligible: upcoming && !indoor
