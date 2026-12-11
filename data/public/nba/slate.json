@@ -3,11 +3,11 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-10",
- "generated_at_utc": "2026-12-10T09:59:23+00:00",
+ "generated_at_utc": "2026-12-10T15:15:39+00:00",
  "data_through_utc": "2026-12-09T02:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
-  "stats_nba_as_of": "2026-12-09T21:16:14+00:00",
+  "stats_nba_as_of": "2026-12-10T15:12:36+00:00",
   "aging_curve": [
    {
     "age": 19,
@@ -121,8 +121,8 @@
    "id": "401937107",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T00:00Z",
    "away": "NY",
    "home": "CHA",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
    "away_color": "#1d428a",
    "home_color": "#008ca8",
-   "away_record": "12-11",
-   "home_record": "5-16",
+   "away_record": "13-11",
+   "home_record": "5-17",
    "away_split_record": "5-5",
    "home_split_record": "4-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 114,
+   "home_score": 103,
    "venue": "Spectrum Center",
    "venue_city": "Charlotte, NC",
    "broadcast": "",
@@ -1882,7 +1882,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 0.874,
         "better": "low",
-        "rank": 5,
+        "rank": 6,
         "of": 30,
         "format": "num2"
        },
@@ -3302,7 +3302,7 @@
         "label": "Spot-Up",
         "freq": 0.3,
         "ppp": 0.977,
-        "percentile": 0.386,
+        "percentile": 0.389,
         "poss": 4.9
        },
        {
@@ -4304,13 +4304,13 @@
      "value": 0.41
     },
     {
-     "player_id": "2528426",
-     "player_name": "Jordan Clarkson",
+     "player_id": "5289900",
+     "player_name": "Mohamed Diawara",
      "value": 0.41
     },
     {
-     "player_id": "5289900",
-     "player_name": "Mohamed Diawara",
+     "player_id": "2528426",
+     "player_name": "Jordan Clarkson",
      "value": 0.41
     },
     {
@@ -7073,8 +7073,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.364,
-        "normal_fg": 0.361,
-        "diff": 0.003,
+        "normal_fg": 0.36,
+        "diff": 0.004,
         "attempts_pg": 4.63
        },
        {
@@ -7089,8 +7089,8 @@
         "zone": "Overall",
         "label": "All Shots",
         "fg_against": 0.503,
-        "normal_fg": 0.456,
-        "diff": 0.047,
+        "normal_fg": 0.455,
+        "diff": 0.048,
         "attempts_pg": 9.74
        }
       ],
@@ -8807,8 +8807,8 @@
    "id": "401937108",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T00:00Z",
    "away": "CHI",
    "home": "ORL",
@@ -8818,12 +8818,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "away_color": "#ce1141",
    "home_color": "#0077c0",
-   "away_record": "8-14",
-   "home_record": "11-10",
+   "away_record": "9-14",
+   "home_record": "11-11",
    "away_split_record": "4-6",
    "home_split_record": "1-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 106,
+   "home_score": 101,
    "venue": "Kia Center",
    "venue_city": "Orlando, FL",
    "broadcast": "",
@@ -10314,7 +10314,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession",
         "value": 1.064,
         "better": "high",
-        "rank": 19,
+        "rank": 20,
         "of": 30,
         "format": "num2"
        },
@@ -11295,7 +11295,7 @@
         "label": "Spot-Up",
         "freq": 0.321,
         "ppp": 1.046,
-        "percentile": 0.521,
+        "percentile": 0.518,
         "poss": 5.0
        },
        {
@@ -15827,7 +15827,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.152,
         "ppp": 1.343,
-        "percentile": 0.782,
+        "percentile": 0.79,
         "poss": 1.7
        },
        {
@@ -16880,7 +16880,7 @@
         "label": "Spot-Up",
         "freq": 0.384,
         "ppp": 0.97,
-        "percentile": 0.379,
+        "percentile": 0.383,
         "poss": 1.9
        },
        {
@@ -17428,8 +17428,8 @@
    "id": "401937109",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T00:00Z",
    "away": "IND",
    "home": "WSH",
@@ -17439,12 +17439,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
    "away_color": "#002d62",
    "home_color": "#e31837",
-   "away_record": "9-14",
-   "home_record": "8-15",
+   "away_record": "9-15",
+   "home_record": "9-15",
    "away_split_record": "5-7",
    "home_split_record": "3-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 105,
+   "home_score": 106,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "MNMT / DAZN IND",
@@ -18935,7 +18935,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession",
         "value": 1.175,
         "better": "high",
-        "rank": 7,
+        "rank": 6,
         "of": 30,
         "format": "num2"
        },
@@ -24880,7 +24880,7 @@
         "label": "Spot-Up",
         "freq": 0.292,
         "ppp": 1.049,
-        "percentile": 0.532,
+        "percentile": 0.529,
         "poss": 2.8
        },
        {
@@ -24953,8 +24953,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.39,
-        "normal_fg": 0.349,
-        "diff": 0.041,
+        "normal_fg": 0.35,
+        "diff": 0.04,
         "attempts_pg": 4.77
        },
        {
@@ -25258,7 +25258,7 @@
         "label": "Spot-Up",
         "freq": 0.314,
         "ppp": 1.049,
-        "percentile": 0.532,
+        "percentile": 0.529,
         "poss": 2.9
        },
        {
@@ -25451,7 +25451,7 @@
         "label": "Spot-Up",
         "freq": 0.538,
         "ppp": 0.977,
-        "percentile": 0.383,
+        "percentile": 0.386,
         "poss": 2.3
        }
       ],
@@ -25605,7 +25605,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.236,
         "ppp": 1.353,
-        "percentile": 0.797,
+        "percentile": 0.805,
         "poss": 0.8
        },
        {
@@ -26133,8 +26133,8 @@
    "id": "401938680",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T00:00Z",
    "away": "DET",
    "home": "PHI",
@@ -26144,12 +26144,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
    "away_color": "#1d428a",
    "home_color": "#1d428a",
-   "away_record": "14-8",
-   "home_record": "18-6",
+   "away_record": "15-8",
+   "home_record": "18-7",
    "away_split_record": "8-3",
    "home_split_record": "10-3",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 110,
+   "home_score": 93,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia, PA",
    "broadcast": "",
@@ -28098,7 +28098,7 @@
       "label": "Catch-And-Shoot eFG%",
       "value": 0.551,
       "better": "high",
-      "rank": 9,
+      "rank": 8,
       "of": 30,
       "format": "pct"
      },
@@ -30161,8 +30161,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.34,
-        "normal_fg": 0.364,
-        "diff": -0.024,
+        "normal_fg": 0.363,
+        "diff": -0.023,
         "attempts_pg": 2.79
        },
        {
@@ -32441,7 +32441,7 @@
       "label": "Pull-Up Attempts",
       "value": 23.8,
       "better": "neutral",
-      "rank": 9,
+      "rank": 8,
       "of": 30,
       "format": "num"
      },
@@ -32489,7 +32489,7 @@
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 28.2104,
+      "value": 28.2327,
       "better": "neutral",
       "rank": 5,
       "of": 30,
@@ -33759,8 +33759,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.359,
-        "normal_fg": 0.367,
-        "diff": -0.008,
+        "normal_fg": 0.366,
+        "diff": -0.007,
         "attempts_pg": 3.76
        },
        {
@@ -33879,7 +33879,7 @@
         "label": "Transition",
         "freq": 0.229,
         "ppp": 1.078,
-        "percentile": 0.397,
+        "percentile": 0.4,
         "poss": 4.8
        },
        {
@@ -33887,7 +33887,7 @@
         "label": "Spot-Up",
         "freq": 0.223,
         "ppp": 1.04,
-        "percentile": 0.51,
+        "percentile": 0.506,
         "poss": 4.7
        },
        {
@@ -34972,8 +34972,8 @@
    "id": "401937110",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:30 PM EST",
+   "game_state": "final",
+   "status_detail": "Final/OT",
    "kickoff_utc": "2026-12-11T00:30Z",
    "away": "NO",
    "home": "BKN",
@@ -34983,12 +34983,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
    "away_color": "#0a2240",
    "home_color": "#000000",
-   "away_record": "7-17",
-   "home_record": "7-15",
+   "away_record": "7-18",
+   "home_record": "8-15",
    "away_split_record": "3-7",
    "home_split_record": "1-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 116,
+   "home_score": 121,
    "venue": "Barclays Center",
    "venue_city": "Brooklyn, NY",
    "broadcast": "DAZN (YES) / GCSEN / Pelicans.com",
@@ -37256,7 +37256,7 @@
       "switch": {
        "label": "Switching (Centers Guarding Guards)",
        "percentile": 75.9,
-       "value": 0.2504
+       "value": 0.2503
       },
       "pnr_pressure": {
        "label": "Pick-And-Roll Pressure (Ball-Handler Turnovers Forced)",
@@ -37290,7 +37290,7 @@
       },
       "iso_faced": {
        "label": "Isolations Faced",
-       "percentile": 37.9,
+       "percentile": 41.4,
        "value": 0.06
       },
       "threes_conceded": {
@@ -37316,7 +37316,7 @@
         },
         {
          "label": "Isolations Faced",
-         "percentile": 37.9
+         "percentile": 41.4
         }
        ],
        "note": "Centers spend an unusual share of possessions on guards: screens are switched."
@@ -38436,8 +38436,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.393,
-        "normal_fg": 0.372,
-        "diff": 0.021,
+        "normal_fg": 0.373,
+        "diff": 0.02,
         "attempts_pg": 5.08
        },
        {
@@ -38821,26 +38821,26 @@
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
-        "fg_against": 0.382,
-        "normal_fg": 0.373,
-        "diff": 0.009,
-        "attempts_pg": 4.0
+        "fg_against": 0.388,
+        "normal_fg": 0.372,
+        "diff": 0.016,
+        "attempts_pg": 3.94
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
-        "fg_against": 0.393,
-        "normal_fg": 0.369,
-        "diff": 0.024,
-        "attempts_pg": 3.59
+        "fg_against": 0.4,
+        "normal_fg": 0.368,
+        "diff": 0.032,
+        "attempts_pg": 3.53
        },
        {
         "zone": "Overall",
         "label": "All Shots",
-        "fg_against": 0.533,
-        "normal_fg": 0.45,
-        "diff": 0.083,
-        "attempts_pg": 7.18
+        "fg_against": 0.537,
+        "normal_fg": 0.449,
+        "diff": 0.088,
+        "attempts_pg": 7.12
        }
       ],
       "three_track_record": {
@@ -38990,26 +38990,26 @@
        {
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
-        "fg_against": 0.436,
-        "normal_fg": 0.358,
-        "diff": 0.078,
-        "attempts_pg": 2.75
+        "fg_against": 0.429,
+        "normal_fg": 0.359,
+        "diff": 0.07,
+        "attempts_pg": 2.8
        },
        {
         "zone": "3 Pointers",
         "label": "Three-Pointers",
-        "fg_against": 0.44,
+        "fg_against": 0.431,
         "normal_fg": 0.362,
-        "diff": 0.078,
-        "attempts_pg": 2.5
+        "diff": 0.069,
+        "attempts_pg": 2.55
        },
        {
         "zone": "Overall",
         "label": "All Shots",
-        "fg_against": 0.503,
-        "normal_fg": 0.475,
-        "diff": 0.028,
-        "attempts_pg": 7.35
+        "fg_against": 0.5,
+        "normal_fg": 0.474,
+        "diff": 0.026,
+        "attempts_pg": 7.4
        }
       ],
       "three_track_record": {
@@ -41806,7 +41806,7 @@
         "label": "Spot-Up",
         "freq": 0.136,
         "ppp": 0.985,
-        "percentile": 0.402,
+        "percentile": 0.405,
         "poss": 3.0
        },
        {
@@ -43148,8 +43148,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.449,
-        "normal_fg": 0.36,
-        "diff": 0.089,
+        "normal_fg": 0.359,
+        "diff": 0.09,
         "attempts_pg": 4.31
        },
        {
@@ -43316,8 +43316,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.4,
-        "normal_fg": 0.346,
-        "diff": 0.054,
+        "normal_fg": 0.345,
+        "diff": 0.055,
         "attempts_pg": 3.57
        },
        {
@@ -43841,8 +43841,8 @@
    "id": "401937111",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 7:30 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T00:30Z",
    "away": "CLE",
    "home": "MIA",
@@ -43852,12 +43852,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
    "away_color": "#860038",
    "home_color": "#98002e",
-   "away_record": "10-13",
-   "home_record": "14-8",
+   "away_record": "10-14",
+   "home_record": "15-8",
    "away_split_record": "3-7",
    "home_split_record": "8-3",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 89,
+   "home_score": 139,
    "venue": "Kaseya Center",
    "venue_city": "Miami, FL",
    "broadcast": "DAZN CLE",
@@ -45581,7 +45581,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession Allowed",
         "value": 1.16,
         "better": "low",
-        "rank": 20,
+        "rank": 19,
         "of": 30,
         "format": "num2"
        },
@@ -46345,8 +46345,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.346,
-        "normal_fg": 0.361,
-        "diff": -0.015,
+        "normal_fg": 0.362,
+        "diff": -0.016,
         "attempts_pg": 5.91
        },
        {
@@ -46464,7 +46464,7 @@
         "label": "Isolation",
         "freq": 0.339,
         "ppp": 1.18,
-        "percentile": 0.898,
+        "percentile": 0.89,
         "poss": 6.3
        },
        {
@@ -50112,7 +50112,7 @@
       "label": "Pull-Up eFG%",
       "value": 0.484,
       "better": "high",
-      "rank": 8,
+      "rank": 9,
       "of": 30,
       "format": "pct"
      },
@@ -51020,7 +51020,7 @@
         "label": "Post-Up",
         "freq": 0.154,
         "ppp": 0.948,
-        "percentile": 0.446,
+        "percentile": 0.462,
         "poss": 3.9
        },
        {
@@ -51205,7 +51205,7 @@
         "label": "Spot-Up",
         "freq": 0.379,
         "ppp": 1.054,
-        "percentile": 0.55,
+        "percentile": 0.547,
         "poss": 3.4
        },
        {
@@ -52677,8 +52677,8 @@
    "id": "401937112",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 8:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T01:00Z",
    "away": "TOR",
    "home": "MIL",
@@ -52688,12 +52688,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
    "away_color": "#d91244",
    "home_color": "#00471b",
-   "away_record": "9-13",
-   "home_record": "5-19",
+   "away_record": "10-13",
+   "home_record": "5-20",
    "away_split_record": "4-6",
    "home_split_record": "4-9",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 130,
+   "home_score": 119,
    "venue": "Fiserv Forum",
    "venue_city": "Milwaukee, WI",
    "broadcast": "MyMi / Bucks App",
@@ -58545,7 +58545,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession",
         "value": 1.067,
         "better": "high",
-        "rank": 18,
+        "rank": 19,
         "of": 30,
         "format": "num2"
        },
@@ -59059,7 +59059,7 @@
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 25.2217,
+      "value": 25.2816,
       "better": "neutral",
       "rank": 22,
       "of": 30,
@@ -60262,7 +60262,7 @@
         "label": "Spot-Up",
         "freq": 0.242,
         "ppp": 1.043,
-        "percentile": 0.518,
+        "percentile": 0.514,
         "poss": 2.9
        },
        {
@@ -60782,12 +60782,12 @@
       "height_in": 82.0,
       "height": "6-10",
       "weight_lb": 207.0,
-      "age": 19.0,
+      "age": 20.0,
       "usage": 0.156,
       "ts": 0.511,
       "age_change": {
-       "offense": 1.079,
-       "defense": 0.243,
+       "offense": 0.862,
+       "defense": 0.192,
        "about": "League history: average change in box impact from this age to the next"
       },
       "zones": [
@@ -60857,7 +60857,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.073,
         "ppp": 1.364,
-        "percentile": 0.838,
+        "percentile": 0.839,
         "poss": 0.5
        },
        {
@@ -61514,8 +61514,8 @@
    "id": "401938765",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 8:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T01:00Z",
    "away": "POR",
    "home": "DAL",
@@ -61525,12 +61525,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
    "away_color": "#e03a3e",
    "home_color": "#0064b1",
-   "away_record": "15-8",
-   "home_record": "12-10",
+   "away_record": "15-9",
+   "home_record": "13-10",
    "away_split_record": "8-4",
    "home_split_record": "7-5",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 95,
+   "home_score": 129,
    "venue": "American Airlines Center",
    "venue_city": "Dallas, TX",
    "broadcast": "KFAA-TV / MavsTV / KUNP 16 / BlazerVision",
@@ -63648,7 +63648,7 @@
       },
       "iso_faced": {
        "label": "Isolations Faced",
-       "percentile": 37.9,
+       "percentile": 41.4,
        "value": 0.06
       },
       "threes_conceded": {
@@ -64463,8 +64463,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.315,
-        "normal_fg": 0.367,
-        "diff": -0.052,
+        "normal_fg": 0.368,
+        "diff": -0.053,
         "attempts_pg": 5.9
        },
        {
@@ -67936,7 +67936,7 @@
         "label": "Transition",
         "freq": 0.184,
         "ppp": 1.08,
-        "percentile": 0.401,
+        "percentile": 0.403,
         "poss": 4.4
        },
        {
@@ -68683,7 +68683,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.253,
         "ppp": 1.359,
-        "percentile": 0.815,
+        "percentile": 0.824,
         "poss": 1.9
        },
        {
@@ -69964,8 +69964,8 @@
    "id": "401937113",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 9:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T02:00Z",
    "away": "OKC",
    "home": "PHX",
@@ -69975,12 +69975,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
    "away_color": "#007ac1",
    "home_color": "#29127a",
-   "away_record": "11-12",
-   "home_record": "10-12",
+   "away_record": "12-12",
+   "home_record": "10-13",
    "away_split_record": "5-8",
    "home_split_record": "6-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 123,
+   "home_score": 104,
    "venue": "Mortgage Matchup Center",
    "venue_city": "Phoenix, AZ",
    "broadcast": "Arizona's Family 3TV / Suns Live / KSBI / Thunder App",
@@ -72456,7 +72456,7 @@
         "label": "Spot-Up",
         "freq": 0.078,
         "ppp": 0.98,
-        "percentile": 0.399,
+        "percentile": 0.402,
         "poss": 2.3
        }
       ],
@@ -74178,13 +74178,13 @@
      "value": 0.61
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
+     "player_id": "5105800",
+     "player_name": "Josh Dix",
      "value": 0.56
     },
     {
-     "player_id": "5105800",
-     "player_name": "Josh Dix",
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
      "value": 0.56
     }
    ],
@@ -75679,20 +75679,20 @@
        },
        "ppp": {
         "label": "Isolation Points Per Possession",
-        "value": 0.951,
+        "value": 0.957,
         "better": "high",
         "rank": 11,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 7.4,
+       "possessions_per_game": 7.3,
        "games": 22
       },
       "Transition": {
        "label": "Transition",
        "freq": {
         "label": "Transition Frequency",
-        "value": 0.162,
+        "value": 0.163,
         "better": "neutral",
         "rank": 20,
         "of": 30,
@@ -75700,7 +75700,7 @@
        },
        "ppp": {
         "label": "Transition Points Per Possession",
-        "value": 1.131,
+        "value": 1.128,
         "better": "high",
         "rank": 12,
         "of": 30,
@@ -75742,9 +75742,9 @@
        },
        "ppp": {
         "label": "Pick-And-Roll Roll Man Points Per Possession",
-        "value": 1.056,
+        "value": 1.077,
         "better": "high",
-        "rank": 21,
+        "rank": 18,
         "of": 30,
         "format": "num2"
        },
@@ -75776,7 +75776,7 @@
        "label": "Spot-Up",
        "freq": {
         "label": "Spot-Up Frequency",
-        "value": 0.244,
+        "value": 0.243,
         "better": "neutral",
         "rank": 13,
         "of": 30,
@@ -75784,7 +75784,7 @@
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession",
-        "value": 1.052,
+        "value": 1.049,
         "better": "high",
         "rank": 12,
         "of": 30,
@@ -75904,7 +75904,7 @@
        "label": "Isolation",
        "freq": {
         "label": "Isolation Frequency Faced",
-        "value": 0.074,
+        "value": 0.075,
         "better": "neutral",
         "rank": 7,
         "of": 30,
@@ -75912,7 +75912,7 @@
        },
        "ppp": {
         "label": "Isolation Points Per Possession Allowed",
-        "value": 0.785,
+        "value": 0.791,
         "better": "low",
         "rank": 6,
         "of": 30,
@@ -75975,13 +75975,13 @@
        },
        "ppp": {
         "label": "Pick-And-Roll Roll Man Points Per Possession Allowed",
-        "value": 1.177,
+        "value": 1.168,
         "better": "low",
-        "rank": 22,
+        "rank": 21,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 5.9,
+       "possessions_per_game": 6.0,
        "games": 22
       },
       "Postup": {
@@ -75996,7 +75996,7 @@
        },
        "ppp": {
         "label": "Post-Up Points Per Possession Allowed",
-        "value": 0.874,
+        "value": 0.862,
         "better": "low",
         "rank": 5,
         "of": 30,
@@ -76009,15 +76009,15 @@
        "label": "Spot-Up",
        "freq": {
         "label": "Spot-Up Frequency Faced",
-        "value": 0.235,
+        "value": 0.234,
         "better": "neutral",
-        "rank": 17,
+        "rank": 18,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession Allowed",
-        "value": 1.044,
+        "value": 1.046,
         "better": "low",
         "rank": 18,
         "of": 30,
@@ -76544,7 +76544,7 @@
       "iso_faced": {
        "label": "Isolations Faced",
        "percentile": 79.3,
-       "value": 0.074
+       "value": 0.075
       },
       "threes_conceded": {
        "label": "Threes Conceded",
@@ -76688,17 +76688,17 @@
        {
         "play_type": "Transition",
         "label": "Transition",
-        "freq": 0.17,
-        "ppp": 1.08,
-        "percentile": 0.401,
+        "freq": 0.172,
+        "ppp": 1.067,
+        "percentile": 0.397,
         "poss": 4.0
        },
        {
         "play_type": "Isolation",
         "label": "Isolation",
-        "freq": 0.149,
-        "ppp": 1.052,
-        "percentile": 0.703,
+        "freq": 0.147,
+        "ppp": 1.066,
+        "percentile": 0.729,
         "poss": 3.5
        },
        {
@@ -77057,9 +77057,9 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.34,
-        "ppp": 0.99,
-        "percentile": 0.408,
+        "freq": 0.337,
+        "ppp": 0.969,
+        "percentile": 0.379,
         "poss": 4.4
        },
        {
@@ -78677,8 +78677,8 @@
    "id": "401937114",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 10:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T03:00Z",
    "away": "DEN",
    "home": "GS",
@@ -78688,12 +78688,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
    "away_color": "#0e2240",
    "home_color": "#fdb927",
-   "away_record": "12-9",
-   "home_record": "12-10",
+   "away_record": "12-10",
+   "home_record": "13-10",
    "away_split_record": "6-5",
    "home_split_record": "9-2",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 117,
+   "home_score": 142,
    "venue": "Chase Center",
    "venue_city": "San Francisco, CA",
    "broadcast": "",
@@ -81859,7 +81859,7 @@
         "label": "Spot-Up",
         "freq": 0.333,
         "ppp": 1.041,
-        "percentile": 0.514,
+        "percentile": 0.511,
         "poss": 4.1
        },
        {
@@ -85495,8 +85495,8 @@
         "zone": "Greater Than 15Ft",
         "label": "Beyond 15 Ft",
         "fg_against": 0.336,
-        "normal_fg": 0.371,
-        "diff": -0.035,
+        "normal_fg": 0.372,
+        "diff": -0.036,
         "attempts_pg": 6.36
        },
        {
@@ -86580,7 +86580,7 @@
         "label": "Spot-Up",
         "freq": 0.301,
         "ppp": 0.979,
-        "percentile": 0.394,
+        "percentile": 0.397,
         "poss": 2.5
        },
        {
@@ -87484,8 +87484,8 @@
    "id": "401937115",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 10:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T03:00Z",
    "away": "UTAH",
    "home": "LAL",
@@ -87495,12 +87495,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
    "away_color": "#4e008e",
    "home_color": "#552583",
-   "away_record": "6-18",
-   "home_record": "18-5",
+   "away_record": "7-18",
+   "home_record": "18-6",
    "away_split_record": "3-8",
    "home_split_record": "8-2",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 120,
+   "home_score": 119,
    "venue": "crypto.com Arena",
    "venue_city": "Los Angeles, CA",
    "broadcast": "Spectrum Sports Net / Spectrum Sports Net + / KJZZ-TV / Jazz+",
@@ -89505,7 +89505,7 @@
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 25.0776,
+      "value": 25.0806,
       "better": "neutral",
       "rank": 26,
       "of": 30,
@@ -93822,7 +93822,7 @@
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 26.2639,
+      "value": 26.2759,
       "better": "neutral",
       "rank": 15,
       "of": 30,
@@ -94087,7 +94087,7 @@
       },
       "iso_faced": {
        "label": "Isolations Faced",
-       "percentile": 37.9,
+       "percentile": 41.4,
        "value": 0.06
       },
       "threes_conceded": {
@@ -94113,7 +94113,7 @@
         },
         {
          "label": "Isolations Faced",
-         "percentile": 37.9
+         "percentile": 41.4
         }
        ],
        "note": "Centers spend an unusual share of possessions on guards: screens are switched."
@@ -95303,7 +95303,7 @@
         "label": "Spot-Up",
         "freq": 0.401,
         "ppp": 1.049,
-        "percentile": 0.537,
+        "percentile": 0.534,
         "poss": 3.5
        },
        {
@@ -96174,8 +96174,8 @@
    "id": "401937116",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 10:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-11T03:00Z",
    "away": "MIN",
    "home": "SAC",
@@ -96185,12 +96185,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
    "away_color": "#266092",
    "home_color": "#5a2d81",
-   "away_record": "18-6",
-   "home_record": "2-20",
+   "away_record": "18-7",
+   "home_record": "3-20",
    "away_split_record": "8-2",
    "home_split_record": "1-12",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 106,
+   "home_score": 109,
    "venue": "Golden 1 Center",
    "venue_city": "Sacramento, CA",
    "broadcast": "DAZN MIN",
@@ -98927,8 +98927,8 @@
         "zone": "3 Pointers",
         "label": "Three-Pointers",
         "fg_against": 0.404,
-        "normal_fg": 0.363,
-        "diff": 0.041,
+        "normal_fg": 0.362,
+        "diff": 0.042,
         "attempts_pg": 6.13
        },
        {
@@ -99827,7 +99827,7 @@
         "label": "Pick-And-Roll Roll Man",
         "freq": 0.089,
         "ppp": 1.357,
-        "percentile": 0.807,
+        "percentile": 0.815,
         "poss": 0.6
        }
       ],
@@ -100160,7 +100160,7 @@
         "label": "Spot-Up",
         "freq": 0.18,
         "ppp": 0.978,
-        "percentile": 0.389,
+        "percentile": 0.392,
         "poss": 1.9
        },
        {
@@ -100176,7 +100176,7 @@
         "label": "Isolation",
         "freq": 0.133,
         "ppp": 1.059,
-        "percentile": 0.729,
+        "percentile": 0.72,
         "poss": 1.4
        },
        {
@@ -102055,7 +102055,7 @@
         "label": "Pick-And-Roll Roll Man Points Per Possession",
         "value": 1.059,
         "better": "high",
-        "rank": 20,
+        "rank": 21,
         "of": 30,
         "format": "num2"
        },
@@ -104945,8 +104945,8 @@
    "id": "401937117",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/10 - 10:30 PM EST",
+   "game_state": "live",
+   "status_detail": "4:52 - 4th",
    "kickoff_utc": "2026-12-11T03:30Z",
    "away": "HOU",
    "home": "LAC",
@@ -104960,8 +104960,8 @@
    "home_record": "5-17",
    "away_split_record": "5-4",
    "home_split_record": "4-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 114,
+   "home_score": 98,
    "venue": "Intuit Dome",
    "venue_city": "Inglewood, CA",
    "broadcast": "ClipperVision",
@@ -106387,13 +106387,13 @@
        },
        "ppp": {
         "label": "Isolation Points Per Possession",
-        "value": 0.945,
+        "value": 0.95,
         "better": "high",
         "rank": 12,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 8.7,
+       "possessions_per_game": 8.8,
        "games": 23
       },
       "Transition": {
@@ -106442,17 +106442,17 @@
        "label": "Pick-And-Roll Roll Man",
        "freq": {
         "label": "Pick-And-Roll Roll Man Frequency",
-        "value": 0.051,
+        "value": 0.052,
         "better": "neutral",
-        "rank": 22,
+        "rank": 21,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Pick-And-Roll Roll Man Points Per Possession",
-        "value": 1.176,
+        "value": 1.167,
         "better": "high",
-        "rank": 6,
+        "rank": 7,
         "of": 30,
         "format": "num2"
        },
@@ -106463,7 +106463,7 @@
        "label": "Post-Up",
        "freq": {
         "label": "Post-Up Frequency",
-        "value": 0.045,
+        "value": 0.044,
         "better": "neutral",
         "rank": 8,
         "of": 30,
@@ -106471,13 +106471,13 @@
        },
        "ppp": {
         "label": "Post-Up Points Per Possession",
-        "value": 0.956,
+        "value": 0.947,
         "better": "high",
         "rank": 15,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 5.0,
+       "possessions_per_game": 4.9,
        "games": 23
       },
       "Spotup": {
@@ -106492,13 +106492,13 @@
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession",
-        "value": 1.111,
+        "value": 1.112,
         "better": "high",
         "rank": 3,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 25.6,
+       "possessions_per_game": 25.5,
        "games": 23
       },
       "Handoff": {
@@ -106612,15 +106612,15 @@
        "label": "Isolation",
        "freq": {
         "label": "Isolation Frequency Faced",
-        "value": 0.06,
+        "value": 0.059,
         "better": "neutral",
-        "rank": 16,
+        "rank": 19,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Isolation Points Per Possession Allowed",
-        "value": 1.013,
+        "value": 1.02,
         "better": "low",
         "rank": 22,
         "of": 30,
@@ -106641,7 +106641,7 @@
        },
        "ppp": {
         "label": "Transition Points Per Possession Allowed",
-        "value": 1.045,
+        "value": 1.042,
         "better": "low",
         "rank": 5,
         "of": 30,
@@ -106683,9 +106683,9 @@
        },
        "ppp": {
         "label": "Pick-And-Roll Roll Man Points Per Possession Allowed",
-        "value": 1.154,
+        "value": 1.169,
         "better": "low",
-        "rank": 19,
+        "rank": 22,
         "of": 30,
         "format": "num2"
        },
@@ -106725,7 +106725,7 @@
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession Allowed",
-        "value": 0.996,
+        "value": 0.993,
         "better": "low",
         "rank": 7,
         "of": 30,
@@ -107252,7 +107252,7 @@
       "iso_faced": {
        "label": "Isolations Faced",
        "percentile": 37.9,
-       "value": 0.06
+       "value": 0.059
       },
       "threes_conceded": {
        "label": "Threes Conceded",
@@ -107954,34 +107954,34 @@
        {
         "play_type": "Isolation",
         "label": "Isolation",
-        "freq": 0.169,
-        "ppp": 1.178,
-        "percentile": 0.89,
+        "freq": 0.171,
+        "ppp": 1.189,
+        "percentile": 0.915,
         "poss": 3.5
        },
        {
         "play_type": "Postup",
         "label": "Post-Up",
-        "freq": 0.164,
-        "ppp": 0.958,
-        "percentile": 0.477,
-        "poss": 3.4
+        "freq": 0.162,
+        "ppp": 0.943,
+        "percentile": 0.446,
+        "poss": 3.3
        },
        {
         "play_type": "PRRollman",
         "label": "Pick-And-Roll Roll Man",
-        "freq": 0.127,
-        "ppp": 1.364,
-        "percentile": 0.838,
-        "poss": 2.6
+        "freq": 0.129,
+        "ppp": 1.339,
+        "percentile": 0.782,
+        "poss": 2.7
        },
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.12,
-        "ppp": 1.038,
-        "percentile": 0.505,
-        "poss": 2.5
+        "freq": 0.118,
+        "ppp": 1.059,
+        "percentile": 0.55,
+        "poss": 2.4
        },
        {
         "play_type": "Transition",
@@ -110654,7 +110654,7 @@
         "label": "Transition Frequency",
         "value": 0.162,
         "better": "neutral",
-        "rank": 20,
+        "rank": 21,
         "of": 30,
         "format": "pct"
        },
@@ -113344,13 +113344,13 @@
    },
    "home_player_values": [
     {
-     "player_id": "4396907",
-     "player_name": "Darius Garland",
+     "player_id": "4396818",
+     "player_name": "Jordan Miller",
      "value": 1.63
     },
     {
-     "player_id": "4396818",
-     "player_name": "Jordan Miller",
+     "player_id": "4396907",
+     "player_name": "Darius Garland",
      "value": 1.63
     },
     {
@@ -113632,7 +113632,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -113765,5 +113765,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-10T10:19:59+00:00"
+ "published_at_utc": "2026-12-11T05:46:34+00:00"
 }
