@@ -1,5 +1,6 @@
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const SCORE_BOARD = 'https://raw.githubusercontent.com/Alphakiller1/cbb-model-board/main/board.json';
+// Read the same deployed feed as the model dashboard and other sport models.
+const SCORE_BOARD = 'https://alphakiller1.github.io/cbb-model-board/board.json';
 const NOTE = 'Experimental score estimates based on completed team scores.';
 
 function label(s) { return typeof s === 'string' && s.length > 0 && s.length <= 100; }
