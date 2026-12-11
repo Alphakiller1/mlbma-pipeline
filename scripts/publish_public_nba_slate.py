@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -162,6 +163,15 @@ def merge_live(slate: dict) -> dict:
                 g[f"{side}_score"] = row[f"{side}_score"]
             if row.get(f"{side}_record"):
                 g[f"{side}_record"] = row[f"{side}_record"]
+            elif not g.get(f"{side}_record") and row["game_state"] == "scheduled":
+                # Cup finals can omit scoreboard records. Use only the same
+                # season's complete observed box-score record, never prior form.
+                form = g.get(f"{side}_form") or {}
+                record = str(form.get("record") or "")
+                if (slate.get("season") is not None and form.get("season") == slate["season"]
+                        and re.fullmatch(r"\d{1,2}[-\u2013]\d{1,2}", record)
+                        and sum(map(int, re.split("[-\u2013]", record))) == form.get("games")):
+                    g[f"{side}_record"] = record
     return slate
 
 
