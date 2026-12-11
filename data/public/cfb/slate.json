@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 15,
-  "generated_at_utc": "2026-12-11T06:00:51Z",
-  "data_through_utc": "2026-12-10T05:00:59Z",
+  "generated_at_utc": "2026-12-11T23:31:30Z",
+  "data_through_utc": "2026-12-11T07:05:51Z",
   "games": [
     {
       "id": "NAVY@ARMY",
@@ -30,7 +30,7 @@
       "venue_city": "East Rutherford, NJ",
       "roof": "Outdoor",
       "broadcast": "CBS",
-      "weather_temp": 51,
+      "weather_temp": 50,
       "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
@@ -143,7 +143,7 @@
             "label": "Passing yards allowed per game",
             "value": 247.636,
             "better": "low",
-            "rank": 123,
+            "rank": 122,
             "of": 138,
             "format": "num"
           },
@@ -623,7 +623,7 @@
             "label": "First downs per game",
             "value": 20.3636,
             "better": "high",
-            "rank": 59,
+            "rank": 60,
             "of": 138,
             "format": "num"
           },
