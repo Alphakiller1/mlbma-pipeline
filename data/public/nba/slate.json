@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-11",
- "generated_at_utc": "2026-12-11T11:11:57+00:00",
+ "generated_at_utc": "2026-12-11T23:35:16+00:00",
  "data_through_utc": "2026-12-11T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -4436,8 +4436,8 @@
      "source": "official",
      "reason": "Injury/Illness - Left Knee Contusion",
      "detail": "Left Knee",
-     "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-     "date": "2026-12-10T17:25Z",
+     "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
+     "date": "2026-12-11T19:05Z",
      "return_date": "2026-12-11",
      "value": 4.49,
      "value_recent": 4.9,
@@ -4450,8 +4450,8 @@
      "source": "official",
      "reason": "Injury/Illness - Right Ankle Sprain",
      "detail": "Right Ankle",
-     "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-     "date": "2026-12-10T17:26Z",
+     "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+     "date": "2026-12-11T19:09Z",
      "return_date": "2026-12-11",
      "value": 1.83,
      "value_recent": 1.64,
@@ -8894,7 +8894,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_00AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_30PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -9027,5 +9027,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-11T23:17:03+00:00"
+ "published_at_utc": "2026-12-11T23:37:08+00:00"
 }
