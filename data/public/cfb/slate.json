@@ -3,7 +3,7 @@
   "sport": "cfb",
   "season": 2026,
   "week": 15,
-  "generated_at_utc": "2026-12-11T23:31:30Z",
+  "generated_at_utc": "2026-12-12T05:59:53Z",
   "data_through_utc": "2026-12-11T07:05:51Z",
   "games": [
     {
@@ -5063,7 +5063,7 @@
       ],
       "away_power": {
         "net": {
-          "value": 7.94,
+          "value": 7.95,
           "rank": 73,
           "of": 138
         },
@@ -5181,7 +5181,7 @@
             "key": "opp_fg",
             "kind": "kicks",
             "actual": 10.0,
-            "expected": 8.69,
+            "expected": 8.68,
             "attempts": 13.0,
             "luck": {
               "value": -0.36,
@@ -5205,7 +5205,7 @@
             "key": "fumbles",
             "kind": "epa",
             "actual": -61.99,
-            "expected": -49.46,
+            "expected": -49.49,
             "attempts": 19.0,
             "luck": {
               "value": -1.14,
@@ -5217,7 +5217,7 @@
             "key": "opp_fumbles",
             "kind": "epa",
             "actual": -5.93,
-            "expected": -10.41,
+            "expected": -10.42,
             "attempts": 4.0,
             "luck": {
               "value": -0.41,
@@ -10219,7 +10219,7 @@
           "of": 138
         },
         "offense": {
-          "value": 33.03,
+          "value": 33.04,
           "rank": 42,
           "of": 138
         },
@@ -10308,7 +10308,7 @@
             "key": "fg",
             "kind": "kicks",
             "actual": 9.0,
-            "expected": 8.8,
+            "expected": 8.79,
             "attempts": 13.0,
             "luck": {
               "value": 0.06,
@@ -10332,7 +10332,7 @@
             "key": "opp_fg",
             "kind": "kicks",
             "actual": 8.0,
-            "expected": 9.47,
+            "expected": 9.46,
             "attempts": 13.0,
             "luck": {
               "value": 0.4,
@@ -10356,7 +10356,7 @@
             "key": "fumbles",
             "kind": "epa",
             "actual": -6.6,
-            "expected": -10.41,
+            "expected": -10.42,
             "attempts": 4.0,
             "luck": {
               "value": 0.35,
@@ -10368,7 +10368,7 @@
             "key": "opp_fumbles",
             "kind": "epa",
             "actual": -10.85,
-            "expected": -18.22,
+            "expected": -18.23,
             "attempts": 7.0,
             "luck": {
               "value": -0.67,
@@ -10660,7 +10660,7 @@
               "of": 121
             },
             "adj_points": 54.7,
-            "adj_opponent_points": 26.7
+            "adj_opponent_points": 26.6
           },
           {
             "week": 8,
@@ -11674,8 +11674,8 @@
     }
   ],
   "power": {
-    "home_court": 3.037,
-    "league_mean": 26.601,
-    "through_week": 14
+    "home_court": 3.041,
+    "league_mean": 26.6,
+    "through_week": 15
   }
 }
