@@ -3,11 +3,11 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-12",
- "generated_at_utc": "2026-12-12T03:51:28+00:00",
+ "generated_at_utc": "2026-12-12T14:19:28+00:00",
  "data_through_utc": "2026-12-12T01:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
-  "stats_nba_as_of": "2026-12-12T03:49:01+00:00",
+  "stats_nba_as_of": "2026-12-12T14:16:24+00:00",
   "aging_curve": [
    {
     "age": 19,
@@ -3924,7 +3924,7 @@
         "label": "Transition",
         "freq": 0.177,
         "ppp": 1.207,
-        "percentile": 0.654,
+        "percentile": 0.651,
         "poss": 1.3
        },
        {
@@ -6914,7 +6914,7 @@
         "label": "Spot-Up",
         "freq": 0.239,
         "ppp": 1.136,
-        "percentile": 0.677,
+        "percentile": 0.674,
         "poss": 3.7
        },
        {
@@ -7509,7 +7509,7 @@
         "label": "Spot-Up",
         "freq": 0.099,
         "ppp": 1.051,
-        "percentile": 0.521,
+        "percentile": 0.518,
         "poss": 2.2
        }
       ],
@@ -10384,19 +10384,19 @@
         "label": "Isolation Frequency",
         "value": 0.059,
         "better": "neutral",
-        "rank": 15,
+        "rank": 16,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Isolation Points Per Possession",
-        "value": 0.912,
+        "value": 0.918,
         "better": "high",
         "rank": 17,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 6.7,
+       "possessions_per_game": 6.6,
        "games": 22
       },
       "Transition": {
@@ -10495,7 +10495,7 @@
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession",
-        "value": 0.968,
+        "value": 0.967,
         "better": "high",
         "rank": 29,
         "of": 30,
@@ -10550,7 +10550,7 @@
        "label": "Off Screen",
        "freq": {
         "label": "Off Screen Frequency",
-        "value": 0.024,
+        "value": 0.025,
         "better": "neutral",
         "rank": 25,
         "of": 30,
@@ -10558,13 +10558,13 @@
        },
        "ppp": {
         "label": "Off Screen Points Per Possession",
-        "value": 0.7,
+        "value": 0.721,
         "better": "high",
         "rank": 28,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 2.7,
+       "possessions_per_game": 2.8,
        "games": 22
       },
       "OffRebound": {
@@ -10600,7 +10600,7 @@
        },
        "ppp": {
         "label": "Miscellaneous Points Per Possession",
-        "value": 0.439,
+        "value": 0.436,
         "better": "high",
         "rank": 24,
         "of": 30,
@@ -10625,7 +10625,7 @@
         "label": "Isolation Points Per Possession Allowed",
         "value": 0.946,
         "better": "low",
-        "rank": 16,
+        "rank": 15,
         "of": 30,
         "format": "num2"
        },
@@ -10644,13 +10644,13 @@
        },
        "ppp": {
         "label": "Transition Points Per Possession Allowed",
-        "value": 1.191,
+        "value": 1.194,
         "better": "low",
         "rank": 28,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 17.9,
+       "possessions_per_game": 17.8,
        "games": 22
       },
       "PRBallHandler": {
@@ -10749,9 +10749,9 @@
        },
        "ppp": {
         "label": "Handoff Points Per Possession Allowed",
-        "value": 0.993,
+        "value": 1.0,
         "better": "low",
-        "rank": 27,
+        "rank": 28,
         "of": 30,
         "format": "num2"
        },
@@ -10825,7 +10825,7 @@
        "label": "Miscellaneous",
        "freq": {
         "label": "Miscellaneous Frequency Faced",
-        "value": 0.072,
+        "value": 0.073,
         "better": "neutral",
         "rank": 6,
         "of": 30,
@@ -10833,13 +10833,13 @@
        },
        "ppp": {
         "label": "Miscellaneous Points Per Possession Allowed",
-        "value": 0.631,
+        "value": 0.624,
         "better": "low",
         "rank": 27,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 7.6,
+       "possessions_per_game": 7.7,
        "games": 22
       }
      }
@@ -11436,10 +11436,10 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.254,
-        "ppp": 1.093,
-        "percentile": 0.597,
-        "poss": 5.4
+        "freq": 0.252,
+        "ppp": 1.085,
+        "percentile": 0.587,
+        "poss": 5.3
        },
        {
         "play_type": "Handoff",
@@ -11628,17 +11628,17 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.183,
-        "ppp": 0.833,
-        "percentile": 0.194,
-        "poss": 4.2
+        "freq": 0.185,
+        "ppp": 0.824,
+        "percentile": 0.182,
+        "poss": 4.3
        },
        {
         "play_type": "Isolation",
         "label": "Isolation",
-        "freq": 0.126,
-        "ppp": 0.845,
-        "percentile": 0.375,
+        "freq": 0.124,
+        "ppp": 0.86,
+        "percentile": 0.4,
         "poss": 2.9
        },
        {
@@ -12196,7 +12196,7 @@
         "label": "Handoff",
         "freq": 0.106,
         "ppp": 0.76,
-        "percentile": 0.266,
+        "percentile": 0.26,
         "poss": 1.4
        },
        {
@@ -12371,10 +12371,10 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.241,
-        "ppp": 0.925,
-        "percentile": 0.303,
-        "poss": 4.5
+        "freq": 0.237,
+        "ppp": 0.939,
+        "percentile": 0.323,
+        "poss": 4.4
        },
        {
         "play_type": "Transition",
@@ -15515,8 +15515,8 @@
      "indices": {
       "switch": {
        "label": "Switching (Centers Guarding Guards)",
-       "percentile": 72.4,
-       "value": 0.2459
+       "percentile": 75.9,
+       "value": 0.246
       },
       "pnr_pressure": {
        "label": "Pick-And-Roll Pressure (Ball-Handler Turnovers Forced)",
@@ -15564,7 +15564,24 @@
        "value": 0.886
       }
      },
-     "reads": [],
+     "reads": [
+      {
+       "scheme": "Switch-Heavy",
+       "strength": "clear",
+       "score": 75.9,
+       "evidence": [
+        {
+         "label": "Switching (Centers Guarding Guards)",
+         "percentile": 75.9
+        },
+        {
+         "label": "Isolations Faced",
+         "percentile": 17.2
+        }
+       ],
+       "note": "Centers spend an unusual share of possessions on guards: screens are switched."
+      }
+     ],
      "measured_under": "Brian Keefe",
      "not_measured": "Named coverages and formations are inferred here, not possession-tagged. Measured zone/non-zone splits are published separately in matchup evidence."
     },
@@ -16809,7 +16826,7 @@
         "label": "Off Screen",
         "freq": 0.102,
         "ppp": 0.571,
-        "percentile": 0.064,
+        "percentile": 0.063,
         "poss": 1.0
        },
        {
@@ -19609,7 +19626,7 @@
       "label": "Points From Drives",
       "value": 28.2,
       "better": "high",
-      "rank": 12,
+      "rank": 13,
       "of": 30,
       "format": "num"
      },
@@ -19949,7 +19966,7 @@
         "label": "Spot-Up",
         "freq": 0.153,
         "ppp": 1.125,
-        "percentile": 0.649,
+        "percentile": 0.646,
         "poss": 4.0
        },
        {
@@ -20141,7 +20158,7 @@
         "label": "Handoff",
         "freq": 0.092,
         "ppp": 0.794,
-        "percentile": 0.325,
+        "percentile": 0.317,
         "poss": 1.6
        },
        {
@@ -20678,7 +20695,7 @@
         "label": "Spot-Up",
         "freq": 0.342,
         "ppp": 0.927,
-        "percentile": 0.306,
+        "percentile": 0.303,
         "poss": 5.3
        },
        {
@@ -21385,7 +21402,7 @@
         "label": "Spot-Up",
         "freq": 0.273,
         "ppp": 0.833,
-        "percentile": 0.194,
+        "percentile": 0.197,
         "poss": 1.3
        },
        {
@@ -21703,7 +21720,7 @@
      "player_name": "Noah Penda",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Partially torn",
+     "reason": "Injury/Illness - Right Partially torn hamstring",
      "detail": "Right Hamstring Strain",
      "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
      "date": "2026-12-05T17:15Z",
@@ -23507,7 +23524,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 1.0,
         "better": "low",
-        "rank": 17,
+        "rank": 18,
         "of": 30,
         "format": "num2"
        },
@@ -23679,7 +23696,7 @@
       "label": "Drives Per Game",
       "value": 50.3,
       "better": "neutral",
-      "rank": 24,
+      "rank": 25,
       "of": 30,
       "format": "num"
      },
@@ -24819,7 +24836,7 @@
         "label": "Transition",
         "freq": 0.16,
         "ppp": 1.19,
-        "percentile": 0.617,
+        "percentile": 0.615,
         "poss": 0.9
        }
       ],
@@ -25559,7 +25576,7 @@
         "label": "Spot-Up",
         "freq": 0.478,
         "ppp": 1.091,
-        "percentile": 0.592,
+        "percentile": 0.595,
         "poss": 2.2
        },
        {
@@ -26056,7 +26073,7 @@
      "player_name": "Dean Wade",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Hamstring Injury Management; Illness",
+     "reason": "Injury/Illness - Left Hamstring Injury",
      "detail": "Hamstring",
      "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
      "date": "2026-12-11T22:13Z",
@@ -26078,20 +26095,6 @@
      "value": 0.94,
      "value_recent": 0.0,
      "missed": null
-    },
-    {
-     "player_id": "4711297",
-     "player_name": "Justin Edwards",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - On Assignment",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.27,
-     "value_recent": 0.4,
-     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -28768,7 +28771,7 @@
         "label": "Spot-Up",
         "freq": 0.161,
         "ppp": 1.135,
-        "percentile": 0.67,
+        "percentile": 0.667,
         "poss": 3.2
        },
        {
@@ -28945,7 +28948,7 @@
         "label": "Spot-Up",
         "freq": 0.304,
         "ppp": 1.133,
-        "percentile": 0.658,
+        "percentile": 0.655,
         "poss": 4.7
        },
        {
@@ -29717,7 +29720,7 @@
         "label": "Spot-Up",
         "freq": 0.381,
         "ppp": 0.938,
-        "percentile": 0.323,
+        "percentile": 0.319,
         "poss": 2.2
        },
        {
@@ -32188,15 +32191,15 @@
        "label": "Spot-Up",
        "freq": {
         "label": "Spot-Up Frequency",
-        "value": 0.236,
+        "value": 0.235,
         "better": "neutral",
-        "rank": 14,
+        "rank": 15,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession",
-        "value": 1.086,
+        "value": 1.087,
         "better": "high",
         "rank": 5,
         "of": 30,
@@ -32301,7 +32304,7 @@
        },
        "ppp": {
         "label": "Miscellaneous Points Per Possession",
-        "value": 0.662,
+        "value": 0.657,
         "better": "high",
         "rank": 2,
         "of": 30,
@@ -32410,7 +32413,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 1.0,
         "better": "low",
-        "rank": 17,
+        "rank": 18,
         "of": 30,
         "format": "num2"
        },
@@ -32580,25 +32583,25 @@
      },
      "drives": {
       "label": "Drives Per Game",
-      "value": 50.0,
+      "value": 50.5,
       "better": "neutral",
-      "rank": 25,
+      "rank": 23,
       "of": 30,
       "format": "num"
      },
      "drive_fg_pct": {
       "label": "FG% On Drives",
-      "value": 0.513,
+      "value": 0.512,
       "better": "high",
-      "rank": 7,
+      "rank": 8,
       "of": 30,
       "format": "pct"
      },
      "drive_pts": {
       "label": "Points From Drives",
-      "value": 28.0,
+      "value": 28.3,
       "better": "high",
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "format": "num"
      },
@@ -32911,7 +32914,7 @@
       "switch": {
        "label": "Switching (Centers Guarding Guards)",
        "percentile": 79.3,
-       "value": 0.2686
+       "value": 0.2685
       },
       "pnr_pressure": {
        "label": "Pick-And-Roll Pressure (Ball-Handler Turnovers Forced)",
@@ -33129,8 +33132,8 @@
        "speed_off": 4.65,
        "speed_def": 3.59,
        "miles": 2.3,
-       "drives": 13.9,
-       "drive_fg": 0.629
+       "drives": 14.0,
+       "drive_fg": 0.633
       },
       "defense_zones": [
        {
@@ -33305,8 +33308,8 @@
        "speed_off": 3.98,
        "speed_def": 3.39,
        "miles": 2.1,
-       "drives": 11.9,
-       "drive_fg": 0.404
+       "drives": 12.1,
+       "drive_fg": 0.406
       },
       "defense_zones": [
        {
@@ -33684,8 +33687,8 @@
        "speed_off": 4.98,
        "speed_def": 4.26,
        "miles": 2.1,
-       "drives": 5.8,
-       "drive_fg": 0.463
+       "drives": 5.9,
+       "drive_fg": 0.455
       },
       "defense_zones": [
        {
@@ -33869,8 +33872,8 @@
        "speed_off": 4.91,
        "speed_def": 4.15,
        "miles": 1.5,
-       "drives": 4.9,
-       "drive_fg": 0.538
+       "drives": 5.0,
+       "drive_fg": 0.512
       },
       "defense_zones": [
        {
@@ -34181,7 +34184,7 @@
         "label": "Off Screen",
         "freq": 0.134,
         "ppp": 0.667,
-        "percentile": 0.168,
+        "percentile": 0.16,
         "poss": 1.0
        },
        {
@@ -34549,10 +34552,10 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.358,
-        "ppp": 1.044,
-        "percentile": 0.494,
-        "poss": 3.0
+        "freq": 0.353,
+        "ppp": 1.06,
+        "percentile": 0.535,
+        "poss": 2.9
        },
        {
         "play_type": "Transition",
@@ -34888,7 +34891,7 @@
      "player_name": "Nae'Qwan Tomlin",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Low Back Stress",
+     "reason": "Injury/Illness - Low Back Stress Reaction",
      "detail": "Back",
      "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
      "date": "2026-11-30T18:16Z",
@@ -37625,7 +37628,7 @@
         "label": "Spot-Up",
         "freq": 0.113,
         "ppp": 1.214,
-        "percentile": 0.809,
+        "percentile": 0.812,
         "poss": 2.9
        }
       ],
@@ -38186,7 +38189,7 @@
         "label": "Miscellaneous",
         "freq": 0.076,
         "ppp": 0.824,
-        "percentile": 0.819,
+        "percentile": 0.824,
         "poss": 0.7
        }
       ],
@@ -41154,21 +41157,21 @@
        "label": "Spot-Up",
        "freq": {
         "label": "Spot-Up Frequency Faced",
-        "value": 0.26,
+        "value": 0.259,
         "better": "neutral",
-        "rank": 7,
+        "rank": 8,
         "of": 30,
         "format": "pct"
        },
        "ppp": {
         "label": "Spot-Up Points Per Possession Allowed",
-        "value": 1.05,
+        "value": 1.051,
         "better": "low",
         "rank": 18,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 29.8,
+       "possessions_per_game": 29.7,
        "games": 23
       },
       "Handoff": {
@@ -41267,7 +41270,7 @@
        },
        "ppp": {
         "label": "Miscellaneous Points Per Possession Allowed",
-        "value": 0.479,
+        "value": 0.476,
         "better": "low",
         "rank": 14,
         "of": 30,
@@ -41313,15 +41316,15 @@
      },
      "drives": {
       "label": "Drives Per Game",
-      "value": 51.9,
+      "value": 52.7,
       "better": "neutral",
-      "rank": 22,
+      "rank": 19,
       "of": 30,
       "format": "num"
      },
      "drive_fg_pct": {
       "label": "FG% On Drives",
-      "value": 0.548,
+      "value": 0.549,
       "better": "high",
       "rank": 1,
       "of": 30,
@@ -41329,9 +41332,9 @@
      },
      "drive_pts": {
       "label": "Points From Drives",
-      "value": 25.0,
+      "value": 25.4,
       "better": "high",
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "format": "num"
      },
@@ -41377,7 +41380,7 @@
      },
      "oreb_chance_pct": {
       "label": "Offensive Rebound Chance Conversion",
-      "value": 0.459,
+      "value": 0.46,
       "better": "high",
       "rank": 22,
       "of": 30,
@@ -41936,7 +41939,7 @@
        "speed_off": 4.94,
        "speed_def": 3.87,
        "miles": 2.6,
-       "drives": 14.9,
+       "drives": 15.0,
        "drive_fg": 0.494
       },
       "defense_zones": [
@@ -42095,7 +42098,7 @@
         "label": "Transition",
         "freq": 0.171,
         "ppp": 1.194,
-        "percentile": 0.631,
+        "percentile": 0.628,
         "poss": 2.9
        },
        {
@@ -42120,8 +42123,8 @@
        "speed_off": 4.63,
        "speed_def": 3.88,
        "miles": 2.3,
-       "drives": 4.9,
-       "drive_fg": 0.667
+       "drives": 5.0,
+       "drive_fg": 0.673
       },
       "defense_zones": [
        {
@@ -42304,8 +42307,8 @@
        "speed_off": 4.61,
        "speed_def": 3.59,
        "miles": 2.2,
-       "drives": 11.8,
-       "drive_fg": 0.598
+       "drives": 11.9,
+       "drive_fg": 0.596
       },
       "defense_zones": [
        {
@@ -42456,7 +42459,7 @@
         "label": "Spot-Up",
         "freq": 0.396,
         "ppp": 1.125,
-        "percentile": 0.649,
+        "percentile": 0.646,
         "poss": 3.5
        },
        {
@@ -42488,7 +42491,7 @@
         "label": "Handoff",
         "freq": 0.064,
         "ppp": 0.846,
-        "percentile": 0.384,
+        "percentile": 0.379,
         "poss": 0.6
        }
       ],
@@ -42497,8 +42500,8 @@
        "speed_off": 4.67,
        "speed_def": 4.03,
        "miles": 1.8,
-       "drives": 3.4,
-       "drive_fg": 0.517
+       "drives": 3.5,
+       "drive_fg": 0.5
       },
       "defense_zones": [
        {
@@ -42691,7 +42694,7 @@
        "speed_def": 4.26,
        "miles": 2.1,
        "drives": 7.4,
-       "drive_fg": 0.528
+       "drive_fg": 0.541
       },
       "defense_zones": [
        {
@@ -43076,8 +43079,8 @@
        "speed_off": 4.76,
        "speed_def": 4.09,
        "miles": 1.4,
-       "drives": 1.8,
-       "drive_fg": 0.619
+       "drives": 1.9,
+       "drive_fg": 0.609
       },
       "defense_zones": [
        {
@@ -43269,7 +43272,7 @@
        "speed_off": 5.0,
        "speed_def": 4.52,
        "miles": 1.5,
-       "drives": 3.5,
+       "drives": 3.6,
        "drive_fg": 0.412
       },
       "defense_zones": [
@@ -45367,7 +45370,7 @@
         "label": "Transition Points Per Possession",
         "value": 1.143,
         "better": "high",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "num2"
        },
@@ -46422,7 +46425,7 @@
         "label": "Isolation",
         "freq": 0.052,
         "ppp": 0.636,
-        "percentile": 0.083,
+        "percentile": 0.075,
         "poss": 0.9
        }
       ],
@@ -46590,7 +46593,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.143,
         "ppp": 0.895,
-        "percentile": 0.605,
+        "percentile": 0.6,
         "poss": 2.4
        },
        {
@@ -46598,7 +46601,7 @@
         "label": "Miscellaneous",
         "freq": 0.055,
         "ppp": 0.5,
-        "percentile": 0.453,
+        "percentile": 0.455,
         "poss": 0.9
        },
        {
@@ -46767,7 +46770,7 @@
         "label": "Spot-Up",
         "freq": 0.309,
         "ppp": 1.091,
-        "percentile": 0.592,
+        "percentile": 0.595,
         "poss": 4.6
        },
        {
@@ -47880,7 +47883,7 @@
         "label": "Spot-Up",
         "freq": 0.182,
         "ppp": 1.08,
-        "percentile": 0.573,
+        "percentile": 0.576,
         "poss": 2.0
        },
        {
@@ -50057,7 +50060,7 @@
         "label": "Handoff Points Per Possession Allowed",
         "value": 0.785,
         "better": "low",
-        "rank": 4,
+        "rank": 3,
         "of": 30,
         "format": "num2"
        },
@@ -50883,7 +50886,7 @@
         "label": "Spot-Up",
         "freq": 0.319,
         "ppp": 1.134,
-        "percentile": 0.665,
+        "percentile": 0.661,
         "poss": 5.2
        },
        {
@@ -51285,7 +51288,7 @@
         "label": "Transition",
         "freq": 0.145,
         "ppp": 1.2,
-        "percentile": 0.641,
+        "percentile": 0.638,
         "poss": 1.5
        },
        {
@@ -51665,7 +51668,7 @@
         "label": "Miscellaneous",
         "freq": 0.148,
         "ppp": 0.5,
-        "percentile": 0.453,
+        "percentile": 0.455,
         "poss": 1.0
        },
        {
@@ -51834,7 +51837,7 @@
         "label": "Spot-Up",
         "freq": 0.46,
         "ppp": 1.081,
-        "percentile": 0.577,
+        "percentile": 0.581,
         "poss": 3.9
        },
        {
@@ -52532,7 +52535,7 @@
      "reason": "Injury/Illness - Cervical Thoracic Soreness",
      "detail": "Back",
      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-     "date": "2026-12-12T03:01Z",
+     "date": "2026-12-12T14:01Z",
      "return_date": "2026-12-12",
      "value": 0.58,
      "value_recent": 0.56,
@@ -54553,7 +54556,7 @@
         "label": "Off Screen Frequency Faced",
         "value": 0.037,
         "better": "neutral",
-        "rank": 13,
+        "rank": 14,
         "of": 30,
         "format": "pct"
        },
@@ -54665,7 +54668,7 @@
       "label": "Points From Drives",
       "value": 25.1,
       "better": "high",
-      "rank": 22,
+      "rank": 23,
       "of": 30,
       "format": "num"
      },
@@ -55169,7 +55172,7 @@
         "label": "Spot-Up",
         "freq": 0.134,
         "ppp": 1.059,
-        "percentile": 0.534,
+        "percentile": 0.531,
         "poss": 3.1
        },
        {
@@ -55697,7 +55700,7 @@
         "label": "Spot-Up",
         "freq": 0.204,
         "ppp": 0.935,
-        "percentile": 0.316,
+        "percentile": 0.313,
         "poss": 2.2
        },
        {
@@ -56308,7 +56311,7 @@
         "label": "Miscellaneous",
         "freq": 0.092,
         "ppp": 0.5,
-        "percentile": 0.453,
+        "percentile": 0.455,
         "poss": 0.5
        }
       ],
@@ -58977,7 +58980,7 @@
       "label": "Offensive Rebound Chance Conversion",
       "value": 0.459,
       "better": "high",
-      "rank": 22,
+      "rank": 23,
       "of": 30,
       "format": "pct"
      }
@@ -59465,7 +59468,7 @@
         "label": "Pick-And-Roll Ball Handler",
         "freq": 0.368,
         "ppp": 0.898,
-        "percentile": 0.611,
+        "percentile": 0.605,
         "poss": 7.8
        },
        {
@@ -59497,7 +59500,7 @@
         "label": "Isolation",
         "freq": 0.095,
         "ppp": 0.854,
-        "percentile": 0.392,
+        "percentile": 0.383,
         "poss": 2.0
        }
       ],
@@ -59867,7 +59870,7 @@
         "label": "Handoff",
         "freq": 0.136,
         "ppp": 0.76,
-        "percentile": 0.266,
+        "percentile": 0.26,
         "poss": 2.0
        },
        {
@@ -61203,13 +61206,13 @@
      "value": 0.93
     },
     {
-     "player_id": "4432174",
-     "player_name": "Cam Thomas",
+     "player_id": "4432811",
+     "player_name": "Josh Green",
      "value": 0.7
     },
     {
-     "player_id": "4432811",
-     "player_name": "Josh Green",
+     "player_id": "4432174",
+     "player_name": "Cam Thomas",
      "value": 0.7
     },
     {
@@ -63256,7 +63259,7 @@
         "label": "Post-Up Points Per Possession Allowed",
         "value": 0.991,
         "better": "low",
-        "rank": 16,
+        "rank": 17,
         "of": 30,
         "format": "num2"
        },
@@ -64206,7 +64209,7 @@
         "label": "Handoff",
         "freq": 0.133,
         "ppp": 0.789,
-        "percentile": 0.317,
+        "percentile": 0.31,
         "poss": 2.7
        },
        {
@@ -64392,7 +64395,7 @@
         "label": "Miscellaneous",
         "freq": 0.095,
         "ppp": 0.538,
-        "percentile": 0.503,
+        "percentile": 0.505,
         "poss": 1.2
        },
        {
@@ -64593,7 +64596,7 @@
         "label": "Isolation",
         "freq": 0.071,
         "ppp": 0.643,
-        "percentile": 0.092,
+        "percentile": 0.083,
         "poss": 1.6
        }
       ],
@@ -65778,13 +65781,13 @@
      "value": 0.77
     },
     {
-     "player_id": "3146557",
-     "player_name": "Jock Landale",
+     "player_id": "5106262",
+     "player_name": "Zuby Ejiofor",
      "value": 0.56
     },
     {
-     "player_id": "5106262",
-     "player_name": "Zuby Ejiofor",
+     "player_id": "3146557",
+     "player_name": "Jock Landale",
      "value": 0.56
     },
     {
@@ -67302,7 +67305,7 @@
        "label": "Isolation",
        "freq": {
         "label": "Isolation Frequency",
-        "value": 0.059,
+        "value": 0.06,
         "better": "neutral",
         "rank": 15,
         "of": 30,
@@ -67310,13 +67313,13 @@
        },
        "ppp": {
         "label": "Isolation Points Per Possession",
-        "value": 0.872,
+        "value": 0.868,
         "better": "high",
         "rank": 23,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 6.8,
+       "possessions_per_game": 6.9,
        "games": 23
       },
       "Transition": {
@@ -67352,7 +67355,7 @@
        },
        "ppp": {
         "label": "Pick-And-Roll Ball Handler Points Per Possession",
-        "value": 0.975,
+        "value": 0.977,
         "better": "high",
         "rank": 1,
         "of": 30,
@@ -67394,13 +67397,13 @@
        },
        "ppp": {
         "label": "Post-Up Points Per Possession",
-        "value": 1.259,
+        "value": 1.231,
         "better": "high",
-        "rank": 1,
+        "rank": 2,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 1.2,
+       "possessions_per_game": 1.1,
        "games": 23
       },
       "Spotup": {
@@ -67436,13 +67439,13 @@
        },
        "ppp": {
         "label": "Handoff Points Per Possession",
-        "value": 0.764,
+        "value": 0.769,
         "better": "high",
         "rank": 26,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 7.6,
+       "possessions_per_game": 7.5,
        "games": 23
       },
       "Cut": {
@@ -67585,13 +67588,13 @@
        },
        "ppp": {
         "label": "Pick-And-Roll Ball Handler Points Per Possession Allowed",
-        "value": 0.914,
+        "value": 0.912,
         "better": "low",
         "rank": 23,
         "of": 30,
         "format": "num2"
        },
-       "possessions_per_game": 20.6,
+       "possessions_per_game": 20.7,
        "games": 23
       },
       "PRRollman": {
@@ -67669,7 +67672,7 @@
        },
        "ppp": {
         "label": "Handoff Points Per Possession Allowed",
-        "value": 0.832,
+        "value": 0.836,
         "better": "low",
         "rank": 12,
         "of": 30,
@@ -67978,7 +67981,7 @@
       "pnr_containment": {
        "label": "Pick-And-Roll Containment (Ball-Handler Points Allowed, Inverted)",
        "percentile": 24.1,
-       "value": 0.914
+       "value": 0.912
       },
       "roll_allowed": {
        "label": "Roll-Man Looks Allowed",
@@ -68181,7 +68184,7 @@
         "label": "Miscellaneous",
         "freq": 0.068,
         "ppp": 0.632,
-        "percentile": 0.63,
+        "percentile": 0.632,
         "poss": 0.8
        },
        {
@@ -68356,10 +68359,10 @@
        {
         "play_type": "Spotup",
         "label": "Spot-Up",
-        "freq": 0.221,
-        "ppp": 1.222,
-        "percentile": 0.819,
-        "poss": 5.1
+        "freq": 0.223,
+        "ppp": 1.211,
+        "percentile": 0.806,
+        "poss": 5.2
        },
        {
         "play_type": "Transition",
@@ -68372,9 +68375,9 @@
        {
         "play_type": "Handoff",
         "label": "Handoff",
-        "freq": 0.105,
-        "ppp": 0.745,
-        "percentile": 0.254,
+        "freq": 0.102,
+        "ppp": 0.76,
+        "percentile": 0.26,
         "poss": 2.4
        },
        {
@@ -68567,7 +68570,7 @@
         "label": "Miscellaneous",
         "freq": 0.152,
         "ppp": 0.514,
-        "percentile": 0.466,
+        "percentile": 0.472,
         "poss": 1.6
        },
        {
@@ -69676,10 +69679,10 @@
        {
         "play_type": "PRBallHandler",
         "label": "Pick-And-Roll Ball Handler",
-        "freq": 0.429,
-        "ppp": 0.883,
-        "percentile": 0.595,
-        "poss": 7.5
+        "freq": 0.421,
+        "ppp": 0.898,
+        "percentile": 0.611,
+        "poss": 7.4
        },
        {
         "play_type": "Spotup",
@@ -69698,20 +69701,20 @@
         "poss": 2.5
        },
        {
+        "play_type": "Isolation",
+        "label": "Isolation",
+        "freq": 0.086,
+        "ppp": 0.667,
+        "percentile": 0.096,
+        "poss": 1.5
+       },
+       {
         "play_type": "Handoff",
         "label": "Handoff",
         "freq": 0.086,
         "ppp": 1.25,
         "percentile": 0.952,
         "poss": 1.5
-       },
-       {
-        "play_type": "Isolation",
-        "label": "Isolation",
-        "freq": 0.071,
-        "ppp": 0.6,
-        "percentile": 0.058,
-        "poss": 1.3
        }
       ],
       "tracking": {
@@ -70222,7 +70225,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_45PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_15AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -70355,5 +70358,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-12T10:54:22+00:00"
+ "published_at_utc": "2026-12-12T14:41:00+00:00"
 }
