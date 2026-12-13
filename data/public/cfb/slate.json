@@ -3,14 +3,14 @@
   "sport": "cfb",
   "season": 2026,
   "week": 15,
-  "generated_at_utc": "2026-12-12T05:59:53Z",
-  "data_through_utc": "2026-12-11T07:05:51Z",
+  "generated_at_utc": "2026-12-13T04:45:34Z",
+  "data_through_utc": "2026-12-12T07:02:28Z",
   "games": [
     {
       "id": "NAVY@ARMY",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "final",
       "kickoff_utc": "2026-12-12T20:00Z",
       "away": "NAVY",
       "home": "ARMY",
@@ -22,16 +22,14 @@
       "home_logo": "https://cdn.collegefootballdata.com/logos/500/349.png",
       "away_color": "#00225b",
       "home_color": "#000000",
-      "away_record": "5-6",
-      "home_record": "6-5",
-      "away_score": "0",
-      "home_score": "0",
+      "away_record": "5-7",
+      "home_record": "7-5",
+      "away_score": "24",
+      "home_score": "27",
       "venue": "MetLife Stadium",
       "venue_city": "East Rutherford, NJ",
       "roof": "Outdoor",
       "broadcast": "CBS",
-      "weather_temp": 50,
-      "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -1523,7 +1521,7 @@
         "rates": {
           "off_short_rate": {
             "label": "Short share of passes",
-            "value": 0.7037,
+            "value": 0.7244,
             "better": "neutral",
             "format": "pct",
             "rank": 137,
@@ -1531,15 +1529,15 @@
           },
           "def_short_rate": {
             "label": "Short share of passes (opponents)",
-            "value": 0.8288,
+            "value": 0.8238,
             "better": "neutral",
             "format": "pct",
-            "rank": 123,
+            "rank": 126,
             "of": 138
           },
           "off_short_comp": {
             "label": "Short completion %",
-            "value": 0.5526,
+            "value": 0.5761,
             "better": "high",
             "format": "pct",
             "rank": 135,
@@ -1547,23 +1545,23 @@
           },
           "def_short_comp": {
             "label": "Short completion % allowed",
-            "value": 0.7136,
+            "value": 0.7163,
             "better": "low",
             "format": "pct",
-            "rank": 122,
+            "rank": 124,
             "of": 138
           },
           "off_short_ypa": {
             "label": "Short yards per attempt",
-            "value": 6.4342,
+            "value": 6.9674,
             "better": "high",
             "format": "num",
-            "rank": 75,
+            "rank": 42,
             "of": 138
           },
           "def_short_ypa": {
             "label": "Short yards per attempt allowed",
-            "value": 7.1408,
+            "value": 7.1814,
             "better": "low",
             "format": "num",
             "rank": 121,
@@ -1571,23 +1569,23 @@
           },
           "off_short_epa": {
             "label": "Short EPA per attempt",
-            "value": 0.2581,
+            "value": 0.3983,
             "better": "high",
             "format": "ppa",
-            "rank": 87,
+            "rank": 31,
             "of": 138
           },
           "def_short_epa": {
             "label": "Short EPA per attempt allowed",
-            "value": 0.417,
+            "value": 0.4319,
             "better": "low",
             "format": "ppa",
-            "rank": 126,
+            "rank": 127,
             "of": 138
           },
           "off_deep_rate": {
             "label": "Deep share of passes",
-            "value": 0.2963,
+            "value": 0.2756,
             "better": "neutral",
             "format": "pct",
             "rank": 2,
@@ -1595,39 +1593,39 @@
           },
           "def_deep_rate": {
             "label": "Deep share of passes (opponents)",
-            "value": 0.1712,
+            "value": 0.1762,
             "better": "neutral",
             "format": "pct",
-            "rank": 16,
+            "rank": 13,
             "of": 138
           },
           "off_deep_comp": {
             "label": "Deep completion %",
-            "value": 0.375,
+            "value": 0.3714,
             "better": "high",
             "format": "pct",
-            "rank": 70,
+            "rank": 76,
             "of": 138
           },
           "def_deep_comp": {
             "label": "Deep completion % allowed",
-            "value": 0.6136,
+            "value": 0.6087,
             "better": "low",
             "format": "pct",
-            "rank": 138,
+            "rank": 137,
             "of": 138
           },
           "off_deep_ypa": {
             "label": "Deep yards per attempt",
-            "value": 15.5938,
+            "value": 14.8571,
             "better": "high",
             "format": "num",
-            "rank": 33,
+            "rank": 40,
             "of": 138
           },
           "def_deep_ypa": {
             "label": "Deep yards per attempt allowed",
-            "value": 22.4545,
+            "value": 22.2174,
             "better": "low",
             "format": "num",
             "rank": 138,
@@ -1635,15 +1633,15 @@
           },
           "off_deep_epa": {
             "label": "Deep EPA per attempt",
-            "value": 0.5591,
+            "value": 0.5345,
             "better": "high",
             "format": "ppa",
-            "rank": 79,
+            "rank": 80,
             "of": 138
           },
           "def_deep_epa": {
             "label": "Deep EPA per attempt allowed",
-            "value": 1.5502,
+            "value": 1.5264,
             "better": "low",
             "format": "ppa",
             "rank": 138,
@@ -1651,58 +1649,58 @@
           },
           "off_left_rate": {
             "label": "Share of passes thrown left",
-            "value": 0.2963,
+            "value": 0.3071,
             "better": "neutral",
             "format": "pct",
-            "rank": 124,
+            "rank": 118,
             "of": 138
           },
           "def_left_rate": {
             "label": "Share of passes thrown left (opponents)",
-            "value": 0.3852,
+            "value": 0.387,
             "better": "neutral",
             "format": "pct",
-            "rank": 25,
+            "rank": 23,
             "of": 138
           },
           "off_left_epa": {
             "label": "Passes thrown left: EPA per attempt",
-            "value": 0.1501,
+            "value": 0.2332,
             "better": "high",
             "format": "ppa",
-            "rank": 114,
+            "rank": 95,
             "of": 138
           },
           "def_left_epa": {
             "label": "Passes thrown left: EPA per attempt allowed",
-            "value": 0.5454,
+            "value": 0.5869,
             "better": "low",
             "format": "ppa",
-            "rank": 134,
+            "rank": 136,
             "of": 138
           },
           "off_middle_rate": {
             "label": "Share of passes thrown middle",
-            "value": 0.25,
+            "value": 0.2283,
             "better": "neutral",
             "format": "pct",
-            "rank": 32,
+            "rank": 60,
             "of": 138
           },
           "def_middle_rate": {
             "label": "Share of passes thrown middle (opponents)",
-            "value": 0.249,
+            "value": 0.2452,
             "better": "neutral",
             "format": "pct",
-            "rank": 36,
+            "rank": 39,
             "of": 138
           },
           "off_middle_epa": {
             "label": "Passes thrown middle: EPA per attempt",
-            "value": 0.3766,
+            "value": 0.4174,
             "better": "high",
             "format": "ppa",
-            "rank": 110,
+            "rank": 103,
             "of": 138
           },
           "def_middle_epa": {
@@ -1715,15 +1713,15 @@
           },
           "off_right_rate": {
             "label": "Share of passes thrown right",
-            "value": 0.4537,
+            "value": 0.4646,
             "better": "neutral",
             "format": "pct",
-            "rank": 37,
+            "rank": 30,
             "of": 138
           },
           "def_right_rate": {
             "label": "Share of passes thrown right (opponents)",
-            "value": 0.3658,
+            "value": 0.3678,
             "better": "neutral",
             "format": "pct",
             "rank": 134,
@@ -1731,15 +1729,15 @@
           },
           "off_right_epa": {
             "label": "Passes thrown right: EPA per attempt",
-            "value": 0.46,
+            "value": 0.5788,
             "better": "high",
             "format": "ppa",
-            "rank": 15,
+            "rank": 5,
             "of": 138
           },
           "def_right_epa": {
             "label": "Passes thrown right: EPA per attempt allowed",
-            "value": 0.5595,
+            "value": 0.556,
             "better": "low",
             "format": "ppa",
             "rank": 136,
@@ -1747,7 +1745,7 @@
           },
           "off_adot": {
             "label": "Average depth of target (air yards)",
-            "value": 14.5463,
+            "value": 13.8661,
             "better": "neutral",
             "format": "num",
             "rank": 1,
@@ -1755,39 +1753,39 @@
           },
           "def_adot": {
             "label": "Average depth of target (air yards) (opponents)",
-            "value": 9.752,
+            "value": 9.9498,
             "better": "neutral",
-            "format": "num",
-            "rank": 16,
-            "of": 138
-          },
-          "off_yac": {
-            "label": "Yards after catch per completion",
-            "value": 6.7358,
-            "better": "high",
             "format": "num",
             "rank": 12,
             "of": 138
           },
+          "off_yac": {
+            "label": "Yards after catch per completion",
+            "value": 6.6769,
+            "better": "high",
+            "format": "num",
+            "rank": 13,
+            "of": 138
+          },
           "def_yac": {
             "label": "Yards after catch per completion allowed",
-            "value": 5.3295,
+            "value": 5.2655,
             "better": "low",
             "format": "num",
-            "rank": 73,
+            "rank": 70,
             "of": 138
           },
           "off_pressure_rate": {
             "label": "Pressure rate (hurries and sacks per dropback)",
-            "value": 0.1803,
+            "value": 0.1748,
             "better": "low",
             "format": "pct",
-            "rank": 113,
+            "rank": 110,
             "of": 138
           },
           "def_pressure_rate": {
             "label": "Pressure rate (hurries and sacks per dropback) allowed",
-            "value": 0.172,
+            "value": 0.1719,
             "better": "high",
             "format": "pct",
             "rank": 27,
@@ -1795,15 +1793,15 @@
           },
           "off_clean_epa": {
             "label": "EPA per dropback, clean pocket",
-            "value": 0.3518,
+            "value": 0.4268,
             "better": "high",
             "format": "ppa",
-            "rank": 59,
+            "rank": 36,
             "of": 138
           },
           "def_clean_epa": {
             "label": "EPA per dropback, clean pocket allowed",
-            "value": 0.7526,
+            "value": 0.7713,
             "better": "low",
             "format": "ppa",
             "rank": 138,
@@ -1811,23 +1809,23 @@
           },
           "off_pressured_epa": {
             "label": "EPA per dropback under pressure",
-            "value": -1.1624,
+            "value": -1.1134,
             "better": "high",
             "format": "ppa",
-            "rank": 90,
+            "rank": 80,
             "of": 138
           },
           "def_pressured_epa": {
             "label": "EPA per dropback under pressure allowed",
-            "value": -1.3397,
+            "value": -1.3321,
             "better": "low",
             "format": "ppa",
-            "rank": 12,
+            "rank": 13,
             "of": 138
           },
           "off_shotgun_rate": {
             "label": "Snaps from shotgun",
-            "value": 0.548,
+            "value": 0.5669,
             "better": "neutral",
             "format": "pct",
             "rank": 137,
@@ -1835,15 +1833,15 @@
           },
           "def_shotgun_rate": {
             "label": "Snaps from shotgun (opponents)",
-            "value": 0.9326,
+            "value": 0.9169,
             "better": "neutral",
             "format": "pct",
-            "rank": 93,
+            "rank": 107,
             "of": 138
           },
           "off_under_center_rate": {
             "label": "Snaps under center",
-            "value": 0.452,
+            "value": 0.4331,
             "better": "neutral",
             "format": "pct",
             "rank": 2,
@@ -1851,55 +1849,55 @@
           },
           "def_under_center_rate": {
             "label": "Snaps under center (opponents)",
-            "value": 0.0674,
+            "value": 0.0831,
             "better": "neutral",
             "format": "pct",
-            "rank": 46,
+            "rank": 32,
             "of": 138
           },
           "off_no_huddle_rate": {
             "label": "Snaps with no huddle",
-            "value": 0.1417,
+            "value": 0.1353,
             "better": "neutral",
             "format": "pct",
-            "rank": 122,
+            "rank": 123,
             "of": 138
           },
           "def_no_huddle_rate": {
             "label": "Snaps with no huddle (opponents)",
-            "value": 0.5833,
+            "value": 0.5358,
             "better": "neutral",
             "format": "pct",
-            "rank": 67,
+            "rank": 78,
             "of": 138
           },
           "off_shotgun_epa": {
             "label": "EPA per play from shotgun",
-            "value": 0.2017,
+            "value": 0.2193,
             "better": "high",
             "format": "ppa",
-            "rank": 30,
+            "rank": 25,
             "of": 138
           },
           "def_shotgun_epa": {
             "label": "EPA per play from shotgun allowed",
-            "value": 0.2194,
+            "value": 0.2364,
             "better": "low",
             "format": "ppa",
-            "rank": 127,
+            "rank": 128,
             "of": 138
           },
           "off_under_center_epa": {
             "label": "EPA per play under center",
-            "value": 0.2118,
+            "value": 0.1981,
             "better": "high",
             "format": "ppa",
-            "rank": 25,
+            "rank": 26,
             "of": 69
           },
           "def_under_center_epa": {
             "label": "EPA per play under center allowed",
-            "value": 0.4359,
+            "value": 0.4328,
             "better": "low",
             "format": "ppa",
             "rank": 93,
@@ -1907,23 +1905,23 @@
           },
           "off_shotgun_run_rate": {
             "label": "Run share from shotgun",
-            "value": 0.7759,
+            "value": 0.7563,
             "better": "neutral",
             "format": "pct",
-            "rank": 1,
+            "rank": 3,
             "of": 138
           },
           "def_shotgun_run_rate": {
             "label": "Run share from shotgun (opponents)",
-            "value": 0.4867,
+            "value": 0.5133,
             "better": "neutral",
             "format": "pct",
-            "rank": 69,
+            "rank": 45,
             "of": 138
           },
           "off_under_center_run_rate": {
             "label": "Run share under center",
-            "value": 0.8467,
+            "value": 0.8439,
             "better": "neutral",
             "format": "pct",
             "rank": 10,
@@ -1931,191 +1929,191 @@
           },
           "def_under_center_run_rate": {
             "label": "Run share under center (opponents)",
-            "value": 0.7632,
+            "value": 0.7843,
             "better": "neutral",
             "format": "pct",
-            "rank": 49,
+            "rank": 41,
             "of": 107
           },
           "off_run_left_rate": {
             "label": "Runs left",
-            "value": 0.2129,
+            "value": 0.2069,
             "better": "neutral",
             "format": "pct",
-            "rank": 63,
+            "rank": 72,
             "of": 138
           },
           "def_run_left_rate": {
             "label": "Runs left (opponents)",
-            "value": 0.1579,
+            "value": 0.1641,
             "better": "neutral",
             "format": "pct",
-            "rank": 124,
+            "rank": 121,
             "of": 138
           },
           "off_run_left_ypc": {
             "label": "Runs left: yards per rush",
-            "value": 6.6239,
+            "value": 6.4649,
             "better": "high",
             "format": "num",
-            "rank": 34,
+            "rank": 35,
             "of": 138
           },
           "def_run_left_ypc": {
             "label": "Runs left: yards per rush allowed",
-            "value": 4.1111,
+            "value": 4.6481,
             "better": "low",
             "format": "num",
-            "rank": 18,
+            "rank": 32,
             "of": 138
           },
           "off_run_left_epa": {
             "label": "Runs left: EPA per rush",
-            "value": 0.1985,
+            "value": 0.1742,
             "better": "high",
             "format": "ppa",
-            "rank": 64,
+            "rank": 69,
             "of": 138
           },
           "def_run_left_epa": {
             "label": "Runs left: EPA per rush allowed",
-            "value": 0.0051,
+            "value": 0.1188,
             "better": "low",
             "format": "ppa",
-            "rank": 31,
+            "rank": 63,
             "of": 138
           },
           "off_run_left_success": {
             "label": "Runs left: success rate",
-            "value": 0.4862,
+            "value": 0.4649,
             "better": "high",
             "format": "pct",
-            "rank": 55,
+            "rank": 71,
             "of": 138
           },
           "def_run_left_success": {
             "label": "Runs left: success rate allowed",
-            "value": 0.3778,
+            "value": 0.4444,
             "better": "low",
             "format": "pct",
-            "rank": 28,
+            "rank": 60,
             "of": 138
           },
           "off_run_middle_rate": {
             "label": "Runs middle",
-            "value": 0.5098,
+            "value": 0.5136,
             "better": "neutral",
             "format": "pct",
-            "rank": 118,
+            "rank": 115,
             "of": 138
           },
           "def_run_middle_rate": {
             "label": "Runs middle (opponents)",
-            "value": 0.6877,
-            "better": "neutral",
-            "format": "pct",
-            "rank": 8,
-            "of": 138
-          },
-          "off_run_middle_ypc": {
-            "label": "Runs middle: yards per rush",
-            "value": 5.069,
-            "better": "high",
-            "format": "num",
-            "rank": 41,
-            "of": 138
-          },
-          "def_run_middle_ypc": {
-            "label": "Runs middle: yards per rush allowed",
-            "value": 4.2398,
-            "better": "low",
-            "format": "num",
-            "rank": 46,
-            "of": 138
-          },
-          "off_run_middle_epa": {
-            "label": "Runs middle: EPA per rush",
-            "value": 0.2583,
-            "better": "high",
-            "format": "ppa",
-            "rank": 7,
-            "of": 138
-          },
-          "def_run_middle_epa": {
-            "label": "Runs middle: EPA per rush allowed",
-            "value": 0.0859,
-            "better": "low",
-            "format": "ppa",
-            "rank": 86,
-            "of": 138
-          },
-          "off_run_middle_success": {
-            "label": "Runs middle: success rate",
-            "value": 0.5134,
-            "better": "high",
-            "format": "pct",
-            "rank": 6,
-            "of": 138
-          },
-          "def_run_middle_success": {
-            "label": "Runs middle: success rate allowed",
-            "value": 0.4082,
-            "better": "low",
-            "format": "pct",
-            "rank": 64,
-            "of": 138
-          },
-          "off_run_right_rate": {
-            "label": "Runs right",
-            "value": 0.2773,
+            "value": 0.6657,
             "better": "neutral",
             "format": "pct",
             "rank": 13,
             "of": 138
           },
-          "def_run_right_rate": {
-            "label": "Runs right (opponents)",
-            "value": 0.1544,
+          "off_run_middle_ypc": {
+            "label": "Runs middle: yards per rush",
+            "value": 5.053,
+            "better": "high",
+            "format": "num",
+            "rank": 42,
+            "of": 138
+          },
+          "def_run_middle_ypc": {
+            "label": "Runs middle: yards per rush allowed",
+            "value": 4.5342,
+            "better": "low",
+            "format": "num",
+            "rank": 63,
+            "of": 138
+          },
+          "off_run_middle_epa": {
+            "label": "Runs middle: EPA per rush",
+            "value": 0.2668,
+            "better": "high",
+            "format": "ppa",
+            "rank": 6,
+            "of": 138
+          },
+          "def_run_middle_epa": {
+            "label": "Runs middle: EPA per rush allowed",
+            "value": 0.1045,
+            "better": "low",
+            "format": "ppa",
+            "rank": 98,
+            "of": 138
+          },
+          "off_run_middle_success": {
+            "label": "Runs middle: success rate",
+            "value": 0.523,
+            "better": "high",
+            "format": "pct",
+            "rank": 5,
+            "of": 138
+          },
+          "def_run_middle_success": {
+            "label": "Runs middle: success rate allowed",
+            "value": 0.4155,
+            "better": "low",
+            "format": "pct",
+            "rank": 73,
+            "of": 138
+          },
+          "off_run_right_rate": {
+            "label": "Runs right",
+            "value": 0.2795,
             "better": "neutral",
             "format": "pct",
-            "rank": 128,
+            "rank": 12,
+            "of": 138
+          },
+          "def_run_right_rate": {
+            "label": "Runs right (opponents)",
+            "value": 0.1702,
+            "better": "neutral",
+            "format": "pct",
+            "rank": 113,
             "of": 138
           },
           "off_run_right_ypc": {
             "label": "Runs right: yards per rush",
-            "value": 5.8662,
+            "value": 5.7857,
             "better": "high",
             "format": "num",
-            "rank": 57,
+            "rank": 58,
             "of": 138
           },
           "def_run_right_ypc": {
             "label": "Runs right: yards per rush allowed",
-            "value": 4.75,
+            "value": 4.9107,
             "better": "low",
             "format": "num",
-            "rank": 38,
+            "rank": 43,
             "of": 138
           },
           "off_run_right_epa": {
             "label": "Runs right: EPA per rush",
-            "value": 0.234,
+            "value": 0.1892,
             "better": "high",
             "format": "ppa",
-            "rank": 57,
+            "rank": 65,
             "of": 138
           },
           "def_run_right_epa": {
             "label": "Runs right: EPA per rush allowed",
-            "value": 0.1343,
+            "value": 0.1727,
             "better": "low",
             "format": "ppa",
-            "rank": 70,
+            "rank": 80,
             "of": 138
           },
           "off_run_right_success": {
             "label": "Runs right: success rate",
-            "value": 0.5634,
+            "value": 0.5519,
             "better": "high",
             "format": "pct",
             "rank": 12,
@@ -2123,26 +2121,26 @@
           },
           "def_run_right_success": {
             "label": "Runs right: success rate allowed",
-            "value": 0.3864,
+            "value": 0.4107,
             "better": "low",
             "format": "pct",
-            "rank": 33,
+            "rank": 41,
             "of": 138
           }
         },
         "samples": {
-          "off_dropbacks": 122,
-          "def_dropbacks": 279,
-          "off_rushes": 513,
-          "def_rushes": 285
+          "off_dropbacks": 143,
+          "def_dropbacks": 285,
+          "off_rushes": 552,
+          "def_rushes": 329
         },
         "through_week": 15,
-        "weeks": 14,
+        "weeks": 15,
         "allowed_looks": {
           "all": {
             "completion_pct": {
               "label": "All dropbacks: Completion % allowed",
-              "value": 0.6832,
+              "value": 0.6854,
               "better": "low",
               "format": "pct",
               "rank": 135,
@@ -2150,7 +2148,7 @@
             },
             "yards_per_attempt": {
               "label": "All dropbacks: Yards per attempt allowed",
-              "value": 9.5763,
+              "value": 9.6517,
               "better": "low",
               "format": "num",
               "rank": 136,
@@ -2158,7 +2156,7 @@
             },
             "epa_per_dropback": {
               "label": "All dropbacks: EPA per dropback allowed",
-              "value": 0.3913,
+              "value": 0.4084,
               "better": "low",
               "format": "ppa",
               "rank": 136,
@@ -2168,15 +2166,15 @@
           "short": {
             "completion_pct": {
               "label": "Short passes: Completion % allowed",
-              "value": 0.7136,
+              "value": 0.7163,
               "better": "low",
               "format": "pct",
-              "rank": 122,
+              "rank": 124,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Short passes: Yards per attempt allowed",
-              "value": 7.1408,
+              "value": 7.1814,
               "better": "low",
               "format": "num",
               "rank": 121,
@@ -2184,25 +2182,25 @@
             },
             "epa_per_dropback": {
               "label": "Short passes: EPA per dropback allowed",
-              "value": 0.417,
+              "value": 0.4319,
               "better": "low",
               "format": "ppa",
-              "rank": 126,
+              "rank": 127,
               "of": 138
             }
           },
           "deep": {
             "completion_pct": {
               "label": "Deep passes: Completion % allowed",
-              "value": 0.6136,
+              "value": 0.6087,
               "better": "low",
               "format": "pct",
-              "rank": 138,
+              "rank": 137,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Deep passes: Yards per attempt allowed",
-              "value": 22.4545,
+              "value": 22.2174,
               "better": "low",
               "format": "num",
               "rank": 138,
@@ -2210,7 +2208,7 @@
             },
             "epa_per_dropback": {
               "label": "Deep passes: EPA per dropback allowed",
-              "value": 1.5502,
+              "value": 1.5264,
               "better": "low",
               "format": "ppa",
               "rank": 138,
@@ -2220,26 +2218,26 @@
           "left": {
             "completion_pct": {
               "label": "Passes left: Completion % allowed",
-              "value": 0.7273,
+              "value": 0.7327,
               "better": "low",
               "format": "pct",
-              "rank": 129,
+              "rank": 132,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Passes left: Yards per attempt allowed",
-              "value": 8.7273,
+              "value": 9.0495,
               "better": "low",
               "format": "num",
-              "rank": 129,
+              "rank": 132,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Passes left: EPA per dropback allowed",
-              "value": 0.5454,
+              "value": 0.5869,
               "better": "low",
               "format": "ppa",
-              "rank": 134,
+              "rank": 136,
               "of": 138
             }
           },
@@ -2272,23 +2270,23 @@
           "right": {
             "completion_pct": {
               "label": "Passes right: Completion % allowed",
-              "value": 0.7021,
+              "value": 0.6979,
               "better": "low",
               "format": "pct",
-              "rank": 130,
+              "rank": 129,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Passes right: Yards per attempt allowed",
-              "value": 9.734,
+              "value": 9.6042,
               "better": "low",
               "format": "num",
-              "rank": 138,
+              "rank": 137,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Passes right: EPA per dropback allowed",
-              "value": 0.5595,
+              "value": 0.556,
               "better": "low",
               "format": "ppa",
               "rank": 136,
@@ -2298,7 +2296,7 @@
           "clean": {
             "epa_per_dropback": {
               "label": "Clean pocket: EPA per dropback allowed",
-              "value": 0.7526,
+              "value": 0.7713,
               "better": "low",
               "format": "ppa",
               "rank": 138,
@@ -2308,27 +2306,27 @@
           "pressured": {
             "epa_per_dropback": {
               "label": "Under pressure: EPA per dropback allowed",
-              "value": -1.3397,
+              "value": -1.3321,
               "better": "low",
               "format": "ppa",
-              "rank": 12,
+              "rank": 13,
               "of": 138
             }
           },
           "shotgun": {
             "epa_per_dropback": {
               "label": "From shotgun: EPA per dropback allowed",
-              "value": 0.2194,
+              "value": 0.2364,
               "better": "low",
               "format": "ppa",
-              "rank": 127,
+              "rank": 128,
               "of": 138
             }
           },
           "under_center": {
             "epa_per_dropback": {
               "label": "Under center: EPA per dropback allowed",
-              "value": 0.4359,
+              "value": 0.4328,
               "better": "low",
               "format": "ppa",
               "rank": 114,
@@ -2351,7 +2349,7 @@
           "of": 138
         },
         "nsi": {
-          "value": -2.0192,
+          "value": -2.013,
           "index": 95.1,
           "rank": 95,
           "of": 138
@@ -2394,7 +2392,7 @@
             "of": 138
           },
           "m1": {
-            "value": -3.2,
+            "value": -3.1818,
             "index": 97.0,
             "rank": 87,
             "of": 138
@@ -2443,93 +2441,93 @@
         "prior_season": 2025
       },
       "away_penalties": {
-        "games": 11,
+        "games": 12,
         "penalties_pg": {
           "label": "Penalties/G",
-          "value": 5.3636,
+          "value": 5.25,
           "better": "low",
           "format": "num2",
-          "rank": 34,
+          "rank": 26,
           "of": 138
         },
         "penalty_yds_pg": {
           "label": "Penalty Yds/G",
-          "value": 41.7273,
+          "value": 41.1667,
           "better": "low",
           "format": "num",
-          "rank": 13,
+          "rank": 12,
           "of": 138
         },
         "drawn_pg": {
           "label": "Penalties Drawn/G",
-          "value": 4.2727,
+          "value": 4.0,
           "better": "high",
           "format": "num2",
-          "rank": 134,
+          "rank": 137,
           "of": 138
         },
         "drawn_yds_pg": {
           "label": "Penalty Yds Drawn/G",
-          "value": 38.5455,
+          "value": 35.75,
           "better": "high",
           "format": "num",
-          "rank": 131,
+          "rank": 135,
           "of": 138
         },
         "net_pen_yds_pg": {
           "label": "Net Penalty Yds/G",
-          "value": -3.1818,
+          "value": -5.4167,
           "better": "high",
           "format": "num",
-          "rank": 87,
+          "rank": 93,
           "of": 138
         },
         "pen_fd_given_pg": {
           "label": "First Downs By Penalty Given/G",
-          "value": 1.1818,
+          "value": 1.0833,
           "better": "low",
           "format": "num2",
-          "rank": 20,
+          "rank": 9,
           "of": 138
         },
         "pen_fd_gained_pg": {
           "label": "First Downs By Penalty Gained/G",
-          "value": 1.5455,
+          "value": 1.4167,
           "better": "high",
           "format": "num2",
-          "rank": 95,
+          "rank": 110,
           "of": 138
         },
         "off_pen_pg": {
           "label": "Offense Penalties/G",
-          "value": 3.4545,
+          "value": 3.4167,
           "better": "low",
           "format": "num2",
-          "rank": 86,
+          "rank": 82,
           "of": 138
         },
         "off_pen_yds_pg": {
           "label": "Offense Penalty Yds/G",
-          "value": 22.2727,
+          "value": 22.5,
           "better": "low",
           "format": "num",
-          "rank": 63,
+          "rank": 64,
           "of": 138
         },
         "off_presnap_pg": {
           "label": "Offense Pre-Snap Penalties/G",
-          "value": 2.5455,
+          "value": 2.5,
           "better": "low",
           "format": "num2",
-          "rank": 129,
+          "rank": 126,
           "of": 138
         },
         "off_holding_pg": {
           "label": "Offensive Holding/G",
-          "value": 0.6364,
+          "value": 0.5833,
           "better": "low",
           "format": "num2",
-          "rank": 26,
+          "rank": 20,
           "of": 138
         },
         "off_opi_pg": {
@@ -2542,87 +2540,87 @@
         },
         "off_drawn_pg": {
           "label": "Defensive Penalties Drawn By The Offense/G",
-          "value": 1.8182,
+          "value": 1.6667,
           "better": "high",
           "format": "num2",
-          "rank": 109,
+          "rank": 115,
           "of": 138
         },
         "off_dpi_drawn_yds_pg": {
           "label": "Pass Interference Yds Drawn/G",
-          "value": 9.5455,
+          "value": 8.75,
           "better": "high",
           "format": "num",
-          "rank": 38,
+          "rank": 52,
           "of": 138
         },
         "def_pen_pg": {
           "label": "Defense Penalties/G",
-          "value": 1.3636,
+          "value": 1.25,
+          "better": "low",
+          "format": "num2",
+          "rank": 4,
+          "of": 138
+        },
+        "def_pen_yds_pg": {
+          "label": "Defense Penalty Yds/G",
+          "value": 14.9167,
+          "better": "low",
+          "format": "num",
+          "rank": 10,
+          "of": 138
+        },
+        "def_presnap_pg": {
+          "label": "Defense Pre-Snap Penalties/G",
+          "value": 0.25,
+          "better": "low",
+          "format": "num2",
+          "rank": 29,
+          "of": 138
+        },
+        "def_dpi_pg": {
+          "label": "Defensive Pass Interference/G",
+          "value": 0.25,
+          "better": "low",
+          "format": "num2",
+          "rank": 7,
+          "of": 138
+        },
+        "def_dpi_yds_pg": {
+          "label": "Defensive Pass Interference Yds/G",
+          "value": 3.75,
+          "better": "low",
+          "format": "num",
+          "rank": 14,
+          "of": 138
+        },
+        "def_coverage_pg": {
+          "label": "Defensive Holding, Illegal Use Of Hands/G",
+          "value": 0.1667,
+          "better": "low",
+          "format": "num2",
+          "rank": 42,
+          "of": 138
+        },
+        "def_personal_pg": {
+          "label": "Personal Fouls By The Defense/G",
+          "value": 0.5833,
+          "better": "low",
+          "format": "num2",
+          "rank": 24,
+          "of": 138
+        },
+        "def_pen_fd_pg": {
+          "label": "First Downs By Defensive Penalty/G",
+          "value": 1.0833,
           "better": "low",
           "format": "num2",
           "rank": 9,
           "of": 138
         },
-        "def_pen_yds_pg": {
-          "label": "Defense Penalty Yds/G",
-          "value": 16.2727,
-          "better": "low",
-          "format": "num",
-          "rank": 17,
-          "of": 138
-        },
-        "def_presnap_pg": {
-          "label": "Defense Pre-Snap Penalties/G",
-          "value": 0.2727,
-          "better": "low",
-          "format": "num2",
-          "rank": 48,
-          "of": 138
-        },
-        "def_dpi_pg": {
-          "label": "Defensive Pass Interference/G",
-          "value": 0.2727,
-          "better": "low",
-          "format": "num2",
-          "rank": 11,
-          "of": 138
-        },
-        "def_dpi_yds_pg": {
-          "label": "Defensive Pass Interference Yds/G",
-          "value": 4.0909,
-          "better": "low",
-          "format": "num",
-          "rank": 15,
-          "of": 138
-        },
-        "def_coverage_pg": {
-          "label": "Defensive Holding, Illegal Use Of Hands/G",
-          "value": 0.1818,
-          "better": "low",
-          "format": "num2",
-          "rank": 66,
-          "of": 138
-        },
-        "def_personal_pg": {
-          "label": "Personal Fouls By The Defense/G",
-          "value": 0.6364,
-          "better": "low",
-          "format": "num2",
-          "rank": 36,
-          "of": 138
-        },
-        "def_pen_fd_pg": {
-          "label": "First Downs By Defensive Penalty/G",
-          "value": 1.1818,
-          "better": "low",
-          "format": "num2",
-          "rank": 20,
-          "of": 138
-        },
         "def_drawn_pg": {
           "label": "Offensive Penalties Drawn By The Defense/G",
-          "value": 2.0,
+          "value": 1.9167,
           "better": "high",
           "format": "num2",
           "rank": 136,
@@ -2630,18 +2628,18 @@
         },
         "st_pen_pg": {
           "label": "Special Teams Penalties/G",
-          "value": 0.4545,
+          "value": 0.5,
           "better": "low",
           "format": "num2",
-          "rank": 39,
+          "rank": 42,
           "of": 138
         },
         "st_pen_yds_pg": {
           "label": "Special Teams Penalty Yds/G",
-          "value": 3.1818,
+          "value": 3.75,
           "better": "low",
           "format": "num",
-          "rank": 23,
+          "rank": 29,
           "of": 138
         }
       },
@@ -2649,7 +2647,7 @@
         "rates": {
           "off_ppg": {
             "label": "Snaps per game, full game",
-            "value": 66.545,
+            "value": 66.0,
             "better": "neutral",
             "format": "num",
             "rank": 61,
@@ -2658,115 +2656,115 @@
           },
           "off_spp": {
             "label": "Seconds per snap, full game",
-            "value": 30.892,
-            "better": "neutral",
-            "format": "num",
-            "rank": 123,
-            "of": 138,
-            "rank_word": "fastest"
-          },
-          "off_ppg_h1": {
-            "label": "Snaps per game, 1st half",
-            "value": 35.182,
-            "better": "neutral",
-            "format": "num",
-            "rank": 30,
-            "of": 138,
-            "rank_word": "most"
-          },
-          "off_spp_h1": {
-            "label": "Seconds per snap, 1st half",
-            "value": 30.545,
-            "better": "neutral",
-            "format": "num",
-            "rank": 122,
-            "of": 138,
-            "rank_word": "fastest"
-          },
-          "off_ppg_h2": {
-            "label": "Snaps per game, 2nd half",
-            "value": 31.364,
-            "better": "neutral",
-            "format": "num",
-            "rank": 90,
-            "of": 138,
-            "rank_word": "most"
-          },
-          "off_spp_h2": {
-            "label": "Seconds per snap, 2nd half",
-            "value": 31.295,
-            "better": "neutral",
-            "format": "num",
-            "rank": 114,
-            "of": 138,
-            "rank_word": "fastest"
-          },
-          "off_ppg_leading": {
-            "label": "Snaps per game, leading",
-            "value": 20.0,
-            "better": "neutral",
-            "format": "num",
-            "rank": 91,
-            "of": 138,
-            "rank_word": "most"
-          },
-          "off_spp_leading": {
-            "label": "Seconds per snap, leading",
-            "value": 31.931,
+            "value": 30.713,
             "better": "neutral",
             "format": "num",
             "rank": 120,
             "of": 138,
             "rank_word": "fastest"
           },
-          "off_ppg_trailing": {
-            "label": "Snaps per game, trailing",
-            "value": 36.455,
+          "off_ppg_h1": {
+            "label": "Snaps per game, 1st half",
+            "value": 35.417,
             "better": "neutral",
             "format": "num",
-            "rank": 31,
+            "rank": 29,
+            "of": 138,
+            "rank_word": "most"
+          },
+          "off_spp_h1": {
+            "label": "Seconds per snap, 1st half",
+            "value": 30.119,
+            "better": "neutral",
+            "format": "num",
+            "rank": 115,
+            "of": 138,
+            "rank_word": "fastest"
+          },
+          "off_ppg_h2": {
+            "label": "Snaps per game, 2nd half",
+            "value": 30.583,
+            "better": "neutral",
+            "format": "num",
+            "rank": 103,
+            "of": 138,
+            "rank_word": "most"
+          },
+          "off_spp_h2": {
+            "label": "Seconds per snap, 2nd half",
+            "value": 31.443,
+            "better": "neutral",
+            "format": "num",
+            "rank": 115,
+            "of": 138,
+            "rank_word": "fastest"
+          },
+          "off_ppg_leading": {
+            "label": "Snaps per game, leading",
+            "value": 19.083,
+            "better": "neutral",
+            "format": "num",
+            "rank": 103,
+            "of": 138,
+            "rank_word": "most"
+          },
+          "off_spp_leading": {
+            "label": "Seconds per snap, leading",
+            "value": 32.122,
+            "better": "neutral",
+            "format": "num",
+            "rank": 123,
+            "of": 138,
+            "rank_word": "fastest"
+          },
+          "off_ppg_trailing": {
+            "label": "Snaps per game, trailing",
+            "value": 36.75,
+            "better": "neutral",
+            "format": "num",
+            "rank": 29,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp_trailing": {
             "label": "Seconds per snap, trailing",
-            "value": 29.276,
+            "value": 28.989,
             "better": "neutral",
             "format": "num",
-            "rank": 122,
+            "rank": 116,
             "of": 138,
             "rank_word": "fastest"
           },
           "off_ppg_neutral": {
             "label": "Snaps per game, neutral situations",
-            "value": 25.727,
+            "value": 27.75,
             "better": "neutral",
             "format": "num",
-            "rank": 48,
+            "rank": 26,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp_neutral": {
             "label": "Seconds per snap, neutral situations",
-            "value": 33.78,
+            "value": 33.672,
             "better": "neutral",
             "format": "num",
-            "rank": 125,
+            "rank": 124,
             "of": 138,
             "rank_word": "fastest"
           },
           "off_top": {
             "label": "Time of possession per game (minutes), full game",
-            "value": 33.014,
+            "value": 32.639,
             "better": "neutral",
             "format": "clock",
-            "rank": 7,
+            "rank": 8,
             "of": 138,
             "rank_word": "most"
           },
           "off_top_h1": {
             "label": "Time of possession per game (minutes), 1st half",
-            "value": 17.488,
+            "value": 17.381,
             "better": "neutral",
             "format": "clock",
             "rank": 2,
@@ -2775,33 +2773,33 @@
           },
           "off_top_h2": {
             "label": "Time of possession per game (minutes), 2nd half",
-            "value": 15.526,
+            "value": 15.258,
             "better": "neutral",
             "format": "clock",
-            "rank": 42,
+            "rank": 53,
             "of": 138,
             "rank_word": "most"
           },
           "def_ppg": {
             "label": "Snaps faced per game, full game",
-            "value": 59.818,
+            "value": 59.333,
             "better": "low",
             "format": "num",
-            "rank": 9,
+            "rank": 6,
             "of": 138
           },
           "def_spp": {
             "label": "Seconds per snap faced, full game",
-            "value": 27.895,
+            "value": 28.596,
             "better": "neutral",
             "format": "num",
-            "rank": 57,
+            "rank": 85,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_h1": {
             "label": "Snaps faced per game, 1st half",
-            "value": 29.182,
+            "value": 28.75,
             "better": "low",
             "format": "num",
             "rank": 5,
@@ -2809,16 +2807,16 @@
           },
           "def_spp_h1": {
             "label": "Seconds per snap faced, 1st half",
-            "value": 25.87,
+            "value": 26.781,
             "better": "neutral",
             "format": "num",
-            "rank": 6,
+            "rank": 33,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_h2": {
             "label": "Snaps faced per game, 2nd half",
-            "value": 30.636,
+            "value": 30.583,
             "better": "low",
             "format": "num",
             "rank": 36,
@@ -2826,25 +2824,25 @@
           },
           "def_spp_h2": {
             "label": "Seconds per snap faced, 2nd half",
-            "value": 29.757,
+            "value": 30.232,
             "better": "neutral",
             "format": "num",
-            "rank": 100,
+            "rank": 115,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_leading": {
             "label": "Snaps faced per game, leading",
-            "value": 28.727,
+            "value": 27.5,
             "better": "neutral",
             "format": "num",
-            "rank": 30,
+            "rank": 38,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_leading": {
             "label": "Seconds per snap faced, leading",
-            "value": 28.452,
+            "value": 28.451,
             "better": "neutral",
             "format": "num",
             "rank": 37,
@@ -2853,51 +2851,51 @@
           },
           "def_ppg_trailing": {
             "label": "Snaps faced per game, trailing",
-            "value": 21.0,
+            "value": 20.333,
             "better": "neutral",
             "format": "num",
-            "rank": 114,
+            "rank": 116,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_trailing": {
             "label": "Seconds per snap faced, trailing",
-            "value": 26.409,
+            "value": 27.265,
             "better": "neutral",
             "format": "num",
-            "rank": 56,
+            "rank": 86,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_neutral": {
             "label": "Snaps faced per game, neutral situations",
-            "value": 26.636,
+            "value": 28.0,
             "better": "neutral",
             "format": "num",
-            "rank": 38,
+            "rank": 29,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_neutral": {
             "label": "Seconds per snap faced, neutral situations",
-            "value": 28.588,
+            "value": 30.09,
             "better": "neutral",
             "format": "num",
-            "rank": 18,
+            "rank": 55,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_top": {
             "label": "Opponents' time of possession per game (minutes), full game",
-            "value": 26.72,
+            "value": 27.069,
             "better": "low",
             "format": "clock",
-            "rank": 7,
+            "rank": 9,
             "of": 138
           },
           "def_top_h1": {
             "label": "Opponents' time of possession per game (minutes), 1st half",
-            "value": 12.347,
+            "value": 12.449,
             "better": "low",
             "format": "clock",
             "rank": 2,
@@ -2905,112 +2903,112 @@
           },
           "def_top_h2": {
             "label": "Opponents' time of possession per game (minutes), 2nd half",
-            "value": 14.373,
+            "value": 14.621,
             "better": "low",
             "format": "clock",
-            "rank": 44,
+            "rank": 55,
             "of": 138
           }
         },
-        "games": 11
+        "games": 12
       },
       "away_run_lanes": {
-        "games": 11,
+        "games": 12,
         "lanes": {
-          "left": 109,
-          "middle": 250,
-          "right": 149
+          "left": 114,
+          "middle": 271,
+          "right": 161
         },
         "carriers": [
           {
             "key": "j|gutierrez",
             "name": "J.Gutierrez",
-            "carries": 261,
+            "carries": 286,
             "lanes": {
               "left": {
-                "carries": 37,
-                "share": 0.3394,
+                "carries": 38,
+                "share": 0.3333,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
-                  "value": 6.5405,
+                  "value": 6.5789,
                   "better": "high",
                   "format": "num",
-                  "rank": 106,
+                  "rank": 103,
                   "of": 361
                 },
                 "success": {
                   "label": "Runs left: Success rate",
-                  "value": 0.4865,
+                  "value": 0.4737,
                   "better": "high",
                   "format": "pct",
-                  "rank": 152,
+                  "rank": 165,
                   "of": 361
                 },
                 "explosive": {
                   "label": "Runs left: 10+ yard rate",
-                  "value": 0.2703,
+                  "value": 0.2632,
                   "better": "high",
                   "format": "pct",
-                  "rank": 64,
+                  "rank": 71,
                   "of": 361
                 }
               },
               "middle": {
-                "carries": 172,
-                "share": 0.688,
+                "carries": 189,
+                "share": 0.6974,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
-                  "value": 6.0698,
+                  "value": 5.9683,
                   "better": "high",
                   "format": "num",
-                  "rank": 92,
+                  "rank": 96,
                   "of": 612
                 },
                 "success": {
                   "label": "Runs middle: Success rate",
-                  "value": 0.5174,
+                  "value": 0.5238,
                   "better": "high",
                   "format": "pct",
-                  "rank": 117,
+                  "rank": 105,
                   "of": 612
                 },
                 "explosive": {
                   "label": "Runs middle: 10+ yard rate",
-                  "value": 0.1337,
+                  "value": 0.127,
                   "better": "high",
                   "format": "pct",
-                  "rank": 215,
+                  "rank": 241,
                   "of": 612
                 }
               },
               "right": {
-                "carries": 52,
-                "share": 0.349,
+                "carries": 59,
+                "share": 0.3665,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 5.9423,
+                  "value": 5.6949,
                   "better": "high",
                   "format": "num",
-                  "rank": 135,
+                  "rank": 154,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.5769,
+                  "value": 0.5593,
                   "better": "high",
                   "format": "pct",
-                  "rank": 76,
+                  "rank": 92,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.1731,
+                  "value": 0.1525,
                   "better": "high",
                   "format": "pct",
-                  "rank": 172,
+                  "rank": 199,
                   "of": 343
                 }
               }
@@ -3019,92 +3017,92 @@
           {
             "key": "m|barrow",
             "name": "M.Barrow",
-            "carries": 125,
+            "carries": 132,
             "lanes": {
               "left": {
-                "carries": 54,
-                "share": 0.4954,
+                "carries": 57,
+                "share": 0.5,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
-                  "value": 5.963,
+                  "value": 5.7544,
                   "better": "high",
                   "format": "num",
-                  "rank": 159,
+                  "rank": 175,
                   "of": 361
                 },
                 "success": {
                   "label": "Runs left: Success rate",
-                  "value": 0.4815,
+                  "value": 0.4561,
                   "better": "high",
                   "format": "pct",
-                  "rank": 156,
+                  "rank": 189,
                   "of": 361
                 },
                 "explosive": {
                   "label": "Runs left: 10+ yard rate",
-                  "value": 0.1852,
+                  "value": 0.1754,
                   "better": "high",
                   "format": "pct",
-                  "rank": 155,
+                  "rank": 167,
                   "of": 361
                 }
               },
               "middle": {
-                "carries": 28,
-                "share": 0.112,
+                "carries": 29,
+                "share": 0.107,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
-                  "value": 4.4286,
+                  "value": 4.5517,
                   "better": "high",
                   "format": "num",
-                  "rank": 351,
+                  "rank": 323,
                   "of": 612
                 },
                 "success": {
                   "label": "Runs middle: Success rate",
-                  "value": 0.3929,
+                  "value": 0.4138,
                   "better": "high",
                   "format": "pct",
-                  "rank": 388,
+                  "rank": 336,
                   "of": 612
                 },
                 "explosive": {
                   "label": "Runs middle: 10+ yard rate",
-                  "value": 0.1429,
+                  "value": 0.1379,
                   "better": "high",
                   "format": "pct",
-                  "rank": 174,
+                  "rank": 204,
                   "of": 612
                 }
               },
               "right": {
-                "carries": 43,
-                "share": 0.2886,
+                "carries": 46,
+                "share": 0.2857,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 5.6512,
+                  "value": 5.5217,
                   "better": "high",
                   "format": "num",
-                  "rank": 161,
+                  "rank": 174,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.5581,
+                  "value": 0.5435,
                   "better": "high",
                   "format": "pct",
-                  "rank": 94,
+                  "rank": 103,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.2093,
+                  "value": 0.1957,
                   "better": "high",
                   "format": "pct",
-                  "rank": 127,
+                  "rank": 137,
                   "of": 343
                 }
               }
@@ -3113,11 +3111,11 @@
           {
             "key": "b|woodson",
             "name": "B.Woodson",
-            "carries": 51,
+            "carries": 52,
             "lanes": {
               "left": {
                 "carries": 9,
-                "share": 0.0826,
+                "share": 0.0789,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
@@ -3140,7 +3138,7 @@
               },
               "middle": {
                 "carries": 21,
-                "share": 0.084,
+                "share": 0.0775,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
@@ -3168,31 +3166,31 @@
                 }
               },
               "right": {
-                "carries": 21,
-                "share": 0.1409,
+                "carries": 22,
+                "share": 0.1366,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 6.0,
+                  "value": 5.9091,
                   "better": "high",
                   "format": "num",
-                  "rank": 128,
+                  "rank": 138,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.5238,
+                  "value": 0.5,
                   "better": "high",
                   "format": "pct",
-                  "rank": 128,
+                  "rank": 136,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.0952,
+                  "value": 0.0909,
                   "better": "high",
                   "format": "pct",
-                  "rank": 262,
+                  "rank": 263,
                   "of": 343
                 }
               }
@@ -3201,34 +3199,57 @@
           {
             "key": "c|robinson",
             "name": "C.Robinson",
-            "carries": 16,
+            "carries": 20,
             "lanes": {
+              "left": {
+                "carries": 3,
+                "share": 0.0263,
+                "qualified": false,
+                "ypc": {
+                  "label": "Runs left: Yards per rush",
+                  "value": 0.3333,
+                  "better": "high",
+                  "format": "num"
+                },
+                "success": {
+                  "label": "Runs left: Success rate",
+                  "value": 0.0,
+                  "better": "high",
+                  "format": "pct"
+                },
+                "explosive": {
+                  "label": "Runs left: 10+ yard rate",
+                  "value": 0.0,
+                  "better": "high",
+                  "format": "pct"
+                }
+              },
               "right": {
-                "carries": 14,
-                "share": 0.094,
+                "carries": 15,
+                "share": 0.0932,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 6.8571,
+                  "value": 7.4667,
                   "better": "high",
                   "format": "num",
-                  "rank": 90,
+                  "rank": 66,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.5714,
+                  "value": 0.6,
                   "better": "high",
                   "format": "pct",
-                  "rank": 78,
+                  "rank": 58,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.2143,
+                  "value": 0.2667,
                   "better": "high",
                   "format": "pct",
-                  "rank": 114,
+                  "rank": 58,
                   "of": 343
                 }
               }
@@ -3237,27 +3258,27 @@
           {
             "key": "j|jones",
             "name": "J.Jones",
-            "carries": 10,
+            "carries": 11,
             "lanes": {
               "middle": {
-                "carries": 9,
-                "share": 0.036,
+                "carries": 10,
+                "share": 0.0369,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
-                  "value": 3.8889,
+                  "value": 3.7,
                   "better": "high",
                   "format": "num"
                 },
                 "success": {
                   "label": "Runs middle: Success rate",
-                  "value": 0.4444,
+                  "value": 0.5,
                   "better": "high",
                   "format": "pct"
                 },
                 "explosive": {
                   "label": "Runs middle: 10+ yard rate",
-                  "value": 0.1111,
+                  "value": 0.1,
                   "better": "high",
                   "format": "pct"
                 }
@@ -3271,7 +3292,7 @@
             "lanes": {
               "middle": {
                 "carries": 3,
-                "share": 0.012,
+                "share": 0.0111,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
@@ -3294,7 +3315,7 @@
               },
               "right": {
                 "carries": 4,
-                "share": 0.0268,
+                "share": 0.0248,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -3324,7 +3345,7 @@
             "lanes": {
               "right": {
                 "carries": 7,
-                "share": 0.047,
+                "share": 0.0435,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -3354,7 +3375,7 @@
             "lanes": {
               "right": {
                 "carries": 5,
-                "share": 0.0336,
+                "share": 0.0311,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -3506,312 +3527,312 @@
           },
           "looks": {
             "all": {
-              "dropbacks": 97,
-              "attempts": 87,
-              "touchdowns": 6,
+              "dropbacks": 118,
+              "attempts": 107,
+              "touchdowns": 9,
               "interceptions": 2,
               "qualified": true,
               "completion_pct": {
                 "label": "All dropbacks: Completion %",
-                "value": 0.5057,
+                "value": 0.5234,
                 "better": "high",
                 "format": "pct",
-                "rank": 190,
+                "rank": 182,
                 "of": 197
               },
               "yards_per_attempt": {
                 "label": "All dropbacks: Yards per attempt",
-                "value": 9.6092,
+                "value": 9.4299,
                 "better": "high",
                 "format": "num",
-                "rank": 4,
+                "rank": 5,
                 "of": 197
               },
               "epa_per_dropback": {
                 "label": "All dropbacks: EPA per dropback",
-                "value": 0.1088,
+                "value": 0.1988,
                 "better": "high",
                 "format": "ppa",
-                "rank": 101,
+                "rank": 60,
                 "of": 197
               }
             },
             "short": {
-              "dropbacks": 55,
-              "attempts": 55,
-              "touchdowns": 1,
+              "dropbacks": 71,
+              "attempts": 71,
+              "touchdowns": 4,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Short passes: Completion %",
-                "value": 0.6,
+                "value": 0.6197,
                 "better": "high",
                 "format": "pct",
-                "rank": 180,
+                "rank": 166,
                 "of": 206
               },
               "yards_per_attempt": {
                 "label": "Short passes: Yards per attempt",
-                "value": 6.6182,
+                "value": 7.2676,
                 "better": "high",
                 "format": "num",
-                "rank": 79,
+                "rank": 39,
                 "of": 206
               },
               "epa_per_dropback": {
                 "label": "Short passes: EPA per dropback",
-                "value": 0.2959,
+                "value": 0.469,
                 "better": "high",
                 "format": "ppa",
-                "rank": 97,
+                "rank": 23,
                 "of": 206
               }
             },
             "deep": {
-              "dropbacks": 30,
-              "attempts": 30,
+              "dropbacks": 33,
+              "attempts": 33,
               "touchdowns": 5,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Deep passes: Completion %",
-                "value": 0.3667,
+                "value": 0.3636,
                 "better": "high",
                 "format": "pct",
-                "rank": 94,
+                "rank": 95,
                 "of": 172
               },
               "yards_per_attempt": {
                 "label": "Deep passes: Yards per attempt",
-                "value": 15.7333,
+                "value": 14.9394,
                 "better": "high",
                 "format": "num",
-                "rank": 45,
+                "rank": 57,
                 "of": 172
               },
               "epa_per_dropback": {
                 "label": "Deep passes: EPA per dropback",
-                "value": 0.5476,
+                "value": 0.5225,
                 "better": "high",
                 "format": "ppa",
-                "rank": 89,
+                "rank": 91,
                 "of": 172
               }
             },
             "left": {
-              "dropbacks": 26,
-              "attempts": 26,
-              "touchdowns": 1,
+              "dropbacks": 33,
+              "attempts": 33,
+              "touchdowns": 2,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Passes left: Completion %",
-                "value": 0.4615,
+                "value": 0.4848,
                 "better": "high",
                 "format": "pct",
-                "rank": 188,
+                "rank": 186,
                 "of": 194
               },
               "yards_per_attempt": {
                 "label": "Passes left: Yards per attempt",
-                "value": 7.5,
+                "value": 6.5758,
                 "better": "high",
                 "format": "num",
-                "rank": 75,
+                "rank": 118,
                 "of": 194
               },
               "epa_per_dropback": {
                 "label": "Passes left: EPA per dropback",
-                "value": 0.1104,
+                "value": 0.2171,
                 "better": "high",
                 "format": "ppa",
-                "rank": 157,
+                "rank": 128,
                 "of": 194
               }
             },
             "middle": {
-              "dropbacks": 22,
-              "attempts": 22,
+              "dropbacks": 24,
+              "attempts": 24,
               "touchdowns": 3,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Passes middle: Completion %",
-                "value": 0.5,
+                "value": 0.5417,
                 "better": "high",
                 "format": "pct",
-                "rank": 168,
+                "rank": 158,
                 "of": 184
               },
               "yards_per_attempt": {
                 "label": "Passes middle: Yards per attempt",
-                "value": 13.3636,
+                "value": 13.0833,
                 "better": "high",
                 "format": "num",
-                "rank": 9,
+                "rank": 12,
                 "of": 184
               },
               "epa_per_dropback": {
                 "label": "Passes middle: EPA per dropback",
-                "value": 0.4527,
+                "value": 0.4957,
                 "better": "high",
                 "format": "ppa",
-                "rank": 122,
+                "rank": 110,
                 "of": 184
               }
             },
             "right": {
-              "dropbacks": 37,
-              "attempts": 37,
-              "touchdowns": 2,
-              "interceptions": 0,
-              "qualified": true,
-              "completion_pct": {
-                "label": "Passes right: Completion %",
-                "value": 0.5676,
-                "better": "high",
-                "format": "pct",
-                "rank": 160,
-                "of": 205
-              },
-              "yards_per_attempt": {
-                "label": "Passes right: Yards per attempt",
-                "value": 9.3784,
-                "better": "high",
-                "format": "num",
-                "rank": 9,
-                "of": 205
-              },
-              "epa_per_dropback": {
-                "label": "Passes right: EPA per dropback",
-                "value": 0.537,
-                "better": "high",
-                "format": "ppa",
-                "rank": 17,
-                "of": 205
-              }
-            },
-            "clean": {
-              "dropbacks": 79,
-              "attempts": 79,
-              "touchdowns": 6,
-              "interceptions": 2,
-              "qualified": true,
-              "completion_pct": {
-                "label": "Clean pocket: Completion %",
-                "value": 0.557,
-                "better": "high",
-                "format": "pct",
-                "rank": 200,
-                "of": 210
-              },
-              "yards_per_attempt": {
-                "label": "Clean pocket: Yards per attempt",
-                "value": 10.5823,
-                "better": "high",
-                "format": "num",
-                "rank": 3,
-                "of": 210
-              },
-              "epa_per_dropback": {
-                "label": "Clean pocket: EPA per dropback",
-                "value": 0.429,
-                "better": "high",
-                "format": "ppa",
-                "rank": 48,
-                "of": 210
-              }
-            },
-            "pressured": {
-              "dropbacks": 18,
-              "attempts": 8,
-              "touchdowns": 0,
-              "interceptions": 0,
-              "qualified": true,
-              "completion_pct": {
-                "label": "Under pressure: Completion %",
-                "value": 0.0,
-                "better": "high",
-                "format": "pct",
-                "rank": 99,
-                "of": 194
-              },
-              "yards_per_attempt": {
-                "label": "Under pressure: Yards per attempt",
-                "value": 0.0,
-                "better": "high",
-                "format": "num",
-                "rank": 98,
-                "of": 194
-              },
-              "epa_per_dropback": {
-                "label": "Under pressure: EPA per dropback",
-                "value": -1.2969,
-                "better": "high",
-                "format": "ppa",
-                "rank": 146,
-                "of": 194
-              }
-            },
-            "shotgun": {
-              "dropbacks": 59,
-              "attempts": 53,
+              "dropbacks": 47,
+              "attempts": 47,
               "touchdowns": 4,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
-                "label": "From shotgun: Completion %",
-                "value": 0.5472,
+                "label": "Passes right: Completion %",
+                "value": 0.5745,
                 "better": "high",
                 "format": "pct",
-                "rank": 187,
+                "rank": 155,
+                "of": 205
+              },
+              "yards_per_attempt": {
+                "label": "Passes right: Yards per attempt",
+                "value": 10.1702,
+                "better": "high",
+                "format": "num",
+                "rank": 7,
+                "of": 205
+              },
+              "epa_per_dropback": {
+                "label": "Passes right: EPA per dropback",
+                "value": 0.6699,
+                "better": "high",
+                "format": "ppa",
+                "rank": 3,
+                "of": 205
+              }
+            },
+            "clean": {
+              "dropbacks": 97,
+              "attempts": 97,
+              "touchdowns": 8,
+              "interceptions": 2,
+              "qualified": true,
+              "completion_pct": {
+                "label": "Clean pocket: Completion %",
+                "value": 0.567,
+                "better": "high",
+                "format": "pct",
+                "rank": 196,
+                "of": 210
+              },
+              "yards_per_attempt": {
+                "label": "Clean pocket: Yards per attempt",
+                "value": 10.3814,
+                "better": "high",
+                "format": "num",
+                "rank": 4,
+                "of": 210
+              },
+              "epa_per_dropback": {
+                "label": "Clean pocket: EPA per dropback",
+                "value": 0.5059,
+                "better": "high",
+                "format": "ppa",
+                "rank": 25,
+                "of": 210
+              }
+            },
+            "pressured": {
+              "dropbacks": 21,
+              "attempts": 10,
+              "touchdowns": 1,
+              "interceptions": 0,
+              "qualified": true,
+              "completion_pct": {
+                "label": "Under pressure: Completion %",
+                "value": 0.1,
+                "better": "high",
+                "format": "pct",
+                "rank": 62,
+                "of": 194
+              },
+              "yards_per_attempt": {
+                "label": "Under pressure: Yards per attempt",
+                "value": 0.2,
+                "better": "high",
+                "format": "num",
+                "rank": 96,
+                "of": 194
+              },
+              "epa_per_dropback": {
+                "label": "Under pressure: EPA per dropback",
+                "value": -1.2193,
+                "better": "high",
+                "format": "ppa",
+                "rank": 137,
+                "of": 194
+              }
+            },
+            "shotgun": {
+              "dropbacks": 77,
+              "attempts": 70,
+              "touchdowns": 7,
+              "interceptions": 0,
+              "qualified": true,
+              "completion_pct": {
+                "label": "From shotgun: Completion %",
+                "value": 0.5571,
+                "better": "high",
+                "format": "pct",
+                "rank": 178,
                 "of": 217
               },
               "yards_per_attempt": {
                 "label": "From shotgun: Yards per attempt",
-                "value": 10.1698,
+                "value": 9.6857,
                 "better": "high",
                 "format": "num",
-                "rank": 5,
+                "rank": 6,
                 "of": 217
               },
               "epa_per_dropback": {
                 "label": "From shotgun: EPA per dropback",
-                "value": 0.1542,
+                "value": 0.2506,
                 "better": "high",
                 "format": "ppa",
-                "rank": 84,
+                "rank": 43,
                 "of": 217
               }
             },
             "under_center": {
-              "dropbacks": 38,
-              "attempts": 34,
+              "dropbacks": 41,
+              "attempts": 37,
               "touchdowns": 2,
               "interceptions": 2,
               "qualified": true,
               "completion_pct": {
                 "label": "Under center: Completion %",
-                "value": 0.4412,
+                "value": 0.4595,
                 "better": "high",
                 "format": "pct",
-                "rank": 41,
+                "rank": 40,
                 "of": 45
               },
               "yards_per_attempt": {
                 "label": "Under center: Yards per attempt",
-                "value": 8.7353,
+                "value": 8.9459,
                 "better": "high",
                 "format": "num",
-                "rank": 16,
+                "rank": 14,
                 "of": 45
               },
               "epa_per_dropback": {
                 "label": "Under center: EPA per dropback",
-                "value": 0.0381,
+                "value": 0.1017,
                 "better": "high",
                 "format": "ppa",
-                "rank": 23,
+                "rank": 19,
                 "of": 45
               }
             }
@@ -3970,7 +3991,7 @@
                 "value": -0.0376,
                 "better": "high",
                 "format": "ppa",
-                "rank": 161,
+                "rank": 162,
                 "of": 197
               }
             },
@@ -3993,7 +4014,7 @@
                 "value": 5.9524,
                 "better": "high",
                 "format": "num",
-                "rank": 140,
+                "rank": 141,
                 "of": 206
               },
               "epa_per_dropback": {
@@ -4063,7 +4084,7 @@
                 "value": 0.322,
                 "better": "high",
                 "format": "ppa",
-                "rank": 78,
+                "rank": 79,
                 "of": 194
               }
             },
@@ -4156,7 +4177,7 @@
                 "value": 0.0614,
                 "better": "high",
                 "format": "ppa",
-                "rank": 191,
+                "rank": 192,
                 "of": 210
               }
             },
@@ -4171,7 +4192,7 @@
                 "value": 0.0,
                 "better": "high",
                 "format": "pct",
-                "rank": 99,
+                "rank": 100,
                 "of": 194
               },
               "yards_per_attempt": {
@@ -4179,7 +4200,7 @@
                 "value": 0.0,
                 "better": "high",
                 "format": "num",
-                "rank": 98,
+                "rank": 99,
                 "of": 194
               },
               "epa_per_dropback": {
@@ -5063,49 +5084,49 @@
       ],
       "away_power": {
         "net": {
-          "value": 7.95,
+          "value": 7.96,
           "rank": 73,
           "of": 138
         },
         "offense": {
-          "value": 32.9,
+          "value": 32.85,
           "rank": 45,
           "of": 138
         },
         "defense": {
-          "value": 24.95,
-          "rank": 108,
+          "value": 24.89,
+          "rank": 107,
           "of": 138
         },
         "schedule": {
-          "value": 8.2,
+          "value": 8.26,
           "rank": 69,
           "of": 138
         },
         "schedule_offense": {
-          "value": 31.46,
-          "rank": 50,
+          "value": 31.59,
+          "rank": 44,
           "of": 138
         },
         "schedule_defense": {
-          "value": 23.26,
-          "rank": 77,
+          "value": 23.33,
+          "rank": 80,
           "of": 138
         },
         "luck": {
-          "value": -0.0407,
-          "rank": 46,
+          "value": -0.0775,
+          "rank": 31,
           "of": 138
         },
         "record": {
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "games": 11
+          "games": 12
         },
         "expected_record": {
-          "wins": 5.4,
-          "losses": 5.6
+          "wins": 5.9,
+          "losses": 6.1
         }
       },
       "away_predictability": {
@@ -5790,95 +5811,48 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.06,
+            "value": 0.8,
             "better": "high",
             "format": "num",
-            "rank": 69,
+            "rank": 70,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.13,
+            "value": 29.0545,
             "better": "high",
             "format": "num",
-            "rank": 33,
+            "rank": 34,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.43,
+            "value": 28.6091,
             "better": "low",
             "format": "num",
-            "rank": 107,
+            "rank": 110,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "fpi": {
             "label": "Opponents' average FPI (played)",
-            "value": -2.1053,
+            "value": -2.1915,
             "better": "high",
             "format": "num",
             "rank": 76,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "win_rate": {
             "label": "Opponents' combined win rate (played)",
-            "value": 0.5878,
+            "value": 0.5874,
             "better": "high",
             "format": "pct",
             "rank": 22,
             "of": 138,
-            "games": 10
-          }
-        },
-        "remaining": {
-          "sp": {
-            "label": "Opponents' average SP+ (remaining)",
-            "value": -1.8,
-            "better": "high",
-            "format": "num",
-            "rank": 1,
-            "of": 2,
-            "games": 1
-          },
-          "sp_off": {
-            "label": "Opponents' average SP+ offense (remaining)",
-            "value": 28.3,
-            "better": "high",
-            "format": "num",
-            "rank": 2,
-            "of": 2,
-            "games": 1
-          },
-          "sp_def": {
-            "label": "Opponents' average SP+ defense (remaining)",
-            "value": 30.4,
-            "better": "low",
-            "format": "num",
-            "rank": 1,
-            "of": 2,
-            "games": 1
-          },
-          "fpi": {
-            "label": "Opponents' average FPI (remaining)",
-            "value": -3.054,
-            "better": "high",
-            "format": "num",
-            "rank": 1,
-            "of": 2,
-            "games": 1
-          },
-          "win_rate": {
-            "label": "Opponents' combined win rate (remaining)",
-            "value": 0.5455,
-            "better": "high",
-            "format": "pct",
-            "rank": 1,
-            "of": 2,
-            "games": 1
+            "games": 11
           }
         }
       },
@@ -6789,7 +6763,7 @@
         "rates": {
           "off_short_rate": {
             "label": "Short share of passes",
-            "value": 0.7667,
+            "value": 0.7553,
             "better": "neutral",
             "format": "pct",
             "rank": 136,
@@ -6797,23 +6771,23 @@
           },
           "def_short_rate": {
             "label": "Short share of passes (opponents)",
-            "value": 0.8783,
+            "value": 0.8755,
             "better": "neutral",
             "format": "pct",
-            "rank": 45,
+            "rank": 48,
             "of": 138
           },
           "off_short_comp": {
             "label": "Short completion %",
-            "value": 0.6377,
+            "value": 0.6479,
             "better": "high",
             "format": "pct",
-            "rank": 108,
+            "rank": 100,
             "of": 138
           },
           "def_short_comp": {
             "label": "Short completion % allowed",
-            "value": 0.7079,
+            "value": 0.7064,
             "better": "low",
             "format": "pct",
             "rank": 118,
@@ -6821,39 +6795,39 @@
           },
           "off_short_ypa": {
             "label": "Short yards per attempt",
-            "value": 5.7826,
+            "value": 5.9437,
             "better": "high",
             "format": "num",
-            "rank": 114,
+            "rank": 108,
             "of": 138
           },
           "def_short_ypa": {
             "label": "Short yards per attempt allowed",
-            "value": 7.7822,
+            "value": 7.9083,
             "better": "low",
             "format": "num",
-            "rank": 134,
+            "rank": 136,
             "of": 138
           },
           "off_short_epa": {
             "label": "Short EPA per attempt",
-            "value": 0.1971,
+            "value": 0.2484,
             "better": "high",
             "format": "ppa",
-            "rank": 109,
+            "rank": 91,
             "of": 138
           },
           "def_short_epa": {
             "label": "Short EPA per attempt allowed",
-            "value": 0.4056,
+            "value": 0.454,
             "better": "low",
             "format": "ppa",
-            "rank": 124,
+            "rank": 132,
             "of": 138
           },
           "off_deep_rate": {
             "label": "Deep share of passes",
-            "value": 0.2333,
+            "value": 0.2447,
             "better": "neutral",
             "format": "pct",
             "rank": 3,
@@ -6861,106 +6835,106 @@
           },
           "def_deep_rate": {
             "label": "Deep share of passes (opponents)",
-            "value": 0.1217,
+            "value": 0.1245,
             "better": "neutral",
             "format": "pct",
-            "rank": 94,
+            "rank": 91,
             "of": 138
           },
           "off_deep_comp": {
             "label": "Deep completion %",
-            "value": 0.2857,
+            "value": 0.3043,
             "better": "high",
             "format": "pct",
-            "rank": 115,
+            "rank": 110,
             "of": 138
           },
           "def_deep_comp": {
             "label": "Deep completion % allowed",
-            "value": 0.2857,
+            "value": 0.2903,
             "better": "low",
             "format": "pct",
-            "rank": 13,
+            "rank": 16,
             "of": 138
           },
           "off_deep_ypa": {
             "label": "Deep yards per attempt",
-            "value": 9.0476,
+            "value": 9.7391,
             "better": "high",
             "format": "num",
-            "rank": 121,
+            "rank": 118,
             "of": 138
           },
           "def_deep_ypa": {
             "label": "Deep yards per attempt allowed",
-            "value": 8.8214,
+            "value": 8.6452,
             "better": "low",
             "format": "num",
-            "rank": 12,
+            "rank": 10,
             "of": 138
           },
           "off_deep_epa": {
             "label": "Deep EPA per attempt",
-            "value": 0.0303,
+            "value": 0.1158,
             "better": "high",
-            "format": "ppa",
-            "rank": 126,
-            "of": 138
-          },
-          "def_deep_epa": {
-            "label": "Deep EPA per attempt allowed",
-            "value": 0.1937,
-            "better": "low",
-            "format": "ppa",
-            "rank": 15,
-            "of": 138
-          },
-          "off_left_rate": {
-            "label": "Share of passes thrown left",
-            "value": 0.3,
-            "better": "neutral",
-            "format": "pct",
-            "rank": 121,
-            "of": 138
-          },
-          "def_left_rate": {
-            "label": "Share of passes thrown left (opponents)",
-            "value": 0.3348,
-            "better": "neutral",
-            "format": "pct",
-            "rank": 104,
-            "of": 138
-          },
-          "off_left_epa": {
-            "label": "Passes thrown left: EPA per attempt",
-            "value": 0.2921,
-            "better": "high",
-            "format": "ppa",
-            "rank": 75,
-            "of": 138
-          },
-          "def_left_epa": {
-            "label": "Passes thrown left: EPA per attempt allowed",
-            "value": 0.481,
-            "better": "low",
             "format": "ppa",
             "rank": 125,
             "of": 138
           },
-          "off_middle_rate": {
-            "label": "Share of passes thrown middle",
-            "value": 0.2556,
+          "def_deep_epa": {
+            "label": "Deep EPA per attempt allowed",
+            "value": 0.2012,
+            "better": "low",
+            "format": "ppa",
+            "rank": 17,
+            "of": 138
+          },
+          "off_left_rate": {
+            "label": "Share of passes thrown left",
+            "value": 0.3085,
             "better": "neutral",
             "format": "pct",
-            "rank": 26,
+            "rank": 116,
+            "of": 138
+          },
+          "def_left_rate": {
+            "label": "Share of passes thrown left (opponents)",
+            "value": 0.3373,
+            "better": "neutral",
+            "format": "pct",
+            "rank": 103,
+            "of": 138
+          },
+          "off_left_epa": {
+            "label": "Passes thrown left: EPA per attempt",
+            "value": 0.454,
+            "better": "high",
+            "format": "ppa",
+            "rank": 20,
+            "of": 138
+          },
+          "def_left_epa": {
+            "label": "Passes thrown left: EPA per attempt allowed",
+            "value": 0.4921,
+            "better": "low",
+            "format": "ppa",
+            "rank": 126,
+            "of": 138
+          },
+          "off_middle_rate": {
+            "label": "Share of passes thrown middle",
+            "value": 0.2447,
+            "better": "neutral",
+            "format": "pct",
+            "rank": 36,
             "of": 138
           },
           "def_middle_rate": {
             "label": "Share of passes thrown middle (opponents)",
-            "value": 0.2957,
+            "value": 0.2811,
             "better": "neutral",
             "format": "pct",
-            "rank": 3,
+            "rank": 10,
             "of": 138
           },
           "off_middle_epa": {
@@ -6973,47 +6947,47 @@
           },
           "def_middle_epa": {
             "label": "Passes thrown middle: EPA per attempt allowed",
-            "value": 0.6325,
+            "value": 0.6421,
             "better": "low",
             "format": "ppa",
-            "rank": 102,
+            "rank": 103,
             "of": 138
           },
           "off_right_rate": {
             "label": "Share of passes thrown right",
-            "value": 0.4444,
+            "value": 0.4468,
             "better": "neutral",
             "format": "pct",
-            "rank": 42,
+            "rank": 40,
             "of": 138
           },
           "def_right_rate": {
             "label": "Share of passes thrown right (opponents)",
-            "value": 0.3696,
+            "value": 0.3815,
             "better": "neutral",
             "format": "pct",
-            "rank": 132,
+            "rank": 123,
             "of": 138
           },
           "off_right_epa": {
             "label": "Passes thrown right: EPA per attempt",
-            "value": 0.0814,
+            "value": 0.0963,
             "better": "high",
             "format": "ppa",
-            "rank": 122,
+            "rank": 120,
             "of": 138
           },
           "def_right_epa": {
             "label": "Passes thrown right: EPA per attempt allowed",
-            "value": 0.086,
+            "value": 0.1992,
             "better": "low",
             "format": "ppa",
-            "rank": 16,
+            "rank": 53,
             "of": 138
           },
           "off_adot": {
             "label": "Average depth of target (air yards)",
-            "value": 12.6556,
+            "value": 13.0421,
             "better": "neutral",
             "format": "num",
             "rank": 3,
@@ -7021,15 +6995,15 @@
           },
           "def_adot": {
             "label": "Average depth of target (air yards) (opponents)",
-            "value": 8.7478,
+            "value": 8.8434,
             "better": "neutral",
             "format": "num",
-            "rank": 61,
+            "rank": 56,
             "of": 138
           },
           "off_yac": {
             "label": "Yards after catch per completion",
-            "value": 3.3542,
+            "value": 3.2885,
             "better": "high",
             "format": "num",
             "rank": 137,
@@ -7037,15 +7011,15 @@
           },
           "def_yac": {
             "label": "Yards after catch per completion allowed",
-            "value": 5.8176,
+            "value": 5.8625,
             "better": "low",
             "format": "num",
-            "rank": 105,
+            "rank": 109,
             "of": 138
           },
           "off_pressure_rate": {
             "label": "Pressure rate (hurries and sacks per dropback)",
-            "value": 0.1753,
+            "value": 0.1748,
             "better": "low",
             "format": "pct",
             "rank": 109,
@@ -7053,79 +7027,79 @@
           },
           "def_pressure_rate": {
             "label": "Pressure rate (hurries and sacks per dropback) allowed",
-            "value": 0.0943,
+            "value": 0.0981,
             "better": "high",
             "format": "pct",
-            "rank": 134,
+            "rank": 133,
             "of": 138
           },
           "off_clean_epa": {
             "label": "EPA per dropback, clean pocket",
-            "value": 0.1269,
+            "value": 0.2154,
             "better": "high",
             "format": "ppa",
-            "rank": 127,
+            "rank": 111,
             "of": 138
           },
           "def_clean_epa": {
             "label": "EPA per dropback, clean pocket allowed",
-            "value": 0.3155,
+            "value": 0.3552,
             "better": "low",
             "format": "ppa",
-            "rank": 68,
+            "rank": 92,
             "of": 138
           },
           "off_pressured_epa": {
             "label": "EPA per dropback under pressure",
-            "value": -0.7988,
+            "value": -0.8082,
             "better": "high",
             "format": "ppa",
-            "rank": 16,
+            "rank": 19,
             "of": 138
           },
           "def_pressured_epa": {
             "label": "EPA per dropback under pressure allowed",
-            "value": -1.0307,
+            "value": -0.9987,
             "better": "low",
             "format": "ppa",
-            "rank": 81,
+            "rank": 90,
             "of": 138
           },
           "off_shotgun_rate": {
             "label": "Snaps from shotgun",
-            "value": 0.6294,
+            "value": 0.6383,
             "better": "neutral",
             "format": "pct",
-            "rank": 135,
+            "rank": 134,
             "of": 138
           },
           "def_shotgun_rate": {
             "label": "Snaps from shotgun (opponents)",
-            "value": 0.9291,
+            "value": 0.9128,
             "better": "neutral",
             "format": "pct",
-            "rank": 99,
+            "rank": 109,
             "of": 138
           },
           "off_under_center_rate": {
             "label": "Snaps under center",
-            "value": 0.3706,
+            "value": 0.3617,
             "better": "neutral",
             "format": "pct",
-            "rank": 4,
+            "rank": 5,
             "of": 138
           },
           "def_under_center_rate": {
             "label": "Snaps under center (opponents)",
-            "value": 0.0709,
+            "value": 0.0872,
             "better": "neutral",
             "format": "pct",
-            "rank": 40,
+            "rank": 30,
             "of": 138
           },
           "off_no_huddle_rate": {
             "label": "Snaps with no huddle",
-            "value": 0.0455,
+            "value": 0.0418,
             "better": "neutral",
             "format": "pct",
             "rank": 135,
@@ -7133,111 +7107,111 @@
           },
           "def_no_huddle_rate": {
             "label": "Snaps with no huddle (opponents)",
-            "value": 0.597,
+            "value": 0.5436,
             "better": "neutral",
             "format": "pct",
-            "rank": 62,
+            "rank": 77,
             "of": 138
           },
           "off_shotgun_epa": {
             "label": "EPA per play from shotgun",
-            "value": 0.2893,
+            "value": 0.3069,
             "better": "high",
             "format": "ppa",
-            "rank": 9,
+            "rank": 7,
             "of": 138
           },
           "def_shotgun_epa": {
             "label": "EPA per play from shotgun allowed",
-            "value": 0.2192,
+            "value": 0.2305,
             "better": "low",
             "format": "ppa",
-            "rank": 126,
+            "rank": 127,
             "of": 138
           },
           "off_under_center_epa": {
             "label": "EPA per play under center",
-            "value": 0.2435,
+            "value": 0.254,
             "better": "high",
             "format": "ppa",
-            "rank": 21,
+            "rank": 20,
             "of": 69
           },
           "def_under_center_epa": {
             "label": "EPA per play under center allowed",
-            "value": -0.1285,
+            "value": -0.1152,
             "better": "low",
             "format": "ppa",
-            "rank": 23,
+            "rank": 25,
             "of": 107
           },
           "off_shotgun_run_rate": {
             "label": "Run share from shotgun",
-            "value": 0.775,
+            "value": 0.7859,
             "better": "neutral",
             "format": "pct",
-            "rank": 2,
+            "rank": 1,
             "of": 138
           },
           "def_shotgun_run_rate": {
             "label": "Run share from shotgun (opponents)",
-            "value": 0.5201,
+            "value": 0.5276,
             "better": "neutral",
             "format": "pct",
-            "rank": 35,
+            "rank": 23,
             "of": 138
           },
           "off_under_center_run_rate": {
             "label": "Run share under center",
-            "value": 0.9245,
+            "value": 0.92,
             "better": "neutral",
             "format": "pct",
-            "rank": 2,
+            "rank": 3,
             "of": 69
           },
           "def_under_center_run_rate": {
             "label": "Run share under center (opponents)",
-            "value": 0.8684,
+            "value": 0.8462,
             "better": "neutral",
             "format": "pct",
-            "rank": 14,
+            "rank": 20,
             "of": 107
           },
           "off_run_left_rate": {
             "label": "Runs left",
-            "value": 0.2126,
+            "value": 0.2119,
             "better": "neutral",
             "format": "pct",
-            "rank": 64,
+            "rank": 65,
             "of": 138
           },
           "def_run_left_rate": {
             "label": "Runs left (opponents)",
-            "value": 0.1952,
+            "value": 0.1873,
             "better": "neutral",
             "format": "pct",
-            "rank": 84,
+            "rank": 91,
             "of": 138
           },
           "off_run_left_ypc": {
             "label": "Runs left: yards per rush",
-            "value": 7.2277,
+            "value": 7.2364,
             "better": "high",
             "format": "num",
-            "rank": 14,
+            "rank": 13,
             "of": 138
           },
           "def_run_left_ypc": {
             "label": "Runs left: yards per rush allowed",
-            "value": 6.7018,
+            "value": 6.4032,
             "better": "low",
             "format": "num",
-            "rank": 117,
+            "rank": 107,
             "of": 138
           },
           "off_run_left_epa": {
             "label": "Runs left: EPA per rush",
-            "value": 0.485,
+            "value": 0.5016,
             "better": "high",
             "format": "ppa",
             "rank": 4,
@@ -7245,63 +7219,63 @@
           },
           "def_run_left_epa": {
             "label": "Runs left: EPA per rush allowed",
-            "value": 0.4332,
+            "value": 0.3699,
             "better": "low",
             "format": "ppa",
-            "rank": 126,
+            "rank": 119,
             "of": 138
           },
           "off_run_left_success": {
             "label": "Runs left: success rate",
-            "value": 0.4752,
+            "value": 0.5,
             "better": "high",
             "format": "pct",
-            "rank": 65,
+            "rank": 43,
             "of": 138
           },
           "def_run_left_success": {
             "label": "Runs left: success rate allowed",
-            "value": 0.5789,
+            "value": 0.5323,
             "better": "low",
             "format": "pct",
-            "rank": 132,
+            "rank": 116,
             "of": 138
           },
           "off_run_middle_rate": {
             "label": "Runs middle",
-            "value": 0.5537,
+            "value": 0.5511,
             "better": "neutral",
             "format": "pct",
-            "rank": 93,
+            "rank": 94,
             "of": 138
           },
           "def_run_middle_rate": {
             "label": "Runs middle (opponents)",
-            "value": 0.6747,
+            "value": 0.6616,
             "better": "neutral",
             "format": "pct",
-            "rank": 13,
+            "rank": 17,
             "of": 138
           },
           "off_run_middle_ypc": {
             "label": "Runs middle: yards per rush",
-            "value": 5.0456,
+            "value": 5.2063,
             "better": "high",
             "format": "num",
-            "rank": 42,
+            "rank": 29,
             "of": 138
           },
           "def_run_middle_ypc": {
             "label": "Runs middle: yards per rush allowed",
-            "value": 5.4315,
+            "value": 5.3744,
             "better": "low",
             "format": "num",
-            "rank": 127,
+            "rank": 126,
             "of": 138
           },
           "off_run_middle_epa": {
             "label": "Runs middle: EPA per rush",
-            "value": 0.2371,
+            "value": 0.2392,
             "better": "high",
             "format": "ppa",
             "rank": 10,
@@ -7309,15 +7283,15 @@
           },
           "def_run_middle_epa": {
             "label": "Runs middle: EPA per rush allowed",
-            "value": 0.1275,
+            "value": 0.1515,
             "better": "low",
             "format": "ppa",
-            "rank": 107,
+            "rank": 117,
             "of": 138
           },
           "off_run_middle_success": {
             "label": "Runs middle: success rate",
-            "value": 0.4639,
+            "value": 0.465,
             "better": "high",
             "format": "pct",
             "rank": 34,
@@ -7325,63 +7299,63 @@
           },
           "def_run_middle_success": {
             "label": "Runs middle: success rate allowed",
-            "value": 0.4416,
+            "value": 0.4612,
             "better": "low",
             "format": "pct",
-            "rank": 102,
+            "rank": 116,
             "of": 138
           },
           "off_run_right_rate": {
             "label": "Runs right",
-            "value": 0.2337,
+            "value": 0.237,
             "better": "neutral",
             "format": "pct",
-            "rank": 37,
+            "rank": 32,
             "of": 138
           },
           "def_run_right_rate": {
             "label": "Runs right (opponents)",
-            "value": 0.1301,
+            "value": 0.1511,
             "better": "neutral",
             "format": "pct",
-            "rank": 135,
+            "rank": 130,
             "of": 138
           },
           "off_run_right_ypc": {
             "label": "Runs right: yards per rush",
-            "value": 6.6036,
+            "value": 6.4959,
             "better": "high",
             "format": "num",
-            "rank": 25,
+            "rank": 29,
             "of": 138
           },
           "def_run_right_ypc": {
             "label": "Runs right: yards per rush allowed",
-            "value": 5.3947,
+            "value": 5.26,
             "better": "low",
             "format": "num",
-            "rank": 69,
+            "rank": 60,
             "of": 138
           },
           "off_run_right_epa": {
             "label": "Runs right: EPA per rush",
-            "value": 0.4313,
+            "value": 0.4198,
             "better": "high",
             "format": "ppa",
-            "rank": 9,
+            "rank": 10,
             "of": 138
           },
           "def_run_right_epa": {
             "label": "Runs right: EPA per rush allowed",
-            "value": 0.222,
+            "value": 0.0867,
             "better": "low",
             "format": "ppa",
-            "rank": 94,
+            "rank": 47,
             "of": 138
           },
           "off_run_right_success": {
             "label": "Runs right: success rate",
-            "value": 0.6126,
+            "value": 0.6016,
             "better": "high",
             "format": "pct",
             "rank": 3,
@@ -7389,52 +7363,52 @@
           },
           "def_run_right_success": {
             "label": "Runs right: success rate allowed",
-            "value": 0.4211,
+            "value": 0.42,
             "better": "low",
             "format": "pct",
-            "rank": 50,
+            "rank": 49,
             "of": 138
           }
         },
         "samples": {
-          "off_dropbacks": 97,
-          "def_dropbacks": 244,
-          "off_rushes": 475,
-          "def_rushes": 292
+          "off_dropbacks": 103,
+          "def_dropbacks": 265,
+          "off_rushes": 519,
+          "def_rushes": 331
         },
         "through_week": 15,
-        "weeks": 14,
+        "weeks": 15,
         "allowed_looks": {
           "all": {
             "completion_pct": {
               "label": "All dropbacks: Completion % allowed",
-              "value": 0.6398,
+              "value": 0.6367,
               "better": "low",
               "format": "pct",
-              "rank": 111,
+              "rank": 105,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "All dropbacks: Yards per attempt allowed",
-              "value": 7.7076,
+              "value": 7.7812,
               "better": "low",
               "format": "num",
-              "rank": 114,
+              "rank": 118,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "All dropbacks: EPA per dropback allowed",
-              "value": 0.1886,
+              "value": 0.2224,
               "better": "low",
               "format": "ppa",
-              "rank": 107,
+              "rank": 113,
               "of": 138
             }
           },
           "short": {
             "completion_pct": {
               "label": "Short passes: Completion % allowed",
-              "value": 0.7079,
+              "value": 0.7064,
               "better": "low",
               "format": "pct",
               "rank": 118,
@@ -7442,85 +7416,85 @@
             },
             "yards_per_attempt": {
               "label": "Short passes: Yards per attempt allowed",
-              "value": 7.7822,
+              "value": 7.9083,
               "better": "low",
               "format": "num",
-              "rank": 134,
+              "rank": 136,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Short passes: EPA per dropback allowed",
-              "value": 0.4056,
+              "value": 0.454,
               "better": "low",
               "format": "ppa",
-              "rank": 124,
+              "rank": 132,
               "of": 138
             }
           },
           "deep": {
             "completion_pct": {
               "label": "Deep passes: Completion % allowed",
-              "value": 0.2857,
+              "value": 0.2903,
               "better": "low",
               "format": "pct",
-              "rank": 13,
+              "rank": 16,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Deep passes: Yards per attempt allowed",
-              "value": 8.8214,
+              "value": 8.6452,
               "better": "low",
               "format": "num",
-              "rank": 12,
+              "rank": 10,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Deep passes: EPA per dropback allowed",
-              "value": 0.1937,
+              "value": 0.2012,
               "better": "low",
               "format": "ppa",
-              "rank": 15,
+              "rank": 17,
               "of": 138
             }
           },
           "left": {
             "completion_pct": {
               "label": "Passes left: Completion % allowed",
-              "value": 0.7273,
+              "value": 0.7143,
               "better": "low",
               "format": "pct",
-              "rank": 129,
+              "rank": 127,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Passes left: Yards per attempt allowed",
-              "value": 8.8182,
+              "value": 8.3452,
               "better": "low",
               "format": "num",
-              "rank": 130,
+              "rank": 123,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Passes left: EPA per dropback allowed",
-              "value": 0.481,
+              "value": 0.4921,
               "better": "low",
               "format": "ppa",
-              "rank": 125,
+              "rank": 126,
               "of": 138
             }
           },
           "middle": {
             "completion_pct": {
               "label": "Passes middle: Completion % allowed",
-              "value": 0.5882,
+              "value": 0.6,
               "better": "low",
               "format": "pct",
-              "rank": 38,
+              "rank": 42,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Passes middle: Yards per attempt allowed",
-              "value": 9.7794,
+              "value": 9.7857,
               "better": "low",
               "format": "num",
               "rank": 96,
@@ -7528,76 +7502,76 @@
             },
             "epa_per_dropback": {
               "label": "Passes middle: EPA per dropback allowed",
-              "value": 0.6325,
+              "value": 0.6421,
               "better": "low",
               "format": "ppa",
-              "rank": 102,
+              "rank": 103,
               "of": 138
             }
           },
           "right": {
             "completion_pct": {
               "label": "Passes right: Completion % allowed",
-              "value": 0.6471,
+              "value": 0.6421,
               "better": "low",
               "format": "pct",
-              "rank": 98,
+              "rank": 94,
               "of": 138
             },
             "yards_per_attempt": {
               "label": "Passes right: Yards per attempt allowed",
-              "value": 5.5882,
+              "value": 6.3789,
               "better": "low",
               "format": "num",
-              "rank": 22,
+              "rank": 62,
               "of": 138
             },
             "epa_per_dropback": {
               "label": "Passes right: EPA per dropback allowed",
-              "value": 0.086,
+              "value": 0.1992,
               "better": "low",
               "format": "ppa",
-              "rank": 16,
+              "rank": 53,
               "of": 138
             }
           },
           "clean": {
             "epa_per_dropback": {
               "label": "Clean pocket: EPA per dropback allowed",
-              "value": 0.3155,
+              "value": 0.3552,
               "better": "low",
               "format": "ppa",
-              "rank": 68,
+              "rank": 92,
               "of": 138
             }
           },
           "pressured": {
             "epa_per_dropback": {
               "label": "Under pressure: EPA per dropback allowed",
-              "value": -1.0307,
+              "value": -0.9987,
               "better": "low",
               "format": "ppa",
-              "rank": 81,
+              "rank": 90,
               "of": 138
             }
           },
           "shotgun": {
             "epa_per_dropback": {
               "label": "From shotgun: EPA per dropback allowed",
-              "value": 0.2192,
+              "value": 0.2305,
               "better": "low",
               "format": "ppa",
-              "rank": 126,
+              "rank": 127,
               "of": 138
             }
           },
           "under_center": {
             "epa_per_dropback": {
               "label": "Under center: EPA per dropback allowed",
-              "value": -0.1285,
+              "value": -0.1152,
               "better": "low",
               "format": "ppa",
-              "rank": 35,
+              "rank": 37,
               "of": 131
             }
           }
@@ -7617,8 +7591,8 @@
           "of": 138
         },
         "nsi": {
-          "value": -0.0446,
-          "index": 99.9,
+          "value": -0.0124,
+          "index": 100.0,
           "rank": 66,
           "of": 138
         },
@@ -7660,8 +7634,8 @@
             "of": 138
           },
           "m1": {
-            "value": 2.0,
-            "index": 102.2,
+            "value": 2.0909,
+            "index": 102.3,
             "rank": 57,
             "of": 138
           },
@@ -7709,10 +7683,10 @@
         "prior_season": 2025
       },
       "home_penalties": {
-        "games": 11,
+        "games": 12,
         "penalties_pg": {
           "label": "Penalties/G",
-          "value": 3.5455,
+          "value": 3.3333,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7720,15 +7694,15 @@
         },
         "penalty_yds_pg": {
           "label": "Penalty Yds/G",
-          "value": 30.9091,
+          "value": 28.75,
           "better": "low",
           "format": "num",
-          "rank": 2,
+          "rank": 1,
           "of": 138
         },
         "drawn_pg": {
           "label": "Penalties Drawn/G",
-          "value": 4.9091,
+          "value": 4.8333,
           "better": "high",
           "format": "num2",
           "rank": 130,
@@ -7736,7 +7710,7 @@
         },
         "drawn_yds_pg": {
           "label": "Penalty Yds Drawn/G",
-          "value": 34.3636,
+          "value": 34.4167,
           "better": "high",
           "format": "num",
           "rank": 136,
@@ -7744,15 +7718,15 @@
         },
         "net_pen_yds_pg": {
           "label": "Net Penalty Yds/G",
-          "value": 3.4545,
+          "value": 5.6667,
           "better": "high",
           "format": "num",
-          "rank": 52,
+          "rank": 39,
           "of": 138
         },
         "pen_fd_given_pg": {
           "label": "First Downs By Penalty Given/G",
-          "value": 0.3636,
+          "value": 0.3333,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7760,7 +7734,7 @@
         },
         "pen_fd_gained_pg": {
           "label": "First Downs By Penalty Gained/G",
-          "value": 0.9091,
+          "value": 0.8333,
           "better": "high",
           "format": "num2",
           "rank": 135,
@@ -7768,23 +7742,23 @@
         },
         "off_pen_pg": {
           "label": "Offense Penalties/G",
-          "value": 2.2727,
+          "value": 2.1667,
           "better": "low",
           "format": "num2",
-          "rank": 15,
+          "rank": 12,
           "of": 138
         },
         "off_pen_yds_pg": {
           "label": "Offense Penalty Yds/G",
-          "value": 20.0,
+          "value": 18.75,
           "better": "low",
           "format": "num",
-          "rank": 41,
+          "rank": 31,
           "of": 138
         },
         "off_presnap_pg": {
           "label": "Offense Pre-Snap Penalties/G",
-          "value": 0.9091,
+          "value": 0.9167,
           "better": "low",
           "format": "num2",
           "rank": 4,
@@ -7792,26 +7766,26 @@
         },
         "off_holding_pg": {
           "label": "Offensive Holding/G",
-          "value": 0.3636,
+          "value": 0.3333,
           "better": "low",
           "format": "num2",
-          "rank": 6,
+          "rank": 5,
           "of": 138
         },
         "off_opi_pg": {
           "label": "Offensive Pass Interference/G",
-          "value": 0.0909,
+          "value": 0.0833,
           "better": "low",
           "format": "num2",
-          "rank": 59,
+          "rank": 29,
           "of": 138
         },
         "off_drawn_pg": {
           "label": "Defensive Penalties Drawn By The Offense/G",
-          "value": 1.6364,
+          "value": 1.5,
           "better": "high",
           "format": "num2",
-          "rank": 122,
+          "rank": 128,
           "of": 138
         },
         "off_dpi_drawn_yds_pg": {
@@ -7824,7 +7798,7 @@
         },
         "def_pen_pg": {
           "label": "Defense Penalties/G",
-          "value": 0.5455,
+          "value": 0.5,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7832,7 +7806,7 @@
         },
         "def_pen_yds_pg": {
           "label": "Defense Penalty Yds/G",
-          "value": 4.8182,
+          "value": 4.4167,
           "better": "low",
           "format": "num",
           "rank": 1,
@@ -7840,15 +7814,15 @@
         },
         "def_presnap_pg": {
           "label": "Defense Pre-Snap Penalties/G",
-          "value": 0.0909,
+          "value": 0.0833,
           "better": "low",
           "format": "num2",
-          "rank": 6,
+          "rank": 4,
           "of": 138
         },
         "def_dpi_pg": {
           "label": "Defensive Pass Interference/G",
-          "value": 0.0909,
+          "value": 0.0833,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7856,7 +7830,7 @@
         },
         "def_dpi_yds_pg": {
           "label": "Defensive Pass Interference Yds/G",
-          "value": 0.7273,
+          "value": 0.6667,
           "better": "low",
           "format": "num",
           "rank": 1,
@@ -7864,15 +7838,15 @@
         },
         "def_coverage_pg": {
           "label": "Defensive Holding, Illegal Use Of Hands/G",
-          "value": 0.0909,
+          "value": 0.0833,
           "better": "low",
           "format": "num2",
-          "rank": 37,
+          "rank": 12,
           "of": 138
         },
         "def_personal_pg": {
           "label": "Personal Fouls By The Defense/G",
-          "value": 0.1818,
+          "value": 0.1667,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7880,7 +7854,7 @@
         },
         "def_pen_fd_pg": {
           "label": "First Downs By Defensive Penalty/G",
-          "value": 0.3636,
+          "value": 0.3333,
           "better": "low",
           "format": "num2",
           "rank": 1,
@@ -7888,26 +7862,26 @@
         },
         "def_drawn_pg": {
           "label": "Offensive Penalties Drawn By The Defense/G",
-          "value": 2.7273,
+          "value": 2.75,
           "better": "high",
           "format": "num2",
-          "rank": 105,
+          "rank": 99,
           "of": 138
         },
         "st_pen_pg": {
           "label": "Special Teams Penalties/G",
-          "value": 0.5455,
+          "value": 0.5,
           "better": "low",
           "format": "num2",
-          "rank": 55,
+          "rank": 42,
           "of": 138
         },
         "st_pen_yds_pg": {
           "label": "Special Teams Penalty Yds/G",
-          "value": 4.7273,
+          "value": 4.3333,
           "better": "low",
           "format": "num",
-          "rank": 46,
+          "rank": 40,
           "of": 138
         }
       },
@@ -7915,16 +7889,16 @@
         "rates": {
           "off_ppg": {
             "label": "Snaps per game, full game",
-            "value": 63.273,
+            "value": 62.5,
             "better": "neutral",
             "format": "num",
-            "rank": 106,
+            "rank": 113,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp": {
             "label": "Seconds per snap, full game",
-            "value": 33.333,
+            "value": 33.622,
             "better": "neutral",
             "format": "num",
             "rank": 138,
@@ -7933,16 +7907,16 @@
           },
           "off_ppg_h1": {
             "label": "Snaps per game, 1st half",
-            "value": 33.091,
+            "value": 32.333,
             "better": "neutral",
             "format": "num",
-            "rank": 76,
+            "rank": 93,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp_h1": {
             "label": "Seconds per snap, 1st half",
-            "value": 32.528,
+            "value": 32.955,
             "better": "neutral",
             "format": "num",
             "rank": 137,
@@ -7951,7 +7925,7 @@
           },
           "off_ppg_h2": {
             "label": "Snaps per game, 2nd half",
-            "value": 30.182,
+            "value": 30.167,
             "better": "neutral",
             "format": "num",
             "rank": 114,
@@ -7960,7 +7934,7 @@
           },
           "off_spp_h2": {
             "label": "Seconds per snap, 2nd half",
-            "value": 34.287,
+            "value": 34.38,
             "better": "neutral",
             "format": "num",
             "rank": 137,
@@ -7969,34 +7943,34 @@
           },
           "off_ppg_leading": {
             "label": "Snaps per game, leading",
-            "value": 19.909,
+            "value": 19.417,
             "better": "neutral",
             "format": "num",
-            "rank": 96,
+            "rank": 97,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp_leading": {
             "label": "Seconds per snap, leading",
-            "value": 33.0,
+            "value": 32.669,
             "better": "neutral",
             "format": "num",
-            "rank": 131,
+            "rank": 128,
             "of": 138,
             "rank_word": "fastest"
           },
           "off_ppg_trailing": {
             "label": "Snaps per game, trailing",
-            "value": 23.364,
+            "value": 22.5,
             "better": "neutral",
             "format": "num",
-            "rank": 98,
+            "rank": 103,
             "of": 138,
             "rank_word": "most"
           },
           "off_spp_trailing": {
             "label": "Seconds per snap, trailing",
-            "value": 33.929,
+            "value": 34.415,
             "better": "neutral",
             "format": "num",
             "rank": 138,
@@ -8005,7 +7979,7 @@
           },
           "off_ppg_neutral": {
             "label": "Snaps per game, neutral situations",
-            "value": 36.455,
+            "value": 37.0,
             "better": "neutral",
             "format": "num",
             "rank": 1,
@@ -8014,7 +7988,7 @@
           },
           "off_spp_neutral": {
             "label": "Seconds per snap, neutral situations",
-            "value": 37.474,
+            "value": 37.756,
             "better": "neutral",
             "format": "num",
             "rank": 138,
@@ -8023,7 +7997,7 @@
           },
           "off_top": {
             "label": "Time of possession per game (minutes), full game",
-            "value": 33.641,
+            "value": 33.414,
             "better": "neutral",
             "format": "clock",
             "rank": 3,
@@ -8032,19 +8006,19 @@
           },
           "off_top_h1": {
             "label": "Time of possession per game (minutes), 1st half",
-            "value": 17.37,
+            "value": 17.053,
             "better": "neutral",
             "format": "clock",
-            "rank": 3,
+            "rank": 5,
             "of": 138,
             "rank_word": "most"
           },
           "off_top_h2": {
             "label": "Time of possession per game (minutes), 2nd half",
-            "value": 16.271,
+            "value": 16.361,
             "better": "neutral",
             "format": "clock",
-            "rank": 20,
+            "rank": 16,
             "of": 138,
             "rank_word": "most"
           },
@@ -8058,24 +8032,24 @@
           },
           "def_spp": {
             "label": "Seconds per snap faced, full game",
-            "value": 25.982,
+            "value": 26.269,
             "better": "neutral",
             "format": "num",
-            "rank": 4,
+            "rank": 5,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_h1": {
             "label": "Snaps faced per game, 1st half",
-            "value": 29.545,
+            "value": 30.25,
             "better": "low",
             "format": "num",
-            "rank": 7,
+            "rank": 13,
             "of": 138
           },
           "def_spp_h1": {
             "label": "Seconds per snap faced, 1st half",
-            "value": 25.72,
+            "value": 25.828,
             "better": "neutral",
             "format": "num",
             "rank": 4,
@@ -8084,78 +8058,78 @@
           },
           "def_ppg_h2": {
             "label": "Snaps faced per game, 2nd half",
-            "value": 30.455,
+            "value": 29.75,
             "better": "low",
             "format": "num",
-            "rank": 34,
+            "rank": 22,
             "of": 138
           },
           "def_spp_h2": {
             "label": "Seconds per snap faced, 2nd half",
-            "value": 26.22,
+            "value": 26.706,
             "better": "neutral",
             "format": "num",
-            "rank": 9,
+            "rank": 15,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_leading": {
             "label": "Snaps faced per game, leading",
-            "value": 13.909,
+            "value": 13.5,
             "better": "neutral",
             "format": "num",
-            "rank": 108,
+            "rank": 109,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_leading": {
             "label": "Seconds per snap faced, leading",
-            "value": 27.346,
+            "value": 27.946,
             "better": "neutral",
             "format": "num",
-            "rank": 13,
+            "rank": 19,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_trailing": {
             "label": "Snaps faced per game, trailing",
-            "value": 29.727,
+            "value": 30.583,
             "better": "neutral",
             "format": "num",
-            "rank": 80,
+            "rank": 77,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_trailing": {
             "label": "Seconds per snap faced, trailing",
-            "value": 24.789,
+            "value": 25.033,
             "better": "neutral",
             "format": "num",
-            "rank": 13,
+            "rank": 17,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_ppg_neutral": {
             "label": "Snaps faced per game, neutral situations",
-            "value": 32.091,
+            "value": 33.583,
             "better": "neutral",
             "format": "num",
-            "rank": 10,
+            "rank": 6,
             "of": 138,
             "rank_word": "most"
           },
           "def_spp_neutral": {
             "label": "Seconds per snap faced, neutral situations",
-            "value": 30.041,
+            "value": 30.527,
             "better": "neutral",
             "format": "num",
-            "rank": 52,
+            "rank": 71,
             "of": 138,
             "rank_word": "fastest"
           },
           "def_top": {
             "label": "Opponents' time of possession per game (minutes), full game",
-            "value": 26.297,
+            "value": 26.482,
             "better": "low",
             "format": "clock",
             "rank": 5,
@@ -8163,120 +8137,120 @@
           },
           "def_top_h1": {
             "label": "Opponents' time of possession per game (minutes), 1st half",
-            "value": 12.856,
+            "value": 13.135,
             "better": "low",
             "format": "clock",
-            "rank": 5,
+            "rank": 8,
             "of": 138
           },
           "def_top_h2": {
             "label": "Opponents' time of possession per game (minutes), 2nd half",
-            "value": 13.441,
+            "value": 13.347,
             "better": "low",
             "format": "clock",
-            "rank": 16,
+            "rank": 13,
             "of": 138
           }
         },
-        "games": 11
+        "games": 12
       },
       "home_run_lanes": {
-        "games": 11,
+        "games": 12,
         "lanes": {
-          "left": 115,
-          "middle": 313,
-          "right": 132
+          "left": 124,
+          "middle": 336,
+          "right": 144
         },
         "carriers": [
           {
             "key": "c|hellums",
             "name": "C.Hellums",
-            "carries": 220,
+            "carries": 230,
             "lanes": {
               "left": {
-                "carries": 42,
-                "share": 0.3652,
+                "carries": 43,
+                "share": 0.3468,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
-                  "value": 6.1429,
+                  "value": 6.3256,
                   "better": "high",
                   "format": "num",
-                  "rank": 141,
+                  "rank": 126,
                   "of": 361
                 },
                 "success": {
                   "label": "Runs left: Success rate",
-                  "value": 0.5238,
+                  "value": 0.5349,
                   "better": "high",
                   "format": "pct",
-                  "rank": 119,
+                  "rank": 109,
                   "of": 361
                 },
                 "explosive": {
                   "label": "Runs left: 10+ yard rate",
-                  "value": 0.1667,
+                  "value": 0.186,
                   "better": "high",
                   "format": "pct",
-                  "rank": 173,
+                  "rank": 155,
                   "of": 361
                 }
               },
               "middle": {
-                "carries": 129,
-                "share": 0.4121,
+                "carries": 136,
+                "share": 0.4048,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
-                  "value": 4.4961,
+                  "value": 4.4044,
                   "better": "high",
                   "format": "num",
-                  "rank": 340,
+                  "rank": 357,
                   "of": 612
                 },
                 "success": {
                   "label": "Runs middle: Success rate",
-                  "value": 0.4651,
+                  "value": 0.4632,
                   "better": "high",
                   "format": "pct",
-                  "rank": 204,
+                  "rank": 207,
                   "of": 612
                 },
                 "explosive": {
                   "label": "Runs middle: 10+ yard rate",
-                  "value": 0.0775,
+                  "value": 0.0735,
                   "better": "high",
                   "format": "pct",
-                  "rank": 441,
+                  "rank": 462,
                   "of": 612
                 }
               },
               "right": {
-                "carries": 49,
-                "share": 0.3712,
+                "carries": 51,
+                "share": 0.3542,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 5.2653,
+                  "value": 5.1765,
                   "better": "high",
                   "format": "num",
-                  "rank": 196,
+                  "rank": 202,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.6122,
+                  "value": 0.6078,
                   "better": "high",
                   "format": "pct",
-                  "rank": 47,
+                  "rank": 53,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.1429,
+                  "value": 0.1373,
                   "better": "high",
                   "format": "pct",
-                  "rank": 208,
+                  "rank": 216,
                   "of": 343
                 }
               }
@@ -8285,92 +8259,92 @@
           {
             "key": "g|nwawuihe",
             "name": "G.Nwawuihe",
-            "carries": 119,
+            "carries": 131,
             "lanes": {
               "left": {
-                "carries": 17,
-                "share": 0.1478,
+                "carries": 20,
+                "share": 0.1613,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
-                  "value": 6.2941,
+                  "value": 6.5,
                   "better": "high",
                   "format": "num",
-                  "rank": 126,
+                  "rank": 110,
                   "of": 361
                 },
                 "success": {
                   "label": "Runs left: Success rate",
-                  "value": 0.4118,
+                  "value": 0.5,
                   "better": "high",
                   "format": "pct",
-                  "rank": 243,
+                  "rank": 125,
                   "of": 361
                 },
                 "explosive": {
                   "label": "Runs left: 10+ yard rate",
-                  "value": 0.1176,
+                  "value": 0.1,
                   "better": "high",
                   "format": "pct",
-                  "rank": 267,
+                  "rank": 287,
                   "of": 361
                 }
               },
               "middle": {
-                "carries": 83,
-                "share": 0.2652,
+                "carries": 89,
+                "share": 0.2649,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
-                  "value": 5.1687,
+                  "value": 5.0112,
                   "better": "high",
                   "format": "num",
-                  "rank": 209,
+                  "rank": 239,
                   "of": 612
                 },
                 "success": {
                   "label": "Runs middle: Success rate",
-                  "value": 0.4458,
+                  "value": 0.427,
                   "better": "high",
                   "format": "pct",
-                  "rank": 244,
+                  "rank": 297,
                   "of": 612
                 },
                 "explosive": {
                   "label": "Runs middle: 10+ yard rate",
-                  "value": 0.0964,
+                  "value": 0.0899,
                   "better": "high",
                   "format": "pct",
-                  "rank": 362,
+                  "rank": 386,
                   "of": 612
                 }
               },
               "right": {
-                "carries": 19,
-                "share": 0.1439,
+                "carries": 22,
+                "share": 0.1528,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 6.7895,
+                  "value": 6.5455,
                   "better": "high",
                   "format": "num",
-                  "rank": 93,
+                  "rank": 106,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.7368,
+                  "value": 0.7273,
                   "better": "high",
                   "format": "pct",
-                  "rank": 3,
+                  "rank": 5,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.2105,
+                  "value": 0.1818,
                   "better": "high",
                   "format": "pct",
-                  "rank": 121,
+                  "rank": 159,
                   "of": 343
                 }
               }
@@ -8379,18 +8353,18 @@
           {
             "key": "s|howard",
             "name": "S.Howard",
-            "carries": 51,
+            "carries": 53,
             "lanes": {
               "left": {
                 "carries": 21,
-                "share": 0.1826,
+                "share": 0.1694,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
                   "value": 5.9524,
                   "better": "high",
                   "format": "num",
-                  "rank": 160,
+                  "rank": 159,
                   "of": 361
                 },
                 "success": {
@@ -8398,7 +8372,7 @@
                   "value": 0.4286,
                   "better": "high",
                   "format": "pct",
-                  "rank": 218,
+                  "rank": 219,
                   "of": 361
                 },
                 "explosive": {
@@ -8412,7 +8386,7 @@
               },
               "middle": {
                 "carries": 4,
-                "share": 0.0128,
+                "share": 0.0119,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
@@ -8434,32 +8408,114 @@
                 }
               },
               "right": {
-                "carries": 26,
-                "share": 0.197,
+                "carries": 28,
+                "share": 0.1944,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
-                  "value": 7.8077,
+                  "value": 7.3214,
                   "better": "high",
                   "format": "num",
-                  "rank": 53,
+                  "rank": 75,
                   "of": 343
                 },
                 "success": {
                   "label": "Runs right: Success rate",
-                  "value": 0.5769,
+                  "value": 0.5357,
                   "better": "high",
                   "format": "pct",
-                  "rank": 76,
+                  "rank": 112,
                   "of": 343
                 },
                 "explosive": {
                   "label": "Runs right: 10+ yard rate",
-                  "value": 0.3462,
+                  "value": 0.3214,
                   "better": "high",
                   "format": "pct",
-                  "rank": 19,
+                  "rank": 24,
                   "of": 343
+                }
+              }
+            }
+          },
+          {
+            "key": "b|luter",
+            "name": "B.Luter",
+            "carries": 52,
+            "lanes": {
+              "left": {
+                "carries": 10,
+                "share": 0.0806,
+                "qualified": false,
+                "ypc": {
+                  "label": "Runs left: Yards per rush",
+                  "value": 4.9,
+                  "better": "high",
+                  "format": "num"
+                },
+                "success": {
+                  "label": "Runs left: Success rate",
+                  "value": 0.4,
+                  "better": "high",
+                  "format": "pct"
+                },
+                "explosive": {
+                  "label": "Runs left: 10+ yard rate",
+                  "value": 0.1,
+                  "better": "high",
+                  "format": "pct"
+                }
+              },
+              "middle": {
+                "carries": 31,
+                "share": 0.0923,
+                "qualified": true,
+                "ypc": {
+                  "label": "Runs middle: Yards per rush",
+                  "value": 12.0968,
+                  "better": "high",
+                  "format": "num",
+                  "rank": 3,
+                  "of": 612
+                },
+                "success": {
+                  "label": "Runs middle: Success rate",
+                  "value": 0.5161,
+                  "better": "high",
+                  "format": "pct",
+                  "rank": 119,
+                  "of": 612
+                },
+                "explosive": {
+                  "label": "Runs middle: 10+ yard rate",
+                  "value": 0.2903,
+                  "better": "high",
+                  "format": "pct",
+                  "rank": 16,
+                  "of": 612
+                }
+              },
+              "right": {
+                "carries": 11,
+                "share": 0.0764,
+                "qualified": false,
+                "ypc": {
+                  "label": "Runs right: Yards per rush",
+                  "value": 11.4545,
+                  "better": "high",
+                  "format": "num"
+                },
+                "success": {
+                  "label": "Runs right: Success rate",
+                  "value": 0.7273,
+                  "better": "high",
+                  "format": "pct"
+                },
+                "explosive": {
+                  "label": "Runs right: 10+ yard rate",
+                  "value": 0.4545,
+                  "better": "high",
+                  "format": "pct"
                 }
               }
             }
@@ -8471,7 +8527,7 @@
             "lanes": {
               "left": {
                 "carries": 3,
-                "share": 0.0261,
+                "share": 0.0242,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
@@ -8494,7 +8550,7 @@
               },
               "middle": {
                 "carries": 34,
-                "share": 0.1086,
+                "share": 0.1012,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
@@ -8523,7 +8579,7 @@
               },
               "right": {
                 "carries": 3,
-                "share": 0.0227,
+                "share": 0.0208,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -8553,7 +8609,7 @@
             "lanes": {
               "left": {
                 "carries": 3,
-                "share": 0.0261,
+                "share": 0.0242,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
@@ -8576,14 +8632,14 @@
               },
               "middle": {
                 "carries": 33,
-                "share": 0.1054,
+                "share": 0.0982,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs middle: Yards per rush",
                   "value": 4.4242,
                   "better": "high",
                   "format": "num",
-                  "rank": 353,
+                  "rank": 352,
                   "of": 612
                 },
                 "success": {
@@ -8591,7 +8647,7 @@
                   "value": 0.4848,
                   "better": "high",
                   "format": "pct",
-                  "rank": 169,
+                  "rank": 170,
                   "of": 612
                 },
                 "explosive": {
@@ -8605,7 +8661,7 @@
               },
               "right": {
                 "carries": 3,
-                "share": 0.0227,
+                "share": 0.0208,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -8629,99 +8685,17 @@
             }
           },
           {
-            "key": "b|luter",
-            "name": "B.Luter",
-            "carries": 33,
-            "lanes": {
-              "left": {
-                "carries": 6,
-                "share": 0.0522,
-                "qualified": false,
-                "ypc": {
-                  "label": "Runs left: Yards per rush",
-                  "value": 5.0,
-                  "better": "high",
-                  "format": "num"
-                },
-                "success": {
-                  "label": "Runs left: Success rate",
-                  "value": 0.3333,
-                  "better": "high",
-                  "format": "pct"
-                },
-                "explosive": {
-                  "label": "Runs left: 10+ yard rate",
-                  "value": 0.1667,
-                  "better": "high",
-                  "format": "pct"
-                }
-              },
-              "middle": {
-                "carries": 21,
-                "share": 0.0671,
-                "qualified": true,
-                "ypc": {
-                  "label": "Runs middle: Yards per rush",
-                  "value": 11.8571,
-                  "better": "high",
-                  "format": "num",
-                  "rank": 3,
-                  "of": 612
-                },
-                "success": {
-                  "label": "Runs middle: Success rate",
-                  "value": 0.4286,
-                  "better": "high",
-                  "format": "pct",
-                  "rank": 284,
-                  "of": 612
-                },
-                "explosive": {
-                  "label": "Runs middle: 10+ yard rate",
-                  "value": 0.2381,
-                  "better": "high",
-                  "format": "pct",
-                  "rank": 34,
-                  "of": 612
-                }
-              },
-              "right": {
-                "carries": 6,
-                "share": 0.0455,
-                "qualified": false,
-                "ypc": {
-                  "label": "Runs right: Yards per rush",
-                  "value": 13.8333,
-                  "better": "high",
-                  "format": "num"
-                },
-                "success": {
-                  "label": "Runs right: Success rate",
-                  "value": 0.8333,
-                  "better": "high",
-                  "format": "pct"
-                },
-                "explosive": {
-                  "label": "Runs right: 10+ yard rate",
-                  "value": 0.5,
-                  "better": "high",
-                  "format": "pct"
-                }
-              }
-            }
-          },
-          {
             "key": "z|mundell",
             "name": "Z.Mundell",
-            "carries": 25,
+            "carries": 26,
             "lanes": {
               "left": {
-                "carries": 12,
-                "share": 0.1043,
+                "carries": 13,
+                "share": 0.1048,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs left: Yards per rush",
-                  "value": 20.1667,
+                  "value": 19.3846,
                   "better": "high",
                   "format": "num",
                   "rank": 1,
@@ -8729,15 +8703,15 @@
                 },
                 "success": {
                   "label": "Runs left: Success rate",
-                  "value": 0.5833,
+                  "value": 0.6154,
                   "better": "high",
                   "format": "pct",
-                  "rank": 60,
+                  "rank": 39,
                   "of": 361
                 },
                 "explosive": {
                   "label": "Runs left: 10+ yard rate",
-                  "value": 0.5833,
+                  "value": 0.6154,
                   "better": "high",
                   "format": "pct",
                   "rank": 1,
@@ -8746,14 +8720,14 @@
               },
               "right": {
                 "carries": 13,
-                "share": 0.0985,
+                "share": 0.0903,
                 "qualified": true,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
                   "value": 5.9231,
                   "better": "high",
                   "format": "num",
-                  "rank": 138,
+                  "rank": 136,
                   "of": 343
                 },
                 "success": {
@@ -8782,7 +8756,7 @@
             "lanes": {
               "right": {
                 "carries": 3,
-                "share": 0.0227,
+                "share": 0.0208,
                 "qualified": false,
                 "ypc": {
                   "label": "Runs right: Yards per rush",
@@ -8934,126 +8908,126 @@
           },
           "looks": {
             "all": {
-              "dropbacks": 94,
-              "attempts": 90,
-              "touchdowns": 4,
+              "dropbacks": 98,
+              "attempts": 93,
+              "touchdowns": 6,
               "interceptions": 3,
               "qualified": true,
               "completion_pct": {
                 "label": "All dropbacks: Completion %",
-                "value": 0.5333,
+                "value": 0.5484,
                 "better": "high",
                 "format": "pct",
-                "rank": 179,
+                "rank": 174,
                 "of": 197
               },
               "yards_per_attempt": {
                 "label": "All dropbacks: Yards per attempt",
-                "value": 5.6333,
+                "value": 6.0645,
                 "better": "high",
                 "format": "num",
-                "rank": 181,
+                "rank": 164,
                 "of": 197
               },
               "epa_per_dropback": {
                 "label": "All dropbacks: EPA per dropback",
-                "value": -0.1008,
+                "value": -0.0354,
                 "better": "high",
                 "format": "ppa",
-                "rank": 178,
+                "rank": 160,
                 "of": 197
               }
             },
             "short": {
-              "dropbacks": 68,
-              "attempts": 68,
-              "touchdowns": 3,
+              "dropbacks": 70,
+              "attempts": 70,
+              "touchdowns": 4,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Short passes: Completion %",
-                "value": 0.6471,
+                "value": 0.6571,
                 "better": "high",
                 "format": "pct",
-                "rank": 142,
+                "rank": 129,
                 "of": 206
               },
               "yards_per_attempt": {
                 "label": "Short passes: Yards per attempt",
-                "value": 5.8676,
+                "value": 6.0286,
                 "better": "high",
                 "format": "num",
-                "rank": 148,
+                "rank": 132,
                 "of": 206
               },
               "epa_per_dropback": {
                 "label": "Short passes: EPA per dropback",
-                "value": 0.2117,
+                "value": 0.2634,
                 "better": "high",
                 "format": "ppa",
-                "rank": 141,
+                "rank": 113,
                 "of": 206
               }
             },
             "deep": {
-              "dropbacks": 19,
-              "attempts": 19,
-              "touchdowns": 1,
+              "dropbacks": 20,
+              "attempts": 20,
+              "touchdowns": 2,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Deep passes: Completion %",
-                "value": 0.2105,
+                "value": 0.25,
                 "better": "high",
                 "format": "pct",
-                "rank": 159,
+                "rank": 147,
                 "of": 172
               },
               "yards_per_attempt": {
                 "label": "Deep passes: Yards per attempt",
-                "value": 5.6842,
+                "value": 7.1,
                 "better": "high",
                 "format": "num",
-                "rank": 166,
+                "rank": 155,
                 "of": 172
               },
               "epa_per_dropback": {
                 "label": "Deep passes: EPA per dropback",
-                "value": -0.3268,
+                "value": -0.1636,
                 "better": "high",
                 "format": "ppa",
-                "rank": 168,
+                "rank": 163,
                 "of": 172
               }
             },
             "left": {
-              "dropbacks": 27,
-              "attempts": 27,
-              "touchdowns": 1,
+              "dropbacks": 29,
+              "attempts": 29,
+              "touchdowns": 3,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Passes left: Completion %",
-                "value": 0.6667,
+                "value": 0.6897,
                 "better": "high",
                 "format": "pct",
-                "rank": 70,
+                "rank": 50,
                 "of": 194
               },
               "yards_per_attempt": {
                 "label": "Passes left: Yards per attempt",
-                "value": 7.6296,
+                "value": 8.8276,
                 "better": "high",
                 "format": "num",
-                "rank": 63,
+                "rank": 21,
                 "of": 194
               },
               "epa_per_dropback": {
                 "label": "Passes left: EPA per dropback",
-                "value": 0.2921,
+                "value": 0.454,
                 "better": "high",
                 "format": "ppa",
-                "rank": 90,
+                "rank": 29,
                 "of": 194
               }
             },
@@ -9089,69 +9063,69 @@
               }
             },
             "right": {
-              "dropbacks": 37,
-              "attempts": 37,
+              "dropbacks": 38,
+              "attempts": 38,
               "touchdowns": 1,
               "interceptions": 0,
               "qualified": true,
               "completion_pct": {
                 "label": "Passes right: Completion %",
-                "value": 0.5135,
+                "value": 0.5263,
                 "better": "high",
                 "format": "pct",
-                "rank": 188,
+                "rank": 182,
                 "of": 205
               },
               "yards_per_attempt": {
                 "label": "Passes right: Yards per attempt",
-                "value": 5.6486,
+                "value": 5.6842,
                 "better": "high",
                 "format": "num",
-                "rank": 154,
+                "rank": 151,
                 "of": 205
               },
               "epa_per_dropback": {
                 "label": "Passes right: EPA per dropback",
-                "value": -0.0754,
+                "value": -0.0288,
                 "better": "high",
                 "format": "ppa",
-                "rank": 191,
+                "rank": 183,
                 "of": 205
               }
             },
             "clean": {
-              "dropbacks": 77,
-              "attempts": 77,
-              "touchdowns": 4,
+              "dropbacks": 80,
+              "attempts": 80,
+              "touchdowns": 6,
               "interceptions": 2,
               "qualified": true,
               "completion_pct": {
                 "label": "Clean pocket: Completion %",
-                "value": 0.5974,
+                "value": 0.6125,
                 "better": "high",
                 "format": "pct",
-                "rank": 177,
+                "rank": 172,
                 "of": 210
               },
               "yards_per_attempt": {
                 "label": "Clean pocket: Yards per attempt",
-                "value": 6.1688,
+                "value": 6.65,
                 "better": "high",
                 "format": "num",
-                "rank": 189,
+                "rank": 168,
                 "of": 210
               },
               "epa_per_dropback": {
                 "label": "Clean pocket: EPA per dropback",
-                "value": 0.0533,
+                "value": 0.1385,
                 "better": "high",
                 "format": "ppa",
-                "rank": 192,
+                "rank": 178,
                 "of": 210
               }
             },
             "pressured": {
-              "dropbacks": 17,
+              "dropbacks": 18,
               "attempts": 13,
               "touchdowns": 0,
               "interceptions": 1,
@@ -9174,72 +9148,72 @@
               },
               "epa_per_dropback": {
                 "label": "Under pressure: EPA per dropback",
-                "value": -0.7988,
+                "value": -0.8082,
                 "better": "high",
                 "format": "ppa",
-                "rank": 33,
+                "rank": 37,
                 "of": 194
               }
             },
             "shotgun": {
-              "dropbacks": 78,
-              "attempts": 74,
+              "dropbacks": 80,
+              "attempts": 75,
               "touchdowns": 4,
               "interceptions": 2,
               "qualified": true,
               "completion_pct": {
                 "label": "From shotgun: Completion %",
-                "value": 0.5676,
+                "value": 0.5733,
                 "better": "high",
                 "format": "pct",
-                "rank": 166,
+                "rank": 162,
                 "of": 217
               },
               "yards_per_attempt": {
                 "label": "From shotgun: Yards per attempt",
-                "value": 5.8649,
+                "value": 5.88,
                 "better": "high",
                 "format": "num",
-                "rank": 187,
+                "rank": 186,
                 "of": 217
               },
               "epa_per_dropback": {
                 "label": "From shotgun: EPA per dropback",
-                "value": 0.0031,
+                "value": 0.0121,
                 "better": "high",
                 "format": "ppa",
-                "rank": 151,
+                "rank": 148,
                 "of": 217
               }
             },
             "under_center": {
-              "dropbacks": 16,
-              "attempts": 16,
-              "touchdowns": 0,
+              "dropbacks": 18,
+              "attempts": 18,
+              "touchdowns": 2,
               "interceptions": 1,
               "qualified": true,
               "completion_pct": {
                 "label": "Under center: Completion %",
-                "value": 0.375,
+                "value": 0.4444,
                 "better": "high",
                 "format": "pct",
-                "rank": 44,
+                "rank": 42,
                 "of": 45
               },
               "yards_per_attempt": {
                 "label": "Under center: Yards per attempt",
-                "value": 4.5625,
+                "value": 6.8333,
                 "better": "high",
                 "format": "num",
-                "rank": 40,
+                "rank": 31,
                 "of": 45
               },
               "epa_per_dropback": {
                 "label": "Under center: EPA per dropback",
-                "value": -0.6071,
+                "value": -0.2464,
                 "better": "high",
                 "format": "ppa",
-                "rank": 43,
+                "rank": 38,
                 "of": 45
               }
             }
@@ -9368,6 +9342,163 @@
               "format": "ppa",
               "rank": 2,
               "of": 230
+            }
+          },
+          "looks": {
+            "all": {
+              "dropbacks": 2,
+              "attempts": 2,
+              "touchdowns": 0,
+              "interceptions": 0,
+              "qualified": false,
+              "completion_pct": {
+                "label": "All dropbacks: Completion %",
+                "value": 0.5,
+                "better": "high",
+                "format": "pct",
+                "rank": 191,
+                "of": 197
+              },
+              "yards_per_attempt": {
+                "label": "All dropbacks: Yards per attempt",
+                "value": 5.5,
+                "better": "high",
+                "format": "num",
+                "rank": 183,
+                "of": 197
+              },
+              "epa_per_dropback": {
+                "label": "All dropbacks: EPA per dropback",
+                "value": 0.5902,
+                "better": "high",
+                "format": "ppa",
+                "rank": 2,
+                "of": 197
+              }
+            },
+            "deep": {
+              "dropbacks": 1,
+              "attempts": 1,
+              "touchdowns": 0,
+              "interceptions": 0,
+              "qualified": false,
+              "completion_pct": {
+                "label": "Deep passes: Completion %",
+                "value": 0.0,
+                "better": "high",
+                "format": "pct",
+                "rank": 172,
+                "of": 172
+              },
+              "yards_per_attempt": {
+                "label": "Deep passes: Yards per attempt",
+                "value": 0.0,
+                "better": "high",
+                "format": "num",
+                "rank": 172,
+                "of": 172
+              },
+              "epa_per_dropback": {
+                "label": "Deep passes: EPA per dropback",
+                "value": -0.9085,
+                "better": "high",
+                "format": "ppa",
+                "rank": 172,
+                "of": 172
+              }
+            },
+            "right": {
+              "dropbacks": 1,
+              "attempts": 1,
+              "touchdowns": 0,
+              "interceptions": 0,
+              "qualified": false,
+              "completion_pct": {
+                "label": "Passes right: Completion %",
+                "value": 0.0,
+                "better": "high",
+                "format": "pct",
+                "rank": 205,
+                "of": 205
+              },
+              "yards_per_attempt": {
+                "label": "Passes right: Yards per attempt",
+                "value": 0.0,
+                "better": "high",
+                "format": "num",
+                "rank": 205,
+                "of": 205
+              },
+              "epa_per_dropback": {
+                "label": "Passes right: EPA per dropback",
+                "value": -0.9085,
+                "better": "high",
+                "format": "ppa",
+                "rank": 205,
+                "of": 205
+              }
+            },
+            "clean": {
+              "dropbacks": 2,
+              "attempts": 2,
+              "touchdowns": 0,
+              "interceptions": 0,
+              "qualified": false,
+              "completion_pct": {
+                "label": "Clean pocket: Completion %",
+                "value": 0.5,
+                "better": "high",
+                "format": "pct",
+                "rank": 209,
+                "of": 210
+              },
+              "yards_per_attempt": {
+                "label": "Clean pocket: Yards per attempt",
+                "value": 5.5,
+                "better": "high",
+                "format": "num",
+                "rank": 202,
+                "of": 210
+              },
+              "epa_per_dropback": {
+                "label": "Clean pocket: EPA per dropback",
+                "value": 0.5902,
+                "better": "high",
+                "format": "ppa",
+                "rank": 11,
+                "of": 210
+              }
+            },
+            "shotgun": {
+              "dropbacks": 2,
+              "attempts": 2,
+              "touchdowns": 0,
+              "interceptions": 0,
+              "qualified": false,
+              "completion_pct": {
+                "label": "From shotgun: Completion %",
+                "value": 0.5,
+                "better": "high",
+                "format": "pct",
+                "rank": 208,
+                "of": 217
+              },
+              "yards_per_attempt": {
+                "label": "From shotgun: Yards per attempt",
+                "value": 5.5,
+                "better": "high",
+                "format": "num",
+                "rank": 198,
+                "of": 217
+              },
+              "epa_per_dropback": {
+                "label": "From shotgun: EPA per dropback",
+                "value": 0.5902,
+                "better": "high",
+                "format": "ppa",
+                "rank": 2,
+                "of": 217
+              }
             }
           },
           "depth_rank": 2
@@ -10219,44 +10350,44 @@
           "of": 138
         },
         "offense": {
-          "value": 33.04,
+          "value": 32.99,
           "rank": 42,
           "of": 138
         },
         "defense": {
-          "value": 24.15,
+          "value": 24.09,
           "rank": 101,
           "of": 138
         },
         "schedule": {
-          "value": 6.27,
-          "rank": 84,
+          "value": 6.41,
+          "rank": 83,
           "of": 138
         },
         "schedule_offense": {
-          "value": 29.97,
-          "rank": 85,
+          "value": 30.21,
+          "rank": 80,
           "of": 138
         },
         "schedule_defense": {
-          "value": 23.7,
-          "rank": 91,
+          "value": 23.8,
+          "rank": 92,
           "of": 138
         },
         "luck": {
-          "value": -0.0081,
-          "rank": 61,
+          "value": 0.0327,
+          "rank": 81,
           "of": 138
         },
         "record": {
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "games": 11
+          "games": 12
         },
         "expected_record": {
-          "wins": 6.1,
-          "losses": 4.9
+          "wins": 6.6,
+          "losses": 5.4
         }
       },
       "home_predictability": {
@@ -10941,95 +11072,48 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -1.92,
+            "value": -1.9636,
             "better": "high",
             "format": "num",
             "rank": 85,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.46,
+            "value": 26.8818,
             "better": "high",
             "format": "num",
-            "rank": 78,
+            "rank": 74,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.51,
+            "value": 28.9364,
             "better": "low",
             "format": "num",
-            "rank": 108,
+            "rank": 119,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "fpi": {
             "label": "Opponents' average FPI (played)",
-            "value": -5.3784,
+            "value": -5.2824,
             "better": "high",
             "format": "num",
             "rank": 88,
             "of": 138,
-            "games": 10
+            "games": 11
           },
           "win_rate": {
             "label": "Opponents' combined win rate (played)",
-            "value": 0.5442,
+            "value": 0.5326,
             "better": "high",
             "format": "pct",
-            "rank": 59,
+            "rank": 69,
             "of": 138,
-            "games": 10
-          }
-        },
-        "remaining": {
-          "sp": {
-            "label": "Opponents' average SP+ (remaining)",
-            "value": -2.4,
-            "better": "high",
-            "format": "num",
-            "rank": 2,
-            "of": 2,
-            "games": 1
-          },
-          "sp_off": {
-            "label": "Opponents' average SP+ offense (remaining)",
-            "value": 31.1,
-            "better": "high",
-            "format": "num",
-            "rank": 1,
-            "of": 2,
-            "games": 1
-          },
-          "sp_def": {
-            "label": "Opponents' average SP+ defense (remaining)",
-            "value": 33.2,
-            "better": "low",
-            "format": "num",
-            "rank": 2,
-            "of": 2,
-            "games": 1
-          },
-          "fpi": {
-            "label": "Opponents' average FPI (remaining)",
-            "value": -4.322,
-            "better": "high",
-            "format": "num",
-            "rank": 2,
-            "of": 2,
-            "games": 1
-          },
-          "win_rate": {
-            "label": "Opponents' combined win rate (remaining)",
-            "value": 0.4545,
-            "better": "high",
-            "format": "pct",
-            "rank": 2,
-            "of": 2,
-            "games": 1
+            "games": 11
           }
         }
       },
@@ -11674,8 +11758,8 @@
     }
   ],
   "power": {
-    "home_court": 3.041,
-    "league_mean": 26.6,
+    "home_court": 3.051,
+    "league_mean": 26.598,
     "through_week": 15
   }
 }
