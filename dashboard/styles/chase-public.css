@@ -6919,3 +6919,52 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
 }
 .ca-tempo-shift__swatch.is-league { border-top-style: dotted; border-top-color: var(--border-strong); }
 .ca-tempo-shift__swatch.is-fit { border-top-style: solid; border-top-color: var(--nba-home, var(--viz-home)); }
+
+/* Tempo comparison: keep the read compact and the shared forecast together. */
+#cbb-tempo-shift .ca-cbb-factor-table {
+  max-inline-size: 64rem;
+  margin-inline: auto;
+  font-size: .875rem;
+}
+#cbb-tempo-shift .ca-cbb-factor-table th,
+#cbb-tempo-shift .ca-cbb-factor-table td {
+  padding: .875rem 1rem;
+  vertical-align: top;
+}
+#cbb-tempo-shift .ca-cbb-factor-table .num {
+  text-align: left;
+}
+#cbb-tempo-shift .ca-cbb-factor-table .ca-cbb-ranked {
+  justify-content: flex-start;
+}
+#cbb-tempo-shift .ca-cbb-factor-table .ca-cbb-count {
+  margin-top: .375rem;
+  font-size: .8125rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  overflow-wrap: normal;
+}
+#cbb-tempo-shift .ca-cbb-factor-table tr:has(td[colspan]) {
+  background: var(--surface-inset);
+}
+#cbb-tempo-shift .ca-cbb-factor-table tr:has(td[colspan]) td:first-child {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+#cbb-tempo-shift .ca-cbb-factor-table td[colspan] {
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--border-subtle);
+}
+#cbb-tempo-shift .ca-cbb-factor-table td[colspan] > .ca-cbb-ranked,
+#cbb-tempo-shift .ca-cbb-factor-table td[colspan] > .ca-basketball-value {
+  font-size: 1.125rem;
+}
+@media (max-width: 560px) {
+  #cbb-tempo-shift .ca-cbb-factor-table th,
+  #cbb-tempo-shift .ca-cbb-factor-table td {
+    padding: .75rem .5rem;
+  }
+  #cbb-tempo-shift .ca-cbb-factor-table td[colspan] {
+    padding-inline-start: .75rem;
+  }
+}
