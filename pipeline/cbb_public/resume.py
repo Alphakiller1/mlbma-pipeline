@@ -209,6 +209,14 @@ def finals(context: dict):
             yield g
 
 
+def quadrant_win_rate(record: str | None) -> float | None:
+    """Observed quadrant win percentage; unplayed/malformed records have no rank."""
+    if not isinstance(record, str) or not re.fullmatch(r"\d{1,3}[-\u2013]\d{1,3}", record):
+        return None
+    wins, losses = map(int, re.split(r"[-\u2013]", record))
+    return wins / (wins + losses) if wins + losses else None
+
+
 def quadrant_records(context: dict, net: dict[int, int]) -> dict | None:
     """{"q1": "W-L", ..., "q4": ...} over finals against NET-ranked opponents."""
     tally = {q: [0, 0] for q in (1, 2, 3, 4)}

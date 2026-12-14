@@ -54,6 +54,28 @@ class NetSeasonGateTests(unittest.TestCase):
 
 
 class QuadrantTests(unittest.TestCase):
+    def test_quadrant_win_rate_excludes_unplayed_and_invalid_records(self):
+        self.assertEqual(resume.quadrant_win_rate('4-1'), .8)
+        self.assertEqual(resume.quadrant_win_rate('0-5'), 0)
+        self.assertEqual(resume.quadrant_win_rate('1-0'), 1)
+        for value in ('0-0', 'bad', '-1-2', None):
+            self.assertIsNone(resume.quadrant_win_rate(value))
+
+    def test_quadrant_pools_use_only_the_selected_season_and_played_quadrant(self):
+        from pipeline.cbb_public.export import grade_baselines
+        def context(record):
+            return {'rates': {}, 'players': [], 'shots': {}, 'resume': {'quadrants': {'q1': record}}}
+        contexts = {(2027, 1): context('4-1'), (2027, 2): context('0-2'),
+                    (2027, 3): context('0-0'), (2026, 4): context('1-0')}
+        pool = grade_baselines(contexts, 2027)['quadrants']['q1']
+        self.assertEqual(pool, ['4-1', '0-2'])
+
+    def test_quadrant_renderer_handles_ties_unplayed_and_missing_records(self):
+        import subprocess
+        result = subprocess.run(['node', '--test', 'tests/cbb_quadrant_ranks.test.mjs'], cwd=ROOT,
+                                capture_output=True, text=True, encoding='utf-8')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_the_ncaa_bands(self):
         self.assertEqual([resume.quadrant(n, "Home") for n in (30, 31, 75, 76, 160, 161)], [1, 2, 2, 3, 3, 4])
         self.assertEqual([resume.quadrant(n, "Neutral") for n in (50, 51, 200, 201)], [1, 2, 3, 4])
