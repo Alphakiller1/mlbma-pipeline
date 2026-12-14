@@ -249,7 +249,10 @@ def grade_baselines(contexts,year):
             made=sum(z['made'] for z in row['zones'] if z['zone'] in zones)
             if attempts>=ZONE_POOL_FLOOR: samples.append(100*made/attempts)
         player[key]=distribution(samples,rank_samples=True)
-    return {'team':team,'player':player, **matchup_baselines(season),
+    quadrants = {q: [record for c in season
+                     if resume.quadrant_win_rate(record := ((c.get('resume') or {}).get('quadrants') or {}).get(q)) is not None]
+                 for q in ('q1', 'q2', 'q3', 'q4')}
+    return {'team':team,'player':player,'quadrants':quadrants, **matchup_baselines(season),
             'team_policy':'Same-season D-I teams with a reported game; equal team weighting.',
             'player_policy':'Same-season players with a reported game and at least 10% reported MIN%; TS requires shooting attempts. '
             f'Zone finishing pools require {ZONE_POOL_FLOOR} attempts in that zone; shot shares are style and are not ranked.'}

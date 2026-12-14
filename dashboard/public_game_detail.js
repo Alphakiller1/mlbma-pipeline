@@ -10967,12 +10967,33 @@ function seasonToggle(game) {
     function row(label, ea, eh) {
       return '<tr><td>' + esc(label) + '</td>' + cfbCell(ea || unranked) + cfbCell(eh || unranked) + '</tr>';
     }
+    function quadrantCell(resume, quadrant) {
+      var record = (resume.quadrants || {})[quadrant];
+      var match = typeof record === 'string' && /^(\d{1,3})[-\u2013](\d{1,3})$/.exec(record);
+      if (!match) return '<td class="num">' + cbbMissing('Not Published') + '</td>';
+      var games = Number(match[1]) + Number(match[2]);
+      var peers = global.ChaseSportCBB.baseline(cbbYear(game), 'quadrants', quadrant);
+      var wins = Number(match[1]), losses = Number(match[2]);
+      var pool = (Array.isArray(peers) ? peers : []).map(function (record) {
+        var m = /^(\d{1,3})[-\u2013](\d{1,3})$/.exec(record);
+        return m ? {wins: Number(m[1]), losses: Number(m[2])} : null;
+      }).filter(function (p) { return p && p.wins + p.losses > 0; });
+      var included = pool.some(function (p) { return p.wins === wins && p.losses === losses; });
+      var ahead = pool.filter(function (p) {
+        var difference = p.wins * games - wins * (p.wins + p.losses);
+        return difference > 0 || (difference === 0 && (p.wins > wins || (p.wins === wins && p.losses < losses)));
+      }).length;
+      var place = games && included && pool.length >= 10 ? {rank: ahead + 1, of: pool.length} : null;
+      var tone = place ? rankTone(place.rank, place.of) : 'c-na';
+      var value = '<span class="ca-basketball-value ' + tone + '">' + esc(record) + '</span>';
+      return '<td class="num">' + cbbRanked(value, place,
+        'same-season D-I teams with a ' + quadrant.toUpperCase() + ' game · win percentage, then more wins, then fewer losses; identical records share rank', tone) + '</td>';
+    }
     var rows = [];
     if (a.net || h.net) {
       rows.push(row('NET', a.net, h.net));
       ['q1', 'q2', 'q3', 'q4'].forEach(function (q, i) {
-        rows.push('<tr><td>Quadrant ' + (i + 1) + '</td><td class="num">' + esc((a.quadrants || {})[q] || '0-0') +
-          '</td><td class="num">' + esc((h.quadrants || {})[q] || '0-0') + '</td></tr>');
+        rows.push('<tr><td>Quadrant ' + (i + 1) + '</td>' + quadrantCell(a, q) + quadrantCell(h, q) + '</tr>');
       });
     }
     if (a.torvik || h.torvik) {
@@ -10981,7 +11002,7 @@ function seasonToggle(game) {
     if (!rows.length) return pending('Résumé figures are not published for this pairing yet.');
     var through = a.net_through || h.net_through;
     var tThrough = a.torvik_through || h.torvik_through;
-    var status = ((a.net || h.net) ? pending('NET · NCAA · Through ' + injuryDate(through)) :
+    var status = ((a.net || h.net) ? pending('NET · NCAA · Through ' + injuryDate(through)) + pending('Quadrant ranks: win percentage, then wins, then fewer losses · 0–0 unranked') :
       pending('NET not published for this season yet')) +
       ((a.torvik || h.torvik) && tThrough ? pending('T-Rank · barttorvik.com · Retrieved ' + injuryDate(tThrough)) : '');
     return status + nflSplitTable([cbbSchool(game, 'away'), cbbSchool(game, 'home')], rows, 'Stat');
