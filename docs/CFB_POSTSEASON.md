@@ -9,3 +9,5 @@ Validation: postseason schedule, TBD identity, current-season stats and existing
 Known bye teams are included in depth collection even when their opponent is TBD. Play-by-play requests translate the internal postseason week back to provider week 1 with seasonType=postseason.
 
 Market and weather hydration split the full bowl calendar into groups of at most eight dates per endpoint request; January games no longer fall beyond a first-eight-date cutoff. A failed group does not discard successful groups.
+
+Coverage release gates count assigned team slots, including bye teams, rather than treating unassigned bracket slots as missing data. They explicitly reject team forms or power ratings attached to TBD slots.

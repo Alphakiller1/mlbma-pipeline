@@ -177,11 +177,21 @@ class SportRouteBuilderTests(unittest.TestCase):
             (ROOT / "data" / "public" / "cfb" / "slate.json").read_text(encoding="utf-8")
         )
         games = payload.get("games") or []
-        season = datetime.now(timezone.utc).year
+        now = datetime.now(timezone.utc)
+        season = now.year - (1 if now.month < 3 else 0)
         self.assertEqual(payload.get("season"), season)
         self.assertGreater(len(games), 0)
         profiled = [g for g in games if g.get("away_form") and g.get("home_form")]
-        self.assertGreaterEqual(len(profiled) / len(games), 0.95)
+        assigned = [(g, side) for g in games for side in ('away', 'home')
+                    if g.get(side + '_name') != 'TBD']
+        self.assertTrue(assigned)
+        self.assertGreaterEqual(sum(bool(g.get(side + '_form')) for g, side in assigned) / len(assigned), .95)
+        for game in games:
+            for side in ('away', 'home'):
+                if game.get(side + '_name') == 'TBD':
+                    self.assertFalse(game.get(side + '_form'), 'TBD must not receive fabricated statistics')
+                else:
+                    self.assertTrue(game.get(side + '_form'), 'Every assigned bowl/CFP team needs a profile')
         schemed = [g for g in games if g.get("away_scheme_profile") and g.get("home_scheme_profile")]
         # The staff-scheme block is one optional section fed by a third party
         # that charts the schools it chooses, so its share of the slate is not
