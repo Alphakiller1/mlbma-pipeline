@@ -91,13 +91,21 @@ class PublishedPowerTests(unittest.TestCase):
 
     def test_cfb(self):
         slate = load("data/public/cfb/slate.json")
-        rated = [g for g in slate["games"] if g.get("away_power") and g.get("home_power")]
-        self.assertGreaterEqual(len(rated), 0.9 * len(slate["games"]))
-        scored = [g for g in slate["games"] if g.get("away_predictability") and g.get("home_predictability")]
-        self.assertGreaterEqual(len(scored), 0.9 * len(slate["games"]))
+        assigned = [(g, side) for g in slate['games'] for side in ('away', 'home')
+                    if g.get(side + '_name') != 'TBD']
+        self.assertTrue(assigned)
+        for field in ('power', 'predictability'):
+            present = [(g, side) for g, side in assigned if g.get(side + '_' + field)]
+            self.assertGreaterEqual(len(present), .9 * len(assigned))
+            for g in slate['games']:
+                for side in ('away', 'home'):
+                    if g.get(side + '_name') == 'TBD':
+                        self.assertFalse(g.get(side + '_' + field), 'TBD must not receive fabricated ratings')
         self.assertIn("through_week", slate["power"])
-        for g in rated:
-            self.assertEqual(g["away_power"]["net"]["of"], g["home_power"]["net"]["of"])
+        for g in slate['games']:
+            if g.get('away_power') and g.get('home_power'):
+                self.assertEqual(g["away_power"]["net"]["of"], g["home_power"]["net"]["of"])
+
 
 
 if __name__ == "__main__":
