@@ -993,6 +993,19 @@
       return day && r.kickoff_utc && easternDateIso(new Date(r.kickoff_utc)) === day;
     })[0] || (pairs.length === 1 ? pairs[0] : null);
   }
+  // Bowl season spans more than eight dates. Each endpoint retains its bounded
+  // request size while the client covers the entire published schedule.
+  function datedFeed(path, sport, days) {
+    var sorted = days.slice().sort(), requests = [];
+    for (var i = 0; i < sorted.length; i += 8) {
+      var dates = sorted.slice(i, i + 8).map(function (d) { return d.replace(/-/g, ''); }).join(',');
+      requests.push(loadJson(path + '?sport=' + sport + '&dates=' + dates).catch(function () { return null; }));
+    }
+    return Promise.all(requests).then(function (parts) {
+      var good = parts.filter(function (p) { return p && p.status !== 'unavailable' && Array.isArray(p.games); });
+      return good.length ? {games: good.reduce(function (all, p) { return all.concat(p.games); }, [])} : null;
+    });
+  }
   function withLines(result, sport) {
     if (!LINE_SPORTS[sport] || !result || !(result.games || []).length) return result;
     var days = [];
@@ -1003,10 +1016,8 @@
       if (!game.market_lines) game.lines_state = 'checking';
     });
     if (!days.length) return result;
-    var url = '/api/market-lines?sport=' + sport + '&dates=' +
-      days.sort().slice(0, 8).map(function (d) { return d.replace(/-/g, ''); }).join(',');
     var prior = (result.statusReady || Promise.resolve(result)).catch(function () { return result; });
-    var request = loadJson(url).catch(function () { return null; });
+    var request = datedFeed('/api/market-lines', sport, days);
     result.statusReady = Promise.all([prior, request]).then(function (parts) {
       var updated = parts[0] || result, payload = parts[1];
       var rows = payload && payload.status !== 'unavailable' && Array.isArray(payload.games) ? payload.games : null;
@@ -1032,8 +1043,7 @@
     });
     if (!days.length) return result;
     var prior = (result.statusReady || Promise.resolve(result)).catch(function () { return result; });
-    var request = loadJson('/api/game-weather?sport=' + sport + '&dates=' + days.sort().slice(0, 8)
-      .map(function (day) { return day.replace(/-/g, ''); }).join(',')).catch(function () { return null; });
+    var request = datedFeed('/api/game-weather', sport, days);
     result.weatherReady = Promise.all([prior, request]).then(function (parts) {
       var updated = parts[0] || result, payload = parts[1], observed = false;
       if (!payload || !Array.isArray(payload.games)) return updated;
