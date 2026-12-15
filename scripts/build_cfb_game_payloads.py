@@ -17,7 +17,7 @@ ET = ZoneInfo("America/New_York")
 GAME_ID = re.compile(r"[A-Za-z0-9&._-]+@[A-Za-z0-9&._-]+")
 TEAM_FIELDS = ("name", "conference", "logo", "color", "record", "score", "starter")
 MATCHUP_FIELDS = ("id", "sport", "season", "away", "home", "kickoff_utc", "game_state",
-                  "venue", "venue_city", "neutral", "broadcast", "weather_temp", "weather_cond", "roof", "surface")
+                  "event_name", "venue", "venue_city", "neutral", "broadcast", "weather_temp", "weather_cond", "roof", "surface")
 OVERVIEW_RATES = ("off_sack_rate", "off_ypc", "def_ypc")
 
 

@@ -67,6 +67,28 @@ class CfbCurrentSeasonTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "season mismatch"):
                 cfb.load_espn_stats(2026)
 
+    def test_postseason_stats_keep_current_season_totals(self):
+        payload = {'requestedSeason': {'year': 2026, 'type': {'type': 3}}, 'teams': [], 'categories': []}
+        with patch.object(cfb, 'fetch_json', return_value=payload):
+            self.assertEqual(cfb.load_espn_stats(2026), {})
+
+    def test_postseason_advances_past_regular_week_and_keeps_tbd_games_distinct(self):
+        def event(ident, home):
+            return {'id': ident, 'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
+                    'date': '2027-01-15T00:30Z', 'competitions': [{'neutralSite': True,
+                    'notes': [{'headline': 'College Football Playoff Semifinal'}],
+                    'competitors': [{'homeAway': 'away', 'team': {'id': '-2', 'abbreviation': 'TBD', 'location': 'TBD'}},
+                                    {'homeAway': 'home', 'team': {'id': '-1', 'abbreviation': home, 'location': home}}]}]}
+        payload = {'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
+                   'events': [event('100', 'TBD'), event('101', 'TBD')]}
+        with patch.object(cfb, 'fetch_json', return_value=payload):
+            week, games, events, source = cfb.load_current_schedule(2026, [], {'week': 15})
+        self.assertEqual(week, 17)
+        self.assertEqual(len(games), 2)
+        self.assertNotEqual(games[0]['away']['abbreviation'], games[1]['away']['abbreviation'])
+        self.assertEqual(events[('TBD-100', 'TBD-100')]['event_name'], 'College Football Playoff Semifinal')
+        self.assertTrue(all(g['neutral'] for g in games))
+
     def test_team_form_rejects_a_prior_season_row(self):
         team = {"season": 2025, "own": {}, "opp": {}}
         self.assertIsNone(cfb.form_for(team, {}, 2026))

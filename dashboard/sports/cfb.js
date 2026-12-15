@@ -49,7 +49,7 @@
     if (away.conference && home.conference) {
       bits.push(away.conference === home.conference ? (away.conference + ' game') : 'Non-conference');
     }
-    if (week != null) bits.push('Week ' + week);
+    if (week != null) bits.push(Number(week) >= 17 ? 'Bowls & Playoff' : 'Week ' + week);
     return bits.join(' · ') || 'FBS matchup';
   }
 
@@ -101,8 +101,8 @@
   }
 
   function publicKey(g) {
-    return String(g.away_name || g.away || '').toLowerCase() + '|' +
-      String(g.home_name || g.home || '').toLowerCase();
+    return String(g.away_name === 'TBD' ? g.away : g.away_name || g.away || '').toLowerCase() + '|' +
+      String(g.home_name === 'TBD' ? g.home : g.home_name || g.home || '').toLowerCase();
   }
 
   function indexPublic(games) {
@@ -166,6 +166,8 @@
       mapped.home_score = keep(pub.home_score, mapped.home_score);
     }
     mapped.stadium = keep(pub.venue, mapped.stadium);
+    mapped.event_name = keep(pub.event_name, mapped.event_name);
+    if (pub.event_name) mapped.venue = pub.event_name;
     mapped.roof = keep(pub.roof, mapped.roof);
     mapped.surface = keep(pub.surface, mapped.surface);
     mapped.away_recent = keep(pub.away_recent, mapped.away_recent);
@@ -334,7 +336,8 @@
       loadJson('/data/public/cfb/slate.json').catch(function () { return { games: [] }; }),
       loadJson(SLATE_URL).catch(function () { return { games: [] }; })
     ]).then(function (parts) {
-      var currentYear = new Date().getUTCFullYear();
+      var now = new Date();
+      var currentYear = now.getUTCFullYear() - (now.getUTCMonth() < 2 ? 1 : 0);
       var model = parts[0] || {};
       var publicBoard = boardFromPublic(parts[2]);
       var modelHasGames = Array.isArray(model.games) && model.games.length > 0;
