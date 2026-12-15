@@ -1190,7 +1190,7 @@ def load_depth(season: int, week: int, games_in: list[dict], adjusted: dict | No
         for side in ("away", "home"):
             meta = raw.get(side) or {}
             abbr = meta.get("abbreviation") or meta.get("school")
-            if not abbr:
+            if not abbr or meta.get("school") == "TBD":
                 continue
             wanted[str(abbr).upper()] = abbr
             wanted[cfb_depth._norm(meta.get("school"))] = abbr
@@ -1400,8 +1400,7 @@ def main() -> int:
     needed_schools = {normalize_school((raw.get(side) or {}).get("school"))
                       for raw in games_in for side in ("away", "home")}
     schemes = load_scheme_profiles(season, week, needed_schools)
-    depth = load_depth(season, week + 1 if week >= 17 else week,
-                       [g for g in games_in if all((g.get(side) or {}).get("school") != "TBD" for side in ("away", "home"))], adjusted)
+    depth = load_depth(season, week + 1 if week >= 17 else week, games_in, adjusted)
     games = [public_game(raw, stats, events, pools, adjusted, schemes, season, depth)
              for raw in games_in]
     carried = carry_forward_depth(games, season)
