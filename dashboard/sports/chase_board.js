@@ -109,6 +109,7 @@
       home_name: g.home_name || teamName(g.home) || null,
       away_record: g.away_record || null,
       home_record: g.home_record || null,
+      event_name: g.event_name || null,
       away_projected: awayProj,
       home_projected: homeProj,
       total_projected: pickScore(g.total_projected, g.total_proj, g.projected_total),

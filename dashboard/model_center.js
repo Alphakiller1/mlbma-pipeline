@@ -275,6 +275,7 @@
 
   function gameCard(sport, g, props) {
     var html = '<article class="mc-game" aria-label="' + esc(matchupLabel(g)) + '">';
+    if (sport === 'cfb' && g.event_name) html += '<p class="mc-slot__title">' + esc(g.event_name) + '</p>';
     if (sport === 'cbb') {
       // A CBB game with a DraftKings line reads like every other sport's card:
       // the model against the market, the total, and any flagged opener edge.
@@ -403,7 +404,7 @@
   }
 
   function kickoffMs(g) {
-    var raw = g.kickoff_utc || g.kickoff || g.start_time;
+    var raw = g.kickoff_utc || g.kickoff || g.start_time || g.kickoff_display;
     var t = raw ? Date.parse(raw) : NaN;
     return isNaN(t) ? Infinity : t;
   }
@@ -414,6 +415,11 @@
     var earliest = {};
     games.forEach(function (g) {
       var slot = slotOf(g);
+      if (sport === 'cfb' && Number.isFinite(kickoffMs(g))) {
+        slot = new Date(kickoffMs(g)).toLocaleDateString('en-US', {
+          timeZone: 'America/New_York', weekday: 'long', month: 'short', day: 'numeric', year: 'numeric'
+        });
+      }
       if (!bySlot[slot]) { bySlot[slot] = []; order.push(slot); }
       bySlot[slot].push(g);
       var t = kickoffMs(g);
@@ -954,6 +960,15 @@
     var covered = games.filter(function (g) { return groups.has(modelGameKey(sport, g)); });
     var want = qs().get('game');
     var snapshot = sport === 'cbb' ? cbbSnapshot(board) : '';
+    var pending = sport === 'cfb' ? (board.pending_games || []) : [];
+    var pendingSection = pending.length ? '<section class="mc-panel"><h2 class="mc-panel__title">' +
+      'Playoff rounds awaiting teams</h2><div class="mc-grid">' + pending.map(function (g) {
+        return '<article class="mc-game"><h3 class="mc-slot__title">' + esc(g.event_name) +
+          '</h3><p>' + esc(g.away) + ' vs ' + esc(g.home) + '</p><p>' +
+          esc(new Date(g.kickoff).toLocaleString('en-US', { timeZone: 'America/New_York',
+            month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' })) +
+          ' ET</p><p class="mc-game__props-status">Prediction pending until both teams are assigned.</p></article>';
+      }).join('') + '</div></section>' : '';
 
     if (want) {
       var one = games.find(function (g) {
@@ -1015,11 +1030,12 @@
     var controls = boardToolbar(sport, action) + snapshot;
     if (!games.length) {
       host.innerHTML = controls + '<div class="mc-panel mc-empty"><h2>No games on this slate</h2>' +
-        '<p>The published model board has no games for this selection.</p></div>';
+        '<p>The published model board has no games for this selection.</p></div>' + pendingSection;
       return;
     }
     var weekly = sport === 'nfl' || sport === 'cfb';
     var title = weekly ? 'This Week’s Slate' : "Today's Slate";
+    if (sport === 'cfb' && Number(board.week) >= 17) title = 'Bowls & Playoff';
     var body = weekly ? groupedGrid(sport, games, groups)
       : '<div class="mc-grid' + (sport === 'cbb' ? ' mc-grid--cbb' : '') + '">' + games.map(function (g) {
           return gameCard(sport, g, groups);
@@ -1031,7 +1047,7 @@
       '<h2 class="mc-board__title">' + esc(title) + '</h2>' +
       '<div class="mc-board__status"><strong>' + projected + '/' + games.length + '</strong>' +
       '<span>scores published</span></div></header>' +
-      body + (sport === 'mlb' ? starterPropsSection(rows) : '') + '</div>' +
+      body + pendingSection + (sport === 'mlb' ? starterPropsSection(rows) : '') + '</div>' +
       (covered.length ? propsDialog(sport, covered) : '');
     if (covered.length) wirePropsDialog(host, sport, groups, covered, board);
   }
