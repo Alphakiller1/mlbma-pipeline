@@ -151,7 +151,8 @@ def page(sport: str, *, kind: str = "index") -> str:
     more_html = ""
     lede = spec["lede"]
     h1 = sport.upper() + " Matchups"
-    card_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}"
+    postseason_assets = "&amp;postseason=20261215&amp;model=postseason-union-1" if sport == "cfb" else ""
+    card_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}" + postseason_assets
     adapter_assets = card_assets if sport in {"cfb", "cbb"} else STAMP
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -189,7 +190,7 @@ def page(sport: str, *, kind: str = "index") -> str:
   <script src="/dashboard/mlbma_assets.js?v={STAMP}"></script>
   <script src="/dashboard/chase_datastatus.js?v={adapter_assets}"></script>
   <script src="/dashboard/sports/public_sport_registry.js?v={STAMP}"></script>
-  <script src="/dashboard/sports/chase_public_slate.js?v={STAMP}&amp;wx={WEATHER_REVISION}"></script>
+  <script src="/dashboard/sports/chase_public_slate.js?v={STAMP}&amp;wx={WEATHER_REVISION}{postseason_assets}"></script>
   <script src="/dashboard/player_availability_shared.js?v={STAMP}"></script>
   <script src="/dashboard/chase_icons.js?v={STAMP}"></script>
   <script src="/dashboard/matchup_card.js?v={card_assets}"></script>
@@ -233,8 +234,10 @@ def matchup_page(sport: str) -> str:
     spec = SPORTS[sport]
     detail_revision = {"nba": "nba-live-availability", "cfb": CFB_REVISION,
                        "nfl": "nfl-live-availability", "cbb": "cbb-tempo-ranks-20261204"}.get(sport, "active-desk-audit")
-    detail_assets = f"{STAMP}&amp;rev={detail_revision}&amp;mobile={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}"
+    postseason_assets = "&amp;postseason=20261215&amp;model=postseason-union-1" if sport == "cfb" else ""
+    detail_assets = f"{STAMP}&amp;rev={detail_revision}&amp;mobile={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}" + postseason_assets
     card_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}" if sport in PUBLIC_SPORTS else f"{STAMP}&amp;wx={WEATHER_REVISION}"
+    card_assets += postseason_assets
     adapter_assets = detail_assets if sport in {"nba", "cbb", "cfb"} else STAMP
     availability_assets = detail_assets if sport in {"nfl", "nba", "cbb", "cfb"} else STAMP
     cbb_runtime = f'  <script src="/dashboard/cbb_charts.js?v={STAMP}"></script>' if sport == "cbb" else ""
@@ -265,7 +268,7 @@ def matchup_page(sport: str) -> str:
   <script src="/dashboard/mlbma_assets.js?v={STAMP}"></script>
   <script src="/dashboard/chase_datastatus.js?v={card_assets}"></script>
   <script src="/dashboard/sports/public_sport_registry.js?v={STAMP}"></script>
-  <script src="/dashboard/sports/chase_public_slate.js?v={STAMP}&amp;wx={WEATHER_REVISION}"></script>
+  <script src="/dashboard/sports/chase_public_slate.js?v={STAMP}&amp;wx={WEATHER_REVISION}{postseason_assets}"></script>
   <script src="/dashboard/sports/{spec['adapter']}.js?v={adapter_assets}"></script>
   <script src="/dashboard/player_availability_shared.js?v={availability_assets}"></script>
   <script src="/dashboard/chase_icons.js?v={STAMP}"></script>
