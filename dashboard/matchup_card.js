@@ -805,7 +805,7 @@
       // line is the wrong place to make a reader work out what they are seeing.
       ico('landmark', 'ca-matchup-card__ico ca-matchup-card__ico--venue', 15) +
       '<span class="ca-matchup-card__venue-name">' +
-      esc(game.venue || 'Venue Not Published') + '</span>' +
+      esc((sport === 'cfb' && game.event_name) || game.venue || 'Venue Not Published') + '</span>' +
       (game.venue_city ? '<span class="ca-matchup-card__venue-city">' + esc(game.venue_city) + '</span>' : '') +
       (roof ? '<span class="ca-matchup-card__venue-tag">' +
         (/dome|indoor|closed|retract/i.test(String(roof)) ? ico('roof', 'ca-matchup-card__ico', 13) : '') +

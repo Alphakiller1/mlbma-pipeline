@@ -677,14 +677,14 @@ def category_map(block: dict, names: list[str]) -> dict[str, float]:
 
 
 def load_espn_stats(season: int) -> dict[str, dict]:
-    """Load one explicitly requested regular season and fail closed on drift."""
+    """Load current-season cumulative team statistics; reject other years."""
     payload = fetch_json(f"{STATS_URL}&season={season}&seasontype=2")
     requested = payload.get("requestedSeason") or {}
     requested_type = requested.get("type") or {}
-    if int(requested.get("year") or 0) != season or int(requested_type.get("type") or 0) != 2:
+    if int(requested.get("year") or 0) != season or int(requested_type.get("type") or 0) not in (2, 3):
         raise RuntimeError(
             "ESPN CFB statistics season mismatch: "
-            f"requested {season} regular season, received {requested!r}"
+            f"requested {season} season totals, received {requested!r}"
         )
     names_by_cat = {
         cat["name"]: list(cat.get("names") or [])
@@ -755,7 +755,7 @@ def event_index(events: list[dict]) -> dict[tuple[str, str], dict]:
             team = competitor.get("team") or {}
             sides[competitor.get("homeAway")] = {
                 "id": str(team.get("id") or ""),
-                "abbr": str(team.get("abbreviation") or "").upper(),
+                "abbr": ("TBD-" + str(event.get("id")) if str(team.get("abbreviation") or "").upper() == "TBD" else str(team.get("abbreviation") or "").upper()),
                 "school": team.get("nickname") or team.get("location") or team.get("shortDisplayName"),
                 "conference": FBS_CONFERENCES.get(str(team.get("conferenceId"))),
                 "color": ("#" + team["color"]) if team.get("color") else None,
@@ -788,6 +788,7 @@ def event_index(events: list[dict]) -> dict[tuple[str, str], dict]:
             "weather_temp": temperature,
             "weather_cond": condition,
             "kickoff_utc": event.get("date") or comp.get("date"),
+            "event_name": next((n.get("headline") for n in comp.get("notes") or [] if n.get("headline")), None),
             "venue": venue.get("fullName"),
             "venue_city": city or None,
             "roof": "Indoor" if venue.get("indoor") else "Outdoor",
@@ -801,7 +802,8 @@ def event_index(events: list[dict]) -> dict[tuple[str, str], dict]:
         }
         out[(away["abbr"], home["abbr"])] = payload
         if away.get("school") and home.get("school"):
-            out[(str(away["school"]).lower(), str(home["school"]).lower())] = payload
+            if away["school"] != "TBD" and home["school"] != "TBD":
+                out[(str(away["school"]).lower(), str(home["school"]).lower())] = payload
     return out
 
 
@@ -874,14 +876,16 @@ def load_current_schedule(season: int, board_games: list[dict], board: dict) -> 
     except (RuntimeError, OSError, ValueError):
         scoreboard = {}
     period = scoreboard.get("season") or {}
-    week = int((scoreboard.get("week") or {}).get("number") or 0)
-    if (period.get("year") != season or period.get("type") != 2 or week < board_week
+    postseason = period.get("type") == 3
+    source_week = int((scoreboard.get("week") or {}).get("number") or 0)
+    week = 16 + source_week if postseason else source_week
+    if (period.get("year") != season or period.get("type") not in (2, 3) or week < board_week
             or (week == board_week and board_games)):
         return board_week, board_games, event_index(load_espn_events(board_week)), "CFB model board"
 
     events = scoreboard.get("events") or []
     if not events or any((event.get("season") or {}).get("year") != season
-                         or (event.get("week") or {}).get("number") != week for event in events):
+                         or (event.get("week") or {}).get("number") != source_week for event in events):
         raise RuntimeError("ESPN FBS schedule did not contain a matching season and week")
 
     # Keep established desk names and IDs when an ESPN ID matches a model logo.
@@ -1073,6 +1077,7 @@ def public_game(raw: dict, stats: dict, events: dict, pools: dict,
         "home_record": home_side.get("record"),
         "away_score": away_side.get("score"),
         "home_score": home_side.get("score"),
+        "event_name": event.get("event_name"),
         "venue": event.get("venue"),
         "venue_city": event.get("venue_city"),
         "roof": event.get("roof"),
@@ -1352,7 +1357,8 @@ def carry_forward_depth(games: list[dict], season: int) -> int:
 
 
 def main() -> int:
-    season = datetime.now(timezone.utc).year
+    now = datetime.now(timezone.utc)
+    season = now.year - (1 if now.month < 3 else 0)
     try:
         board_games, board = load_board_games()
     except (RuntimeError, OSError, ValueError):
@@ -1394,7 +1400,8 @@ def main() -> int:
     needed_schools = {normalize_school((raw.get(side) or {}).get("school"))
                       for raw in games_in for side in ("away", "home")}
     schemes = load_scheme_profiles(season, week, needed_schools)
-    depth = load_depth(season, week, games_in, adjusted)
+    depth = load_depth(season, week + 1 if week >= 17 else week,
+                       [g for g in games_in if all((g.get(side) or {}).get("school") != "TBD" for side in ("away", "home"))], adjusted)
     games = [public_game(raw, stats, events, pools, adjusted, schemes, season, depth)
              for raw in games_in]
     carried = carry_forward_depth(games, season)
@@ -1427,7 +1434,8 @@ def main() -> int:
         # A CFBD outage carries each school's power blocks forward
         # (carry_forward_depth); the league line they were built on comes with them.
         payload["power"] = previous_power(season)
-    with_form = sum(1 for game in games if game.get("away_form") and game.get("home_form"))
+    resolved = [g for g in games if all(g.get(side + "_name") != "TBD" for side in ("away", "home"))]
+    with_form = sum(1 for game in resolved if game.get("away_form") and game.get("home_form"))
     with_adjusted = sum(1 for game in games if game.get("away_adjusted_efficiency")
                         and game.get("home_adjusted_efficiency"))
     with_scheme = sum(1 for game in games if game.get("away_scheme_profile")
@@ -1435,12 +1443,12 @@ def main() -> int:
     # Validate before writing: an ESPN outage or a renamed stats field must
     # leave the last good slate in place rather than publish a week of blank
     # unit tables. The scheduled workflow fails loudly instead.
-    if not games or with_form < MIN_FORM_SHARE * len(games):
+    if not games or with_form < MIN_FORM_SHARE * len(resolved):
         print(f"refusing to write {OUT}: {with_form} of {len(games)} games carry both unit "
               f"profiles (need {MIN_FORM_SHARE:.0%}); keeping the published slate")
         return 1
-    if with_adjusted != len(games):
-        missing = [game.get("id") for game in games
+    if sum(bool(g.get("away_adjusted_efficiency") and g.get("home_adjusted_efficiency")) for g in resolved) != len(resolved):
+        missing = [game.get("id") for game in resolved
                    if not game.get("away_adjusted_efficiency")
                    or not game.get("home_adjusted_efficiency")]
         print(f"refusing to write {OUT}: SP+ profiles missing for {missing}; "

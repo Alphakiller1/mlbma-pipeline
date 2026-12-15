@@ -237,7 +237,7 @@ def season_games(season: int) -> list[dict]:
         return _SEASON_GAMES[season]
     fbs = fbs_ids(season)
     games: list[dict] = []
-    for week in range(1, 17):
+    for week in range(1, 18):
         name = f"espn_games_{season}_{week}.json"
         hit = _cached(name)
         events = hit.get("events") if hit and hit.get("final") else None
@@ -250,7 +250,7 @@ def season_games(season: int) -> list[dict]:
             events, failed = {}, False
             for group in (80, 81, 57, 58):
                 try:
-                    for e in _espn(f"/scoreboard?dates={season}&seasontype=2&week={week}&groups={group}&limit=500").get("events") or []:
+                    for e in _espn(f"/scoreboard?dates={season}&seasontype={3 if week >= 17 else 2}&week={week - 16 if week >= 17 else week}&groups={group}&limit=500").get("events") or []:
                         events[str(e.get("id"))] = e
                 except Exception as exc:  # noqa: BLE001
                     print(f"  ESPN week {week} (group {group}) unavailable: {exc}")
@@ -266,7 +266,7 @@ def season_games(season: int) -> list[dict]:
             if set(sides) != {"home", "away"}:
                 continue
             row = {"id": int(e["id"]) if str(e["id"]).isdigit() else e["id"], "season": season,
-                   "week": int((e.get("week") or {}).get("number") or week),
+                   "week": week if week >= 17 else int((e.get("week") or {}).get("number") or week),
                    "startDate": e.get("date"), "neutralSite": bool(comp.get("neutralSite")),
                    "completed": bool(((comp.get("status") or e.get("status") or {}).get("type") or {}).get("completed"))}
             for side, c in sides.items():
@@ -651,7 +651,7 @@ def _week_events(season: int, week: int) -> list[dict]:
     hit = _cached(name)
     if hit is not None:
         return hit["events"]
-    query = urllib.parse.urlencode({"groups": 80, "week": week, "seasontype": 2,
+    query = urllib.parse.urlencode({"groups": 80, "week": week - 16 if week >= 17 else week, "seasontype": 3 if week >= 17 else 2,
                                     "dates": season, "limit": 400})
     try:
         events = _get(f"{ESPN}/scoreboard?{query}").get("events") or []

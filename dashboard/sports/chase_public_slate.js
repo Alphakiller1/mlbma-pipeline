@@ -9,7 +9,7 @@
     id: 1, sport: 1, week: 1, game_state: 1, kickoff_utc: 1, kickoff_display: 1,
     game_pk: 1, away: 1, home: 1, away_name: 1, home_name: 1,
     away_record: 1, home_record: 1, away_score: 1, home_score: 1,
-    venue: 1, venue_city: 1, broadcast: 1, conditions: 1, surface: 1,
+    event_name: 1, venue: 1, venue_city: 1, broadcast: 1, conditions: 1, surface: 1,
     weather_temp: 1, weather_cond: 1, weather_wind: 1, weather_precip_pct: 1,
     away_starter: 1, home_starter: 1, away_starter_id: 1, home_starter_id: 1,
     away_starter_role: 1, home_starter_role: 1,

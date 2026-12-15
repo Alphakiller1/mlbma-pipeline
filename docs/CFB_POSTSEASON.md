@@ -1,0 +1,7 @@
+CFB postseason coverage — December 15, 2026
+
+The research publisher accepts the current ESPN postseason scoreboard, retaining every bowl/CFP fixture including unassigned bracket slots. Internal week 17 follows regular weeks 1–16; ESPN postseason week 1 maps to 17, including in depth caches and game logs. TBD slots use event-specific identifiers to avoid merging semifinal and championship cards. Names remain TBD until ESPN assigns the participants.
+
+Current-year cumulative statistics remain valid when ESPN changes requestedSeason.type to Postseason. Other years and unknown types remain rejected. January/February still use the previous calendar year football season. Bowl/playoff names travel through slim fixture payloads and render on CFB cards. Confirmed teams retain normal validation; unresolved slots cannot have fabricated profiles. The scheduled publisher refreshes every two hours in December/January and retains the existing daily cadence.
+
+Validation: postseason schedule, TBD identity, current-season stats and existing CFB tests; full public field and runtime checks before deployment.
