@@ -20,6 +20,15 @@ SIDES = [
 
 
 class ChartingParseTests(unittest.TestCase):
+    def test_postseason_plays_use_the_provider_postseason_week(self):
+        from unittest.mock import patch
+        with patch.object(ch.cfb_depth, '_cached', return_value=None), \
+             patch.object(ch.cfb_depth, 'changed_at', return_value=None), \
+             patch.object(ch, 'cfbd', return_value=[]) as fetch:
+            ch._week(2026, 17, True)
+        fetch.assert_called_once_with('/plays', store=False, year=2026, week=1,
+                                      classification='fbs', seasonType='postseason')
+
     def test_formation_depth_direction_air_and_pressure(self):
         plays = SIDES + [
             # 60 yards to go, caught at MICH40 (40 to go): 20 air yards, 5 after the catch.

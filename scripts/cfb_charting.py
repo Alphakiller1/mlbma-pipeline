@@ -258,7 +258,10 @@ def _week(season: int, week: int, refresh: bool) -> dict | None:
     fresh = bool(hit) and cfb_depth._fresh(hit.get("fetched_at"), cfb_depth.changed_at(season, week))
     if hit and hit.get("version") == CACHE_VERSION and (not refresh or fresh):
         return hit
-    plays = cfbd("/plays", store=False, year=season, week=week, classification="fbs")
+    params = {"year": season, "week": week, "classification": "fbs"}
+    if week >= 17:
+        params.update(week=week - 16, seasonType="postseason")
+    plays = cfbd("/plays", store=False, **params)
     if not isinstance(plays, list) or not plays:
         return hit if hit and hit.get("version") == CACHE_VERSION else None
     parsed = parse_week(plays)
