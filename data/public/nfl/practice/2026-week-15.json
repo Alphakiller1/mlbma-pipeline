@@ -1,0 +1,525 @@
+{
+  "schema": "chase-public-nfl-practice/1",
+  "sport": "nfl",
+  "season": 2026,
+  "week": 15,
+  "generated_at_utc": "2026-12-15T07:55:27.260035+00:00",
+  "teams": {
+    "LAC": {
+      "travisburke": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "treharris": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "daiyanhenley": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-14"
+      },
+      "derwinjames": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "davidnjoku": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "kimanividal": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-14"
+      }
+    },
+    "SF": {
+      "mikeevans": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-14"
+      },
+      "lukegifford": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "dregreenlaw": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "macjones": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "deommodorelenoir": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-14"
+      },
+      "siranneal": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "dominickpuni": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "deebosamuel": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "uptonstout": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      },
+      "garretwallow": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-15T07:55:25.458603+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-14"
+      }
+    }
+  },
+  "warnings": [
+    "PHI practice report: No official club practice tables found",
+    "SEA practice report: No official club practice tables found",
+    "BUF practice report: No official club practice tables found",
+    "CHI practice report: No official club practice tables found",
+    "GB practice report: No official club practice tables found",
+    "MIA practice report: No official club practice tables found",
+    "TEN practice report: No official club practice tables found",
+    "IND practice report: No official club practice tables found",
+    "NYG practice report: No official club practice tables found",
+    "CLE practice report: No official club practice tables found",
+    "PIT practice report: No official club practice tables found",
+    "BAL practice report: No official club practice tables found",
+    "TB practice report: No official club practice tables found",
+    "NO practice report: No official club practice tables found",
+    "WSH practice report: No official club practice tables found",
+    "ATL practice report: No official club practice tables found",
+    "CAR practice report: No official club practice tables found",
+    "CIN practice report: No official club practice tables found",
+    "HOU practice report: No official club practice tables found",
+    "JAX practice report: No official club practice tables found",
+    "ARI practice report: No official club practice tables found",
+    "NYJ practice report: No official club practice tables found",
+    "LV practice report: No official club practice tables found",
+    "DEN practice report: No official club practice tables found",
+    "LAR practice report: No official club practice tables found",
+    "DAL practice report: No official club practice tables found",
+    "MIN practice report: No official club practice tables found",
+    "DET practice report: No official club practice tables found",
+    "KC practice report: No official club practice tables found",
+    "NE practice report: No official club practice tables found"
+  ]
+}

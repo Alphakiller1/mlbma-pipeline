@@ -1,8 +1,8 @@
 {
   "schema": "chase-public-nfl-context/1",
   "sport": "nfl",
-  "generated_at_utc": "2026-12-14T13:55:28Z",
-  "data_through_utc": "2026-12-14T06:25:18+00:00",
+  "generated_at_utc": "2026-12-15T07:55:39Z",
+  "data_through_utc": "2026-12-14T14:02:54+00:00",
   "season": 2026,
   "week": 14,
   "note": "Ten observed rates per club with ranks recomputed from each rate against the 32-team pool. No power rating, projected win total or playoff probability is present.",
@@ -4905,6 +4905,10 @@
     }
   },
   "recent": {
+    "ARI": {
+      "games": 13,
+      "through": "2026-12-06"
+    },
     "ATL": {
       "games": 13,
       "through": "2026-12-13"
@@ -4933,6 +4937,10 @@
       "games": 13,
       "through": "2026-12-13"
     },
+    "DAL": {
+      "games": 13,
+      "through": "2026-12-08"
+    },
     "DEN": {
       "games": 13,
       "through": "2026-12-13"
@@ -4954,8 +4962,8 @@
       "through": "2026-12-13"
     },
     "JAX": {
-      "games": 12,
-      "through": "2026-12-06"
+      "games": 13,
+      "through": "2026-12-15"
     },
     "KC": {
       "games": 13,
@@ -5002,8 +5010,8 @@
       "through": "2026-12-13"
     },
     "PIT": {
-      "games": 12,
-      "through": "2026-12-07"
+      "games": 13,
+      "through": "2026-12-15"
     },
     "SEA": {
       "games": 13,
