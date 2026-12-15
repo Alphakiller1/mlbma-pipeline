@@ -7,3 +7,5 @@ Current-year cumulative statistics remain valid when ESPN changes requestedSeaso
 Validation: postseason schedule, TBD identity, current-season stats and existing CFB tests; full public field and runtime checks before deployment.
 
 Known bye teams are included in depth collection even when their opponent is TBD. Play-by-play requests translate the internal postseason week back to provider week 1 with seasonType=postseason.
+
+Market and weather hydration split the full bowl calendar into groups of at most eight dates per endpoint request; January games no longer fall beyond a first-eight-date cutoff. A failed group does not discard successful groups.
