@@ -11,3 +11,5 @@ Known bye teams are included in depth collection even when their opponent is TBD
 Market and weather hydration split the full bowl calendar into groups of at most eight dates per endpoint request; January games no longer fall beyond a first-eight-date cutoff. A failed group does not discard successful groups.
 
 Coverage release gates count assigned team slots, including bye teams, rather than treating unassigned bracket slots as missing data. They explicitly reject team forms or power ratings attached to TBD slots.
+
+The Model Center retains bowl/playoff names, groups CFB fixtures by their full Eastern calendar date, and lists unresolved CFP rounds as pending without producing a forecast. A current model board is merged with remaining public fixtures so the research desk retains every bracket slot.

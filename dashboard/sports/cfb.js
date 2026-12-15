@@ -352,12 +352,18 @@
       var remote = indexPublic(seasonGames(parts[3], statsSeason));
       var facts = teamFacts([parts[2], parts[3]], statsSeason);
       var raw = Array.isArray(board.games) ? board.games : [];
+      // A forecast board contains assigned matchups. Keep the public playoff
+      // placeholders visible when that board becomes current again.
+      if (fromModel && publicBoard && Number(publicBoard.season) === boardSeason &&
+          Number(publicBoard.week) === Number(board.week)) {
+        var represented = new Set(raw.map(function (g) { return publicKey(mapGame(g, board)); }));
+        raw = raw.concat(publicBoard.games.filter(function (g) {
+          return !represented.has(publicKey(mapGame(g, publicBoard)));
+        }));
+      }
       var games = sortGames(raw.map(function (g) {
-        var key = publicKey({
-          away_name: (g.away && (g.away.school || g.away.name)) || g.away,
-          home_name: (g.home && (g.home.school || g.home.name)) || g.home
-        });
         var mapped = mapGame(g, board);
+        var key = publicKey(mapped);
         mapped.season = statsSeason;
         // The power ranking's league context (scripts/cfb_power.py): through week, home field.
         mapped.__cfbPower = ((parts[2] && Number(parts[2].season) === statsSeason && parts[2].power) ||
