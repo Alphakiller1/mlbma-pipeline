@@ -299,7 +299,7 @@ def shot_charts_page() -> str:
 
 
 def models_page() -> str:
-    model_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}"
+    model_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}&amp;postseason=20261215"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -337,7 +337,7 @@ def models_page() -> str:
   <script src="/dashboard/mlbma_assets.js?v={STAMP}"></script>
   <script src="/dashboard/chase_datastatus.js?v={STAMP}"></script>
   <script src="/dashboard/chase_nav.js?v={STAMP}"></script>
-  <script src="/dashboard/sports/chase_board.js?v={STAMP}"></script>
+  <script src="/dashboard/sports/chase_board.js?v={STAMP}&amp;postseason=20261215"></script>
   <script src="/dashboard/player_availability_shared.js?v={STAMP}"></script>
   <script src="/dashboard/model_center.js?v={model_assets}"></script>
 </body>
