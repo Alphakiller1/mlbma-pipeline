@@ -1,0 +1,66 @@
+name: Sharp Ledger
+
+# Logs DraftKings betting splits (% handle vs % bets) and DraftKings open /
+# current lines for every NFL, CFB, NBA, CBB and NHL game not yet started,
+# grades each snapshot once its games are final, and re-runs the quant gate
+# (pipeline/sharp). Commits only to the `sharp-ledger` data branch: nothing
+# here touches master, so no site deploy follows (cloudflare-deploy.yml and
+# pages.yml build master only).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sharp-ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy
+
+      - name: Open the data branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin sharp-ledger >/dev/null; then
+            git fetch --depth 1 origin sharp-ledger
+            git worktree add ledger-data FETCH_HEAD
+            git -C ledger-data switch -c sharp-ledger
+          else
+            git worktree add --detach ledger-data
+            git -C ledger-data checkout --orphan sharp-ledger
+            git -C ledger-data rm -rfq .
+          fi
+
+      - name: Collect, grade, report
+        run: python scripts/sharp_ledger.py all --root ledger-data
+
+      - name: Commit to the data branch
+        run: |
+          set -euo pipefail
+          cd ledger-data
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to log."
+            exit 0
+          fi
+          git commit -qm "ledger: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin HEAD:sharp-ledger
