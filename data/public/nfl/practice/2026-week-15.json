@@ -3,14 +3,14 @@
   "sport": "nfl",
   "season": 2026,
   "week": 15,
-  "generated_at_utc": "2026-12-15T19:30:22.913240+00:00",
+  "generated_at_utc": "2026-12-16T03:55:50.797435+00:00",
   "teams": {
     "LAC": {
       "travisburke": {
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -20,7 +20,7 @@
           {
             "day": "Tue",
             "date": "2026-12-15",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -28,19 +28,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-14"
+        "last_practice_date": "2026-12-15"
       },
       "treharris": {
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -50,7 +50,7 @@
           {
             "day": "Tue",
             "date": "2026-12-15",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -58,19 +58,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-14"
+        "last_practice_date": "2026-12-15"
       },
       "daiyanhenley": {
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -80,7 +80,7 @@
           {
             "day": "Tue",
             "date": "2026-12-15",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -91,16 +91,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-14"
+        "last_practice_date": "2026-12-15"
       },
       "derwinjames": {
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -110,7 +110,7 @@
           {
             "day": "Tue",
             "date": "2026-12-15",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -118,59 +118,29 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-14"
+        "last_practice_date": "2026-12-15"
       },
-      "davidnjoku": {
+      "scottmatlock": {
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
             "date": "2026-12-14",
-            "status": "Limited"
+            "status": "Not listed"
           },
           {
             "day": "Tue",
             "date": "2026-12-15",
-            "status": "Pending"
-          },
-          {
-            "day": "Wed",
-            "date": "2026-12-16",
-            "status": "Pending"
-          }
-        ],
-        "participated": 1,
-        "full": 0,
-        "limited": 1,
-        "dnp": 0,
-        "reported": 1,
-        "last_practice": "Limited",
-        "last_practice_date": "2026-12-14"
-      },
-      "kimanividal": {
-        "season": 2026,
-        "week": 15,
-        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
-        "history": [
-          {
-            "day": "Mon",
-            "date": "2026-12-14",
             "status": "DNP"
-          },
-          {
-            "day": "Tue",
-            "date": "2026-12-15",
-            "status": "Pending"
           },
           {
             "day": "Wed",
@@ -184,7 +154,67 @@
         "dnp": 1,
         "reported": 1,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-14"
+        "last_practice_date": "2026-12-15"
+      },
+      "davidnjoku": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "Limited"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 2,
+        "full": 0,
+        "limited": 2,
+        "dnp": 0,
+        "reported": 2,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "kimanividal": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
+        "history": [
+          {
+            "day": "Mon",
+            "date": "2026-12-14",
+            "status": "DNP"
+          },
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 2,
+        "reported": 2,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
       }
     },
     "SF": {
@@ -192,7 +222,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -222,7 +252,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -252,7 +282,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -282,7 +312,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -312,7 +342,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -342,7 +372,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -372,7 +402,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -402,7 +432,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -432,7 +462,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -462,7 +492,7 @@
         "season": 2026,
         "week": 15,
         "source_url": "https://www.chargers.com/team/injury-report/week/REG-15",
-        "checked_at_utc": "2026-12-15T19:30:21.549628+00:00",
+        "checked_at_utc": "2026-12-16T03:55:49.465186+00:00",
         "history": [
           {
             "day": "Mon",
@@ -488,13 +518,1187 @@
         "last_practice": "Limited",
         "last_practice_date": "2026-12-14"
       }
+    },
+    "SEA": {
+      "zachcharbonnet": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "irvincharles": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "ernestjones": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "demarcuslawrence": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Pending"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "DNP"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-16"
+      },
+      "abrahamlucas": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "quentonnelson": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "patrickoconnell": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "tyokada": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "nehemiahpritchett": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "jarranreed": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "rashidshaheed": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "jaxonsmithnjigba": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      }
+    },
+    "PHI": {
+      "dariuscooper": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "drewkendall": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "keleeringo": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "riqwoolen": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "jihaadcampbell": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "jalencarter": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "michaelcarter": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "dallasgoedert": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "jonathanjones": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "jeremiahtrotter": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "jakeelliott": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "marcusepps": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "smaelmondon": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "kennymoore": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "moroojomo": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "devontasmith": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "byronyoung": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.philadelphiaeagles.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.657423+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      }
+    },
+    "CHI": {
+      "austinbooker": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "camlewis": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "colstonloveland": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "clarkphillips": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "ozzytrapilo": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "haydenlarge": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      },
+      "dandreswift": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      }
+    },
+    "BUF": {
+      "kelekilatu": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "DNP"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 0,
+        "full": 0,
+        "limited": 0,
+        "dnp": 1,
+        "reported": 1,
+        "last_practice": "DNP",
+        "last_practice_date": "2026-12-15"
+      },
+      "gregrousseau": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Limited"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 0,
+        "limited": 1,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Limited",
+        "last_practice_date": "2026-12-15"
+      },
+      "tjsanders": {
+        "season": 2026,
+        "week": 15,
+        "source_url": "https://www.buffalobills.com/team/injury-report/week/REG-15",
+        "checked_at_utc": "2026-12-16T03:55:49.563085+00:00",
+        "history": [
+          {
+            "day": "Tue",
+            "date": "2026-12-15",
+            "status": "Full"
+          },
+          {
+            "day": "Wed",
+            "date": "2026-12-16",
+            "status": "Pending"
+          },
+          {
+            "day": "Thu",
+            "date": "2026-12-17",
+            "status": "Pending"
+          }
+        ],
+        "participated": 1,
+        "full": 1,
+        "limited": 0,
+        "dnp": 0,
+        "reported": 1,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-15"
+      }
     }
   },
   "warnings": [
-    "PHI practice report: No official club practice tables found",
-    "SEA practice report: No official club practice tables found",
-    "BUF practice report: No official club practice tables found",
-    "CHI practice report: No official club practice tables found",
     "GB practice report: No official club practice tables found",
     "MIA practice report: No official club practice tables found",
     "TEN practice report: No official club practice tables found",
