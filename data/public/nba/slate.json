@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-16",
- "generated_at_utc": "2026-12-16T09:39:29+00:00",
+ "generated_at_utc": "2026-12-16T17:16:12+00:00",
  "data_through_utc": "2026-12-16T04:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -4376,20 +4376,6 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 22
-    },
-    {
-     "player_id": "5160992",
-     "player_name": "Alex Sarr",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Foot Inflammation / Soreness",
-     "detail": "Foot",
-     "comment": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-     "date": "2026-12-15T21:48Z",
-     "return_date": "2026-12-16",
-     "value": 1.02,
-     "value_recent": 1.02,
-     "missed": 0
     }
    ],
    "home_form": {
@@ -13105,13 +13091,13 @@
      "value": 1.66
     },
     {
-     "player_id": "4396907",
-     "player_name": "Darius Garland",
+     "player_id": "4396818",
+     "player_name": "Jordan Miller",
      "value": 1.63
     },
     {
-     "player_id": "4396818",
-     "player_name": "Jordan Miller",
+     "player_id": "4396907",
+     "player_name": "Darius Garland",
      "value": 1.63
     },
     {
@@ -13160,13 +13146,13 @@
      "value": 0.42
     },
     {
-     "player_id": "5105832",
-     "player_name": "Nick Martinelli",
+     "player_id": "4845363",
+     "player_name": "Cam Christie",
      "value": 0.15
     },
     {
-     "player_id": "4845363",
-     "player_name": "Cam Christie",
+     "player_id": "5105832",
+     "player_name": "Nick Martinelli",
      "value": 0.15
     }
    ],
@@ -13206,8 +13192,8 @@
      "source": "official",
      "reason": "Injury/Illness - Right Toe Injury Management",
      "detail": "Right Toe Soreness",
-     "comment": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
-     "date": "2026-12-15T22:05Z",
+     "comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+     "date": "2026-12-16T15:57Z",
      "return_date": "2026-12-18",
      "value": 0.42,
      "value_recent": 0.45,
@@ -21956,13 +21942,13 @@
      "value": 0.54
     },
     {
-     "player_id": "5041953",
-     "player_name": "Koa Peat",
+     "player_id": "4280245",
+     "player_name": "Jamaree Bouyea",
      "value": 0.17
     },
     {
-     "player_id": "4280245",
-     "player_name": "Jamaree Bouyea",
+     "player_id": "5041953",
+     "player_name": "Koa Peat",
      "value": 0.17
     },
     {
@@ -22022,7 +22008,7 @@
      "reason": "Injury/Illness - Cervical Thoracic Sprain",
      "detail": "Back",
      "comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-     "date": "2026-12-16T09:01Z",
+     "date": "2026-12-16T17:01Z",
      "return_date": "2026-12-16",
      "value": 0.58,
      "value_recent": 0.58,
@@ -30516,7 +30502,7 @@
       "player_name": "Stephen Curry",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 27.6,
       "ppg": 29.4,
       "height_in": 74.0,
@@ -30936,6 +30922,20 @@
      "value": 2.0,
      "value_recent": 0.0,
      "missed": null
+    },
+    {
+     "player_id": "3975",
+     "player_name": "Stephen Curry",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Elbow Inflammation / Soreness",
+     "detail": "Right Elbow Inflammation",
+     "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+     "date": "2026-12-16T15:07Z",
+     "return_date": "2026-12-16",
+     "value": 2.86,
+     "value_recent": 3.36,
+     "missed": 0
     },
     {
      "player_id": "6589",
@@ -35194,8 +35194,8 @@
      "source": "official",
      "reason": "Return to Competition Reconditioning",
      "detail": "Knee",
-     "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
-     "date": "2026-12-15T22:28Z",
+     "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+     "date": "2026-12-16T16:24Z",
      "return_date": "2026-12-17",
      "value": 1.06,
      "value_recent": 0.0,
@@ -52288,13 +52288,13 @@
      "value": 1.87
     },
     {
-     "player_id": "4432194",
-     "player_name": "Day'Ron Sharpe",
+     "player_id": "5101761",
+     "player_name": "Mikel Brown Jr.",
      "value": 1.48
     },
     {
-     "player_id": "5101761",
-     "player_name": "Mikel Brown Jr.",
+     "player_id": "4432194",
+     "player_name": "Day'Ron Sharpe",
      "value": 1.48
     },
     {
@@ -55972,7 +55972,7 @@
       "player_name": "Dylan Harper",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 30.1,
       "ppg": 18.5,
       "height_in": 77.0,
@@ -56527,7 +56527,7 @@
       "player_name": "Luke Kornet",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 14.9,
       "ppg": 3.8,
       "height_in": 85.0,
@@ -56885,20 +56885,6 @@
    ],
    "away_injuries": [
     {
-     "player_id": "5037871",
-     "player_name": "Dylan Harper",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Ankle Soreness",
-     "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-     "date": "2026-12-15T23:38Z",
-     "return_date": "2026-12-16",
-     "value": 1.75,
-     "value_recent": 1.53,
-     "missed": 2
-    },
-    {
      "player_id": "4066259",
      "player_name": "De'Aaron Fox",
      "status": "Out",
@@ -56927,20 +56913,6 @@
      "missed": 3
     },
     {
-     "player_id": "3064560",
-     "player_name": "Luke Kornet",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Personal",
-     "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-     "date": "2026-12-14T22:28Z",
-     "return_date": "2026-12-16",
-     "value": 0.58,
-     "value_recent": 0.49,
-     "missed": 1
-    },
-    {
      "player_id": "5101845",
      "player_name": "Jayden Quaintance",
      "status": "Out",
@@ -56951,6 +56923,34 @@
      "date": "2026-12-14T22:27Z",
      "return_date": "2027-01-01",
      "value": null
+    },
+    {
+     "player_id": "5037871",
+     "player_name": "Dylan Harper",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Right Ankle Soreness",
+     "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+     "date": "2026-12-16T15:02Z",
+     "return_date": "2026-12-16",
+     "value": 1.75,
+     "value_recent": 1.53,
+     "missed": 2
+    },
+    {
+     "player_id": "3064560",
+     "player_name": "Luke Kornet",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Personal",
+     "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+     "date": "2026-12-16T15:02Z",
+     "return_date": "2026-12-16",
+     "value": 0.58,
+     "value_recent": 0.49,
+     "missed": 1
     }
    ],
    "home_form": {
@@ -61294,7 +61294,7 @@
      "player_name": "Collin Murray-Boyles",
      "status": "Questionable",
      "source": "official",
-     "reason": "Injury/Illness - Left Shin / Tibia",
+     "reason": "Injury/Illness - Left Shin / Tibia Contusion",
      "detail": "Left Lower Leg Bruise",
      "comment": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
      "date": "2026-12-15T21:20Z",
@@ -70033,13 +70033,13 @@
    },
    "home_player_values": [
     {
-     "player_id": "2595516",
-     "player_name": "Norman Powell",
+     "player_id": "5095151",
+     "player_name": "Caleb Wilson",
      "value": 1.59
     },
     {
-     "player_id": "5095151",
-     "player_name": "Caleb Wilson",
+     "player_id": "2595516",
+     "player_name": "Norman Powell",
      "value": 1.59
     },
     {
@@ -70119,7 +70119,7 @@
      "player_name": "Caleb Wilson",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Metacarpal",
+     "reason": "Injury/Illness - Right Metacarpal Fracture",
      "detail": "Right Hand",
      "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
      "date": "2026-12-10T16:41Z",
@@ -70155,20 +70155,6 @@
      "value": 0.38,
      "value_recent": 0.0,
      "missed": 18
-    },
-    {
-     "player_id": "5044385",
-     "player_name": "Leonard Miller",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Illness",
-     "detail": "Illness",
-     "comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-     "date": "2026-12-15T20:21Z",
-     "return_date": "2026-12-16",
-     "value": 0.37,
-     "value_recent": 0.0,
-     "missed": 3
     }
    ],
    "away_x_factor": {
@@ -74330,7 +74316,7 @@
       "player_name": "Nikola Jovic",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 13.8,
       "ppg": 5.0,
       "height_in": 82.0,
@@ -74675,22 +74661,7 @@
      "value": 0.34
     }
    ],
-   "away_injuries": [
-    {
-     "player_id": "4997528",
-     "player_name": "Nikola Jovic",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Elbow Inflammation / Soreness",
-     "detail": "Left Elbow Soreness",
-     "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-     "date": "2026-12-15T23:08Z",
-     "return_date": "2026-12-16",
-     "value": 0.62,
-     "value_recent": 0.75,
-     "missed": 0
-    }
-   ],
+   "away_injuries": [],
    "home_form": {
     "source": "espn-box",
     "season": 2027,
@@ -78978,7 +78949,7 @@
      "detail": "Right Toe Sprain",
      "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
      "date": "2026-12-15T15:22Z",
-     "return_date": "2026-12-15",
+     "return_date": "2026-12-27",
      "value": 0.24,
      "value_recent": 0.33,
      "missed": 3
@@ -83377,13 +83348,13 @@
      "value": 0.46
     },
     {
-     "player_id": "4433225",
-     "player_name": "Tyler Kolek",
+     "player_id": "2528426",
+     "player_name": "Jordan Clarkson",
      "value": 0.41
     },
     {
-     "player_id": "2528426",
-     "player_name": "Jordan Clarkson",
+     "player_id": "4433225",
+     "player_name": "Tyler Kolek",
      "value": 0.41
     },
     {
@@ -96392,13 +96363,13 @@
      "value": 1.09
     },
     {
-     "player_id": "5241364",
-     "player_name": "Bennett Stirtz",
+     "player_id": "3133626",
+     "player_name": "Kenrich Williams",
      "value": 1.05
     },
     {
-     "player_id": "3133626",
-     "player_name": "Kenrich Williams",
+     "player_id": "5241364",
+     "player_name": "Bennett Stirtz",
      "value": 1.05
     },
     {
@@ -101024,10 +100995,10 @@
      "status": "Out",
      "source": "official",
      "reason": "G League - On Assignment",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
+     "detail": "Not Injury Related",
+     "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+     "date": "2026-12-16T15:17Z",
+     "return_date": "2026-12-18",
      "value": 0.66,
      "value_recent": 0.28,
      "missed": 3
@@ -114004,7 +113975,7 @@
      "player_name": "Anthony Edwards",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Knee",
+     "reason": "Injury/Illness - Right Knee Arthroscopy",
      "detail": "Right Knee Surgery",
      "comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
      "date": "2026-10-29T18:33Z",
@@ -114258,7 +114229,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -114391,5 +114362,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-16T17:02:20+00:00"
+ "published_at_utc": "2026-12-16T23:57:40+00:00"
 }
