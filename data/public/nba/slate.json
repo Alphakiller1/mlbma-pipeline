@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-17",
- "generated_at_utc": "2026-12-17T08:55:38+00:00",
+ "generated_at_utc": "2026-12-17T13:07:04+00:00",
  "data_through_utc": "2026-12-17T02:47Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -11338,7 +11338,7 @@
       "player_name": "Kyrie Irving",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 30.8,
       "ppg": 19.4,
       "height_in": 74.0,
@@ -12801,13 +12801,13 @@
      "value": 0.62
     },
     {
-     "player_id": "4432582",
-     "player_name": "Max Christie",
+     "player_id": "4896372",
+     "player_name": "Walter Clayton Jr.",
      "value": 0.58
     },
     {
-     "player_id": "4896372",
-     "player_name": "Walter Clayton Jr.",
+     "player_id": "4432582",
+     "player_name": "Max Christie",
      "value": 0.58
     },
     {
@@ -12908,6 +12908,20 @@
      "date": "2026-12-01T23:22Z",
      "return_date": "2026-12-22",
      "value": null
+    },
+    {
+     "player_id": "6442",
+     "player_name": "Kyrie Irving",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Left Knee Soreness",
+     "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+     "date": "2026-12-17T11:54Z",
+     "return_date": "2026-12-17",
+     "value": 1.64,
+     "value_recent": 1.43,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -26314,7 +26328,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26447,5 +26461,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-17T12:51:36+00:00"
+ "published_at_utc": "2026-12-17T18:57:22+00:00"
 }
