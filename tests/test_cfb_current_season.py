@@ -126,6 +126,11 @@ class CfbCurrentSeasonTests(unittest.TestCase):
             self.assertEqual(cfb.load_current_schedule(2026, games, {"week": 12}), (12, games, {}, "CFB model board"))
         read_events.assert_called_once_with(12)
 
+    def test_postseason_feed_outage_cannot_publish_a_short_model_only_bracket(self):
+        with patch.object(cfb, 'fetch_json', side_effect=RuntimeError('provider unavailable')):
+            with self.assertRaisesRegex(RuntimeError, 'full current postseason schedule'):
+                cfb.load_current_schedule(2026, [{'id': 'assigned-game'}], {'week': 17})
+
     def test_efficiency_and_trench_rates_are_derived_from_observed_counts(self):
         team = {
             "season": 2026,

@@ -879,6 +879,8 @@ def load_current_schedule(season: int, board_games: list[dict], board: dict) -> 
     postseason = period.get("type") == 3
     source_week = int((scoreboard.get("week") or {}).get("number") or 0)
     week = 16 + source_week if postseason else source_week
+    if board_week >= 17 and (period.get("year") != season or not postseason or week < board_week):
+        raise RuntimeError("Cannot verify the full current postseason schedule; retaining the published slate")
     if (period.get("year") != season or period.get("type") not in (2, 3) or week < board_week
             or (week == board_week and board_games and not postseason)):
         return board_week, board_games, event_index(load_espn_events(board_week)), "CFB model board"
