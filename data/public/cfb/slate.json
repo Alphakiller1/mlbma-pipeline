@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-18T08:26:34Z",
-  "data_through_utc": "2026-12-18T08:26:34Z",
+  "generated_at_utc": "2026-12-18T16:22:48Z",
+  "data_through_utc": "2026-12-18T16:22:48Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -36209,7 +36209,7 @@
       "id": "CONN@FAU",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "live",
       "kickoff_utc": "2026-12-18T16:00Z",
       "away": "CONN",
       "home": "FAU",
@@ -36230,8 +36230,8 @@
       "venue_city": "Boca Raton, FL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 74,
-      "weather_cond": "Showers",
+      "weather_temp": 73,
+      "weather_cond": "Cloudy",
       "away_form": {
         "rates": {
           "off_ppg": {
@@ -47963,17 +47963,17 @@
       "home_injuries": {
         "players": [
           {
-            "player": "Brooks Johnson",
-            "position": "TE",
-            "status": "Questionable",
+            "player": "Dominique Henry",
+            "position": "WR",
+            "status": "Out",
             "injury": "Undisclosed",
-            "return": "Dec 18th",
+            "return": "Mar 1st",
             "updated": "Dec 18 11:00 AM",
             "source": "RotoWire",
-            "value": 0.01,
-            "missed": 1,
+            "value": 0.08,
+            "missed": 0,
             "value_basis": "priced",
-            "value_recent": 0.0
+            "value_recent": 0.08
           },
           {
             "player": "Peter Cannon",
@@ -83576,7 +83576,7 @@
       "venue_city": "Austin, TX",
       "roof": "Outdoor",
       "broadcast": "TNT",
-      "weather_temp": 63,
+      "weather_temp": 65,
       "weather_cond": "Sunny",
       "away_form": {
         "rates": {
@@ -95420,7 +95420,7 @@
       "venue_city": "Miami Gardens, FL",
       "roof": "Outdoor",
       "broadcast": "TNT",
-      "weather_temp": 63,
+      "weather_temp": 64,
       "weather_cond": "Mostly clear",
       "away_form": {
         "rates": {
@@ -107349,7 +107349,7 @@
       "venue_city": "Conway, SC",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 53,
+      "weather_temp": 52,
       "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
@@ -118993,7 +118993,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 37,
-      "weather_cond": "Mostly cloudy",
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -153877,8 +153877,8 @@
       "venue_city": "Shreveport, LA",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 61,
-      "weather_cond": "Intermittent clouds",
+      "weather_temp": 60,
+      "weather_cond": "Thunderstorms",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -165789,8 +165789,8 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "ESPN",
-      "weather_temp": 74,
-      "weather_cond": "Mostly cloudy",
+      "weather_temp": 70,
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -177343,8 +177343,8 @@
       "venue_city": "Fort Worth, TX",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 51,
-      "weather_cond": "Mostly cloudy",
+      "weather_temp": 50,
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -189156,7 +189156,7 @@
       "venue_city": "San Diego, CA",
       "roof": "Outdoor",
       "broadcast": "CW",
-      "weather_temp": 60,
+      "weather_temp": 64,
       "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
@@ -212941,7 +212941,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 28,
-      "weather_cond": "Mostly sunny",
+      "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -225061,7 +225061,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 82,
-      "weather_cond": "Mostly cloudy w/ showers",
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -237021,8 +237021,8 @@
       "venue_city": "Bronx, NY",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 45,
-      "weather_cond": "Partly sunny",
+      "weather_temp": 42,
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -249200,7 +249200,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 43,
-      "weather_cond": "Mostly sunny",
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -261275,7 +261275,7 @@
       "roof": "Outdoor",
       "broadcast": "ABC",
       "weather_temp": 52,
-      "weather_cond": "Sunny",
+      "weather_cond": "Cloudy",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -272997,8 +272997,8 @@
       "venue_city": "Mobile, AL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 53,
-      "weather_cond": "Rain",
+      "weather_temp": 56,
+      "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -284894,7 +284894,7 @@
       "venue_city": "Tempe, AZ",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 66,
+      "weather_temp": 67,
       "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
