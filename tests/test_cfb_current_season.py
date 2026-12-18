@@ -81,13 +81,17 @@ class CfbCurrentSeasonTests(unittest.TestCase):
                                     {'homeAway': 'home', 'team': {'id': '-1', 'abbreviation': home, 'location': home}}]}]}
         payload = {'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
                    'events': [event('100', 'TBD'), event('101', 'TBD')]}
-        with patch.object(cfb, 'fetch_json', return_value=payload):
-            week, games, events, source = cfb.load_current_schedule(2026, [], {'week': 15})
-        self.assertEqual(week, 17)
-        self.assertEqual(len(games), 2)
-        self.assertNotEqual(games[0]['away']['abbreviation'], games[1]['away']['abbreviation'])
-        self.assertEqual(events[('TBD-100', 'TBD-100')]['event_name'], 'College Football Playoff Semifinal')
-        self.assertTrue(all(g['neutral'] for g in games))
+        for board_week in (15, 17):
+            with self.subTest(board_week=board_week), patch.object(cfb, 'fetch_json', return_value=payload):
+                # Once the model reaches week 17 it still carries only assigned
+                # matchups. It must not replace the full public bracket.
+                week, games, events, source = cfb.load_current_schedule(
+                    2026, [{'away': {'school': 'Known'}, 'home': {'school': 'Team'}}], {'week': board_week})
+            self.assertEqual((week, source), (17, 'ESPN FBS scoreboard'))
+            self.assertEqual(len(games), 2)
+            self.assertNotEqual(games[0]['away']['abbreviation'], games[1]['away']['abbreviation'])
+            self.assertEqual(events[('TBD-100', 'TBD-100')]['event_name'], 'College Football Playoff Semifinal')
+            self.assertTrue(all(g['neutral'] for g in games))
 
     def test_team_form_rejects_a_prior_season_row(self):
         team = {"season": 2025, "own": {}, "opp": {}}

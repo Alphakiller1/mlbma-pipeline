@@ -13,3 +13,5 @@ Market and weather hydration split the full bowl calendar into groups of at most
 Coverage release gates count assigned team slots, including bye teams, rather than treating unassigned bracket slots as missing data. They explicitly reject team forms or power ratings attached to TBD slots.
 
 The Model Center retains bowl/playoff names, groups CFB fixtures by their full Eastern calendar date, and lists unresolved CFP rounds as pending without producing a forecast. A current model board is merged with remaining public fixtures so the research desk retains every bracket slot.
+
+The public publisher keeps ESPN's full postseason schedule even when the model is on the same week. The model's assigned matchups cannot replace TBD bracket slots or prevent completed-game scores from refreshing.
