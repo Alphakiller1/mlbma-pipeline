@@ -14,6 +14,7 @@
 import cbbBoard from './cbb-board.json';
 import { loadCbbScoreBoard } from '../../_shared/cbb-model-center.js';
 import { json, errorResponse, HttpError } from '../../_shared/http.js';
+import { isDraftKings } from '../../_shared/market-lines.js';
 
 const SPORTS = {
   mlb: ['MLB_MODEL_BOARD_URL', 'https://alphakiller1.github.io/mlb-model/board.json'],
@@ -86,7 +87,7 @@ async function espnQuotes(sport, board) {
       if (seen.has(event.id)) continue;
       seen.add(event.id);
       const comp = (event.competitions || [])[0] || {};
-      const quote = (comp.odds || []).find(o => String((o.provider || {}).name || '').toLowerCase() === 'draftkings');
+      const quote = (comp.odds || []).find(o => isDraftKings((o.provider || {}).name));
       if (!quote) continue;
       const teams = {};
       (comp.competitors || []).forEach(c => { teams[c.homeAway] = c.team || {}; });

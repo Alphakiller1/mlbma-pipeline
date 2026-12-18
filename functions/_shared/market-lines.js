@@ -17,10 +17,14 @@ function num(v, lo, hi) {
   return Number.isFinite(n) && n >= lo && n <= hi ? n : null;
 }
 
+export function isDraftKings(value) {
+  return String(value || '').replace(/\s+/g, '').toLowerCase() === 'draftkings';
+}
+
 export function marketLines(comp, sport = 'cbb') {
   const range = RANGES[sport] || RANGES.cbb;
   const odds = (comp && comp.odds) || [];
-  const o = odds.find(q => /draftkings/i.test(String(((q || {}).provider || {}).name || ''))) || odds[0] || {};
+  const o = odds.find(q => isDraftKings(((q || {}).provider || {}).name)) || odds[0] || {};
   const ps = ((o.pointSpread || {}).home) || {}, over = ((o.total || {}).over) || {};
   const pv = o.provider || {}, label = pv.displayName || pv.name;
   const lines = {

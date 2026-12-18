@@ -131,6 +131,19 @@ class CfbCurrentSeasonTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'full current postseason schedule'):
                 cfb.load_current_schedule(2026, [{'id': 'assigned-game'}], {'week': 17})
 
+    def test_completed_bowl_keeps_published_team_code_after_leaving_the_model(self):
+        event = {'id': '1', 'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
+                 'date': '2026-12-16T22:00Z', 'competitions': [{'competitors': [
+                     {'homeAway': 'away', 'team': {'id': '2084', 'abbreviation': 'BUFF', 'location': 'Buffalo'}},
+                     {'homeAway': 'home', 'team': {'id': '249', 'abbreviation': 'UNT', 'location': 'North Texas'}}]}]}
+        payload = {'season': {'year': 2026, 'type': 3}, 'week': {'number': 1}, 'events': [event]}
+        previous = {'season': 2026, 'games': [{'away': 'BUF', 'away_name': 'Buffalo',
+                                             'away_logo': 'https://example.com/2084.png'}]}
+        with patch.object(cfb, 'fetch_json', return_value=payload), patch.object(cfb, 'OUT') as output:
+            output.read_text.return_value = json.dumps(previous)
+            _, games, _, _ = cfb.load_current_schedule(2026, [], {'week': 17})
+        self.assertEqual(games[0]['away']['abbreviation'], 'BUF')
+
     def test_efficiency_and_trench_rates_are_derived_from_observed_counts(self):
         team = {
             "season": 2026,
