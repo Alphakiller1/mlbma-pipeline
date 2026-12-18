@@ -81,13 +81,17 @@ class CfbCurrentSeasonTests(unittest.TestCase):
                                     {'homeAway': 'home', 'team': {'id': '-1', 'abbreviation': home, 'location': home}}]}]}
         payload = {'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
                    'events': [event('100', 'TBD'), event('101', 'TBD')]}
-        with patch.object(cfb, 'fetch_json', return_value=payload):
-            week, games, events, source = cfb.load_current_schedule(2026, [], {'week': 15})
-        self.assertEqual(week, 17)
-        self.assertEqual(len(games), 2)
-        self.assertNotEqual(games[0]['away']['abbreviation'], games[1]['away']['abbreviation'])
-        self.assertEqual(events[('TBD-100', 'TBD-100')]['event_name'], 'College Football Playoff Semifinal')
-        self.assertTrue(all(g['neutral'] for g in games))
+        for board_week in (15, 17):
+            with self.subTest(board_week=board_week), patch.object(cfb, 'fetch_json', return_value=payload):
+                # Once the model reaches week 17 it still carries only assigned
+                # matchups. It must not replace the full public bracket.
+                week, games, events, source = cfb.load_current_schedule(
+                    2026, [{'away': {'school': 'Known'}, 'home': {'school': 'Team'}}], {'week': board_week})
+            self.assertEqual((week, source), (17, 'ESPN FBS scoreboard'))
+            self.assertEqual(len(games), 2)
+            self.assertNotEqual(games[0]['away']['abbreviation'], games[1]['away']['abbreviation'])
+            self.assertEqual(events[('TBD-100', 'TBD-100')]['event_name'], 'College Football Playoff Semifinal')
+            self.assertTrue(all(g['neutral'] for g in games))
 
     def test_team_form_rejects_a_prior_season_row(self):
         team = {"season": 2025, "own": {}, "opp": {}}
@@ -121,6 +125,24 @@ class CfbCurrentSeasonTests(unittest.TestCase):
              patch.object(cfb, "load_espn_events", return_value=[]) as read_events:
             self.assertEqual(cfb.load_current_schedule(2026, games, {"week": 12}), (12, games, {}, "CFB model board"))
         read_events.assert_called_once_with(12)
+
+    def test_postseason_feed_outage_cannot_publish_a_short_model_only_bracket(self):
+        with patch.object(cfb, 'fetch_json', side_effect=RuntimeError('provider unavailable')):
+            with self.assertRaisesRegex(RuntimeError, 'full current postseason schedule'):
+                cfb.load_current_schedule(2026, [{'id': 'assigned-game'}], {'week': 17})
+
+    def test_completed_bowl_keeps_published_team_code_after_leaving_the_model(self):
+        event = {'id': '1', 'season': {'year': 2026, 'type': 3}, 'week': {'number': 1},
+                 'date': '2026-12-16T22:00Z', 'competitions': [{'competitors': [
+                     {'homeAway': 'away', 'team': {'id': '2084', 'abbreviation': 'BUFF', 'location': 'Buffalo'}},
+                     {'homeAway': 'home', 'team': {'id': '249', 'abbreviation': 'UNT', 'location': 'North Texas'}}]}]}
+        payload = {'season': {'year': 2026, 'type': 3}, 'week': {'number': 1}, 'events': [event]}
+        previous = {'season': 2026, 'games': [{'away': 'BUF', 'away_name': 'Buffalo',
+                                             'away_logo': 'https://example.com/2084.png'}]}
+        with patch.object(cfb, 'fetch_json', return_value=payload), patch.object(cfb, 'OUT') as output:
+            output.read_text.return_value = json.dumps(previous)
+            _, games, _, _ = cfb.load_current_schedule(2026, [], {'week': 17})
+        self.assertEqual(games[0]['away']['abbreviation'], 'BUF')
 
     def test_efficiency_and_trench_rates_are_derived_from_observed_counts(self):
         team = {

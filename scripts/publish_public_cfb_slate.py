@@ -879,8 +879,10 @@ def load_current_schedule(season: int, board_games: list[dict], board: dict) -> 
     postseason = period.get("type") == 3
     source_week = int((scoreboard.get("week") or {}).get("number") or 0)
     week = 16 + source_week if postseason else source_week
+    if board_week >= 17 and (period.get("year") != season or not postseason or week < board_week):
+        raise RuntimeError("Cannot verify the full current postseason schedule; retaining the published slate")
     if (period.get("year") != season or period.get("type") not in (2, 3) or week < board_week
-            or (week == board_week and board_games)):
+            or (week == board_week and board_games and not postseason)):
         return board_week, board_games, event_index(load_espn_events(board_week)), "CFB model board"
 
     events = scoreboard.get("events") or []
@@ -896,6 +898,20 @@ def load_current_schedule(season: int, board_games: list[dict], board: dict) -> 
             logo_id = re.search(r"/(\d+)\.png$", team.get("logo") or "")
             if logo_id:
                 known[logo_id[1]] = team
+    # A completed bowl leaves the active model board. Keep its published
+    # canonical team codes so old links and carried team profiles still join.
+    try:
+        previous = json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous = {}
+    if previous.get("season") == season:
+        for game in previous.get("games", []):
+            for side in ("away", "home"):
+                logo_id = re.search(r"/(\d+)\.png$", game.get(side + "_logo") or "")
+                if logo_id and game.get(side + "_name"):
+                    known.setdefault(logo_id[1], {"abbreviation": game.get(side),
+                        "school": game[side + "_name"], "logo": game[side + "_logo"],
+                        "conference": game.get(side + "_conference"), "color": game.get(side + "_color")})
     indexed = event_index(events)
     games = []
     for key, event in indexed.items():
