@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-17",
- "generated_at_utc": "2026-12-17T21:06:52+00:00",
+ "generated_at_utc": "2026-12-17T23:39:35+00:00",
  "data_through_utc": "2026-12-17T02:47Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910130",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/17 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "10:13 - 1st",
    "kickoff_utc": "2026-12-18T00:00Z",
    "away": "POR",
    "home": "IND",
@@ -136,8 +136,8 @@
    "home_record": "11-15",
    "away_split_record": "8-5",
    "home_split_record": "6-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 6,
+   "home_score": 2,
    "venue": "Gainbridge Fieldhouse",
    "venue_city": "Indianapolis, IN",
    "broadcast": "BlazerVision",
@@ -4271,6 +4271,20 @@
      "missed": 8
     },
     {
+     "player_id": "3995",
+     "player_name": "Jrue Holiday",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Shoulder Strain",
+     "detail": "Left Shoulder Strain",
+     "comment": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
+     "date": "2026-12-17T22:30Z",
+     "return_date": "2026-12-19",
+     "value": 1.49,
+     "value_recent": 1.34,
+     "missed": 4
+    },
+    {
      "player_id": "4578893",
      "player_name": "Vit Krejci",
      "status": "Out",
@@ -4297,20 +4311,6 @@
      "value": 0.28,
      "value_recent": 0.0,
      "missed": 8
-    },
-    {
-     "player_id": "3995",
-     "player_name": "Jrue Holiday",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Left Shoulder Strain",
-     "detail": "Left Shoulder Strain",
-     "comment": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
-     "date": "2026-12-16T21:54Z",
-     "return_date": "2026-12-17",
-     "value": 1.49,
-     "value_recent": 1.34,
-     "missed": 4
     }
    ],
    "home_form": {
@@ -8611,20 +8611,6 @@
      "value": 0.39,
      "value_recent": 0.0,
      "missed": 25
-    },
-    {
-     "player_id": "2530530",
-     "player_name": "T.J. McConnell",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Hamstring Injury Management",
-     "detail": "Hamstring",
-     "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-     "date": "2026-12-17T18:13Z",
-     "return_date": "2026-12-17",
-     "value": 0.75,
-     "value_recent": 0.73,
-     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -8804,8 +8790,8 @@
    "id": "401910131",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/17 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "8:47 - 1st",
    "kickoff_utc": "2026-12-18T00:00Z",
    "away": "DAL",
    "home": "PHI",
@@ -8819,8 +8805,8 @@
    "home_record": "18-9",
    "away_split_record": "6-5",
    "home_split_record": "10-5",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 7,
+   "home_score": 9,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia, PA",
    "broadcast": "NBA TV / KFAA-TV / MavsTV",
@@ -12829,23 +12815,23 @@
      "value": 0.83
     },
     {
-     "player_id": "4593125",
-     "player_name": "Santi Aldama",
-     "value": 0.62
-    },
-    {
      "player_id": "4683688",
      "player_name": "Dereck Lively II",
      "value": 0.62
     },
     {
-     "player_id": "4432582",
-     "player_name": "Max Christie",
-     "value": 0.58
+     "player_id": "4593125",
+     "player_name": "Santi Aldama",
+     "value": 0.62
     },
     {
      "player_id": "4896372",
      "player_name": "Walter Clayton Jr.",
+     "value": 0.58
+    },
+    {
+     "player_id": "4432582",
+     "player_name": "Max Christie",
      "value": 0.58
     },
     {
@@ -12908,6 +12894,34 @@
      "missed": null
     },
     {
+     "player_id": "5279129",
+     "player_name": "Sergio de Larrea",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Knee Sprain",
+     "detail": "Right Knee Strain",
+     "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
+     "date": "2026-12-17T22:33Z",
+     "return_date": "2026-12-19",
+     "value": 0.42,
+     "value_recent": 0.0,
+     "missed": 21
+    },
+    {
+     "player_id": "5106040",
+     "player_name": "Tobi Lawal",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
+     "detail": "Left Ankle Sprain",
+     "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
+     "date": "2026-12-17T22:37Z",
+     "return_date": "2026-12-19",
+     "value": 0.15,
+     "value_recent": 0.0,
+     "missed": 11
+    },
+    {
      "player_id": "5105806",
      "player_name": "Jett Howard",
      "status": "Out",
@@ -12932,34 +12946,6 @@
      "date": "2026-12-01T23:22Z",
      "return_date": "2026-12-22",
      "value": null
-    },
-    {
-     "player_id": "5279129",
-     "player_name": "Sergio de Larrea",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Right Knee Sprain",
-     "detail": "Right Knee Strain",
-     "comment": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
-     "date": "2026-12-17T19:03Z",
-     "return_date": "2026-12-17",
-     "value": 0.42,
-     "value_recent": 0.0,
-     "missed": 21
-    },
-    {
-     "player_id": "5106040",
-     "player_name": "Tobi Lawal",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Ankle Sprain",
-     "detail": "Left Ankle Sprain",
-     "comment": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-     "date": "2026-12-17T18:23Z",
-     "return_date": "2026-12-17",
-     "value": 0.15,
-     "value_recent": 0.0,
-     "missed": 11
     }
    ],
    "home_form": {
@@ -16496,7 +16482,7 @@
       "player_name": "Jaylen Brown",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png",
-      "status": "Out",
+      "status": null,
       "mpg": 33.2,
       "ppg": 21.4,
       "height_in": 78.0,
@@ -16849,7 +16835,7 @@
       "player_name": "Jabari Walker",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 14.6,
       "ppg": 5.7,
       "height_in": 79.0,
@@ -17234,59 +17220,17 @@
      "missed": null
     },
     {
-     "player_id": "3917376",
-     "player_name": "Jaylen Brown",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Hamstring Injury Management",
-     "detail": "Left Hamstring",
-     "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-     "date": "2026-12-16T22:16Z",
-     "return_date": "2026-12-17",
-     "value": 2.1,
-     "value_recent": 0.0,
-     "missed": 8
-    },
-    {
-     "player_id": "3912848",
-     "player_name": "Dean Wade",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Hamstring Injury Management",
-     "detail": "Hamstring",
-     "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-     "date": "2026-12-16T22:14Z",
-     "return_date": "2026-12-17",
-     "value": 0.95,
-     "value_recent": 0.0,
-     "missed": 8
-    },
-    {
      "player_id": "4432446",
      "player_name": "Jabari Walker",
-     "status": "Questionable",
+     "status": "Out",
      "source": "official",
      "reason": "Injury/Illness - Illness",
      "detail": "Illness",
-     "comment": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
-     "date": "2026-12-17T17:50Z",
-     "return_date": "2026-12-17",
+     "comment": "Walker (illness) is out Thursday against Dallas.",
+     "date": "2026-12-17T22:20Z",
+     "return_date": "2026-12-21",
      "value": 0.54,
      "value_recent": 0.54,
-     "missed": 0
-    },
-    {
-     "player_id": "4873090",
-     "player_name": "Labaron Philon Jr.",
-     "status": "Probable",
-     "source": "official",
-     "reason": "Injury/Illness - Illness",
-     "detail": "Illness",
-     "comment": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
-     "date": "2026-12-17T17:56Z",
-     "return_date": "2026-12-17",
-     "value": 0.37,
-     "value_recent": 0.36,
      "missed": 0
     }
    ],
@@ -26394,7 +26338,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26527,5 +26471,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-17T23:33:10+00:00"
+ "published_at_utc": "2026-12-18T00:16:01+00:00"
 }
