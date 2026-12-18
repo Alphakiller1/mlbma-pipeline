@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-17",
- "generated_at_utc": "2026-12-17T23:39:35+00:00",
+ "generated_at_utc": "2026-12-18T01:01:17+00:00",
  "data_through_utc": "2026-12-17T02:47Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910130",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "10:13 - 1st",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-18T00:00Z",
    "away": "POR",
    "home": "IND",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
    "away_color": "#e03a3e",
    "home_color": "#002d62",
-   "away_record": "15-11",
-   "home_record": "11-15",
+   "away_record": "16-11",
+   "home_record": "11-16",
    "away_split_record": "8-5",
    "home_split_record": "6-6",
-   "away_score": 6,
-   "home_score": 2,
+   "away_score": 108,
+   "home_score": 100,
    "venue": "Gainbridge Fieldhouse",
    "venue_city": "Indianapolis, IN",
    "broadcast": "BlazerVision",
@@ -8790,8 +8790,8 @@
    "id": "401910131",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "8:47 - 1st",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-18T00:00Z",
    "away": "DAL",
    "home": "PHI",
@@ -8801,12 +8801,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
    "away_color": "#0064b1",
    "home_color": "#1d428a",
-   "away_record": "15-10",
-   "home_record": "18-9",
+   "away_record": "15-11",
+   "home_record": "19-9",
    "away_split_record": "6-5",
    "home_split_record": "10-5",
-   "away_score": 7,
-   "home_score": 9,
+   "away_score": 108,
+   "home_score": 111,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia, PA",
    "broadcast": "NBA TV / KFAA-TV / MavsTV",
@@ -12815,13 +12815,13 @@
      "value": 0.83
     },
     {
-     "player_id": "4683688",
-     "player_name": "Dereck Lively II",
+     "player_id": "4593125",
+     "player_name": "Santi Aldama",
      "value": 0.62
     },
     {
-     "player_id": "4593125",
-     "player_name": "Santi Aldama",
+     "player_id": "4683688",
+     "player_name": "Dereck Lively II",
      "value": 0.62
     },
     {
@@ -16675,7 +16675,7 @@
       "player_name": "Dean Wade",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png",
-      "status": "Out",
+      "status": null,
       "mpg": 26.7,
       "ppg": 4.7,
       "height_in": 81.0,
@@ -17411,8 +17411,8 @@
    "id": "401910132",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/17 - 9:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-18T02:00Z",
    "away": "ATL",
    "home": "DEN",
@@ -17422,12 +17422,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
    "away_color": "#c8102e",
    "home_color": "#0e2240",
-   "away_record": "15-10",
-   "home_record": "14-10",
+   "away_record": "16-10",
+   "home_record": "14-11",
    "away_split_record": "9-5",
    "home_split_record": "5-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 122,
+   "home_score": 115,
    "venue": "Ball Arena",
    "venue_city": "Denver, CO",
    "broadcast": "",
@@ -21817,7 +21817,7 @@
     {
      "player_id": "4684443",
      "player_name": "Rafael Castro",
-     "status": "Doubtful",
+     "status": "Out",
      "source": "official",
      "reason": "G League - Two-Way",
      "detail": null,
@@ -26338,7 +26338,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26471,5 +26471,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-18T00:16:01+00:00"
+ "published_at_utc": "2026-12-18T05:05:46+00:00"
 }
