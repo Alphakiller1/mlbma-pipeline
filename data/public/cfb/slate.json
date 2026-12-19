@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-19T17:13:52Z",
-  "data_through_utc": "2026-12-19T17:13:52Z",
+  "generated_at_utc": "2026-12-19T19:53:10Z",
+  "data_through_utc": "2026-12-19T19:53:10Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -71039,14 +71039,14 @@
       "home_color": "#ff8200",
       "away_record": "10-2",
       "home_record": "10-2",
-      "away_score": "0",
-      "home_score": "0",
+      "away_score": "16",
+      "home_score": "17",
       "event_name": "College Football Playoff First Round Game",
       "venue": "Neyland Stadium",
       "venue_city": "Knoxville, TN",
       "roof": "Outdoor",
       "broadcast": "ABC, ESPN",
-      "weather_temp": 41,
+      "weather_temp": 44,
       "weather_cond": "Sunny",
       "away_form": {
         "rates": {
@@ -80746,7 +80746,9 @@
             "format": "int",
             "rank": 129,
             "of": 634
-          }
+          },
+          "status": "Doubtful",
+          "injury": "Shoulder"
         },
         {
           "player_id": "5294293",
@@ -82991,16 +82993,6 @@
       "home_injuries": {
         "players": [
           {
-            "player": "Endrees Farroq",
-            "position": "DB",
-            "status": "Out For Season",
-            "injury": "Knee",
-            "return": "Mar 1st",
-            "updated": "Dec 19 12:00 PM",
-            "source": "RotoWire",
-            "value": null
-          },
-          {
             "player": "J. Harmon",
             "position": "LB",
             "status": "Out",
@@ -83057,6 +83049,19 @@
             "value": null,
             "missed": 11,
             "value_basis": "negligible"
+          },
+          {
+            "player": "DeSean Bishop",
+            "position": "RB",
+            "status": "Doubtful",
+            "injury": "Shoulder",
+            "return": "Dec 19th",
+            "updated": "Dec 19 12:00 PM",
+            "source": "RotoWire",
+            "value": 1.42,
+            "missed": 1,
+            "value_basis": "priced",
+            "value_recent": 0.87
           }
         ],
         "sources": "Covers, RotoWire"
@@ -319490,6 +319495,8 @@
       "venue_city": "Birmingham, AL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
+      "weather_temp": 54,
+      "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
