@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-19",
- "generated_at_utc": "2026-12-19T17:07:03+00:00",
+ "generated_at_utc": "2026-12-19T21:20:16+00:00",
  "data_through_utc": "2026-12-19T01:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910145",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/19 - 6:00 PM EST",
+   "game_state": "live",
+   "status_detail": "8:27 - 2nd",
    "kickoff_utc": "2026-12-19T23:00Z",
    "away": "POR",
    "home": "CHA",
@@ -136,8 +136,8 @@
    "home_record": "9-17",
    "away_split_record": "9-5",
    "home_split_record": "7-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 31,
+   "home_score": 28,
    "venue": "Spectrum Center",
    "venue_city": "Charlotte, NC",
    "broadcast": "NBA League Pass / KUNP 16 / BlazerVision",
@@ -4330,20 +4330,6 @@
      "value": 0.13,
      "value_recent": 0.07,
      "missed": 1
-    },
-    {
-     "player_id": "3995",
-     "player_name": "Jrue Holiday",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Shoulder Strain",
-     "detail": "Left Shoulder Strain",
-     "comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-     "date": "2026-12-18T22:04Z",
-     "return_date": "2026-12-19",
-     "value": 1.49,
-     "value_recent": 1.28,
-     "missed": 5
     }
    ],
    "home_form": {
@@ -8605,18 +8591,56 @@
      "value": 0.42
     },
     {
+     "player_id": "5239590",
+     "player_name": "Liam McNeeley",
+     "value": 0.29
+    },
+    {
      "player_id": "5061575",
      "player_name": "Kon Knueppel",
+     "value": 0.19
+    },
+    {
+     "player_id": "4701225",
+     "player_name": "PJ Hall",
      "value": 0.19
     }
    ],
    "home_injuries": [
     {
+     "player_id": "5281370",
+     "player_name": "Hannes Steinbach",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.42,
+     "value_recent": 0.0,
+     "missed": 8
+    },
+    {
+     "player_id": "5239590",
+     "player_name": "Liam McNeeley",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.29,
+     "value_recent": 0.0,
+     "missed": 10
+    },
+    {
      "player_id": "5061575",
      "player_name": "Kon Knueppel",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Hamstring Strain",
      "detail": "Left Hamstring Strain",
      "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
      "date": "2026-12-10T22:44Z",
@@ -8626,18 +8650,42 @@
      "missed": 17
     },
     {
-     "player_id": "4433287",
-     "player_name": "Brandon Miller",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
-     "detail": "Head",
-     "comment": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
-     "date": "2026-12-19T02:50Z",
-     "return_date": "2026-12-19",
-     "value": 1.5,
-     "value_recent": 1.5,
-     "missed": 0
+     "player_id": "4701225",
+     "player_name": "PJ Hall",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.19,
+     "value_recent": 0.0,
+     "missed": 20
+    },
+    {
+     "player_id": "5176517",
+     "player_name": "Michael Ajayi",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": null
+    },
+    {
+     "player_id": "4684269",
+     "player_name": "Kylan Boswell",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": null
     }
    ],
    "away_x_factor": {
@@ -12904,8 +12952,8 @@
      "player_id": "4432573",
      "player_name": "Paolo Banchero",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right High Ankle Sprain",
      "detail": "Right Ankle Sprain",
      "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
      "date": "2026-12-15T22:33Z",
@@ -12918,8 +12966,8 @@
      "player_id": "4566434",
      "player_name": "Franz Wagner",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle Sprain",
      "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
      "date": "2026-12-13T21:38Z",
@@ -12932,8 +12980,8 @@
      "player_id": "5214637",
      "player_name": "Noah Penda",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Partially torn hamstring",
      "detail": "Right Hamstring Strain",
      "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
      "date": "2026-12-15T22:37Z",
@@ -12946,8 +12994,8 @@
      "player_id": "4065654",
      "player_name": "Jonathan Isaac",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Knee Injury Management",
      "detail": "Left Knee Not Specified",
      "comment": "Isaac (knee) won't play Wednesday versus the Cavs.",
      "date": "2026-12-15T22:34Z",
@@ -12960,8 +13008,8 @@
      "player_id": "5107251",
      "player_name": "Izaiyah Nelson",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle injury recovery",
      "detail": "Left Ankle Surgery",
      "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
      "date": "2026-12-11T04:48Z",
@@ -12971,12 +13019,12 @@
     {
      "player_id": "4277847",
      "player_name": "Wendell Carter Jr.",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle Sprain",
-     "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
-     "date": "2026-12-19T04:55Z",
+     "comment": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
+     "date": "2026-12-19T18:22Z",
      "return_date": "2026-12-19",
      "value": 1.42,
      "value_recent": 1.45,
@@ -17344,7 +17392,7 @@
      "player_name": "Aaron Wiggins",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Achilles Tendinitis",
+     "reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
      "detail": "Left Achilles Tendinitis",
      "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
      "date": "2026-12-18T22:07Z",
@@ -17382,7 +17430,7 @@
     {
      "player_id": "4684443",
      "player_name": "Rafael Castro",
-     "status": "Questionable",
+     "status": "Out",
      "source": "official",
      "reason": "G League - Two-Way",
      "detail": null,
@@ -20185,7 +20233,7 @@
       "player_name": "Josh Giddey",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 28.7,
       "ppg": 10.8,
       "height_in": 80.0,
@@ -20563,7 +20611,7 @@
       "player_name": "Jalen Smith",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 25.5,
       "ppg": 12.8,
       "height_in": 81.0,
@@ -20756,7 +20804,7 @@
       "player_name": "Tre Jones",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 20.3,
       "ppg": 12.1,
       "height_in": 73.0,
@@ -20949,7 +20997,7 @@
       "player_name": "Norman Powell",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 29.4,
       "ppg": 21.0,
       "height_in": 76.0,
@@ -21335,7 +21383,7 @@
       "player_name": "Patrick Williams",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 19.9,
       "ppg": 6.4,
       "height_in": 79.0,
@@ -21830,9 +21878,24 @@
      "value": 0.56
     },
     {
+     "player_id": "4898010",
+     "player_name": "Jaylin Sellers",
+     "value": 0.47
+    },
+    {
      "player_id": "4066650",
      "player_name": "Zach Collins",
      "value": 0.46
+    },
+    {
+     "player_id": "5105555",
+     "player_name": "Tobe Awaka",
+     "value": 0.38
+    },
+    {
+     "player_id": "4397689",
+     "player_name": "Drew Peterson",
+     "value": 0.17
     }
    ],
    "away_injuries": [
@@ -21840,8 +21903,8 @@
      "player_id": "5095151",
      "player_name": "Caleb Wilson",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Metacarpal Fracture",
      "detail": "Right Hand",
      "comment": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
      "date": "2026-12-16T22:07Z",
@@ -21851,18 +21914,130 @@
      "missed": 17
     },
     {
+     "player_id": "4898010",
+     "player_name": "Jaylin Sellers",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.47,
+     "value_recent": 0.0,
+     "missed": 5
+    },
+    {
+     "player_id": "5105555",
+     "player_name": "Tobe Awaka",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.38,
+     "value_recent": 0.0,
+     "missed": 20
+    },
+    {
+     "player_id": "4397689",
+     "player_name": "Drew Peterson",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.17,
+     "value_recent": 0.0,
+     "missed": 1
+    },
+    {
+     "player_id": "4397189",
+     "player_name": "Jalen Smith",
+     "status": "Doubtful",
+     "source": "official",
+     "reason": "Injury/Illness - Left Calf Tightness / Soreness",
+     "detail": "Left Calf Soreness",
+     "comment": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
+     "date": "2026-12-19T19:43Z",
+     "return_date": "2026-12-19",
+     "value": 1.14,
+     "value_recent": 1.12,
+     "missed": 0
+    },
+    {
+     "player_id": "2595516",
+     "player_name": "Norman Powell",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+     "date": "2026-12-19T19:47Z",
+     "return_date": "2026-12-19",
+     "value": 1.56,
+     "value_recent": 1.47,
+     "missed": 0
+    },
+    {
+     "player_id": "4395626",
+     "player_name": "Tre Jones",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Jones is questionable for Saturday's game against Dallas due to an illness.",
+     "date": "2026-12-19T19:40Z",
+     "return_date": "2026-12-19",
+     "value": 1.26,
+     "value_recent": 1.26,
+     "missed": 0
+    },
+    {
      "player_id": "5242496",
      "player_name": "Noa Essengue",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
-     "detail": "Neck",
-     "comment": "Essengue (neck) is out for Friday's game against the Spurs.",
-     "date": "2026-12-19T04:59Z",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Pelvic Contusion",
+     "detail": "Left Pelvis Bruise",
+     "comment": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
+     "date": "2026-12-19T19:36Z",
      "return_date": "2026-12-19",
      "value": 0.56,
      "value_recent": 0.6,
      "missed": 1
+    },
+    {
+     "player_id": "4871145",
+     "player_name": "Josh Giddey",
+     "status": "Probable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+     "detail": "Left Shoulder Soreness",
+     "comment": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
+     "date": "2026-12-19T19:36Z",
+     "return_date": "2026-12-19",
+     "value": 1.63,
+     "value_recent": 1.53,
+     "missed": 0
+    },
+    {
+     "player_id": "4431687",
+     "player_name": "Patrick Williams",
+     "status": "Probable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Strain",
+     "detail": "Right Hamstring Strain",
+     "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+     "date": "2026-12-19T19:44Z",
+     "return_date": "2026-12-19",
+     "value": 0.68,
+     "value_recent": 0.68,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -25894,6 +26069,11 @@
      "value": 0.42
     },
     {
+     "player_id": "5106040",
+     "player_name": "Tobi Lawal",
+     "value": 0.15
+    },
+    {
      "player_id": "5105806",
      "player_name": "Jett Howard",
      "value": 0.12
@@ -25959,28 +26139,42 @@
     {
      "player_id": "5148538",
      "player_name": "Tarik Biberovic",
-     "status": "Doubtful",
+     "status": "Out",
      "source": "official",
      "reason": "Injury/Illness - Right Heel Bursitis",
      "detail": "Right Heel Inflammation",
-     "comment": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
-     "date": "2026-12-18T22:58Z",
-     "return_date": "2026-12-19",
+     "comment": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+     "date": "2026-12-19T19:25Z",
+     "return_date": "2026-12-22",
      "value": null
     },
     {
      "player_id": "5279129",
      "player_name": "Sergio de Larrea",
-     "status": "Questionable",
+     "status": "Doubtful",
      "source": "official",
      "reason": "Injury/Illness - Right Knee Sprain",
      "detail": "Right Knee Strain",
-     "comment": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
-     "date": "2026-12-18T23:00Z",
+     "comment": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
+     "date": "2026-12-19T19:30Z",
      "return_date": "2026-12-19",
      "value": 0.42,
      "value_recent": 0.0,
      "missed": 22
+    },
+    {
+     "player_id": "5106040",
+     "player_name": "Tobi Lawal",
+     "status": "Doubtful",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.15,
+     "value_recent": 0.0,
+     "missed": 12
     }
    ],
    "away_x_factor": {
@@ -28524,7 +28718,7 @@
       "player_name": "Luka Doncic",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
-      "status": null,
+      "status": "Out",
       "mpg": 36.4,
       "ppg": 36.4,
       "height_in": 80.0,
@@ -30351,15 +30545,29 @@
    ],
    "away_injuries": [
     {
+     "player_id": "3945274",
+     "player_name": "Luka Doncic",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Calf Contusion",
+     "detail": "Right Calf Bruise",
+     "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+     "date": "2026-12-19T20:10Z",
+     "return_date": "2026-12-21",
+     "value": 3.12,
+     "value_recent": 3.46,
+     "missed": 0
+    },
+    {
      "player_id": "4683774",
      "player_name": "Bronny James",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
      "detail": "Illness",
-     "comment": "James (illness) is listed as out for Friday's game in Minnesota.",
-     "date": "2026-12-17T23:06Z",
-     "return_date": "2026-12-19",
+     "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+     "date": "2026-12-19T20:13Z",
+     "return_date": "2026-12-21",
      "value": 0.08,
      "value_recent": 0.0,
      "missed": 11
@@ -30367,15 +30575,29 @@
     {
      "player_id": "3907498",
      "player_name": "Matisse Thybulle",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
      "detail": "Right Knee Bruise",
-     "comment": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes.",
-     "date": "2026-12-19T02:23Z",
+     "comment": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
+     "date": "2026-12-19T20:14Z",
      "return_date": "2026-12-19",
      "value": 0.82,
      "value_recent": 0.82,
+     "missed": 0
+    },
+    {
+     "player_id": "5060631",
+     "player_name": "Adou Thiero",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Orbital Contusion",
+     "detail": "Face",
+     "comment": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
+     "date": "2026-12-19T20:17Z",
+     "return_date": "2026-12-19",
+     "value": 0.31,
+     "value_recent": 0.36,
      "missed": 0
     }
    ],
@@ -33291,7 +33513,7 @@
       "player_name": "Derrick Jones Jr.",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 27.8,
       "ppg": 10.8,
       "height_in": 78.0,
@@ -33484,7 +33706,7 @@
       "player_name": "Rui Hachimura",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 29.7,
       "ppg": 14.0,
       "height_in": 80.0,
@@ -33870,7 +34092,7 @@
       "player_name": "Kris Dunn",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 23.8,
       "ppg": 6.1,
       "height_in": 75.0,
@@ -34634,9 +34856,19 @@
      "value": 0.48
     },
     {
+     "player_id": "4565698",
+     "player_name": "Bryce Hopkins",
+     "value": 0.46
+    },
+    {
      "player_id": "5105592",
      "player_name": "Cam Whitmore",
      "value": 0.32
+    },
+    {
+     "player_id": "4433607",
+     "player_name": "DaRon Holmes II",
+     "value": 0.09
     }
    ],
    "home_injuries": [
@@ -34655,6 +34887,20 @@
      "missed": 0
     },
     {
+     "player_id": "4565698",
+     "player_name": "Bryce Hopkins",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.46,
+     "value_recent": 0.0,
+     "missed": 6
+    },
+    {
      "player_id": "5105592",
      "player_name": "Cam Whitmore",
      "status": "Out",
@@ -34669,46 +34915,18 @@
      "missed": 6
     },
     {
-     "player_id": "4066648",
-     "player_name": "Rui Hachimura",
-     "status": "Questionable",
+     "player_id": "4433607",
+     "player_name": "DaRon Holmes II",
+     "status": "Out",
      "source": "official",
-     "reason": "Trade Pending",
-     "detail": "Not Injury Related",
-     "comment": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-     "date": "2026-12-19T00:25Z",
-     "return_date": "2026-12-19",
-     "value": 1.52,
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.09,
      "value_recent": 0.0,
-     "missed": null
-    },
-    {
-     "player_id": "3936099",
-     "player_name": "Derrick Jones Jr.",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Trade Pending",
-     "detail": "Not Injury Related",
-     "comment": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-     "date": "2026-12-19T00:29Z",
-     "return_date": "2026-12-19",
-     "value": 1.25,
-     "value_recent": 0.0,
-     "missed": null
-    },
-    {
-     "player_id": "2991139",
-     "player_name": "Kris Dunn",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Trade Pending",
-     "detail": "Not Injury Related",
-     "comment": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-     "date": "2026-12-19T00:12Z",
-     "return_date": "2026-12-19",
-     "value": 0.76,
-     "value_recent": 0.0,
-     "missed": null
+     "missed": 6
     }
    ],
    "away_x_factor": {
@@ -34885,7 +35103,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_00PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -35018,5 +35236,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-19T21:10:31+00:00"
+ "published_at_utc": "2026-12-19T23:45:22+00:00"
 }
