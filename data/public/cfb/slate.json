@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-19T14:19:19Z",
-  "data_through_utc": "2026-12-19T14:19:19Z",
+  "generated_at_utc": "2026-12-19T17:13:52Z",
+  "data_through_utc": "2026-12-19T17:13:52Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -71025,7 +71025,7 @@
       "id": "IOWA@TENN",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "live",
       "kickoff_utc": "2026-12-19T17:00Z",
       "away": "IOWA",
       "home": "TENN",
@@ -71046,8 +71046,8 @@
       "venue_city": "Knoxville, TN",
       "roof": "Outdoor",
       "broadcast": "ABC, ESPN",
-      "weather_temp": 40,
-      "weather_cond": "Mostly sunny",
+      "weather_temp": 41,
+      "weather_cond": "Sunny",
       "away_form": {
         "rates": {
           "off_ppg": {
@@ -82991,6 +82991,16 @@
       "home_injuries": {
         "players": [
           {
+            "player": "Endrees Farroq",
+            "position": "DB",
+            "status": "Out For Season",
+            "injury": "Knee",
+            "return": "Mar 1st",
+            "updated": "Dec 19 12:00 PM",
+            "source": "RotoWire",
+            "value": null
+          },
+          {
             "player": "J. Harmon",
             "position": "LB",
             "status": "Out",
@@ -83047,19 +83057,6 @@
             "value": null,
             "missed": 11,
             "value_basis": "negligible"
-          },
-          {
-            "player": "Justin Baker",
-            "position": "RB",
-            "status": "Questionable",
-            "injury": "Undisclosed",
-            "return": "Dec 19th",
-            "updated": "Dec 19 12:00 PM",
-            "source": "RotoWire",
-            "value": 0.29,
-            "missed": 0,
-            "value_basis": "priced",
-            "value_recent": 0.22
           }
         ],
         "sources": "Covers, RotoWire"
@@ -94936,7 +94933,7 @@
       "venue_city": "Miami Gardens, FL",
       "roof": "Outdoor",
       "broadcast": "TNT",
-      "weather_temp": 64,
+      "weather_temp": 65,
       "weather_cond": "Mostly clear",
       "away_form": {
         "rates": {
@@ -106865,7 +106862,7 @@
       "venue_city": "Conway, SC",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 53,
+      "weather_temp": 52,
       "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
@@ -118508,7 +118505,7 @@
       "venue_city": "Boise, ID",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 39,
+      "weather_temp": 38,
       "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
@@ -153393,8 +153390,8 @@
       "venue_city": "Shreveport, LA",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 62,
-      "weather_cond": "Mostly cloudy",
+      "weather_temp": 64,
+      "weather_cond": "Thunderstorms",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -165305,7 +165302,7 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "ESPN",
-      "weather_temp": 72,
+      "weather_temp": 71,
       "weather_cond": "Cloudy",
       "neutral": true,
       "away_form": {
@@ -176859,8 +176856,8 @@
       "venue_city": "Fort Worth, TX",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 46,
-      "weather_cond": "Mostly cloudy",
+      "weather_temp": 48,
+      "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -200095,7 +200092,7 @@
       "surface": "Indoor",
       "broadcast": "ESPN",
       "weather_temp": 48,
-      "weather_cond": "Mostly cloudy",
+      "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -224578,8 +224575,8 @@
       "venue_city": "Honolulu, HI",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 81,
-      "weather_cond": "Partly sunny",
+      "weather_temp": 82,
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -436144,7 +436141,7 @@
       "away_conference": "Big 12",
       "home_conference": "SEC",
       "away_logo": "https://cdn.collegefootballdata.com/logos/500/252.png",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+      "home_logo": "https://cdn.collegefootballdata.com/logos/500/61.png",
       "away_color": "#003da5",
       "home_color": "#ba0c2f",
       "away_record": "11-2",
