@@ -15,8 +15,10 @@ through this before/after each significant change.
 - **Functions:** `functions/` → `/api/*` (copied with the rsync).
 - Auto-deploys on every push to `master` via `cloudflare-deploy.yml`.
 
-The separate `mlbma-pipeline` Pages project builds Functions with Wrangler
-3.114.17. Check changes to shared imports with both
+The separate `mlbma-pipeline` Pages project serves `dashboard` and builds
+Functions with Wrangler 3.114.17. Keep its build command set to
+`npm ci --ignore-scripts --no-audit --no-fund` so the NBA injury feed's
+`unpdf` dependency is installed before bundling. Check shared imports with both
 `npx --yes wrangler@3.114.17 pages functions build` and
 `npx --yes wrangler@4.40.0 pages functions build`. The NFL practice feed
 uses a CommonJS adapter so both bundlers and Node can load the same JSON
