@@ -1,4 +1,4 @@
-import clubs from './nfl_clubs.json' with { type: 'json' };
+import clubs from './nfl_clubs.cjs';
 
 const names = Object.fromEntries(Object.entries(clubs).map(([code, row]) => [row[0], code]));
 const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
