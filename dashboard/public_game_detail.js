@@ -48,7 +48,8 @@
       return '<img class="' + esc(cls) + '" src="' + esc(src) + '" width="' + size +
         '" height="' + size + '" alt="' + esc(name) + ' logo" loading="lazy" decoding="async">';
     }
-    if (sport === 'cbb') return '<span class="ca-team-logo-placeholder" aria-hidden="true"></span>';
+    if (sport === 'cbb') return '<span class="ca-team-logo-placeholder" aria-hidden="true">' +
+      ico('landmark', 'ca-phone-only', 28) + '</span>';
     return global.ChaseMatchupCard.logoHtml(sport, game[side], game[side + '_name'], size, cls);
   }
 
@@ -10334,7 +10335,9 @@ function seasonToggle(game) {
     var rows=players.map(function(p){return [esc(String(p.Name||'').replace(/\s*\(\d+\).*$/,'')),cbbNumber(p.G,0),cbbNumber(p.Min_pct,0),recentCell(p)].concat(['Pts','Reb','Ast','TS'].map(function(k){
       if(p[k]==null)return cbbMissing(k==='TS'?'No attempts':'Not reported');
       // ESPN box lines publish TS only when the player shot (no FGA/FTA keys).
-      var qualified=(p.G||0)>0&&(k!=='TS'||(p.FGA||0)+(p.FTA||0)>0||(p.FGA==null&&p.TS!=null));
+      // Match grade_baselines in pipeline/cbb_public/export.py. A reserve
+      // can share a qualified player's value without belonging to that pool.
+      var qualified=(p.G||0)>0&&(p.Min_pct||0)>=10&&(k!=='TS'||(p.FGA||0)+(p.FTA||0)>0||(p.FGA==null&&p.TS!=null));
       var text=cbbNumber(p[k])+(k==='TS'?'%':'');
       return qualified?cbbMetric(game,p[k],text,k,true,'player'):text;
     }));});
@@ -11272,9 +11275,9 @@ function seasonToggle(game) {
     var rows = [];
     function stat(label, direction, read) {
       var values = sides.map(read);
-      if (values.some(Boolean)) rows.push('<tr><th scope="row">' + esc(label) +
-        (direction ? '<small>' + esc(direction) + '</small>' : '') + '</th>' +
-        values.map(function (entry) { return cfbCell(entry); }).join('') + '</tr>');
+      // Mirror the two teams above, with a single shared label between values.
+      if (values.some(Boolean)) rows.push('<tr>' + cfbCell(values[0]) + '<th scope="row">' + esc(label) +
+        (direction ? '<small>' + esc(direction) + '</small>' : '') + '</th>' + cfbCell(values[1]) + '</tr>');
     }
     function cfbStat(key, side) { return cfbTeamMetric(cfbRates(game, side)[key], pool); }
     function nflStat(key, side, format) {
@@ -11327,8 +11330,9 @@ function seasonToggle(game) {
       });
     }
     return '<header><h2>Matchup Snapshot</h2><span>' + esc(pool) + '</span></header>' +
-      (rows.length ? '<table class="ca-phone-snapshot__table"><thead><tr><th scope="col">Stat</th>' +
-        sides.map(function (side) { return '<th scope="col">' + esc(deskName(sport, game, side)) + '</th>'; }).join('') +
+      (rows.length ? '<table class="ca-phone-snapshot__table"><thead><tr>' +
+        '<th scope="col">' + esc(deskName(sport, game, 'away')) + '</th><th scope="col">Stat</th>' +
+        '<th scope="col">' + esc(deskName(sport, game, 'home')) + '</th>' +
         '</tr></thead><tbody>' + rows.join('') + '</tbody></table>' : pending('Team comparisons are loading or unavailable.'));
   }
 

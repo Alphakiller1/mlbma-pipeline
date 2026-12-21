@@ -13,9 +13,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STAMP = (ROOT / "design" / "DESIGN_LAYER_VERSION").read_text(encoding="utf-8").strip()
 CFB_REVISION = "cfb-week-rollover"
-MOBILE_REVISION = "mobile-matchups-1"
+MOBILE_REVISION = "mobile-matchups-3"
 WEATHER_REVISION = "weather-tempo-20261204"
 NAV = (ROOT / "dashboard" / "chase_nav.html").read_text(encoding="utf-8").strip()
+CBB_CHART_LINK = ('<a class="ca-cbb-tool-link" href="/cbb/shot-charts.html"><span>Compare team shot charts</span>'
+                  '<span class="ca-phone-only">Shot charts</span> →</a>')
 PUBLIC_SPORTS = ("nfl", "cfb", "nba", "cbb")
 PARKED_SPORTS = ("wnba",)
 SPORTS = {
@@ -181,7 +183,7 @@ def page(sport: str, *, kind: str = "index") -> str:
       </div>
       <div class="ca-public-page__controls" data-desk-toolbar-host></div>
 {more_html}
-{'<a class="ca-cbb-tool-link" href="/cbb/shot-charts.html">Compare team shot charts →</a>' if sport == "cbb" else ""}
+{CBB_CHART_LINK if sport == "cbb" else ""}
     </header>
     <div class="ca-public-page__content"><div id="slate" class="ca-async" data-state="loading">Loading {sport.upper()} slate…</div></div>
   </main>
@@ -236,6 +238,10 @@ def matchup_page(sport: str) -> str:
                        "nfl": "nfl-live-availability", "cbb": "cbb-tempo-ranks-20261204"}.get(sport, "active-desk-audit")
     postseason_assets = "&amp;postseason=20261215&amp;model=postseason-union-1" if sport == "cfb" else ""
     detail_assets = f"{STAMP}&amp;rev={detail_revision}&amp;mobile={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}" + postseason_assets
+    detail_css = detail_js = detail_assets
+    if sport == "cbb":
+        detail_css = detail_assets.replace(detail_revision, "cbb-tempo-cleanup-20261214")
+        detail_js = detail_assets.replace(detail_revision, "cbb-quadrant-records-20261214")
     card_assets = f"{STAMP}&amp;rev={MOBILE_REVISION}&amp;wx={WEATHER_REVISION}" if sport in PUBLIC_SPORTS else f"{STAMP}&amp;wx={WEATHER_REVISION}"
     card_assets += postseason_assets
     adapter_assets = detail_assets if sport in {"nba", "cbb", "cfb"} else STAMP
@@ -255,7 +261,7 @@ def matchup_page(sport: str) -> str:
   <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/chase_nav.css?v={STAMP}">
-  <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v={detail_assets}">
+  <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v={detail_css}">
   <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
 </head>
 <body data-mode="evidence" data-sport="{sport}" data-ca-product="research">
@@ -276,7 +282,7 @@ def matchup_page(sport: str) -> str:
   <script src="/dashboard/chase_nav.js?v={STAMP}"></script>
   <script src="/dashboard/chase_shell.js?v={STAMP}"></script>
 {cbb_runtime}
-  <script src="/dashboard/public_game_detail.js?v={detail_assets}"></script>
+  <script src="/dashboard/public_game_detail.js?v={detail_js}"></script>
   <script>
     window.CHASE_SPORT_PAGE = {spec['global']};
     if (window.ChaseShell) ChaseShell.mount({{ sport: {json.dumps(sport)}, mode: 'evidence', surface: 'matchup', search: false, context: false }});
@@ -294,7 +300,7 @@ def shot_charts_page() -> str:
     html = html.replace("CBB — Chase Analytics", "CBB Shot Charts — Chase Analytics").replace(">CBB Matchups</h1>", ">CBB Shot Charts</h1>")
     html = html.replace(SPORTS["cbb"]["lede"], "Shooting By Zone, With Exact Makes, Attempts And The Same-Season D-I Baseline.")
     html = re.sub(r'<div class="ca-public-page__controls" data-desk-toolbar-host></div>', '', html)
-    html = html.replace('<a class="ca-cbb-tool-link" href="/cbb/shot-charts.html">Compare team shot charts →</a>', '<a class="ca-cbb-tool-link" href="/cbb/">← Back to matchup analysis</a>')
+    html = html.replace(CBB_CHART_LINK, '<a class="ca-cbb-tool-link" href="/cbb/">← Back to matchup analysis</a>')
     html = html.replace('<div id="slate" class="ca-async" data-state="loading">Loading CBB slate…</div>', '<div class="ca-cbb-controls" id="cbbChartControls"></div><p class="ca-cbb-note" id="cbbChartStatus" role="status">Loading team evidence…</p><div class="ca-slate-grid" id="cbbShotMatrix" aria-busy="true"></div>')
     start = html.index('  <script>\n  window.CHASE_SPORT_PAGE')
     end = html.index('  </script>', start) + len('  </script>')

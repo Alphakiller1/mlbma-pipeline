@@ -9,9 +9,28 @@ existing links. Directional comparisons show one offense and the defense
 it faces. Long tables start with a preview and keep the first column in view
 as the reader scrolls. CBB shot controls sit above the court.
 
-Mobile slate cards put Analyze Matchup ahead of expanded details. Sport
-boards have an in-place Completed view. Model Center’s prop dialog has a
-player picker for the selected matchup.
+At 719px and below, the home and league boards reuse the header sport
+links and search field. Search remains visible while scrolling. On a game
+card, tapping either team opens the report. Preview expands the existing
+evidence, including indoor conditions. Outdoor weather stays on the card.
+The league board keeps the date controls where available, the Upcoming and
+Completed views, and the filtered game count.
+
+The phone overview puts the time above the two teams. Snapshot values follow
+that same left/right order with the stat name in the center. The More tab
+groups links into two columns. Shot charts get a full-width court and team
+picker. Model Center stacks the projected scores on two team rows and keeps
+the game-specific player picker in the prop dialog.
+
+Injury reports give the player name the full row when the status badge
+needs a second line. Wide player tables keep the names visible while the
+stats scroll. The public runtime diagnostic switches between both NFL teams
+and checks individual words in names and designations for breaks. A page
+can fit the viewport even when a player name stacks one letter per line.
+
+Run the public runtime diagnostic and the strict mobile overflow audit at
+360px, 375px and 390px against the local Pages worker, as in pages.yml.
+Check search, Preview and both team rows with a populated slate.
 
 The Cloudflare build generates CFB game summaries and detail payloads from
 the published slate. Phone matchup pages request the details when readers
