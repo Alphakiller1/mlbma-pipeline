@@ -340,6 +340,20 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                   metrics["crestDensity"] > 0, str(metrics))
             check(f"{width}px full team names present", metrics["namedTeams"] >= 2, str(metrics))
             check(f"{width}px no bare abbreviation identity", metrics["bareAbbr"] == 0, str(metrics))
+            if width < 720:
+                check(f"{width}px phone shows all sports and search",
+                      page.locator(".chase-sport-tab:visible").count() == 4
+                      and page.locator("#chaseNavSearch").is_visible())
+                # A visible arrow alone is not enough. Both team rows should
+                # open the report, and Preview must be a separate tap target.
+                targets = page.locator("#openingCbbSlate .ca-matchup-card").evaluate_all("""cards => cards.every(card => {
+                  const link = card.querySelector('.ca-matchup-card__detail-link').getBoundingClientRect();
+                  const teams = card.querySelector('.ca-matchup-card__teams').getBoundingClientRect();
+                  const preview = card.querySelector('[data-expand-matchup]').getBoundingClientRect();
+                  return link.width >= teams.width && link.top <= teams.top && link.bottom >= teams.bottom
+                    && preview.bottom <= link.top && preview.height >= 44;
+                })""")
+                check(f"{width}px phone separates team link and Preview", targets)
             if width >= 1024:
                 # design/GPT_IMAGE_PROMPTS_CHASE_DESK.md fixes the collapsed card at
                 # 272-350px with three compact factual cells. This is the style

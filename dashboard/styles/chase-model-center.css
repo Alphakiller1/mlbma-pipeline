@@ -687,12 +687,6 @@ body[data-ca-product="research"]:has(#mcBoard) {
   font-variant-numeric: tabular-nums;
 }
 
-@media (max-width: 520px) {
-  .mc-toolbar .mc-props-button { width: 100%; }
-  .mc-sports { width: 100%; }
-  .mc-sports a { flex: 1; }
-}
-
 /* —— Player prop projections —— */
 body:has(.mc-props-dialog[open]) { overflow: hidden; }
 
@@ -863,3 +857,34 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
 .mc-game__actions .mc-cbb-research { justify-content: space-between; width: 100%; }
 
 #mcPropsTitle { scroll-margin-top: calc(var(--shell-header-h) + var(--space-4)); }
+
+/* Phone boards use the same full-width team rows as the research slate.
+   Score, market scale and prop entry points stay with the game they describe. */
+@media (max-width: 719px) {
+  .mc-page.ca-shell-main { padding: var(--space-3); }
+  .mc-page .ca-public-page__head { margin-bottom: var(--space-2); }
+  .mc-page .ca-public-page__title { font-size: var(--type-24); }
+  .mc-page .ca-public-page__lede { display: none; }
+  .mc-toolbar { gap: var(--space-2); margin-bottom: var(--space-3); border: 0; }
+  .mc-sports { width: 100%; background: var(--surface-panel); border-radius: var(--radius-sm); }
+  .mc-sports a { flex: 1; padding-inline: 0; border-radius: var(--radius-sm); }
+  .mc-sports a[aria-current="page"] { color: var(--accent-text); box-shadow: inset 0 0 0 1px var(--accent-strong); }
+  .mc-toolbar .mc-props-button { width: 100%; }
+  .mc-board { gap: var(--space-3); }
+  .mc-board__title { font-size: var(--type-20); }
+  .mc-board__head { column-gap: var(--space-2); }
+  .mc-board__status { gap: var(--space-1); }
+  .mc-grid { grid-template-columns: minmax(0, 1fr); }
+  .mc-game { padding: var(--space-3); gap: var(--space-2); border-color: var(--border-default); }
+  .mc-game__visuals, .mc-score { gap: var(--space-2); }
+  .mc-score__match { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
+  .mc-score__match .mc-score__side { flex-direction: row; align-items: center; text-align: start; }
+  .mc-score__match .mc-score__side .mc-chip { flex-direction: row; background: none; }
+  .mc-score__match .mc-chip__code { font-size: var(--type-16); }
+  .mc-score__match strong { font-size: var(--type-28); }
+  .mc-score__divider { display: none; }
+  .mc-line { gap: var(--space-1); padding-inline: var(--space-4); }
+  .mc-gauge { gap: var(--space-1); }
+  .mc-game__actions .mc-props-button { gap: var(--space-1); flex-wrap: wrap; }
+  .mc-props__pick select { font-size: var(--type-16); }
+}

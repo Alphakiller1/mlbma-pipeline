@@ -152,8 +152,12 @@
     return bits.join(' · ');
   }
 
+  function indoors(game) {
+    return game.weather_kind === 'indoor' || /^(indoor|dome|closed)/i.test(game.roof || '');
+  }
+
   function conditions(game) {
-    if (game.weather_kind === 'indoor' || /^(indoor|dome|closed)/i.test(game.roof || '')) return 'Indoors · Weather Not A Factor';
+    if (indoors(game)) return 'Indoors · Weather Not A Factor';
     var bits = [game.weather_temp != null && game.weather_temp !== '' ? game.weather_temp + '°F' : '',
       game.weather_cond, game.weather_wind,
       game.weather_precip_pct != null && game.weather_precip_pct !== '' ? game.weather_precip_pct + '% precip' : ''].filter(Boolean);
@@ -249,7 +253,7 @@
         (nbaLogo
           ? '<img class="ca-matchup-logo" src="' + esc(nbaLogo) + '" width="44" height="44" alt="' + esc(nbaName) +
             ' logo" loading="lazy" decoding="async">'
-          : '<span class="ca-team-logo-placeholder" aria-hidden="true"></span>') +
+          : '<span class="ca-team-logo-placeholder" aria-hidden="true">' + ico('landmark', 'ca-phone-only', 20) + '</span>') +
         '<div class="ca-matchup-card__club-copy">' +
         '<span class="ca-matchup-card__name">' + esc(nbaName) + '</span>' +
         (nbaRecord ? '<span class="ca-matchup-card__record">' + esc(nbaRecord) + '</span>' : '') +
@@ -779,6 +783,8 @@
   function cardHtml(sport, game) {
     var id = 'matchup-' + String(game.id || '').replace(/[^a-z0-9_-]/gi, '-');
     var panelId = id + '-details';
+    var matchup = teamName(sport, game.away, game.away_name) + (game.neutral ? ' vs ' : ' at ') +
+      teamName(sport, game.home, game.home_name);
     var state = gameStateLabel(game.game_state);
     var statusLine;
     if (sport === 'mlb') {
@@ -813,8 +819,9 @@
       '<span class="ca-status-chip ' + state.tone + '">' + state.label + '</span></div>' +
       '<header class="ca-matchup-card__head"><span class="ca-matchup-card__kick">' +
       ico('clock', 'ca-matchup-card__ico') + kickoff(game) + '</span>' +
-      (!/^(live|final)$/.test(String(game.game_state || '')) ? '<span class="ca-phone-only ca-status-chip ' + state.tone + '">' + state.label + '</span>' : '') +
-      (hasWx ? '<span class="ca-matchup-card__wx">' + wxIco(game.weather_cond || wxText) + esc(wxText) + '</span>' : '') +
+      (state.label === 'Scheduled' || (/^(Live|Final)$/.test(state.label) && game.away_score != null && game.home_score != null)
+        ? '' : '<span class="ca-phone-only ca-status-chip ' + state.tone + '">' + state.label + '</span>') +
+      (hasWx ? '<span class="ca-matchup-card__wx"' + (indoors(game) ? ' data-indoor' : '') + '>' + wxIco(game.weather_cond || wxText) + esc(wxText) + '</span>' : '') +
       '</header>' +
       '<div class="ca-matchup-card__teams">' + teamBlock(sport, game, 'away') +
       '<span class="ca-matchup-card__versus" aria-hidden="true">At</span>' + teamBlock(sport, game, 'home') + '</div>' +
@@ -825,9 +832,10 @@
       expandedHtml(sport, game, panelId) +
       '<footer class="ca-matchup-card__actions">' +
       '<button type="button" class="ca-matchup-card__expand-btn" data-expand-matchup aria-expanded="false" aria-controls="' +
-      esc(panelId) + '"><span>Expand Matchup</span><span aria-hidden="true">+</span></button>' +
+      esc(panelId) + '"><span>Expand Matchup</span>' +
+      '<span class="ca-phone-only">Preview</span><span aria-hidden="true">+</span></button>' +
       '<a class="ca-matchup-card__detail-link" href="' + esc(fullMatchupUrl(sport, game)) + '"><span class="ca-matchup-card__detail-full">Full Matchup Analysis</span>' +
-      '<span class="ca-phone-only ca-matchup-card__detail-short">Analyze Matchup</span> <span aria-hidden="true">→</span></a>' +
+      '<span class="ca-phone-only ca-matchup-card__detail-short">Analyze Matchup: ' + esc(matchup) + '</span> <span aria-hidden="true">→</span></a>' +
       '</footer></article>';
   }
 
@@ -1393,9 +1401,11 @@
 
   function toolbarHtml(host, sport, count) {
     var desk = host.__desk || {};
+    var countText = count + (count === 1 ? ' game' : ' games');
     if (desk.embedded) {
-      return '<div class="ca-embedded-slate-head"><span>' + count + ' games</span>' +
-        '<a href="/' + sport + '/">View full ' + sport.toUpperCase() + ' slate <span aria-hidden="true">→</span></a></div>';
+      return '<div class="ca-embedded-slate-head"><span aria-live="polite">' + countText + '</span>' +
+        '<a href="/' + sport + '/"><span>View full ' + sport.toUpperCase() + ' slate</span>' +
+        '<span class="ca-phone-only">Full slate</span> <span aria-hidden="true">→</span></a></div>';
     }
     var html = '<div class="ca-desk-toolbar" data-desk-sport="' + esc(sport) + '"><div class="ca-desk-toolbar__primary">';
     if (sport === 'mlb' || sport === 'cbb') {
@@ -1427,7 +1437,7 @@
       html += '<button type="button" class="ca-desk-chip' + (desk.filter === 'confirmed' ? ' is-on' : '') +
         '" data-filter="confirmed">Confirmed lineups</button>';
     }
-    html += '<span class="ca-desk-count" aria-live="polite">' + count + ' games</span></div></div>';
+    html += '<span class="ca-desk-count" aria-live="polite">' + countText + '</span></div></div>';
     return html;
   }
 
@@ -1489,7 +1499,10 @@
     var controlHost = document.querySelector('[data-desk-toolbar-host]');
     var allEnded = !shown.length && !desk.results && !showsEnded(desk) && (desk.games || []).length > 0 &&
       (desk.games || []).every(function (game) { return gameEnded(desk.sport, game, Date.now()); });
-    var empty = desk.results ? (desk.completedLoading ? ['Loading completed games', ''] :
+    var searching = String(desk.query || '').trim();
+    var empty = searching && !desk.completedLoading && !allEnded
+      ? ['No matching ' + desk.sport.toUpperCase() + ' games', 'Try a different search or clear the field.']
+      : desk.results ? (desk.completedLoading ? ['Loading completed games', ''] :
       ['No completed games', 'Final scores will appear here when games finish.'])
       : allEnded ? ['Every game on this slate has finished', DATE_DESKS[desk.sport]
         ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
@@ -1521,6 +1534,7 @@
       if (panel && button) {
         panel.hidden = false;
         button.setAttribute('aria-expanded', 'true');
+        button.querySelector('span').textContent = 'Collapse matchup';
         button.closest('.ca-matchup-card').classList.add('is-expanded');
       }
     });
@@ -1695,13 +1709,24 @@
           host: retryHost, dateIso: retryHost.__desk.dateIso, results: retryHost.__desk.results, viewChosen: retryHost.__desk.viewChosen });
       }
     });
-    // The header search drives the same slate filter as the toolbar field, so
-    // the reference chrome's search box is a real control rather than an
-    // ornament. It fans out to every mounted desk on the page, which is what
-    // the home route needs - it carries both an MLB and an NFL slate.
+    // Both home slates share the same search field. Keep the longer hint
+    // when the desktop navigation has room for it.
+    var phone = global.matchMedia && global.matchMedia('(max-width: 719px)');
+    var search = phone && document.getElementById('chaseNavSearch');
+    if (search && document.querySelector('.ca-opening-desk, [data-desk-toolbar-host]')) {
+      var placeholder = search.placeholder;
+      function searchHint() { search.placeholder = phone.matches ? 'Search teams or venues' : placeholder; }
+      searchHint();
+      if (phone.addEventListener) phone.addEventListener('change', searchHint);
+      search.setAttribute('enterkeyhint', 'search');
+    }
     document.addEventListener('input', function (event) {
       if (event.target.id !== 'chaseNavSearch') return;
       var value = event.target.value;
+      // A filter started halfway down a long slate should show its first hit.
+      if (phone && phone.matches && global.scrollY > event.target.offsetHeight) {
+        global.scrollTo(0, 0);
+      }
       document.querySelectorAll('.ca-async').forEach(function (host) {
         if (!host.__desk) return;
         host.__desk.query = value;
