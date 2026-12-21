@@ -59,8 +59,12 @@ class WeeklyPracticeTests(unittest.TestCase):
     def test_worker_parser_and_downgrade_policy_agree(self):
         code = """
         import assert from 'node:assert/strict'; import fs from 'node:fs';
-        import {parseNflPractice,nflPostPracticeUpdate} from './functions/_shared/nfl_practice.js';
+        import {nflPracticeUrl,parseNflPractice,nflPostPracticeUpdate} from './functions/_shared/nfl_practice.js';
         import {mergeNflReports} from './functions/api/nfl-availability.js';
+        const clubs = JSON.parse(fs.readFileSync('functions/_shared/nfl_clubs.json', 'utf8'));
+        for (const [code, [, url]] of Object.entries(clubs)) {
+          assert.equal(nflPracticeUrl(code, 11), url + '/team/injury-report/week/REG-11');
+        }
         const kickoff='2026-11-22T18:00:00Z';
         const rows=parseNflPractice(fs.readFileSync('tests/fixtures/nfl_club_practice_report.html','utf8'),
           {season:2026,week:11,kickoff,sourceUrl:'https://www.panthers.com/team/injury-report/week/REG-11'});
