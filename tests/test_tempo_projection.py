@@ -25,6 +25,11 @@ def season():
 
 
 class TempoProjectionTests(unittest.TestCase):
+    def test_numeric_export_keys_match_published_team_files(self):
+        published = season()
+        exported = {int(tid): team for tid, team in published.items()}
+        self.assertEqual(tp.fixtures(exported), tp.fixtures(published))
+
     def test_game_is_counted_once_and_invalid_or_conflicting_rows_are_omitted(self):
         s = season()
         self.assertEqual(len(tp.fixtures(s)), 440)

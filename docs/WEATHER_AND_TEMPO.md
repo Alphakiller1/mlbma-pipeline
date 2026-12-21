@@ -42,6 +42,13 @@ sample. This is early-season validation, not a guarantee for future matchups.
 The displayed 80% game range uses the held-out absolute-error quantile, not a
 confidence interval on the mean. Thin team samples remain labeled.
 
+The daily exporter uses numeric team IDs. Retained files use text IDs.
+The forecast compares both as text before matching a logged opponent, so both
+publication paths validate the same set of games. The December 21 rebuild
+used 2,066 games through December 19. The selected method averaged 3.488
+possessions per 40 of absolute error over 496 held-out games, compared with
+3.825 for the additive baseline.
+
 The model is rebuilt by the normal factual exporter and after publication
 merges retain older team contexts. Its summary lives in the same-season tempo
 baseline. Forecasts are withheld for completed games, target dates already in

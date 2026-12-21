@@ -17,12 +17,15 @@ CANDIDATES = ((4, 0), (12, 0), (4, 21), (12, 21))
 
 
 def fixtures(season):
+    # The daily export keys teams by integer. Retained JSON files and the
+    # interaction logs use strings. Compare and publish IDs in the same form.
+    team_ids = {str(tid) for tid in season}
     paired = defaultdict(list)
     for tid, context in season.items():
         pace = ((context.get('official_box') or {}).get('pace') or {})
         for row in pace.get('log') or (pace.get('interaction') or {}).get('games_logged') or []:
             opp, value = str(row.get('opponent')), row.get('per40')
-            if opp not in season or opp == str(tid) or not isinstance(value, (int, float)) or not math.isfinite(value) or not 40 <= value <= 110:
+            if opp not in team_ids or opp == str(tid) or not isinstance(value, (int, float)) or not math.isfinite(value) or not 40 <= value <= 110:
                 continue
             try:
                 day = date.fromisoformat(row['date']).toordinal()
