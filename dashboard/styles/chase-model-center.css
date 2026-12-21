@@ -781,7 +781,9 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
   .mc-prop__table thead th:first-child { width: 26%; }
   .mc-prop__table thead th:nth-child(2) { width: 18%; }
   .mc-prop__table th, .mc-prop__table td { padding-left: 2px; padding-right: 2px; }
-  .mc-prop__table tbody th { letter-spacing: 0; }
+  .mc-prop__table { table-layout: auto; }
+  .mc-prop__table tbody th { letter-spacing: 0; overflow-wrap: normal; }
+  .mc-prop__table thead th { letter-spacing: normal; }
 }
 .mc-prop__proj strong { display: block; font-family: var(--font-display); font-size: var(--type-16); color: var(--text-primary); font-variant-numeric: tabular-nums; }
 .mc-prop__proj small, .mc-prop__price small { display: block; color: var(--text-muted); font-variant-numeric: tabular-nums; }

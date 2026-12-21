@@ -2006,9 +2006,16 @@ body[data-ca-product="research"] {
   color: var(--text-muted);
 }
 
-@media (max-width: 620px) {
-  .ca-avail-row { grid-template-columns: 34px minmax(0, 1fr) auto; }
-  .ca-avail-detail { display: none; }
+@media (max-width: 719px) {
+  .ca-avail-row {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--space-1) var(--space-2);
+    padding: var(--space-2);
+  }
+  .ca-avail-name { font-size: var(--type-15); }
+  .ca-avail-pos { grid-row: 1; }
+  .ca-avail-detail, .ca-avail-row > span:empty { display: none; }
+  .ca-avail-status { grid-column: 2; justify-self: start; white-space: normal; }
 }
 
 /* --- Club identity: crest first ------------------------------------------
@@ -6345,7 +6352,7 @@ body[data-sport="nba"] .ca-detail-section__head p {
   gap: var(--space-2);
   color: var(--text-primary);
   font-weight: 650;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .ca-injury-player__position {
@@ -6393,11 +6400,15 @@ body[data-sport="nba"] .ca-detail-section__head p {
 }
 
 .ca-injury-table__date { width: 1%; white-space: nowrap; }
-.ca-injury-table[data-sport="nfl"] .ca-injury-table__identity { width: 22%; }
-.ca-injury-table[data-sport="nfl"] .ca-injury-table__designation { width: 15%; }
-.ca-injury-table[data-sport="nfl"] .ca-injury-table__stat { width: 4.5rem; }
-.ca-injury-table[data-sport="nfl"] .ca-injury-table__injury { min-width: 24ch; }
-.ca-injury-table[data-sport="nfl"] th.ca-injury-table__stat { white-space: normal; }
+/* Only the wide table uses column widths. Applied to a card, 22% of
+   the name track barely fits the position badge alone. */
+@container (width > 48rem) {
+  .ca-injury-table[data-sport="nfl"] .ca-injury-table__identity { width: 22%; }
+  .ca-injury-table[data-sport="nfl"] .ca-injury-table__designation { width: 15%; }
+  .ca-injury-table[data-sport="nfl"] .ca-injury-table__stat { width: 4.5rem; }
+  .ca-injury-table[data-sport="nfl"] .ca-injury-table__injury { min-width: 24ch; }
+  .ca-injury-table[data-sport="nfl"] th.ca-injury-table__stat { white-space: normal; }
+}
 .ca-injury-practice {
   display: block;
   margin-top: var(--space-1);
@@ -6459,39 +6470,48 @@ body[data-sport="nba"] .ca-detail-section__head p {
     clip-path: inset(50%);
   }
 
+  /* Let a complete name and status share a row only if both fit.
+     Otherwise the badge moves below the name, ahead of the injury. */
   .ca-injury-table tbody tr {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    align-items: start;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     gap: var(--space-2);
-    padding: var(--space-3) var(--space-2);
-    border-bottom: 1px solid var(--border-subtle);
+    padding: var(--space-4) var(--space-1);
+    border-bottom: 1px solid var(--border-default);
   }
 
-  .ca-injury-table tbody tr > :is(th, td),
-  .ca-injury-table tbody .ca-injury-table__stat {
+  .ca-injury-table tbody tr > :is(th, td) {
     min-width: 0;
     width: auto;
+    max-width: 100%;
     padding: 0;
     border: 0;
     text-align: left;
+    white-space: normal;
   }
-
-  .ca-injury-table__identity { grid-column: span 4; align-self: center; }
-  .ca-injury-table__designation { grid-column: span 2; justify-self: end; align-self: center; }
-  .ca-injury-table__designation .ca-injury-status {
-    padding-inline: var(--space-1);
-    font-size: var(--type-floor);
+  .ca-injury-table tbody .ca-injury-table__identity {
+    flex: 1 0 max-content;
+    font-size: var(--type-16);
+    line-height: 1.3;
   }
-  .ca-injury-table__injury { grid-column: 1 / -1; }
-  .ca-injury-table[data-dated] .ca-injury-table__injury { grid-column: span 4; }
-  .ca-injury-table__date { grid-column: span 2; white-space: normal; }
-  .ca-injury-table[data-metrics="1"] .ca-injury-table__stat { grid-column: span 6; }
-  .ca-injury-table[data-metrics="2"] .ca-injury-table__stat { grid-column: span 3; }
-  .ca-injury-table[data-metrics="3"] .ca-injury-table__stat { grid-column: span 2; }
-  .ca-injury-table[data-metrics="4"] .ca-injury-table__stat { grid-column: span 3; }
-  .ca-injury-table[data-metrics="5"] .ca-injury-table__stat { grid-column: span 3; }
-  .ca-injury-table[data-metrics="5"] tbody tr > :last-child { grid-column: span 6; }
+  .ca-injury-player > :last-child { min-width: 0; }
+  .ca-injury-table__designation { flex: none; }
+  .ca-injury-table__designation .ca-injury-status { white-space: normal; overflow-wrap: break-word; }
+  .ca-injury-table__injury { flex: 1 0 100%; }
+  .ca-injury-table[data-dated] .ca-injury-table__injury { flex: 1 1 55%; }
+  .ca-injury-table__date { flex: 1 1 35%; }
+  .ca-injury-table tbody .ca-injury-table__stat {
+    flex: 1 0 calc(50% - var(--space-2));
+    align-self: stretch;
+    text-align: left;
+    font-size: var(--type-14);
+    white-space: normal;
+    line-height: 1.4;
+  }
+  .ca-injury-table:is([data-metrics="3"], [data-metrics="5"]) tbody .ca-injury-table__stat {
+    flex-basis: calc(33.333% - var(--space-2));
+  }
 
   .ca-injury-table__field {
     display: block;
@@ -6505,6 +6525,7 @@ body[data-sport="nba"] .ca-detail-section__head p {
   }
 
   .ca-injury-table td.ca-injury-table__stat.is-missing { white-space: normal; }
+  .ca-injury-table td.ca-injury-table__stat small { white-space: normal; }
 
   .ca-injury-table:not([data-dated]) .ca-injury-table__injury .ca-injury-table__field {
     display: inline;
@@ -6517,7 +6538,7 @@ body[data-sport="nba"] .ca-detail-section__head p {
 
 /* Four figures (CFB adds Plays Logged, 2026-11-21) need the stacked card at a
    wider width: in a 40rem panel the seven columns left the name two letters. */
-@container (max-width: 48rem) {
+@container (38rem < width <= 48rem) {
   .ca-injury-table:is([data-metrics="4"], [data-metrics="5"]),
   .ca-injury-table:is([data-metrics="4"], [data-metrics="5"]) tbody,
   .ca-injury-table:is([data-metrics="4"], [data-metrics="5"]) tfoot { display: block; }
@@ -6781,9 +6802,17 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
     color: var(--text-secondary);
   }
   .ca-team-logo-placeholder .ca-phone-only { display: block; }
-  .ca-matchup-card__expand .ca-matchup-card__detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ca-matchup-card__expand .ca-matchup-card__detail-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  }
+  .ca-matchup-card[data-sport="nfl"] .ca-matchup-card__detail-grid { grid-template-columns: minmax(0, 1fr); }
   .ca-matchup-card__detail-grid .ca-matchup-card__fact:only-child { grid-column: 1 / -1; }
   .ca-matchup-card__expand .ca-matchup-card__fact { padding: var(--space-2); border: none; }
+  .ca-matchup-card__expand .ca-matchup-card__fact > strong {
+    overflow: visible;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
   .ca-matchup-card__expand .ca-matchup-card__fact > span {
     display: block;
     overflow: visible;
@@ -7083,25 +7112,70 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   }
   #matchupDetail[data-phone-view] .ca-detail-section__head { margin-bottom: var(--space-2); }
   #matchupDetail[data-phone-view] .ca-cfb-ledger-table { min-width: 0; }
-  #matchupDetail[data-phone-view] .ca-cfb-ledger-table :is(td, th) { white-space: normal; overflow-wrap: anywhere; }
-  #matchupDetail[data-phone-view] .ca-ledger-col-stat { width: 34%; }
-  #matchupDetail[data-phone-view] .ca-ledger-col-val { width: 26%; }
+  #matchupDetail[data-phone-view] .ca-ledger-col-stat { width: 38%; }
+  #matchupDetail[data-phone-view] .ca-ledger-col-val { width: 24%; }
   #matchupDetail[data-phone-view] .ca-ledger-col-bars { width: 14%; }
-  #matchupDetail[data-phone-view="injuries"] .ca-lineup-board { display: flex; flex-direction: column; }
+  :where(#matchupDetail[data-phone-view="injuries"]) .ca-lineup-board { display: flex; flex-direction: column; }
   #matchupDetail[data-phone-view="injuries"] .ca-lineup-board__head { order: -3; }
   #matchupDetail[data-phone-view="injuries"] .ca-lineup-board > .ca-injury-report-meta { order: -2; }
   #matchupDetail[data-phone-view="injuries"] .ca-lineup-board > .ca-injury-report { order: -1; margin-block: 0 var(--space-3); }
   #matchupDetail[data-phone-view] .ca-lineup-scroll { container-type: inline-size; }
+  /* Respect the intrinsic width of each word. Extra columns stay in the
+     existing scroll region instead of compressing the player and labels. */
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table) {
+    table-layout: auto;
+    min-width: 100%;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table :is(th, td) {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    padding-inline: var(--space-2);
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table :is(.ca-qb-volume, .ca-cbb-count) {
+    white-space: normal;
+    overflow-wrap: normal;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table .num { min-width: 4.75rem; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table) tr > :first-child:not([colspan]) {
+    width: clamp(7.5rem, 42cqi, 11rem);
+    min-width: clamp(7.5rem, 42cqi, 11rem);
+    max-width: none;
+    overflow: visible;
+  }
+  #matchupDetail[data-phone-view] .ca-cfb-player__id { overflow: visible; }
+  #matchupDetail[data-phone-view] .ca-cfb-player__id .ca-lineup-player__position {
+    display: block;
+    width: fit-content;
+    padding: var(--space-1) 0;
+    min-height: 0;
+    background: none;
+    border: 0;
+    text-transform: none;
+    letter-spacing: normal;
+    color: var(--text-secondary);
+  }
+  @container (max-width: 25rem) {
+    .ca-lineup-scroll .ca-cfb-player__shot { display: none; }
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table :is(th,td) {
+    min-width: 0;
+    padding-inline: var(--space-1);
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table th.ca-ledger-bars { padding: 0; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table td[role="rowheader"] {
+    padding-inline-start: 0;
+    overflow-wrap: break-word;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table .ca-vs-none {
+    overflow-wrap: break-word;
+  }
   #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] tr > :first-child:not([colspan]) {
-    width: clamp(6.5rem, 37cqi, 8.5rem);
-    min-width: clamp(6.5rem, 37cqi, 8.5rem);
-    max-width: clamp(6.5rem, 37cqi, 8.5rem);
     position: sticky;
     inset-inline-start: 0;
     background: var(--surface-board-raised);
     box-shadow: 1px 0 0 var(--border-card);
     white-space: normal;
-    overflow-wrap: anywhere;
     z-index: 1;
   }
   #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] tr > :first-child :is(.ca-lineup-name, strong, span) {
@@ -7117,7 +7191,7 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
    outrank the dots in weight. Tokens only - no literal colours. */
 .ca-tempo-shift__pair {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: var(--space-4, 16px);
 }
 .ca-tempo-shift { margin: 0; min-width: 0; }

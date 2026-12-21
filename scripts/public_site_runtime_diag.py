@@ -235,6 +235,28 @@ TEAM_RANK_AUDIT = """
 """
 
 
+# A page can fit its viewport even when a name wraps one letter per line.
+# Inspect word rectangles so a break between first and last name stays valid.
+PHONE_TEXT_AUDIT = r"""
+elements => elements.filter(el => {
+  const box = el.getBoundingClientRect();
+  if (box.left < -1 || box.right > innerWidth + 1 || el.scrollWidth > el.clientWidth + 1) return true;
+  const range = document.createRange();
+  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    for (const {0: word, index} of node.data.matchAll(/[\p{L}\p{N}]+/gu)) {
+      range.setStart(node, index);
+      range.setEnd(node, index + word.length);
+      const rects = range.getClientRects();
+      if (rects.length > 1 && rects[rects.length - 1].top > rects[0].top + 2) return true;
+    }
+  }
+  return false;
+}).map(el => el.innerText)
+"""
+
+
 def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
     results: list[Result] = []
 
@@ -970,6 +992,17 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         clipped_pace = page.locator("#pace thead th:visible").evaluate_all("""headers =>
           headers.filter(th => th.scrollWidth > th.clientWidth + 1).map(th => th.textContent)""")
         check("NFL phone keeps the pace headings readable", not clipped_pace, str(clipped_pace))
+        page.locator(".ca-phone-nav [href='#injuries']").click()
+        boards = page.locator("#availability .ca-lineup-duo > .ca-lineup-board")
+        for index, club in enumerate(("away", "home")):
+            page.locator(f".ca-phone-clubs [data-club='{club}']").click()
+            visible = boards.evaluate_all("els => els.map(el => el.offsetWidth > 0)")
+            check(f"NFL phone shows only the {club} injury board", visible == [index == 0, index == 1], str(visible))
+            labels = boards.nth(index).locator(".ca-injury-player > span:last-child, .ca-injury-status")
+            if labels.count():
+                broken = labels.evaluate_all(PHONE_TEXT_AUDIT)
+                check(f"NFL phone preserves {club} player names and designations",
+                      labels.first.is_visible() and not broken, str(broken))
         page.locator(".ca-phone-nav [href='#games']").click()
         scroll_panel = page.locator("#game-log .ca-lineup-scroll[data-table-scroll]:visible").first
         scroll_panel.wait_for(timeout=timeout_ms)

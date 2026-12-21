@@ -22,6 +22,12 @@ groups links into two columns. Shot charts get a full-width court and team
 picker. Model Center stacks the projected scores on two team rows and keeps
 the game-specific player picker in the prop dialog.
 
+Injury reports give the player name the full row when the status badge
+needs a second line. Wide player tables keep the names visible while the
+stats scroll. The public runtime diagnostic switches between both NFL teams
+and checks individual words in names and designations for breaks. A page
+can fit the viewport even when a player name stacks one letter per line.
+
 Run the public runtime diagnostic and the strict mobile overflow audit at
 360px, 375px and 390px against the local Pages worker, as in pages.yml.
 Check search, Preview and both team rows with a populated slate.
