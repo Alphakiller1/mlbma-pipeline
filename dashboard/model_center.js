@@ -1072,7 +1072,7 @@
       '<span>scores published</span></div></header>' +
       body + pendingSection + (sport === 'mlb' ? starterPropsSection(rows) : '') + '</div>' +
       (covered.length ? propsDialog(sport, covered) : '');
-    wireGamePicker(host);
+    if (host.querySelector) wireGamePicker(host);
     if (covered.length) wirePropsDialog(host, sport, groups, covered, board);
   }
 
