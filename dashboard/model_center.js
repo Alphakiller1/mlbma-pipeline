@@ -333,8 +333,9 @@
     var margin = num(h.model_margin);
     var read = Math.abs(margin) < 0.05 ? 'Even' : (margin > 0 ? g.home : g.away) + ' by ' + Math.abs(margin).toFixed(1);
     return '<dl class="mc-cbb-summary mc-cbb-half" aria-label="First-half projection"><div>' +
-      '<dt class="mc-total__label">First half</dt><dd>' + esc(g.away + ' ' + fixed(h.projected_away, 1) + ' – ' +
-        fixed(h.projected_home, 1) + ' ' + g.home) + '</dd></div>' +
+      '<dt class="mc-total__label">First half</dt><dd><span>' + esc(g.away) + ' <b>' +
+      esc(fixed(h.projected_away, 1)) + '</b></span><span class="mc-half-divider"> – </span><span><b>' +
+      esc(fixed(h.projected_home, 1)) + '</b> ' + esc(g.home) + '</span></dd></div>' +
       '<div><dt class="mc-total__label">1H total</dt><dd>' + esc(fixed(h.projected_total, 1)) + '</dd></div>' +
       '<div><dt class="mc-total__label">1H margin</dt><dd>' + esc(read) + '</dd></div></dl>';
   }
@@ -567,7 +568,7 @@
     function american(price) { return (Number(price) > 0 ? '+' : '') + String(Number(price)); }
     var odds = posted && posted.priced === true && posted.over_price != null && posted.under_price != null
       ? '<small>O ' + american(posted.over_price) + ' / U ' + american(posted.under_price) + '</small>' : '';
-    return '<tr><th scope="row">' + esc(stat[1]) + '</th>' +
+    return '<tr' + (posted ? ' class="has-line"' : '') + '><th scope="row">' + esc(stat[1]) + '</th>' +
       '<td class="mc-prop__proj"><strong>' + esc(fixed(dist.mean, 1)) + '</strong>' +
       '<small>' + esc(dist.p10 + '–' + dist.p90) + '</small>' + bar + '</td>' +
       '<td class="mc-prop__price mc-prop__posted">' + (posted
@@ -777,7 +778,9 @@
 
   function propsDialog(sport, covered) {
     var options = covered.map(function (g) {
-      return '<option value="' + esc(modelGameKey(sport, g)) + '">' + esc(matchupLabel(g)) + '</option>';
+      var label = matchupLabel(g);
+      if (label.length > 27 && g.away && g.home) label = g.away + ' at ' + g.home;
+      return '<option value="' + esc(modelGameKey(sport, g)) + '">' + esc(label) + '</option>';
     }).join('');
     return '<dialog class="ca-dialog mc-props-dialog" id="mcPropsDialog" aria-labelledby="mcPropsTitle">' +
       '<header class="mc-props-dialog__head"><h2 id="mcPropsTitle">Player Prop Projections</h2>' +
@@ -950,7 +953,7 @@
     var picker = document.createElement('select');
     picker.className = 'mc-game-picker';
     picker.setAttribute('aria-label', 'Jump to a matchup');
-    picker.add(new Option('Jump to a matchup', ''));
+    picker.add(new Option('Find matchup', ''));
     cards.forEach(function (card, index) {
       picker.add(new Option(card.getAttribute('aria-label'), String(index)));
     });
@@ -962,7 +965,21 @@
       card.scrollIntoView({ block: 'start' });
       picker.value = '';
     });
-    board.querySelector('.mc-board__head').after(picker);
+    var nav = document.createElement('div');
+    nav.className = 'mc-slate-nav';
+    var toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.textContent = 'Scores only';
+    toggle.addEventListener('click', function () {
+      var anchor = Array.from(cards).find(function (card) {
+        return card.getBoundingClientRect().bottom > nav.getBoundingClientRect().bottom;
+      });
+      var compact = board.classList.toggle('is-scores-only');
+      toggle.textContent = compact ? 'Full details' : 'Scores only';
+      if (anchor && window.scrollY > board.offsetTop) anchor.scrollIntoView({ block: 'start' });
+    });
+    nav.append(picker, toggle);
+    board.querySelector('.mc-board__head').after(nav);
   }
 
   function renderBoard(sport, payload) {

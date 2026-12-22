@@ -14,6 +14,15 @@ View table for comparing columns, with the first column pinned. Long tables
 start with seven records. Game margin charts open on the latest games and
 scroll horizontally. CBB shot controls sit above the court. On Model Center,
 the matchup picker stays within reach while scrolling through long slates.
+Scores only hides the market and first-half sections until the reader selects
+Full details. Player projections give each range its own row above the line
+and comparison. Matchup breakdowns group stats under the category they
+describe, with View table available for side-by-side comparisons.
+
+At phone widths, the navigation drawer covers the sticky header and keeps
+its close button visible. The glossary starts with a section index. Search
+opens matching groups and includes formulas and the color guide. The shot
+chart uses a horizontal label with a pointer for corner threes.
 
 At 719px and below, the home and league boards reuse the header sport
 links and search field. Search remains visible while scrolling. On a game

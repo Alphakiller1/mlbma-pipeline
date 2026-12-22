@@ -318,10 +318,11 @@
   /* A fact reads as symbol, then label, then value. The symbol is what makes a
      row of three cells scannable at a glance instead of three grey captions
      that all look alike. */
-  function miniFact(label, value, tone, glyph, suffix) {
+  function miniFact(label, value, tone, glyph, suffix, club) {
     return '<div class="ca-matchup-card__fact"><span>' +
-      (glyph ? ico(glyph, 'ca-matchup-card__ico') : '') + esc(label) + '</span><strong class="' +
-      esc(tone || '') + '">' + esc(value || 'Not published') + (suffix || '') + '</strong></div>';
+      (glyph ? ico(glyph, 'ca-matchup-card__ico') : '') +
+      (club ? '<span class="ca-preview-prefix">' + esc(club) + ' </span>' : '') + esc(label) + '</span><strong class="' +
+      esc(tone || '') + '">' + esc(value === 0 ? '0' : value || 'Not published') + (suffix || '') + '</strong></div>';
   }
 
 
@@ -403,6 +404,10 @@
       source + '</section>';
   }
 
+  function previewClub(name) {
+    return '<h4 class="ca-phone-only ca-preview-club">' + esc(name) + '</h4>';
+  }
+
   function expandedHtml(sport, game, panelId) {
     var awayName = teamName(sport, game.away, game.away_name);
     var homeName = teamName(sport, game.home, game.home_name);
@@ -410,7 +415,17 @@
     // repeating them made the same two headshots appear twice on expand.
     var html = '<div class="ca-matchup-card__expand" id="' + esc(panelId) + '" hidden>';
     if (sport === 'cbb') {
-      return html + '<p class="ca-ctx-head">2026–27 observed team shooting · current-season sample</p><div class="ca-matchup-card__detail-grid">'+['away','home'].map(function(side){var r=game[side+'_summary']||{};return miniFact(teamName(sport,game[side],game[side+'_name'])+' eFG%',r.efg_pct==null?'Not published':(100*r.efg_pct).toFixed(1)+'%',r.source?'c-na':global.MLBMAAssets.baselineChipClass(r.efg_pct,global.ChaseSportCBB.baseline(game.season||2027,'team','efg_o_all'),true))+miniFact(r.source?'ESPN final boxes':'Reported games',r.games||0);}).join('')+'</div><div class="ca-matchup-card__detail-grid">'+miniFact('Broadcast',game.broadcast||'Not published','','tv')+'</div></div>';
+      return html + '<p class="ca-ctx-head">2026–27 observed team shooting · current-season sample</p>' +
+        '<div class="ca-matchup-card__detail-grid">' + ['away', 'home'].map(function (side) {
+          var r = game[side + '_summary'] || {};
+          var name = side === 'away' ? awayName : homeName;
+          var tone = r.source ? 'c-na' : global.MLBMAAssets.baselineChipClass(r.efg_pct,
+            global.ChaseSportCBB.baseline(game.season || 2027, 'team', 'efg_o_all'), true);
+          return previewClub(name) + miniFact('eFG%', r.efg_pct == null ? 'Not published' :
+            (100 * r.efg_pct).toFixed(1) + '%', tone, '', '', name) +
+            miniFact(r.source ? 'ESPN final boxes' : 'Reported games', r.games == null ? 'Not published' : r.games);
+        }).join('') + '</div><div class="ca-matchup-card__detail-grid">' +
+        miniFact('Broadcast', game.broadcast || 'Not published', '', 'tv') + '</div></div>';
     }
     if (sport === 'cfb') {
       return html + cfbAnalysis(game, awayName, homeName) + '</div>';
@@ -751,10 +766,10 @@
     }
     function facts(side, name) {
       var r = rates(side), sp = game[side + '_adjusted_efficiency'] || {};
-      return miniFact(name + ' SP+', cfbFact(sp.overall, true)) +
-        miniFact(name + ' points/G', cfbFact(r.off_ppg)) +
-        miniFact(name + ' allowed/G', cfbFact(r.def_ppg)) +
-        miniFact(name + ' yds/play', cfbFact(r.off_yards_per_play));
+      return previewClub(name) + miniFact('SP+', cfbFact(sp.overall, true), '', '', '', name) +
+        miniFact('Points/G', cfbFact(r.off_ppg), '', '', '', name) +
+        miniFact('Allowed/G', cfbFact(r.def_ppg), '', '', '', name) +
+        miniFact('Yds/play', cfbFact(r.off_yards_per_play), '', '', '', name);
     }
     return '<div class="ca-matchup-card__detail-grid">' +
       facts('away', awayName) + facts('home', homeName) + '</div>';
@@ -769,10 +784,10 @@
       var pace = r.pace || {}, games = game[side + '_rates_games'];
       var indicator = global.ChaseIcons && ChaseIcons.rankedPace(pace.rank, pace.of, false, 'NBA teams',
         games ? games + ' games · possessions per game' : 'Possessions per game');
-      return miniFact(name + ' net rating', cfbFact(r.net_rtg, true)) +
-        miniFact(name + ' offense /100', cfbFact(r.off_rtg)) +
-        miniFact(name + ' defense /100', cfbFact(r.def_rtg)) +
-        miniFact(name + ' pace', cfbFact(r.pace), '', '', indicator);
+      return previewClub(name) + miniFact('Net rating', cfbFact(r.net_rtg, true), '', '', '', name) +
+        miniFact('Offense /100', cfbFact(r.off_rtg), '', '', '', name) +
+        miniFact('Defense /100', cfbFact(r.def_rtg), '', '', '', name) +
+        miniFact('Pace', cfbFact(r.pace), '', '', indicator, name);
     }
     var basis = game.away_rates_basis === game.home_rates_basis
       ? game.away_rates_basis

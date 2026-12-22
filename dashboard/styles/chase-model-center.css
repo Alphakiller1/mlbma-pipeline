@@ -862,14 +862,34 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
 
 /* Phone boards use the same full-width team rows as the research slate.
    Score, market scale and prop entry points stay with the game they describe. */
-.mc-game-picker { display: none; }
+.mc-slate-nav { display: none; }
 @media (max-width: 719px) {
-  .mc-game-picker {
-    display: block;
+  .mc-slate-nav {
+    display: flex;
+    align-items: stretch;
+    gap: var(--space-2);
+    background: var(--surface-canvas);
     position: sticky;
     top: var(--shell-header-h-phone);
     z-index: 2;
-    width: 100%;
+    min-width: 0;
+    padding-block: var(--space-1);
+  }
+  .mc-slate-nav button {
+    background: var(--accent-soft);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    padding: 0 var(--space-3);
+    color: var(--accent-text);
+    font: 600 var(--type-14)/1.25 var(--font-ui);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .mc-board.is-scores-only .mc-game[aria-label] > :not(.mc-slot__title, .mc-game__visuals, .mc-score),
+  .mc-board.is-scores-only .mc-game__visuals > :not(.mc-score) { display: none; }
+  .mc-game-picker {
+    display: block;
+    flex: 1;
     min-width: 0;
     min-height: var(--touch-min);
     border: 1px solid var(--border-default);
@@ -879,7 +899,7 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
     padding-inline: var(--space-3);
     font: 500 var(--type-16)/1.25 var(--font-ui);
   }
-  .mc-game { scroll-margin-top: calc(var(--shell-header-h-phone) + var(--touch-min) + var(--space-3)); }
+  .mc-game { scroll-margin-top: calc(var(--shell-header-h-phone) + var(--touch-min) + var(--space-4)); }
   .mc-page.ca-shell-main { padding: var(--space-3); }
   .mc-page .ca-public-page__head { margin-bottom: var(--space-2); }
   .mc-page .ca-public-page__title { font-size: var(--type-24); }
@@ -899,11 +919,121 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
   .mc-score__match { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
   .mc-score__match .mc-score__side { flex-direction: row; align-items: center; text-align: start; }
   .mc-score__match .mc-score__side .mc-chip { flex-direction: row; background: none; }
-  .mc-score__match .mc-chip__code { font-size: var(--type-16); }
+  .mc-score__match .mc-chip__code { font: 650 var(--type-16)/1.35 var(--font-ui); overflow-wrap: break-word; }
+  .mc-score__match strong { flex-shrink: 0; }
+  .mc-game__read { line-height: 1.45; gap: var(--space-2); }
+  .mc-game__note, .mc-total__detail, .mc-game__values { font-size: var(--type-14); line-height: 1.5; }
+  .mc-game__head { flex-wrap: wrap; gap: var(--space-1); }
+  .mc-game__time { white-space: nowrap; }
+  .mc-cbb-half > div:first-child dd {
+    display: grid;
+    gap: var(--space-1);
+    margin-top: var(--space-2);
+    font: 600 var(--type-15)/1.4 var(--font-ui);
+  }
+  .mc-cbb-half dd span:not(.mc-half-divider) {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-2);
+  }
+  .mc-cbb-half dd b { order: 1; font-size: var(--type-16); }
+  .mc-cbb-half .mc-half-divider { display: none; }
+  .mc-cbb-summary dd { overflow-wrap: break-word; }
+  .mc-score__label, .mc-line__label, .mc-total__label { font-size: var(--type-14); }
+  .mc-board__head { flex-wrap: wrap; }
   .mc-score__match strong { font-size: var(--type-28); }
   .mc-score__divider { display: none; }
   .mc-line { gap: var(--space-1); padding-inline: var(--space-4); }
   .mc-gauge { gap: var(--space-1); }
   .mc-game__actions .mc-props-button { gap: var(--space-1); flex-wrap: wrap; }
-  .mc-props__pick select { font-size: var(--type-16); }
+  /* Give each prop a heading and a full-width range. Line details can
+     then wrap naturally in two equal columns below the projection. */
+  .mc-props-dialog[open] { max-height: calc(100dvh - var(--space-4)); }
+  .mc-props-dialog__toolbar { gap: var(--space-2); }
+  .mc-props-dialog__toolbar .mc-props__pick { flex: 1 1 100%; flex-direction: row; align-items: center; gap: var(--space-2); }
+  .mc-props-dialog__toolbar .mc-props__pick:first-child > span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .mc-props__pick > span { min-width: 4rem; }
+  .mc-props__pick select { flex: 1; min-width: 0; font-size: var(--type-16); }
+  .mc-props-dialog__body { padding: var(--space-2); }
+  .mc-prop { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .mc-prop .mc-prop__head h3 { font-size: var(--type-20); }
+  .mc-prop__table--compare, .mc-prop__table--compare tbody { display: block; }
+  .mc-prop__table--compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .mc-prop__table--compare tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2) var(--space-3);
+    border-top: 1px solid var(--border-default);
+    padding: var(--space-3) 0;
+    align-items: start;
+  }
+  .mc-prop__table--compare tbody tr > :is(td, th) {
+    padding: 0;
+    border: 0;
+    background: none;
+    line-height: 1.35;
+    letter-spacing: normal;
+    text-transform: none;
+    text-align: start;
+    font: 500 var(--type-14)/1.4 var(--font-ui);
+  }
+  .mc-prop__table--compare tbody tr > th {
+    grid-column: 1;
+    grid-row: 1;
+    font-weight: 700;
+    font-size: var(--type-16);
+    color: var(--text-primary);
+  }
+  .mc-prop__table--compare tr .mc-prop__proj {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: var(--space-1);
+  }
+  .mc-prop__table--compare .mc-prop__proj strong::before {
+    content: "Projected ";
+    font: 500 var(--type-14)/1.35 var(--font-ui);
+    color: var(--text-secondary);
+  }
+  .mc-prop__table--compare .mc-prop__bar { grid-column: 1 / -1; margin-block: var(--space-1); }
+  .mc-prop__table--compare tbody strong { font-size: var(--type-18); }
+  .mc-prop__table--compare tbody small,
+  .mc-prop__table--compare .mc-prop__price span {
+    font-size: var(--type-13);
+    line-height: 1.45;
+    overflow-wrap: normal;
+  }
+  .mc-prop__table--compare .has-line .mc-prop__price { grid-row: 3; }
+  .mc-prop__table--compare .has-line .mc-prop__price::before {
+    display: block;
+    color: var(--text-secondary);
+    font: 500 var(--type-13)/1.5 var(--font-ui);
+  }
+  .mc-prop__table--compare .has-line .mc-prop__posted::before { content: "Line"; }
+  .mc-prop__table--compare .has-line .mc-prop__compare::before { content: "vs Line"; }
+  .mc-prop__table--compare tr:not(.has-line) .mc-prop__posted { grid-area: 1 / 2; text-align: end; }
+  .mc-prop__table--compare tr:not(.has-line) .mc-prop__posted span::before { content: "Line · "; }
+  .mc-props-dialog__toolbar > .mc-props__quotes { line-height: 1.4; text-wrap: pretty; }
+  .mc-props-dialog__toolbar > .mc-props__quotes:empty { display: none; }
+  .mc-prop__table--compare tr:not(.has-line) .mc-prop__compare { display: none; }
+  @media (max-height: 550px) {
+    .mc-props-dialog[open] { display: block; overflow: auto; }
+    .mc-props-dialog__head { position: sticky; top: 0; z-index: 2; background: var(--surface-panel); }
+    .mc-props-dialog__body { overflow: visible; }
+  }
 }

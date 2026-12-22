@@ -55,10 +55,13 @@
     mobileOverlay.classList.add('open');
     mobileMenu.classList.add('open');
     document.body.style.overflow = 'hidden';
+    mobileMenu.scrollTop = 0;
+    if (mobileClose) mobileClose.focus({ preventScroll: true });
   }
 
   function closeMobileMenu() {
     if (!hamburger || !mobileOverlay || !mobileMenu) return;
+    if (!mobileMenu.classList.contains('open')) return;
     hamburger.classList.remove('open');
     hamburger.setAttribute('aria-expanded', 'false');
     mobileOverlay.classList.remove('open');
@@ -66,6 +69,7 @@
     mobileMenu.setAttribute('aria-hidden', 'true');
     mobileOverlay.style.display = '';
     mobileMenu.style.display = '';
+    hamburger.focus({ preventScroll: true });
     document.documentElement.style.overflow = '';
     document.body.style.overflow = '';
   }
@@ -76,6 +80,20 @@
   }
   if (mobileClose) mobileClose.addEventListener('click', closeMobileMenu);
   if (mobileOverlay) mobileOverlay.addEventListener('click', closeMobileMenu);
+  if (mobileMenu) {
+    mobileMenu.addEventListener('keydown', function (event) {
+      if (event.key !== 'Tab') return;
+      var controls = Array.from(mobileMenu.querySelectorAll('a[href],button,input,select,[tabindex="0"]'))
+        .filter(function (node) { return !node.disabled && node.tabIndex >= 0 && node.getClientRects().length; });
+      var first = controls[0], last = controls[controls.length - 1];
+      if (document.activeElement === (event.shiftKey ? first : last)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
+    });
+    var desktopMenu = window.matchMedia('(min-width: 769px)');
+    desktopMenu.addEventListener('change', function () { if (desktopMenu.matches) closeMobileMenu(); });
+  }
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {

@@ -11316,25 +11316,43 @@ function seasonToggle(game) {
   // the summary so one game or player can be read without panning sideways.
   function preparePhoneList(table, rows) {
     var head = table.tHead && table.tHead.rows[0];
-    if (!head || head.cells.length < 5 || table.tHead.rows.length !== 1) return;
+    if (!head || table.matches('.ca-cfb-ledger-table')) return;
+    if (head.cells.length < (table.matches('.ca-arsenal-table') ? 3 : 4)) return;
+    var headers = Array.from(head.cells, function (cell) { return cell.textContent.trim(); });
+    var byPosition = table.matches('.ca-poscov-table') && table.tHead.rows.length === 2;
+    if (byPosition) {
+      // Both the position group and the club are needed to interpret a value.
+      var clubs = table.tHead.rows[1].cells;
+      headers = headers.slice(0, 2).concat(Array.from(clubs, function (cell, i) {
+        return headers[2 + Math.floor(i / 2)] + ' · ' + cell.textContent.trim();
+      }));
+    } else if (table.tHead.rows.length !== 1 || head.querySelector('[colspan], button')) return;
     var first = head.cells[0].textContent.trim();
     var log = table.closest('[id$="game-log"]') && /^(Game|Date|Week)$/i.test(first);
-    if (!log && !/^(Player|Passer|Receiver|Rusher|Runner|Ball Carrier|Quarterback|Target)$/i.test(first)) return;
+    var player = /^(Player|Passer|Receiver|Rusher|Runner|Ball Carrier|Quarterback|Target|Defender|Carrier)$/i.test(first);
+    var breakdown = !log && (!player || head.cells.length === 4);
+    if (breakdown && !table.matches('.ca-split-table, .ca-arsenal-table, .ca-basketball-table')) return;
     var entries = rows.filter(function (row) { return row.cells.length > 1; });
     if (!entries.length || entries.some(function (row) {
       if (row.querySelector('button, a')) return true;
       // A newly completed game can have a score before its box score arrives.
       var pendingBox = log && row.cells.length === 4 && row.cells[3].colSpan === head.cells.length - 3;
-      return !pendingBox && (row.cells.length !== head.cells.length || row.querySelector('[colspan]'));
+      return !pendingBox && (row.cells.length !== headers.length || row.querySelector('[colspan]'));
     })) return;
-    var headers = Array.from(head.cells, function (cell) { return cell.textContent.trim(); });
-    var summary = [0, 1, 2];
+    var summary = breakdown ? [0] : [0, 1, 2];
+    var expandable = !breakdown || headers.length > 5;
     // Basketball rotations lead with scoring and minutes. Games played
     // and all remaining figures are available on expansion.
     var points = headers.findIndex(function (v) { return /^PTS(\/G)?$/i.test(v); });
     var mins = headers.findIndex(function (v) { return /^MIN(%|\/G)$/i.test(v); });
-    if (!log && points > 0 && mins > 0) summary = [0, mins, points];
+    if (!breakdown && !log && points > 0 && mins > 0) summary = [0, mins, points];
     table.classList.add('is-phone-list');
+    if (breakdown) {
+      table.classList.add('ca-phone-breakdown');
+      if (!player && headers.length === 4 && headers.slice(1).every(function (label) { return label.length < 15; })) {
+        table.classList.add('ca-phone-trio');
+      }
+    }
     if (log) table.classList.add('ca-phone-games');
     if (log && first === 'Date') table.classList.add('ca-phone-dates');
     [head].concat(entries).forEach(function (row) {
@@ -11343,14 +11361,19 @@ function seasonToggle(game) {
         if (col >= 0) cell.dataset.phoneCol = col;
         else if (row !== head) cell.dataset.phoneLabel = cell.colSpan > 1 ? '' : headers[index];
       });
-      if (row === head) return;
+      if (row === head || !expandable) return;
       var name = row.cells[0].textContent.trim() +
         (log && first === 'Date' ? ' ' + row.cells[1].textContent.trim() : '');
       phoneDisclosure(row.cells[0], 'Stats for ' + name);
+      if (breakdown) {
+        row.cells[1].dataset.phonePrimary = '';
+        row.cells[2].dataset.phonePrimary = '';
+        if (byPosition) row.cells[3].dataset.phonePrimary = '';
+      }
     });
     var tools = document.createElement('div');
     tools.className = 'ca-phone-only ca-list-tools';
-    tools.innerHTML = '<span>' + (log ? 'Game stats' : 'Player stats') + '</span>' +
+    tools.innerHTML = '<span>' + (log ? 'Game stats' : player ? 'Player stats' : esc(first)) + '</span>' +
       '<button type="button" data-phone-layout aria-controls="' + esc(table.id) + '">View table</button>';
     var wrapper = table.parentElement;
     var hint = wrapper.previousElementSibling;
