@@ -88,6 +88,14 @@ class DeskTests(unittest.TestCase):
         self.assertIn("Entered the transfer portal", js)
         self.assertIn("he has left the program", js)
 
+    def test_the_date_he_left_reaches_the_updated_column(self):
+        """It is the only date a departure has, and the desk renders an ISO
+        date; without it the row read "Date not listed" beside one we hold."""
+        entry = departures()[TULSA][0]
+        self.assertEqual(entry["updated"], entry["entered"])
+        js = (ROOT / "dashboard" / "public_game_detail.js").read_text(encoding="utf-8")
+        self.assertIn("function injuryDate", js)   # parses YYYY-MM-DD
+
     def test_the_published_departure_fields_are_classified(self):
         """An unclassified key stops the whole CFB slate at the boundary."""
         spec = json.loads((ROOT / "design" / "public_metric_classification.json").read_text(encoding="utf-8"))

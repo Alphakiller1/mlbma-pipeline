@@ -74,6 +74,10 @@ def departures(season: int) -> dict[str, list[dict]]:
             "injury": DESIGNATION,
             "departed": True,
             "entered": str(row.get("transferDate") or "")[:10] or None,
+            # The desk's Updated column renders an ISO date, and when he left
+            # is the only date a departure has. Without it the row reads
+            # "Date not listed" beside a date we hold.
+            "updated": str(row.get("transferDate") or "")[:10] or None,
             "destination": row.get("destination") or None,
             "source": SOURCE,
         })
