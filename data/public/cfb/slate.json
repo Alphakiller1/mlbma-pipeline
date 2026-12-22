@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-22T15:58:12Z",
-  "data_through_utc": "2026-12-22T15:58:12Z",
+  "generated_at_utc": "2026-12-22T19:30:47Z",
+  "data_through_utc": "2026-12-22T19:30:47Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -131074,7 +131074,7 @@
       "id": "DEL@M-OH",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "live",
       "kickoff_utc": "2026-12-22T18:30Z",
       "away": "DEL",
       "home": "M-OH",
@@ -131088,7 +131088,7 @@
       "home_color": "#c41230",
       "away_record": "6-6",
       "home_record": "8-4",
-      "away_score": "0",
+      "away_score": "3",
       "home_score": "0",
       "event_name": "Sanders Grossman Law Puerto Rico Bowl",
       "venue": "Juan Ram\u00f3n Loubriel Stadium",
@@ -140752,8 +140752,6 @@
               }
             }
           },
-          "status": "Questionable",
-          "injury": "Undisclosed",
           "depth_rank": 2
         },
         {
@@ -141324,9 +141322,7 @@
             "format": "int",
             "rank": 386,
             "of": 634
-          },
-          "status": "Questionable",
-          "injury": "Undisclosed"
+          }
         },
         {
           "player_id": "5214639",
@@ -143423,49 +143419,69 @@
             "value": null
           },
           {
-            "player": "Eric Karner",
+            "player": "Brayden Boeing",
             "position": "TE",
-            "status": "Out For Season",
+            "status": "Out",
             "injury": "Undisclosed",
             "updated": "Dec 22 1:30 PM",
+            "detail": "Boeing is bothered by an undisclosed injury, and it has yet to be determined if he will suit up against Central MI on Saturday, October 24th.",
+            "source": "RotoWire + Covers",
+            "return": "Mar 1st",
+            "value": null
+          },
+          {
+            "player": "E. Karner",
+            "position": "TE",
+            "status": "Out",
+            "injury": "Undisclosed",
+            "updated": "Sat, Sep 5",
             "detail": "Karner is out of action due to an undisclosed injury, and has been shut down for the remainder of the season.",
-            "source": "RotoWire + Covers",
-            "return": "Mar 1st",
+            "source": "Covers",
             "value": null
           },
           {
-            "player": "Keith Reynolds",
+            "player": "CJ Castner",
             "position": "WR",
-            "status": "Out For Season",
+            "status": "Out",
             "injury": "Undisclosed",
             "updated": "Dec 22 1:30 PM",
-            "detail": "Reynolds has been sidelined due to an undisclosed injury, and has been shut down for the remainder of the season.",
+            "detail": "Castner is bothered by an undisclosed injury, and it is unclear if he will face Central MI on Saturday, October 24th.",
             "source": "RotoWire + Covers",
             "return": "Mar 1st",
             "value": null
           },
           {
-            "player": "Caleb Heavner",
-            "position": "QB",
-            "status": "Questionable",
+            "player": "Carl Jenkins",
+            "position": "WR",
+            "status": "Out",
             "injury": "Undisclosed",
-            "return": "Dec 22nd",
+            "return": "Mar 1st",
             "updated": "Dec 22 1:30 PM",
             "source": "RotoWire",
-            "value": 2.85,
-            "missed": 2,
+            "value": 0.02,
+            "missed": 3,
             "value_basis": "priced",
-            "value_recent": 0.38
+            "value_recent": 0.0
           },
           {
             "player": "Devin Hyatt",
             "position": "WR",
-            "status": "Questionable",
+            "status": "Out",
             "injury": "Undisclosed",
             "updated": "Dec 22 1:30 PM",
             "detail": "Hyatt is dealing with an undisclosed injury, and he will miss an undetermined length of time.",
             "source": "RotoWire + Covers",
-            "return": "Dec 22nd",
+            "return": "Mar 1st",
+            "value": null
+          },
+          {
+            "player": "K. Reynolds",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Undisclosed",
+            "updated": "Sat, Sep 5",
+            "detail": "Reynolds has been sidelined due to an undisclosed injury, and has been shut down for the remainder of the season.",
+            "source": "Covers",
             "value": null
           },
           {
@@ -143611,7 +143627,7 @@
       "venue_city": "Orlando, FL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 71,
+      "weather_temp": 72,
       "weather_cond": "Cloudy",
       "neutral": true,
       "away_form": {
@@ -202957,7 +202973,7 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "ESPN",
-      "weather_temp": 45,
+      "weather_temp": 44,
       "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
@@ -239261,8 +239277,8 @@
       "venue_city": "Bronx, NY",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 43,
-      "weather_cond": "Mostly sunny",
+      "weather_temp": 44,
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -251485,7 +251501,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 45,
-      "weather_cond": "Intermittent clouds",
+      "weather_cond": "Cloudy",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -299925,8 +299941,8 @@
       "venue_city": "Annapolis, MD",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 44,
-      "weather_cond": "Sunny",
+      "weather_temp": 45,
+      "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -311634,7 +311650,7 @@
       "venue_city": "San Diego, CA",
       "roof": "Outdoor",
       "broadcast": "CW",
-      "weather_temp": 69,
+      "weather_temp": 71,
       "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
@@ -441548,6 +441564,8 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "TNT",
+      "weather_temp": 49,
+      "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
         "rates": {
