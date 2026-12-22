@@ -862,7 +862,24 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
 
 /* Phone boards use the same full-width team rows as the research slate.
    Score, market scale and prop entry points stay with the game they describe. */
+.mc-game-picker { display: none; }
 @media (max-width: 719px) {
+  .mc-game-picker {
+    display: block;
+    position: sticky;
+    top: var(--shell-header-h-phone);
+    z-index: 2;
+    width: 100%;
+    min-width: 0;
+    min-height: var(--touch-min);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    background: var(--surface-field);
+    color: var(--text-primary);
+    padding-inline: var(--space-3);
+    font: 500 var(--type-16)/1.25 var(--font-ui);
+  }
+  .mc-game { scroll-margin-top: calc(var(--shell-header-h-phone) + var(--touch-min) + var(--space-3)); }
   .mc-page.ca-shell-main { padding: var(--space-3); }
   .mc-page .ca-public-page__head { margin-bottom: var(--space-2); }
   .mc-page .ca-public-page__title { font-size: var(--type-24); }

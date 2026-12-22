@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STAMP = (ROOT / "design" / "DESIGN_LAYER_VERSION").read_text(encoding="utf-8").strip()
 CFB_REVISION = "cfb-week-rollover"
-MOBILE_REVISION = "mobile-matchups-3"
+MOBILE_REVISION = "mobile-matchups-4"
 WEATHER_REVISION = "weather-tempo-20261204"
 NAV = (ROOT / "dashboard" / "chase_nav.html").read_text(encoding="utf-8").strip()
 CBB_CHART_LINK = ('<a class="ca-cbb-tool-link" href="/cbb/shot-charts.html"><span>Compare team shot charts</span>'

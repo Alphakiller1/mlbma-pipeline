@@ -4,10 +4,16 @@
 
 At phone widths, NFL, CFB, NBA, and CBB open on a matchup snapshot with
 the two teams in the same table. Overview, Compare, Injuries, Games, and More
-fit on one row. More groups each sport’s detailed sections and keeps their
-existing links. Directional comparisons show one offense and the defense
-it faces. Long tables start with a preview and keep the first column in view
-as the reader scrolls. CBB shot controls sit above the court.
+fit on one row. More groups each sport’s detailed sections and lets readers
+search by topic or group. Compare puts the stat and percentile bars between
+the two values. Direction arrows beside each bar follow the legend.
+
+Live and final scores sit beside each team. Tap an injury, game or player
+row to see additional stats. Wide player tables and game logs also offer
+View table for comparing columns, with the first column pinned. Long tables
+start with seven records. Game margin charts open on the latest games and
+scroll horizontally. CBB shot controls sit above the court. On Model Center,
+the matchup picker stays within reach while scrolling through long slates.
 
 At 719px and below, the home and league boards reuse the header sport
 links and search field. Search remains visible while scrolling. On a game

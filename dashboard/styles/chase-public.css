@@ -6916,23 +6916,24 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   #matchupDetail[data-phone-view] .ca-detail-hero { padding: 0 var(--space-3); border-color: var(--border-default); }
   #matchupDetail[data-phone-view] .ca-detail-hero__meta { display: none; }
   #matchupDetail[data-phone-view] .ca-detail-hero__teams {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     align-items: start;
-    gap: var(--space-3);
+    gap: var(--space-2);
     padding: 0 0 var(--space-3);
   }
   #matchupDetail[data-phone-view] .ca-detail-center {
     grid-area: 1 / 1 / auto / -1;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     flex-wrap: wrap;
     gap: var(--space-1) var(--space-2);
     padding: var(--space-2) 0;
     border-bottom: 1px solid var(--border-subtle);
   }
   #matchupDetail[data-phone-view] .ca-detail-center strong {
-    font-size: var(--type-18);
+    font-family: var(--font-ui);
+    font-size: var(--type-16);
     line-height: 1.2;
     white-space: normal;
   }
@@ -6947,26 +6948,13 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   #matchupDetail[data-phone-view] .ca-detail-team {
     grid-area: auto;
     align-self: stretch;
-    flex-direction: column;
     justify-content: start;
     align-items: center;
-    gap: var(--space-2);
-    text-align: center;
   }
   #matchupDetail[data-phone-view] .ca-detail-team > div {
     flex: 1;
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
-  }
-  #matchupDetail[data-phone-view] .ca-detail-team :is(.ca-detail-team__logo, .ca-team-logo-placeholder) {
-    width: 48px;
-    height: 48px;
-  }
-  #matchupDetail[data-phone-view] .ca-detail-team h1 {
-    font-size: var(--type-18);
-    line-height: 1.12;
-    overflow-wrap: anywhere;
   }
   #matchupDetail[data-phone-view] .ca-detail-team p { font-size: var(--type-13); font-variant-numeric: tabular-nums; }
   #matchupDetail[data-phone-view] .ca-matchup-details > summary {
@@ -7094,39 +7082,26 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   .ca-phone-links a[aria-current] { color: var(--accent-text); border-color: var(--accent-strong); }
   .ca-phone-clubs > .ca-nfl-club { display: flex; margin-top: var(--space-1); }
   .ca-phone-clubs .ca-nfl-club__btn { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
-  .ca-phone-comparison-legend, #matchupDetail[data-phone-view="compare"] [data-phone-rank-rule]::after {
+  .ca-phone-comparison-legend {
     color: var(--text-secondary);
     font-size: var(--type-12);
   }
   .ca-phone-comparison-legend { margin: var(--space-2) 0 0; }
   .ca-phone-comparison-legend:empty { display: none; }
-  #matchupDetail[data-phone-view="compare"] [data-phone-rank-rule]::after {
-    content: attr(data-phone-rank-rule);
-    display: block;
-    font-weight: 400;
-  }
-  #matchupDetail[data-phone-view] .ca-detail-section,
-  #matchupDetail[data-phone-view] .ca-detail-section :is(.ca-cfb-panel, .ca-form-panel, .ca-lineup-board) {
-    min-width: 0;
-    padding: var(--space-2);
-  }
-  #matchupDetail[data-phone-view] .ca-detail-section__head { margin-bottom: var(--space-2); }
+  #matchupDetail[data-phone-view] .ca-detail-section :is(.ca-cfb-panel, .ca-form-panel, .ca-lineup-board) { min-width: 0; }
   #matchupDetail[data-phone-view] .ca-cfb-ledger-table { min-width: 0; }
-  #matchupDetail[data-phone-view] .ca-ledger-col-stat { width: 38%; }
-  #matchupDetail[data-phone-view] .ca-ledger-col-val { width: 24%; }
-  #matchupDetail[data-phone-view] .ca-ledger-col-bars { width: 14%; }
   :where(#matchupDetail[data-phone-view="injuries"]) .ca-lineup-board { display: flex; flex-direction: column; }
   #matchupDetail[data-phone-view="injuries"] .ca-lineup-board__head { order: -3; }
   #matchupDetail[data-phone-view="injuries"] .ca-lineup-board > .ca-injury-report-meta { order: -2; }
-  #matchupDetail[data-phone-view="injuries"] .ca-lineup-board > .ca-injury-report { order: -1; margin-block: 0 var(--space-3); }
+  #matchupDetail[data-phone-view="injuries"] .ca-lineup-board > :is(.ca-injury-report, .ca-avail-empty) { order: -1; margin-block: 0 var(--space-3); }
   #matchupDetail[data-phone-view] .ca-lineup-scroll { container-type: inline-size; }
   /* Respect the intrinsic width of each word. Extra columns stay in the
      existing scroll region instead of compressing the player and labels. */
-  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table) {
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table, .is-phone-list) {
     table-layout: auto;
     min-width: 100%;
   }
-  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table :is(th, td) {
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.is-phone-list) :is(th, td) {
     white-space: normal;
     overflow-wrap: normal;
     word-break: normal;
@@ -7136,8 +7111,8 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
     white-space: normal;
     overflow-wrap: normal;
   }
-  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table .num { min-width: 4.75rem; }
-  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table) tr > :first-child:not([colspan]) {
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.is-phone-list) .num { min-width: 4.75rem; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table:not(.ca-cfb-ledger-table, .is-phone-list) tr > :first-child:not([colspan]) {
     width: clamp(7.5rem, 42cqi, 11rem);
     min-width: clamp(7.5rem, 42cqi, 11rem);
     max-width: none;
@@ -7170,7 +7145,7 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
   #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table .ca-vs-none {
     overflow-wrap: break-word;
   }
-  #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] tr > :first-child:not([colspan]) {
+  #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] table:not(.is-phone-list) tr > :first-child:not([colspan]) {
     position: sticky;
     inset-inline-start: 0;
     background: var(--surface-board-raised);
@@ -7178,12 +7153,368 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
     white-space: normal;
     z-index: 1;
   }
-  #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] tr > :first-child :is(.ca-lineup-name, strong, span) {
+  #matchupDetail[data-phone-view] .ca-lineup-scroll[data-table-scroll] table:not(.is-phone-list) tr > :first-child :is(.ca-lineup-name, strong, span) {
     min-width: 0;
     white-space: normal;
   }
-  #matchupDetail[data-phone-view] table:not(.is-phone-expanded) .ca-phone-stat-extra { display: none; }
   #matchupDetail[data-phone-view] .ca-phone-stats { display: block; margin: var(--space-2) 0 0 auto; cursor: pointer; }
+
+  /* Phone scoreboards keep the score in the same row as the club. */
+  .ca-matchup-card__kick:has(.ca-card-scoreline) :is(.ca-card-scoreline, .ca-matchup-card__ico),
+  .ca-detail-hero__teams:has(.ca-phone-score) .ca-detail-center > strong { display: none; }
+  .ca-matchup-card__kick .ca-phone-result {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font: 700 var(--type-13)/1.25 var(--font-ui);
+  }
+  .ca-phone-result.is-live { color: var(--metric-elite); }
+  .ca-phone-result.is-live::before {
+    content: "";
+    width: var(--space-2);
+    height: var(--space-2);
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .ca-matchup-card .ca-matchup-card__club:has(.ca-phone-score) {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+    gap: var(--space-2);
+  }
+  .ca-matchup-card[data-sport="cfb"] .ca-matchup-card__club-copy,
+  .ca-matchup-card__club:has(.ca-phone-score) .ca-matchup-card__club-copy {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+  .ca-phone-score {
+    display: block;
+    color: var(--text-primary);
+    font: 700 var(--type-24)/1.1 var(--font-display);
+    font-variant-numeric: tabular-nums;
+  }
+  .ca-matchup-card .ca-matchup-card__teams { padding-bottom: var(--space-1); }
+  .ca-matchup-card .ca-matchup-card__club { border-left-width: 2px; min-height: var(--touch-min); }
+  .ca-matchup-card__club .ca-matchup-card__name { font-size: var(--type-16); line-height: 1.25; }
+  .ca-matchup-card__club .ca-matchup-card__record { font-size: var(--type-13); }
+  .ca-matchup-card__head .ca-matchup-card__kick { font-family: var(--font-ui); font-size: var(--type-14); }
+  .ca-matchup-card__actions > .ca-matchup-card__expand-btn { font-size: var(--type-14); }
+  .ca-slate-grid .ca-matchup-card[data-game] { padding-bottom: var(--space-1); }
+  .ca-matchup-card__head .ca-matchup-card__wx { padding-bottom: var(--space-2); }
+
+  /* Give names a full line on the report, including college team names. */
+  #matchupDetail[data-phone-view] .ca-detail-team {
+    flex-direction: row;
+    text-align: left;
+    gap: var(--space-3);
+  }
+  #matchupDetail[data-phone-view] .ca-detail-team :is(.ca-detail-team__logo, .ca-team-logo-placeholder) {
+    width: 36px;
+    height: 36px;
+  }
+  #matchupDetail[data-phone-view] .ca-detail-team > div {
+    min-width: 0;
+    flex-direction: row;
+    gap: var(--space-2);
+    align-items: center;
+  }
+  #matchupDetail[data-phone-view] .ca-detail-hero__teams:has(.ca-phone-score) .ca-detail-team > div {
+    flex-direction: column;
+    gap: 0;
+    align-items: flex-start;
+  }
+  #matchupDetail[data-phone-view] .ca-detail-team h1 {
+    font: 700 var(--type-16)/1.3 var(--font-ui);
+    overflow-wrap: break-word;
+  }
+  #matchupDetail[data-phone-view] .ca-detail-team p { margin: 0; white-space: nowrap; }
+  #matchupDetail[data-phone-view] .ca-phone-nav a { font-size: clamp(var(--type-14), 4.3vw, var(--type-16)); }
+  #matchupDetail[data-phone-view] .ca-phone-snapshot__table td { font-size: var(--type-16); }
+  #matchupDetail[data-phone-view] .ca-phone-snapshot__table thead th { padding-block: var(--space-3); }
+  #matchupDetail[data-phone-view] .ca-phone-snapshot__table .ca-rank { font-size: var(--type-13); }
+  #matchupDetail:is([data-phone-view="compare"], [data-phone-view="games"], [data-phone-view="topic"]) > .ca-analysis-scope {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+    align-items: center;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    background: none;
+  }
+  #matchupDetail[data-phone-view] .ca-analysis-scope > :is(div:first-child:not(.ca-cbb-options), strong) { display: none; }
+  #matchupDetail[data-phone-view] .ca-analysis-scope :is(.ca-season-toggle, .ca-cbb-options) {
+    display: flex;
+    width: 100%;
+    padding: 0;
+  }
+  #matchupDetail[data-phone-view] .ca-analysis-scope button { flex: 1; font-size: var(--type-14); }
+  #matchupDetail[data-phone-view] .ca-analysis-scope p { font-size: var(--type-13); line-height: 1.4; }
+  .ca-phone-clubs .ca-nfl-club__btn { font-size: var(--type-14); padding: var(--space-2); }
+  .ca-topic-search {
+    display: flex;
+    align-items: center;
+    margin: var(--space-3) 0;
+    padding: 0 var(--space-3);
+    gap: var(--space-2);
+    background: var(--surface-field);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-default);
+    color: var(--text-secondary);
+  }
+  .ca-topic-search:focus-within { border-color: var(--accent-text); }
+  .ca-topic-search input {
+    background: none;
+    color: var(--text-primary);
+    font: 500 var(--type-16)/1.3 var(--font-ui);
+    min-width: 0;
+    min-height: var(--touch-min);
+    width: 100%;
+    padding: 0;
+    border: 0;
+    outline: none;
+  }
+  .ca-topic-search input::placeholder { color: var(--text-secondary); }
+  .ca-phone-links a[hidden], .ca-phone-directory > [hidden] { display: none; }
+  .ca-phone-links a { font-size: var(--type-14); line-height: 1.35; padding: var(--space-3) var(--space-2); overflow-wrap: break-word; }
+  .ca-phone-directory:has(a[hidden]) .ca-phone-links { grid-template-columns: minmax(0, 1fr); }
+  #matchupDetail[data-phone-view] :is(.ca-phone-directory, .ca-phone-snapshot, .ca-detail-section) {
+    padding: var(--space-3) 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+  }
+  #matchupDetail[data-phone-view] .ca-detail-section__head { margin: 0 0 var(--space-3); }
+  #matchupDetail[data-phone-view] .ca-detail-section__head p { line-height: 1.4; font-size: var(--type-14); }
+  #matchupDetail[data-phone-view] .ca-detail-section :is(.ca-cfb-panel, .ca-form-panel, .ca-lineup-board) {
+    border: 0;
+    background: var(--surface-panel);
+    border-radius: var(--radius-md);
+    padding: var(--space-3) var(--space-2);
+  }
+
+  /* Mirror the snapshot. Each unit has its own edge; the shared stat
+     and percentile bars occupy the space between the two values. */
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table,
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table :is(thead, tbody) { display: block; width: 100%; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table colgroup { display: none; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr:not([hidden], .ca-ledger-group) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-areas: "left title right" "left bars right";
+    align-items: center;
+    border-bottom: 1px solid var(--border-default);
+    padding-block: var(--space-3);
+    gap: var(--space-1);
+    height: auto !important;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-cfb-ledger-table tr:not(.ca-ledger-group) > :is(td, th) {
+    display: block;
+    width: auto;
+    max-width: none;
+    padding: 0;
+    text-align: center;
+    border: 0;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr > :first-child { grid-area: title; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr > :nth-child(2) { grid-area: left; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr > :nth-child(3) { grid-area: bars; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr > :nth-child(4) { grid-area: right; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table td[role="rowheader"] {
+    color: var(--text-primary);
+    font-size: var(--type-14);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table td.num { font-size: var(--type-16); font-weight: 650; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table td.ca-vs-none { font-size: var(--type-13); font-weight: 400; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table td.num .ca-rank {
+    display: block;
+    width: fit-content;
+    margin: var(--space-1) auto 0;
+    font-size: var(--type-13);
+  }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table .ca-ledger-pair { gap: var(--space-1); }
+  #matchupDetail[data-phone-view="compare"] .ca-ledger-pair {
+    grid-template-columns: auto 1fr 1fr auto;
+    color: var(--text-secondary);
+    font: 600 var(--type-14)/1 var(--font-ui);
+  }
+  #matchupDetail[data-phone-view="compare"] .ca-ledger-pair::before { content: attr(data-left); }
+  #matchupDetail[data-phone-view="compare"] .ca-ledger-pair::after { content: attr(data-right); }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table .ca-ledger-bar { height: 5px; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table thead th { font-size: var(--type-15); }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table thead th.ca-ledger-bars { font: 500 var(--type-12)/1.3 var(--font-ui); }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table tr.ca-ledger-group { display: block; }
+  #matchupDetail[data-phone-view] .ca-cfb-ledger-table .ca-ledger-group th {
+    display: block;
+    padding: var(--space-2);
+    background: var(--surface-field);
+    font-size: var(--type-13);
+  }
+
+  /* Full-size game margins, newest games initially in view. */
+  #matchupDetail[data-phone-view] .ca-log-plot {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+  }
+  #matchupDetail[data-phone-view] .ca-log-plot svg { width: var(--plot-width, auto); max-width: none; overflow: hidden; }
+  #matchupDetail[data-phone-view] .ca-log-strip figcaption { flex-wrap: wrap; }
+  #matchupDetail[data-phone-view] .ca-log-plot[tabindex] + figcaption::after {
+    content: "Scroll for earlier games";
+    color: var(--text-secondary);
+    flex-basis: 100%;
+  }
+  #matchupDetail[data-phone-view] .ca-list-tools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--type-14);
+    font-weight: 600;
+    border-top: 1px solid var(--border-default);
+  }
+  .ca-list-tools button {
+    font: inherit;
+    background: none;
+    border: 0;
+    color: var(--accent-text);
+    min-height: var(--touch-min);
+    cursor: pointer;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list,
+  #matchupDetail[data-phone-view] .is-phone-list :is(thead, tbody, tfoot) { display: block; width: 100%; min-width: 0; }
+  #matchupDetail[data-phone-view] .is-phone-list tr:not([hidden]) {
+    display: grid;
+    min-height: var(--touch-min);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: start;
+    border-bottom: 1px solid var(--border-default);
+    position: relative;
+    padding: var(--space-2) 0;
+    height: auto !important;
+    background: none;
+  }
+  #matchupDetail[data-phone-view] :is(.is-phone-list tbody tr, .ca-phone-injury):has(.ca-row-disclosure) { cursor: pointer; }
+  #matchupDetail[data-phone-view] .is-phone-list tbody tr.is-phone-open { background: var(--surface-field); }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > :is(th, td) {
+    min-width: 0;
+    width: auto;
+    max-width: none;
+    padding: var(--space-1);
+    text-align: center;
+    border: 0;
+    line-height: 1.4;
+    letter-spacing: normal;
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+    grid-column: span 4;
+    box-shadow: none;
+    font-size: var(--type-14);
+    background: none;
+    position: static;
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > :is(th, td)[data-phone-col] {
+    grid-row: 1;
+    align-self: center;
+    font-size: var(--type-15);
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > [data-phone-col="0"] {
+    grid-column: 1 / 7;
+    text-align: left;
+    padding-inline-start: var(--space-1);
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > [data-phone-col="1"] { grid-column: 7 / 10; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > [data-phone-col="2"] { grid-column: 10 / -1; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="0"] { grid-column: 1 / 5; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="1"] { grid-column: 5 / 8; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="2"] { grid-column: 8 / -1; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-dates tr > [data-phone-col="0"] { grid-column: 1 / 4; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-dates tr > [data-phone-col="1"] { grid-column: 4 / 9; }
+  #matchupDetail[data-phone-view] .is-phone-list [data-result] { white-space: nowrap; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > td.ca-vs-none {
+    padding-inline: 0;
+    font-size: var(--type-13);
+    font-weight: 400;
+    color: var(--text-secondary);
+  }
+  @container (max-width: 20rem) {
+    body[data-sport="cfb"] #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="0"] { grid-column: 1 / 6; }
+    body[data-sport="cfb"] #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="1"] { grid-column: 6 / 9; }
+    body[data-sport="cfb"] #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-games tr > [data-phone-col="2"] { grid-column: 9 / -1; }
+    #matchupDetail[data-phone-view] .is-phone-list [data-result] {
+      font-size: var(--type-14);
+      letter-spacing: normal;
+    }
+    #matchupDetail[data-phone-view] .is-phone-list .ca-log-result b { margin: 0; }
+    #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > :is(td, th)[data-phone-label] {
+      grid-column: span 6;
+    }
+  }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .is-phone-list.ca-phone-dates tr > [data-phone-col="2"] { grid-column: 9 / -1; }
+  #matchupDetail[data-phone-view] .ca-lineup-scroll .ca-lineup-table.is-phone-list tr > [colspan] { grid-column: 1 / -1; }
+  #matchupDetail[data-phone-view] .is-phone-list thead tr > :not([data-phone-col]),
+  #matchupDetail[data-phone-view] .is-phone-list tr:not(.is-phone-open) [data-phone-label],
+  #matchupDetail[data-phone-view] .ca-injury-table tr.ca-phone-injury:not(.is-phone-open) :is(.ca-injury-table__stat, .ca-injury-table__injury small) { display: none; }
+  #matchupDetail[data-phone-view] .is-phone-list [data-phone-label]:not([colspan])::before {
+    content: attr(data-phone-label);
+    display: block;
+    font-size: var(--type-13);
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-bottom: var(--space-1);
+  }
+  #matchupDetail[data-phone-view] .is-phone-list :is(td, th).num .ca-rank { display: block; margin: var(--space-1) auto 0; width: fit-content; }
+  #matchupDetail[data-phone-view] .is-phone-list td.num .ca-cbb-ranked { flex-direction: column; align-items: center; }
+  #matchupDetail[data-phone-view] .is-phone-list [data-phone-col="0"] small { font-size: var(--type-13); font-weight: 400; }
+  #matchupDetail[data-phone-view] .is-phone-list tr:has(.ca-row-disclosure),
+  #matchupDetail[data-phone-view] .is-phone-list thead tr,
+  #matchupDetail[data-phone-view] .ca-phone-injury {
+    position: relative;
+    padding-inline-end: var(--space-6);
+  }
+  #matchupDetail[data-phone-view] :is(.is-phone-list, .ca-phone-injury) .ca-row-disclosure {
+    display: flex;
+    position: absolute;
+    inset: 0 0 auto auto;
+    width: var(--touch-min);
+    height: var(--touch-min);
+    align-items: center;
+    justify-content: end;
+    background: none;
+    padding-inline: var(--space-2);
+    color: var(--accent-text);
+    border: none;
+    cursor: pointer;
+  }
+  #matchupDetail[data-phone-view] .ca-row-disclosure::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-bottom: 2px solid;
+    border-right: 2px solid;
+    transform: rotate(45deg);
+  }
+  #matchupDetail[data-phone-view] .ca-row-disclosure[aria-expanded="true"]::after { transform: rotate(225deg); }
+  #matchupDetail[data-phone-view] .is-phone-list tr:not(.is-phone-open) .ca-row-disclosure {
+    height: 100%;
+  }
+  #matchupDetail[data-phone-view] .ca-injury-table tr.ca-phone-injury {
+    padding-block: var(--space-3);
+    gap: var(--space-1) var(--space-2);
+  }
+  #matchupDetail[data-phone-view] .ca-phone-injury.is-phone-open .ca-injury-table__stat {
+    flex-basis: calc(50% - var(--space-2));
+    padding-block: var(--space-2);
+  }
+  #matchupDetail[data-phone-view] table:not(.is-phone-expanded) tbody tr.ca-phone-stat-extra { display: none; }
+  #matchupDetail[data-phone-view] .ca-phone-stats { width: 100%; font-size: var(--type-14); font-weight: 600; color: var(--accent-text); }
 }
 
 /* Tempo against the tempo it met (dashboard/public_game_detail.js cbbTempoShift).

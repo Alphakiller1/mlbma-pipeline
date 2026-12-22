@@ -205,9 +205,13 @@
     return A && A.rankChipClass ? A.rankChipClass(rank, of) : '';
   }
 
+  function hasScore(game) {
+    return /^(live|final)$/i.test(game.game_state) && game.away_score != null && game.home_score != null;
+  }
+
   function kickoff(game) {
     var state = String(game.game_state || '').toLowerCase();
-    if ((state === 'live' || state === 'final') && game.away_score != null && game.home_score != null) {
+    if (hasScore(game)) {
       return esc(game.away_score) + '–' + esc(game.home_score) + ' · ' + (state === 'final' ? 'Final' : 'Live');
     }
     return esc(clock(game.kickoff_utc) || game.kickoff_display || 'Time Not Published');
@@ -222,6 +226,7 @@
   }
 
   function teamBlock(sport, game, side) {
+    var score = hasScore(game) ? '<strong class="ca-phone-only ca-phone-score">' + esc(game[side + '_score']) + '</strong>' : '';
     // CFB crests are published as URLs on the board (college logos are not in
     // the MLB/NFL asset pipeline), and the club line carries conference rather
     // than a W-L record, which the model board does not publish.
@@ -239,7 +244,7 @@
         '<div class="ca-matchup-card__club-copy">' +
         '<span class="ca-matchup-card__name">' + esc(cfbName) + '</span>' +
         (cfbConf ? '<span class="ca-matchup-card__record">' + esc(cfbConf) + '</span>' : '') +
-        '</div></div>';
+        '</div>' + score + '</div>';
     }
     // NBA crests arrive as ESPN URLs on the published slate, like CFB's; the
     // club line keeps its W-L record.
@@ -257,7 +262,7 @@
         '<div class="ca-matchup-card__club-copy">' +
         '<span class="ca-matchup-card__name">' + esc(nbaName) + '</span>' +
         (nbaRecord ? '<span class="ca-matchup-card__record">' + esc(nbaRecord) + '</span>' : '') +
-        '</div></div>';
+        '</div>' + score + '</div>';
     }
     var abbr = game[side];
     var supplied = game[side + '_name'];
@@ -283,7 +288,7 @@
       '<div class="ca-matchup-card__club-copy">' +
       '<span class="ca-matchup-card__name">' + esc(name) + '</span>' +
       (record ? '<span class="ca-matchup-card__record">' + esc(record) + '</span>' : '') +
-      '</div></div>';
+      '</div>' + score + '</div>';
   }
 
   function starterBlock(sport, game, side) {
@@ -818,7 +823,9 @@
         esc(roof) + '</span>' : '') +
       '<span class="ca-status-chip ' + state.tone + '">' + state.label + '</span></div>' +
       '<header class="ca-matchup-card__head"><span class="ca-matchup-card__kick">' +
-      ico('clock', 'ca-matchup-card__ico') + kickoff(game) + '</span>' +
+      ico('clock', 'ca-matchup-card__ico') +
+      (hasScore(game) ? '<span class="ca-card-scoreline">' + kickoff(game) + '</span>' +
+        '<span class="ca-phone-only ca-phone-result ' + state.tone + '">' + state.label + '</span>' : kickoff(game)) + '</span>' +
       (state.label === 'Scheduled' || (/^(Live|Final)$/.test(state.label) && game.away_score != null && game.home_score != null)
         ? '' : '<span class="ca-phone-only ca-status-chip ' + state.tone + '">' + state.label + '</span>') +
       (hasWx ? '<span class="ca-matchup-card__wx"' + (indoors(game) ? ' data-indoor' : '') + '>' + wxIco(game.weather_cond || wxText) + esc(wxText) + '</span>' : '') +

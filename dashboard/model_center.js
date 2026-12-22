@@ -942,6 +942,29 @@
       '. ' + esc(board.method_note || '') + '</p>';
   }
 
+  // Use the rendered order, including kickoff groups and games without scores.
+  function wireGamePicker(host) {
+    var board = host.querySelector('.mc-board');
+    var cards = board.querySelectorAll('.mc-game[aria-label]');
+    if (cards.length < 2) return;
+    var picker = document.createElement('select');
+    picker.className = 'mc-game-picker';
+    picker.setAttribute('aria-label', 'Jump to a matchup');
+    picker.add(new Option('Jump to a matchup', ''));
+    cards.forEach(function (card, index) {
+      picker.add(new Option(card.getAttribute('aria-label'), String(index)));
+    });
+    picker.addEventListener('change', function () {
+      if (!picker.value) return;
+      var card = cards[Number(picker.value)];
+      card.tabIndex = -1;
+      card.focus({ preventScroll: true });
+      card.scrollIntoView({ block: 'start' });
+      picker.value = '';
+    });
+    board.querySelector('.mc-board__head').after(picker);
+  }
+
   function renderBoard(sport, payload) {
     var host = $('mcBoard');
     if (!host) return;
@@ -1049,6 +1072,7 @@
       '<span>scores published</span></div></header>' +
       body + pendingSection + (sport === 'mlb' ? starterPropsSection(rows) : '') + '</div>' +
       (covered.length ? propsDialog(sport, covered) : '');
+    if (host.querySelector) wireGamePicker(host);
     if (covered.length) wirePropsDialog(host, sport, groups, covered, board);
   }
 
