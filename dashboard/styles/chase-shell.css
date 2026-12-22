@@ -252,7 +252,7 @@
   position: fixed;
   inset: 0;
   background: var(--surface-overlay);
-  z-index: calc(var(--z-header) - 2);
+  z-index: var(--z-overlay);
   pointer-events: none;
 }
 .chase-mobile-overlay.open { pointer-events: auto; }
@@ -262,18 +262,24 @@
   position: fixed;
   top: 0;
   right: 0;
-  width: min(300px, 100%);
+  width: min(23rem, 94%);
   height: 100%;
   background: var(--surface-page);
   border-left: 1px solid var(--border-subtle);
-  z-index: calc(var(--z-header) - 1);
+  z-index: var(--z-dialog);
+  overscroll-behavior: contain;
+  padding-bottom: env(safe-area-inset-bottom);
   overflow-y: auto;
 }
 .chase-mobile-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface-page);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--space-4);
+  padding: var(--space-2) var(--space-3);
   border-bottom: 1px solid var(--border-subtle);
 }
 .chase-mobile-close {
@@ -288,6 +294,14 @@
   color: var(--text-meta);
   cursor: pointer;
 }
+.chase-mobile-header .chase-mobile-close {
+  background: var(--surface-field);
+  color: var(--text-primary);
+  padding: 0;
+  flex-shrink: 0;
+}
+.chase-mobile-header .chase-mobile-close svg { width: 22px; height: 22px; }
+.chase-mobile-menu input:not([type="checkbox"], [type="radio"]) { font-size: var(--type-16); }
 .chase-mobile-brand { display: none; }
 .chase-mobile-nav {
   padding: var(--space-3) var(--space-4) var(--space-5);

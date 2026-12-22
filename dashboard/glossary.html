@@ -56,7 +56,7 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
 <link rel="stylesheet" href="mlbma_design_system.css?v=20261203tempo2">
 <link rel="stylesheet" href="theme.css?v=20261203tempo2">
 <link rel="stylesheet" href="styles/chase-semantic.css?v=20261203tempo2">
-<link rel="stylesheet" href="styles/chase-shell.css?v=20261203tempo2">
+<link rel="stylesheet" href="styles/chase-shell.css?v=20261203tempo2&amp;rev=mobile-matchups-5">
 <link rel="stylesheet" href="chase_nav.css?v=20261203tempo2">
 <script src="mlbma_config.js?v=20261203tempo2"></script>
 <script src="mlbma_assets.js?v=20261203tempo2"></script>
@@ -121,7 +121,8 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
       font-size: 12px;
       color: var(--text-2, #A4A8B6);
     }
-    .glossary-result-count[hidden] { display: none; }
+    .glossary-result-count[hidden], .glossary-page .gloss-no-match { display: none !important; }
+    @media (min-width: 768px) { #glossaryGuide { display: none; } }
 
     @media (max-width: 767px) {
       .glossary-page .gloss-toggle {
@@ -141,9 +142,63 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
         line-height: 1;
         color: var(--text-2, #A4A8B6);
       }
-      .glossary-page .gloss-toggle[aria-expanded="true"]::after { content: "2"; }
+      .glossary-page .gloss-toggle[aria-expanded="true"]::after { content: "−"; }
       .glossary-page .gloss-collapsible { display: none; }
       .glossary-page .gloss-collapsible.is-open { display: block; }
+      .glossary-page .glossary-page-header .purpose,
+      .glossary-page .gloss-toggle :is(.purpose, .kicker, .ca-section-icon) { display: none; }
+      .glossary-page .glossary-search {
+        top: var(--shell-header-h-phone);
+        z-index: 6;
+        font-size: var(--type-16);
+        border-radius: var(--radius-sm);
+        background: var(--surface-field);
+        margin-bottom: var(--space-3);
+      }
+      .glossary-page .gloss-section-block { margin: 0; }
+      .glossary-page .gloss-toggle {
+        border-bottom: 1px solid var(--border-default);
+        padding: var(--space-3) var(--space-2);
+        margin: 0;
+        min-height: 54px;
+        color: var(--text-primary);
+        font: 600 var(--type-16)/1.4 var(--font-ui);
+        text-transform: none;
+        letter-spacing: normal;
+        scroll-margin-top: calc(var(--shell-header-h-phone) + 4rem);
+      }
+      .glossary-page .gloss-toggle .ca-section-head { margin: 0; padding: 0; }
+      .glossary-page .gloss-toggle .ca-section-head .title {
+        font: 600 var(--type-16)/1.4 var(--font-ui) !important;
+        text-transform: none;
+        letter-spacing: normal;
+      }
+      .glossary-page .gloss-toggle .ca-section-head > :not(.ca-section-head__body) { display: none !important; }
+      .glossary-page .gloss-section.ca-board { padding: 0; border: 0; background: none; }
+      .glossary-page .gloss-metric-card .gloss-metric-card__grid { grid-template-columns: 1fr; gap: var(--space-3); }
+      .glossary-page .gloss-metric-card .gloss-metric-card__cell { font-size: var(--type-15); }
+      .glossary-page .gloss-metric-card__cell > :first-child { font-size: var(--type-13); }
+      .glossary-page .glossary-search { scroll-margin-top: var(--shell-header-h-phone); }
+      .glossary-page .alpha-list {
+        columns: 1;
+        list-style: none;
+        padding: 0;
+        font: 400 var(--type-15)/1.55 var(--font-ui);
+      }
+      .glossary-page .alpha-list li { padding-block: var(--space-2); border-bottom: 1px solid var(--border-default); }
+      .glossary-page .gloss-collapsible.section { padding: var(--space-3); }
+      .glossary-page .gloss-collapsible .formula { font: 500 var(--type-15)/1.55 var(--font-ui); }
+      .glossary-page .gloss-section .gloss-grid { padding: 0; }
+      .glossary-page .gloss-collapsible .card + .card { margin-top: var(--space-3); }
+      .glossary-page .tier-table :is(td, th) { font-size: var(--type-14); padding: var(--space-2) var(--space-1); }
+      .glossary-page .tier-table td:nth-child(2) { white-space: nowrap; }
+      .glossary-page .gloss-collapsible .gloss-metric-card__ramp { margin-block: var(--space-3); gap: var(--space-3); }
+      .glossary-page .gloss-collapsible .gloss-metric-card__ramp > * { font-size: var(--type-14); }
+      .glossary-page .gloss-toggle::after { color: var(--accent-text); }
+      .glossary-page .gloss-toggle[aria-expanded="true"] { background: var(--accent-soft); }
+      .glossary-page .gloss-collapsible { margin-block: var(--space-3); min-width: 0; }
+      .glossary-page .gloss-collapsible :is(.formula, .gloss-metric-card, .card) { overflow-wrap: break-word; }
+      .glossary-page .glossary-result-count { font-size: var(--type-14); margin: 0 0 var(--space-3); }
     }
   </style>
 </head>
@@ -151,16 +206,16 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
 <!-- Chase Analytics navigation - synced via scripts/integrate_chase_nav.py -->
 <header class="chase-header" id="chaseHeader">
   <nav class="chase-nav">
-    <a href="index.html" class="chase-logo" title="Chase Analytics — Home">
+    <a href="/" class="chase-logo" title="Chase Analytics — Home">
       <img class="chase-nav-logo--icon" src="assets/chase-icon-filled.png" alt="" width="36" height="36">
       <span class="chase-wordmark"><span>Chase</span><span class="chase-wordmark__accent">Analytics</span></span>
     </a>
     <div class="chase-nav-links">
       <nav class="chase-sport-tabs" aria-label="Sport">
-        <a href="/mlb/" class="chase-sport-tab" data-nav="mlb" data-state="live">MLB</a>
         <a href="/nfl/" class="chase-sport-tab" data-nav="nfl" data-state="live">NFL</a>
         <a href="/cfb/" class="chase-sport-tab" data-nav="cfb" data-state="live">CFB</a>
         <a href="/nba/" class="chase-sport-tab" data-nav="nba" data-state="live">NBA</a>
+        <a href="/cbb/" class="chase-sport-tab" data-nav="cbb" data-state="live">CBB</a>
       </nav>
       <label class="chase-nav-search">
         <span class="sr-only">Search teams, players or ballparks</span>
@@ -191,7 +246,7 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
 <div class="chase-mobile-menu" id="mobileMenu" role="dialog" aria-modal="true"
   aria-label="Main Menu" aria-hidden="true">
   <div class="chase-mobile-header">
-    <a href="index.html" class="chase-logo" title="Chase Analytics">
+    <a href="/" class="chase-logo" title="Chase Analytics">
       <img class="chase-nav-logo--icon" src="assets/chase-icon-filled.png" alt="" width="36" height="36">
       <span class="chase-wordmark"><span>Chase</span><span class="chase-wordmark__accent">Analytics</span></span>
     </a>
@@ -206,10 +261,12 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
     <img class="chase-mobile-brand-icon" src="assets/chase-icon-filled.png" alt="" width="24" height="24">
   </div>
   <div class="chase-mobile-nav">
-    <a href="index.html" class="chase-mobile-link" data-nav="home">Home</a>
-    <a href="index.html#openingSlate" class="chase-mobile-link" data-nav="matchups">Matchups</a>
-    <a href="/mlb/" class="chase-mobile-link" data-nav="mlb">MLB</a>
+    <a href="/" class="chase-mobile-link" data-nav="home">Home</a>
+    <a href="/#openingSlate" class="chase-mobile-link" data-nav="matchups">Matchups</a>
     <a href="/nfl/" class="chase-mobile-link" data-nav="nfl">NFL</a>
+    <a href="/cfb/" class="chase-mobile-link" data-nav="cfb">CFB</a>
+    <a href="/nba/" class="chase-mobile-link" data-nav="nba">NBA</a>
+    <a href="/cbb/" class="chase-mobile-link" data-nav="cbb">CBB</a>
     <a href="/model-center/" class="chase-mobile-link chase-mobile-link--model" data-nav="models">Model Center</a>
     <a href="glossary.html" class="chase-mobile-link" data-nav="glossary">Glossary</a>
   </div>
@@ -230,8 +287,9 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
        are the transparent violet marks that work on dark if a mark is ever
        wanted here. -->
   <div id="glossaryPageHeader" class="glossary-page-header"></div>
-  <input type="search" class="glossary-search" id="glossarySearch" placeholder="Search terms, formulas, signals..." oninput="filterGlossary()">
+  <input type="search" class="glossary-search" id="glossarySearch" aria-label="Search the glossary" placeholder="Search terms, formulas, signals...">
 
+  <div class="layer-label" id="glossaryGuide">Color scale and reading guide</div>
   <div id="glossaryConventions"></div>
 
   <div class="layer-label">How to Read the Model</div>
@@ -349,16 +407,6 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
   <div class="section">
     <ul class="alpha-list" id="alphaGlossary"></ul>
   <script>
-function filterGlossary() {
-  var q = (document.getElementById('glossarySearch').value || '').toLowerCase().trim();
-  document.querySelectorAll('.glossary-term').forEach(function(el) {
-    var hay = (el.getAttribute('data-term') || '') + ' ' + el.textContent;
-    el.classList.toggle('hidden', q && hay.toLowerCase().indexOf(q) < 0);
-  });
-  document.querySelectorAll('#alphaGlossary li').forEach(function(li) {
-    li.style.display = (!q || li.textContent.toLowerCase().indexOf(q) >= 0) ? '' : 'none';
-  });
-}
 document.addEventListener('DOMContentLoaded', function() {
   var readHead = document.getElementById('glossaryReadingHead');
   if (readHead && window.MLBMAAssets && MLBMAAssets.caSectionHeadHtml) {
@@ -373,7 +421,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
   <script src="chase_datastatus.js?v=20261203tempo2"></script>
-<script src="chase_nav.js?v=20261203tempo2"></script>
+<script src="chase_nav.js?v=20261203tempo2&amp;rev=mobile-matchups-5"></script>
 <script>
 /* Glossary navigability (visual audit B5). Progressive enhancement: without
    this the page is still the complete reference, just long.
@@ -386,6 +434,7 @@ document.addEventListener('DOMContentLoaded', function() {
 (function () {
   var MOBILE = '(max-width: 767px)';
   var pairs = [];
+  var input = document.getElementById('glossarySearch');
 
   function isPhone() { return window.matchMedia(MOBILE).matches; }
 
@@ -435,32 +484,55 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // The collapse only exists under 767px; above it every section is open and
   // aria-expanded must say so.
-  function syncToViewport() { setAll(!isPhone()); }
+  function syncToViewport() { setAll(!isPhone() || Boolean(input && input.value.trim())); }
   syncToViewport();
   window.matchMedia(MOBILE).addEventListener('change', syncToViewport);
 
-  // A query must never hide inside a collapsed section, and the reader should
-  // be told how many terms survived the filter.
-  var input = document.getElementById('glossarySearch');
+  // Search the guide, formulas and definitions together.
   var count = document.createElement('p');
   count.className = 'glossary-result-count';
   count.setAttribute('role', 'status');
   count.hidden = true;
   if (input && input.parentNode) input.parentNode.insertBefore(count, input.nextSibling);
 
-  if (input) {
-    input.addEventListener('input', function () {
-      var q = (input.value || '').trim();
-      if (q) setAll(true);
-      else syncToViewport();
-      var shown = 0;
-      document.querySelectorAll('.glossary-term').forEach(function (el) {
-        if (!el.classList.contains('hidden')) shown++;
+  function showMatches() {
+    var q = input.value.toLowerCase().trim();
+    setAll(Boolean(q) || !isPhone());
+    var shown = 0;
+    pairs.forEach(function (pair) {
+      var body = pair.body;
+      var terms = body.querySelectorAll('.glossary-term, .gloss-convention, .formula');
+      if (body.matches('.glossary-term') || !terms.length) terms = [body];
+      var hits = 0;
+      terms.forEach(function (term) {
+        var text = (term.getAttribute('data-term') || '') + ' ' + term.textContent;
+        var match = !q || text.toLowerCase().includes(q);
+        term.classList.toggle('gloss-no-match', !match);
+        if (match) hits++;
       });
-      count.hidden = !q;
-      count.textContent = shown + (shown === 1 ? ' term matches ' : ' terms match ') + '"' + q + '"';
+      pair.head.classList.toggle('gloss-no-match', !hits);
+      body.classList.toggle('gloss-no-match', !hits);
+      shown += hits;
+    });
+    count.hidden = !q;
+    count.textContent = shown ? shown + (shown === 1 ? ' result' : ' results') : 'No results. Try another term.';
+  }
+  if (input) input.addEventListener('input', function () {
+    showMatches();
+    if (isPhone() && window.scrollY > 0) input.scrollIntoView({block:'start'});
+  });
+  function revealTerm() {
+    var target = document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    pairs.forEach(function (pair) {
+      if (!pair.body.contains(target)) return;
+      pair.body.classList.add('is-open');
+      pair.head.setAttribute('aria-expanded', 'true');
+      target.scrollIntoView({block:'center'});
     });
   }
+  window.addEventListener('hashchange', revealTerm);
+  window.addEventListener('DOMContentLoaded', revealTerm);
 })();
 </script>
 </body>

@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STAMP = (ROOT / "design" / "DESIGN_LAYER_VERSION").read_text(encoding="utf-8").strip()
 CFB_REVISION = "cfb-week-rollover"
-MOBILE_REVISION = "mobile-matchups-4"
+MOBILE_REVISION = "mobile-matchups-5"
 WEATHER_REVISION = "weather-tempo-20261204"
 NAV = (ROOT / "dashboard" / "chase_nav.html").read_text(encoding="utf-8").strip()
 CBB_CHART_LINK = ('<a class="ca-cbb-tool-link" href="/cbb/shot-charts.html"><span>Compare team shot charts</span>'
@@ -112,7 +112,7 @@ def parked_page(sport: str) -> str:
   <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v={STAMP}">
-  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}&amp;rev={MOBILE_REVISION}">
   <link rel="stylesheet" href="/dashboard/chase_nav.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v={STAMP}&amp;wx={WEATHER_REVISION}">
   <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
@@ -132,7 +132,7 @@ def parked_page(sport: str) -> str:
   <footer class="ca-shell-footer">Chase Analytics</footer>
   <script src="/dashboard/design_layer_version.js?v={STAMP}"></script>
   <script src="/dashboard/chase_datastatus.js?v={STAMP}"></script>
-  <script src="/dashboard/chase_nav.js?v={STAMP}"></script>
+  <script src="/dashboard/chase_nav.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script>
 </body>
 </html>
 """
@@ -168,7 +168,7 @@ def page(sport: str, *, kind: str = "index") -> str:
   <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v={STAMP}">
-  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}&amp;rev={MOBILE_REVISION}">
   <link rel="stylesheet" href="/dashboard/chase_nav.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v={card_assets}">
   <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
@@ -198,7 +198,7 @@ def page(sport: str, *, kind: str = "index") -> str:
   <script src="/dashboard/matchup_card.js?v={card_assets}"></script>
   <script src="/dashboard/sports/{spec["adapter"]}.js?v={adapter_assets}"></script>
   <script src="/dashboard/chase_asyncstate.js?v={STAMP}"></script>
-  <script src="/dashboard/chase_nav.js?v={STAMP}"></script>{extra_scripts}
+  <script src="/dashboard/chase_nav.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script>{extra_scripts}
   <script>
   window.CHASE_SPORT_PAGE = {spec["global"]};
   window.CHASE_SPORT_ID = {json.dumps(sport)};
@@ -246,7 +246,7 @@ def matchup_page(sport: str) -> str:
     card_assets += postseason_assets
     adapter_assets = detail_assets if sport in {"nba", "cbb", "cfb"} else STAMP
     availability_assets = detail_assets if sport in {"nfl", "nba", "cbb", "cfb"} else STAMP
-    cbb_runtime = f'  <script src="/dashboard/cbb_charts.js?v={STAMP}"></script>' if sport == "cbb" else ""
+    cbb_runtime = f'  <script src="/dashboard/cbb_charts.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script>' if sport == "cbb" else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -259,7 +259,7 @@ def matchup_page(sport: str) -> str:
   <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v={STAMP}">
-  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}&amp;rev={MOBILE_REVISION}">
   <link rel="stylesheet" href="/dashboard/chase_nav.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v={detail_css}">
   <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
@@ -279,7 +279,7 @@ def matchup_page(sport: str) -> str:
   <script src="/dashboard/player_availability_shared.js?v={availability_assets}"></script>
   <script src="/dashboard/chase_icons.js?v={STAMP}"></script>
   <script src="/dashboard/matchup_card.js?v={card_assets}"></script>
-  <script src="/dashboard/chase_nav.js?v={STAMP}"></script>
+  <script src="/dashboard/chase_nav.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script>
   <script src="/dashboard/chase_shell.js?v={STAMP}"></script>
 {cbb_runtime}
   <script src="/dashboard/public_game_detail.js?v={detail_js}"></script>
@@ -304,7 +304,7 @@ def shot_charts_page() -> str:
     html = html.replace('<div id="slate" class="ca-async" data-state="loading">Loading CBB slate…</div>', '<div class="ca-cbb-controls" id="cbbChartControls"></div><p class="ca-cbb-note" id="cbbChartStatus" role="status">Loading team evidence…</p><div class="ca-slate-grid" id="cbbShotMatrix" aria-busy="true"></div>')
     start = html.index('  <script>\n  window.CHASE_SPORT_PAGE')
     end = html.index('  </script>', start) + len('  </script>')
-    return html[:start] + f'<script src="/dashboard/cbb_charts.js?v={STAMP}"></script><script src="/dashboard/cbb_shot_charts.js?v={STAMP}"></script>' + html[end:]
+    return html[:start] + f'<script src="/dashboard/cbb_charts.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script><script src="/dashboard/cbb_shot_charts.js?v={STAMP}"></script>' + html[end:]
 
 
 def models_page() -> str:
@@ -321,7 +321,7 @@ def models_page() -> str:
   <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v={STAMP}">
-  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v={STAMP}&amp;rev={MOBILE_REVISION}">
   <link rel="stylesheet" href="/dashboard/mlbma_design_system.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/chase_nav.css?v={STAMP}">
   <link rel="stylesheet" href="/dashboard/styles/chase-model-center.css?v={model_assets}">
@@ -345,7 +345,7 @@ def models_page() -> str:
        MLBMAAssets is undefined and every chip fell back to bare text. -->
   <script src="/dashboard/mlbma_assets.js?v={STAMP}"></script>
   <script src="/dashboard/chase_datastatus.js?v={STAMP}"></script>
-  <script src="/dashboard/chase_nav.js?v={STAMP}"></script>
+  <script src="/dashboard/chase_nav.js?v={STAMP}&amp;rev={MOBILE_REVISION}"></script>
   <script src="/dashboard/sports/chase_board.js?v={STAMP}&amp;postseason=20261215"></script>
   <script src="/dashboard/player_availability_shared.js?v={STAMP}"></script>
   <script src="/dashboard/model_center.js?v={model_assets}"></script>

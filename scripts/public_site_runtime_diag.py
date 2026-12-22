@@ -376,6 +376,16 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                     && preview.bottom <= link.top && preview.height >= 44;
                 })""")
                 check(f"{width}px phone separates team link and Preview", targets)
+                page.locator("#hamburgerBtn").click()
+                close_menu = page.locator("#mobileClose")
+                check(f"{width}px menu close control clears the sticky header",
+                      close_menu.evaluate("""el => {
+                        const r = el.getBoundingClientRect();
+                        return el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+                      }"""))
+                close_menu.click()
+                check(f"{width}px menu closes and returns focus",
+                      page.evaluate("document.activeElement.id === 'hamburgerBtn'"))
             if width >= 1024:
                 # design/GPT_IMAGE_PROMPTS_CHASE_DESK.md fixes the collapsed card at
                 # 272-350px with three compact factual cells. This is the style
@@ -998,6 +1008,14 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         clipped_pace = page.locator("#pace thead th:visible").evaluate_all("""headers =>
           headers.filter(th => th.scrollWidth > th.clientWidth + 1).map(th => th.textContent)""")
         check("NFL phone keeps the pace headings readable", not clipped_pace, str(clipped_pace))
+        pace_list = page.locator("#pace .ca-phone-breakdown:visible").first
+        if pace_list.count():
+            check("NFL phone reads labeled pace stats without sideways scrolling",
+                  pace_list.locator("[data-phone-label]:visible").count() > 0 and
+                  pace_list.evaluate("t => t.parentElement.scrollWidth <= t.parentElement.clientWidth + 1"))
+            page.locator("#pace [data-phone-layout]:visible").first.click()
+            check("NFL pace can still open the full comparison table",
+                  page.locator("#pace .ca-lineup-table:not(.is-phone-list) thead th:visible").count() >= 3)
         page.locator(".ca-phone-nav [href='#injuries']").click()
         boards = page.locator("#availability .ca-lineup-duo > .ca-lineup-board")
         for index, club in enumerate(("away", "home")):
