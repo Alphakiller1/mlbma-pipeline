@@ -247,7 +247,7 @@ def test_publisher_refuses_a_short_pull(tmp_path, monkeypatch):
     monkeypatch.setattr(cfb, "load_espn_stats", lambda season: {})
     monkeypatch.setattr(cfb, "load_current_schedule", lambda season, games, board: (8, games, {}, "CFB model board"))
     monkeypatch.setattr(cfb, "load_sp_plus", lambda season: {})
-    monkeypatch.setattr(cfb, "load_scheme_profiles", lambda season, week: {})
+    monkeypatch.setattr(cfb, "load_scheme_profiles", lambda season, week, schools=None: {})
     monkeypatch.setattr(cfb, "event_index", lambda events: {})
     monkeypatch.setattr(cfb, "load_depth", lambda *args: {})
     monkeypatch.setattr(cfb, "public_game", lambda raw, *a: {"id": raw["id"]})

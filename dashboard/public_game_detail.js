@@ -7995,6 +7995,14 @@ function seasonToggle(game) {
           row.plays = 0;
           row.plays_title = pl.status + ': does not play this week';
         }
+        // A departure is not an injury. He has left the program, so the play
+        // rate is zero and the row says when he went rather than reading as a
+        // designation somebody filed (scripts/cfb_portal.py).
+        if (pl.departed) {
+          row.plays = 0;
+          row.plays_title = 'Entered the transfer portal' +
+            (pl.entered ? ' on ' + pl.entered : '') + ': he has left the program';
+        }
         return row;
       });
     }
