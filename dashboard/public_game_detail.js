@@ -68,10 +68,13 @@
   }
 
   function teamHero(sport, game, side) {
+    var scored = PHONE_DESKS[sport] && /^(live|final)$/i.test(game.game_state) &&
+      game.away_score != null && game.home_score != null;
     return '<div class="ca-detail-team ca-detail-team--' + side + '">' +
       logo(sport, game, side, 96, 'ca-detail-team__logo') +
       '<div><h1>' + esc(fullName(sport, game, side)) + '</h1>' +
-      '<p>' + esc(value(game[side + '_record'], 'Record Not Published')) + '</p></div></div>';
+      '<p>' + esc(value(game[side + '_record'], 'Record Not Published')) + '</p></div>' +
+      (scored ? '<strong class="ca-phone-only ca-phone-score">' + esc(game[side + '_score']) + '</strong>' : '') + '</div>';
   }
 
   function fact(label, content) {
@@ -3667,7 +3670,7 @@
 
   function injuryReport(game, entries, club) {
     if (!entries) return pending('Injury report not published for this club.');
-    if (!entries.length) return pending('No designations reported.');
+    if (!entries.length) return '<p class="ca-avail-empty">No designations reported.</p>';
     var players = entries.map(function (entry) {
       var rate = nflPlays(game, entry);
       return { player: entry.name, position: entry.position, status: entry.status,
@@ -5969,9 +5972,9 @@ function seasonToggle(game) {
         '<text x="' + (x + 25) + '" y="' + (H + 16) + '">' + (g.__label ? esc(g.__label) + ' ' + esc(g.opp) :
         'W' + g.week + ' ' + (g.home ? 'vs' : '@') + ' ' + esc(g.opp)) + '</text></g>';
     }).join('');
-    return '<figure class="ca-log-strip"><svg viewBox="0 0 ' + W + ' ' + (H + 22) + '" width="' + W +
+    return '<figure class="ca-log-strip"><div class="ca-log-plot"><svg viewBox="0 0 ' + W + ' ' + (H + 22) + '" width="' + W +
       '" height="' + (H + 22) + '" role="img" aria-label="Final and noise-adjusted margin by game">' +
-      '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '"/>' + body + '</svg>' +
+      '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '"/>' + body + '</svg></div>' +
       '<figcaption><span class="ca-log-key"></span>Final Margin' +
       '<span class="ca-log-key ca-log-key--adj"></span>Noise-Adjusted Margin</figcaption></figure>';
   }
@@ -6381,6 +6384,10 @@ function seasonToggle(game) {
     // Any tab, club or season switch can reveal tables; so can a resize, and
     // a headshot or logo arriving late can change a row's height.
     host.addEventListener('click', even);
+    host.addEventListener('input', function (event) {
+      var directory = event.target.closest('.ca-phone-directory');
+      if (directory) filterPhoneTopics(directory, event.target.value);
+    });
     host.addEventListener('load', even, true);
     global.addEventListener('resize', even);
     if (global.ResizeObserver) new global.ResizeObserver(even).observe(host.querySelector('.ca-detail-stack'));
@@ -6396,6 +6403,25 @@ function seasonToggle(game) {
         navigateDesk(host, route, true);
         return;
       }
+      var layout = event.target.closest('[data-phone-layout]');
+      if (layout) {
+        var sheet = document.getElementById(layout.getAttribute('aria-controls'));
+        var list = sheet.classList.toggle('is-phone-list');
+        sheet.parentElement.scrollLeft = 0;
+        layout.textContent = list ? 'View table' : 'View list';
+        return;
+      }
+      var expand = event.target.closest('[data-phone-expand]');
+      if (!expand && host.__phoneActive && !event.target.closest('a, button, input, select, summary, label') &&
+          !global.getSelection().toString()) {
+        var record = event.target.closest('.is-phone-list tbody tr, .ca-phone-injury');
+        expand = record && record.querySelector('[data-phone-expand]');
+      }
+      if (expand) {
+        var row = expand.closest('tr');
+        expand.setAttribute('aria-expanded', String(row.classList.toggle('is-phone-open')));
+        return;
+      }
       var moreStats = event.target.closest && event.target.closest('[data-phone-stats]');
       if (moreStats && host.contains(moreStats)) {
         var table = document.getElementById(moreStats.getAttribute('aria-controls'));
@@ -6404,7 +6430,9 @@ function seasonToggle(game) {
         table.classList.toggle('is-phone-expanded', expanded);
         moreStats.setAttribute('aria-expanded', String(expanded));
         moreStats.textContent = expanded ? 'Show fewer stats' : 'View all stats (' + table.dataset.phoneRows + ')';
-        if (!expanded) table.scrollIntoView({ block: 'nearest' });
+        if (expanded && table.matches('.ca-phone-games:not(.ca-phone-dates)')) {
+          table.tHead.scrollIntoView({ block: 'center' });
+        } else if (!expanded) table.scrollIntoView({ block: 'nearest' });
         return;
       }
       if (event.target.closest('[data-retry-game-evidence]') && host.__requestGameEvidence) {
@@ -6982,12 +7010,10 @@ function seasonToggle(game) {
     function direction(entry) {
       return entry && (entry.better === 'high' ? '↑' : entry.better === 'low' ? '↓' : '');
     }
-    var rules = [direction(left), direction(right)];
-    var rule = rules[0] && rules[1] ? 'Left ' + rules[0] + ' · Right ' + rules[1] : '';
-    return '<tr' + (hidden ? ' hidden' : '') + '><td role="rowheader"' +
-      (rule ? ' data-phone-rank-rule="' + esc(rule) + '"' : '') + '>' + esc(label) + '</td>' +
+    return '<tr' + (hidden ? ' hidden' : '') + '><td role="rowheader">' + esc(label) + '</td>' +
       cfbCell(left, '', marks && marks[0], leftGrade) +
-      '<td class="ca-ledger-bars" aria-hidden="true"><span class="ca-ledger-pair">' +
+      '<td class="ca-ledger-bars" aria-hidden="true"><span class="ca-ledger-pair" data-left="' +
+      direction(left) + '" data-right="' + direction(right) + '">' +
       cfbBar(leftGrade, 'is-left') + cfbBar(rightGrade, 'is-right') + '</span></td>' +
       cfbCell(right, 'ca-ledger-right', marks && marks[1], rightGrade) + '</tr>';
   }
@@ -11222,10 +11248,17 @@ function seasonToggle(game) {
     var topics = phoneTopics(host, stack);
     var directory = host.querySelector('.ca-phone-directory');
     if (view === 'more') {
-      directory.innerHTML = '<h2>Matchup Topics</h2>' + topics.map(function (topic) {
+      var search = directory.querySelector('input');
+      var query = search ? search.value : '';
+      directory.innerHTML = '<h2>Matchup Topics</h2>' +
+        '<label class="ca-topic-search">' +
+        '<input type="search" aria-label="Find a matchup topic" placeholder="Find a topic" autocomplete="off"></label>' +
+        '<p role="status" hidden>No matching topics. Try another search.</p>' + topics.map(function (topic) {
         return '<section><h3>' + esc(topic[0]) + '</h3><div class="ca-phone-links">' +
           topic[1].map(function (item) { return phoneTopicLink(item); }).join('') + '</div></section>';
       }).join('');
+      directory.querySelector('input').value = query;
+      filterPhoneTopics(directory, query);
     }
     var related = host.querySelector('.ca-phone-related');
     var relatedTopics = target === config.compare ? topics.filter(function (topic) {
@@ -11252,20 +11285,121 @@ function seasonToggle(game) {
     return { view: view, section: target };
   }
 
+  function filterPhoneTopics(directory, query) {
+    var words = query.trim().toLowerCase().split(/\s+/);
+    var matches = 0;
+    directory.querySelectorAll('section').forEach(function (section) {
+      var group = section.querySelector('h3').textContent.toLowerCase();
+      var count = 0;
+      section.querySelectorAll('a').forEach(function (link) {
+        var name = group + ' ' + link.textContent.toLowerCase() + ' ' + link.dataset.phoneRoute;
+        link.hidden = !words.every(function (word) { return name.includes(word); });
+        if (!link.hidden) count++;
+      });
+      section.hidden = !count;
+      matches += count;
+    });
+    directory.querySelector('[role="status"]').hidden = matches > 0;
+  }
+
+  function phoneDisclosure(cell, label) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'ca-phone-only ca-row-disclosure';
+    button.setAttribute('data-phone-expand', '');
+    button.setAttribute('aria-label', label);
+    button.setAttribute('aria-expanded', 'false');
+    cell.appendChild(button);
+  }
+
+  // Keep a single accessible table. List mode moves secondary cells below
+  // the summary so one game or player can be read without panning sideways.
+  function preparePhoneList(table, rows) {
+    var head = table.tHead && table.tHead.rows[0];
+    if (!head || head.cells.length < 5 || table.tHead.rows.length !== 1) return;
+    var first = head.cells[0].textContent.trim();
+    var log = table.closest('[id$="game-log"]') && /^(Game|Date|Week)$/i.test(first);
+    if (!log && !/^(Player|Passer|Receiver|Rusher|Runner|Ball Carrier|Quarterback|Target)$/i.test(first)) return;
+    var entries = rows.filter(function (row) { return row.cells.length > 1; });
+    if (!entries.length || entries.some(function (row) {
+      if (row.querySelector('button, a')) return true;
+      // A newly completed game can have a score before its box score arrives.
+      var pendingBox = log && row.cells.length === 4 && row.cells[3].colSpan === head.cells.length - 3;
+      return !pendingBox && (row.cells.length !== head.cells.length || row.querySelector('[colspan]'));
+    })) return;
+    var headers = Array.from(head.cells, function (cell) { return cell.textContent.trim(); });
+    var summary = [0, 1, 2];
+    // Basketball rotations lead with scoring and minutes. Games played
+    // and all remaining figures are available on expansion.
+    var points = headers.findIndex(function (v) { return /^PTS(\/G)?$/i.test(v); });
+    var mins = headers.findIndex(function (v) { return /^MIN(%|\/G)$/i.test(v); });
+    if (!log && points > 0 && mins > 0) summary = [0, mins, points];
+    table.classList.add('is-phone-list');
+    if (log) table.classList.add('ca-phone-games');
+    if (log && first === 'Date') table.classList.add('ca-phone-dates');
+    [head].concat(entries).forEach(function (row) {
+      Array.from(row.cells).forEach(function (cell, index) {
+        var col = summary.indexOf(index);
+        if (col >= 0) cell.dataset.phoneCol = col;
+        else if (row !== head) cell.dataset.phoneLabel = cell.colSpan > 1 ? '' : headers[index];
+      });
+      if (row === head) return;
+      var name = row.cells[0].textContent.trim() +
+        (log && first === 'Date' ? ' ' + row.cells[1].textContent.trim() : '');
+      phoneDisclosure(row.cells[0], 'Stats for ' + name);
+    });
+    var tools = document.createElement('div');
+    tools.className = 'ca-phone-only ca-list-tools';
+    tools.innerHTML = '<span>' + (log ? 'Game stats' : 'Player stats') + '</span>' +
+      '<button type="button" data-phone-layout aria-controls="' + esc(table.id) + '">View table</button>';
+    var wrapper = table.parentElement;
+    var hint = wrapper.previousElementSibling;
+    (hint && hint.matches('.ca-table-scroll-note') ? hint : wrapper).before(tools);
+  }
+
   function preparePhoneTables(host) {
     if (!host.__phoneActive) return;
+    host.querySelectorAll('.ca-detail-section.is-tab-on .ca-injury-table tbody tr:not(.ca-phone-injury)').forEach(function (row) {
+      var player = row.querySelector('.ca-injury-player');
+      if (!player || !row.querySelector('.ca-injury-table__stat')) return;
+      row.classList.add('ca-phone-injury');
+      phoneDisclosure(player.parentElement, 'Injury details for ' + player.lastElementChild.textContent);
+    });
+    host.querySelectorAll('.ca-detail-section.is-tab-on .ca-log-plot').forEach(function (plot) {
+      if (!plot.clientWidth || plot.clientWidth === plot.__phoneWidth) return;
+      plot.__phoneWidth = plot.clientWidth;
+      var svg = plot.querySelector('svg');
+      var games = svg.querySelectorAll('g').length;
+      // Fit whole games to the viewport without shrinking the margin labels.
+      var visible = Math.max(1, Math.floor(plot.clientWidth / 82));
+      plot.style.setProperty('--plot-width', games / visible * 100 + '%');
+      if (games > visible) {
+        plot.scrollLeft = plot.scrollWidth;
+        plot.tabIndex = 0;
+        plot.setAttribute('role', 'region');
+        plot.setAttribute('aria-label', 'Game margins, scroll for earlier games');
+      } else {
+        plot.removeAttribute('tabindex');
+        plot.removeAttribute('role');
+        plot.removeAttribute('aria-label');
+      }
+    });
     host.querySelectorAll('.ca-detail-section.is-tab-on .ca-lineup-scroll > table:not([data-phone-rows])').forEach(function (table) {
       if (table.closest('.ca-nba-map')) return;
       var rows = Array.from(table.tBodies).flatMap(function (body) { return Array.from(body.rows); });
       var count = rows.filter(function (row) { return row.cells.length > 1; }).length;
       table.dataset.phoneRows = count;
+      if (!table.id) table.id = 'phone-stats-' + (host.__phoneTableId = (host.__phoneTableId || 0) + 1);
+      preparePhoneList(table, rows);
       if (count <= 7) return;
+      // Football logs run oldest first. Keep the latest games and season
+      // average in the preview without changing the full table's order.
+      if (table.matches('.ca-phone-games:not(.ca-phone-dates)')) rows.reverse();
       var shown = 0;
       rows.forEach(function (row) {
         if (row.cells.length > 1) shown++;
         if (shown > 7 || (shown === 7 && row.cells.length === 1)) row.classList.add('ca-phone-stat-extra');
       });
-      if (!table.id) table.id = 'phone-stats-' + (host.__phoneTableId = (host.__phoneTableId || 0) + 1);
       var button = document.createElement('button');
       button.type = 'button';
       button.className = 'ca-phone-only ca-phone-stats';

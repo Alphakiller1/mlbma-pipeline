@@ -980,6 +980,11 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         page.locator("[role='tab'][data-nfl-tab='passing']").click()
         page.set_viewport_size({"width": 390, "height": 844})
         page.locator(".ca-phone-nav [href='#more']").click()
+        search = page.locator(".ca-topic-search input")
+        search.fill("coverage")
+        check("NFL phone topic search filters the directory",
+              page.locator(".ca-phone-directory [href='#coverage']").is_visible() and
+              not page.locator(".ca-phone-directory [href='#pace']").is_visible())
         page.locator(".ca-phone-directory [href='#coverage']").click()
         check("NFL phone layout has no horizontal overflow",
               page.evaluate("document.documentElement.scrollWidth - innerWidth") <= 1)
@@ -988,6 +993,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                   "el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 1)
         page.set_viewport_size({"width": 375, "height": 824})
         page.locator(".ca-phone-nav [href='#more']").click()
+        search.fill("")
         page.locator(".ca-phone-directory [href='#pace']").click()
         clipped_pace = page.locator("#pace thead th:visible").evaluate_all("""headers =>
           headers.filter(th => th.scrollWidth > th.clientWidth + 1).map(th => th.textContent)""")
@@ -1003,7 +1009,31 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                 broken = labels.evaluate_all(PHONE_TEXT_AUDIT)
                 check(f"NFL phone preserves {club} player names and designations",
                       labels.first.is_visible() and not broken, str(broken))
+            injury = boards.nth(index).locator(".ca-phone-injury:visible").first
+            if injury.count():
+                injury.locator("button[data-phone-expand]").click()
+                check(f"NFL phone expands {club} injury stats",
+                      injury.locator(".ca-injury-table__stat").first.is_visible())
         page.locator(".ca-phone-nav [href='#games']").click()
+        entry = page.locator("#game-log .is-phone-list tbody tr:visible").first
+        entry.wait_for(timeout=timeout_ms)
+        preview = page.locator("#game-log [data-phone-stats]:visible").first
+        if preview.count():
+            visible_rows = page.locator("#game-log .is-phone-list:visible tbody tr:visible")
+            check("NFL phone previews seven rows", visible_rows.count() == 7, str(visible_rows.count()))
+            preview.click()
+            check("NFL phone reveals the rest of the log", visible_rows.count() > 7)
+            preview.click()
+        details = entry.locator("[data-phone-label]").first
+        toggle = entry.locator("[data-phone-expand]")
+        toggle.wait_for(timeout=timeout_ms)
+        check("NFL phone game log starts in list mode", not details.is_visible())
+        toggle.click()
+        check("NFL phone opens secondary game stats",
+              details.is_visible() and toggle.get_attribute("aria-expanded") == "true")
+        entry.locator("[data-phone-col='0']").click()
+        check("NFL phone closes stats by tapping the row", not details.is_visible())
+        page.locator("#game-log [data-phone-layout]:visible").first.click()
         scroll_panel = page.locator("#game-log .ca-lineup-scroll[data-table-scroll]:visible").first
         scroll_panel.wait_for(timeout=timeout_ms)
         check("NFL phone marks the wide game log as a focusable scroll region",
