@@ -24,13 +24,15 @@ try:  # run as a script (scripts/ on the path) or imported as scripts.*
     import cfb_penalties
     import cfb_run_lanes
     import cfb_strength
+    import cfb_portal
     import cfb_trip
     import cfb_injuries
     import cfb_injury_value
     import cfb_power
 except ImportError:  # pragma: no cover - package import in tests
     from scripts import (cfb_charting, cfb_depth, cfb_injuries, cfb_injury_value, cfb_pace, cfb_penalties,
-                         cfb_power, cfb_run_lanes, cfb_strength, cfb_trip)
+                         cfb_portal, cfb_power, cfb_run_lanes, cfb_strength,
+                         cfb_trip)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "public" / "cfb" / "slate.json"
@@ -1152,11 +1154,18 @@ def public_game(raw: dict, stats: dict, events: dict, pools: dict,
         # Every player's value and games missed, for the live official report (cfb_injury_value.table).
         row[side + "_value_table"] = cfb_injury_value.table((depth.get("usage") or {}).get(abbr) or {}) or None
         injuries = depth.get("injuries") or {}
-        if injuries:
+        departures = (depth.get("portal") or {}).get(key)
+        # A bowl is non-conference and the injury reports go quiet for it, so
+        # the portal is most of what is knowable: merged per game, because only
+        # the departures before this kickoff describe it.
+        left = cfb_portal.before(departures, _game_day(row.get("kickoff_utc")))
+        if injuries or left:
             # Each listed player's value to the spread (cfb_injury_value.py).
             players = [dict(entry) for entry in injuries.get(key, [])]
+            added = cfb_portal.merge_into({key: players}, {key: left}) if left else 0
             cfb_injury_value.attach(players, (depth.get("usage") or {}).get(abbr) or {})
-            row[side + "_injuries"] = {"players": players, "sources": "Covers, RotoWire"}
+            sources = "Covers, RotoWire" + (f", {cfb_portal.SOURCE}" if added else "")
+            row[side + "_injuries"] = {"players": players, "sources": sources}
         if not row.get(side + "_record"):
             row[side + "_record"] = _record((log or {}).get("games"))
     return {key: value for key, value in row.items() if value not in (None, "", [], {})}
@@ -1234,6 +1243,15 @@ def load_depth(season: int, week: int, games_in: list[dict], adjusted: dict | No
         print(f"  charting: unavailable ({exc})")
         depth["charting"] = {}
     matched = cfb_charting.attach_qbs(depth["qbs"], depth["charting"])
+    try:
+        # Who has left each program (scripts/cfb_portal.py). A bowl files no
+        # conference report, so without this the desk shows an empty one.
+        depth["portal"] = cfb_portal.departures(season)
+        print(f"  portal: {sum(len(v) for v in depth['portal'].values())} departures "
+              f"across {len(depth['portal'])} schools")
+    except Exception as exc:  # noqa: BLE001 - the slate still publishes without it
+        print(f"  portal: unavailable ({exc})")
+        depth["portal"] = {}
     try:
         depth["strength"] = cfb_strength.build(season)
     except Exception as exc:  # noqa: BLE001 - the slate still publishes without it
