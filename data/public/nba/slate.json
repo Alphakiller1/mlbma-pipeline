@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-22",
- "generated_at_utc": "2026-12-22T15:54:46+00:00",
+ "generated_at_utc": "2026-12-22T21:30:00+00:00",
  "data_through_utc": "2026-12-22T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910169",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/22 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "4:43 - 2nd",
    "kickoff_utc": "2026-12-23T00:00Z",
    "away": "TOR",
    "home": "WSH",
@@ -136,8 +136,8 @@
    "home_record": "10-19",
    "away_split_record": "5-8",
    "home_split_record": "5-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 39,
+   "home_score": 41,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / MNMT",
@@ -8319,7 +8319,7 @@
       "player_name": "Will Riley",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144126.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 12.3,
       "ppg": 4.4,
       "height_in": 81.0,
@@ -8722,20 +8722,6 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 25
-    },
-    {
-     "player_id": "5144126",
-     "player_name": "Will Riley",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Toe Soreness",
-     "detail": "Right Toe Soreness",
-     "comment": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
-     "date": "2026-12-21T22:06Z",
-     "return_date": "2026-12-22",
-     "value": 0.76,
-     "value_recent": 0.76,
-     "missed": 0
     },
     {
      "player_id": "5238230",
@@ -11902,7 +11888,7 @@
       "player_name": "John Collins",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 26.1,
       "ppg": 12.5,
       "height_in": 81.0,
@@ -13289,7 +13275,7 @@
      "player_name": "Taurean Prince",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Knee",
+     "reason": "Injury/Illness - Right Knee Arthroscopy",
      "detail": "Right Knee Surgery",
      "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
      "date": "2026-11-24T18:33Z",
@@ -13323,6 +13309,20 @@
      "date": null,
      "return_date": null,
      "value": null
+    },
+    {
+     "player_id": "3908845",
+     "player_name": "John Collins",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+     "detail": "Hamstring",
+     "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+     "date": "2026-12-22T18:48Z",
+     "return_date": "2026-12-22",
+     "value": 1.32,
+     "value_recent": 1.32,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -21876,13 +21876,13 @@
      "value": 0.91
     },
     {
-     "player_id": "4873153",
-     "player_name": "Morez Johnson Jr.",
+     "player_id": "4593125",
+     "player_name": "Santi Aldama",
      "value": 0.86
     },
     {
-     "player_id": "4593125",
-     "player_name": "Santi Aldama",
+     "player_id": "4873153",
+     "player_name": "Morez Johnson Jr.",
      "value": 0.86
     },
     {
@@ -21936,7 +21936,7 @@
      "player_name": "P.J. Washington",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Fourth Finger Sprain",
+     "reason": "Injury/Illness - Left Fourth Finger",
      "detail": "Left Finger Sprain",
      "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
      "date": "2026-12-16T23:07Z",
@@ -21976,13 +21976,13 @@
     {
      "player_id": "5148538",
      "player_name": "Tarik Biberovic",
-     "status": "Doubtful",
+     "status": "Out",
      "source": "official",
      "reason": "Injury/Illness - Right Heel Bursitis",
      "detail": "Right Heel Inflammation",
-     "comment": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-     "date": "2026-12-22T00:35Z",
-     "return_date": "2026-12-22",
+     "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+     "date": "2026-12-22T20:43Z",
+     "return_date": "2026-12-23",
      "value": null
     },
     {
@@ -25010,7 +25010,7 @@
       "player_name": "Draymond Green",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 26.0,
       "ppg": 4.1,
       "height_in": 78.0,
@@ -25589,7 +25589,7 @@
       "player_name": "Charles Bassey",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 18.2,
       "ppg": 9.5,
       "height_in": 81.0,
@@ -25782,7 +25782,7 @@
       "player_name": "Stephen Curry",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 28.2,
       "ppg": 28.9,
       "height_in": 74.0,
@@ -26352,11 +26352,25 @@
    ],
    "home_injuries": [
     {
+     "player_id": "3975",
+     "player_name": "Stephen Curry",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Elbow Injury Management",
+     "detail": "Right Elbow",
+     "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+     "date": "2026-12-22T20:21Z",
+     "return_date": "2026-12-23",
+     "value": 2.72,
+     "value_recent": 3.11,
+     "missed": 0
+    },
+    {
      "player_id": "6430",
      "player_name": "Jimmy Butler III",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right ACL Repair /",
+     "reason": "Injury/Illness - Right ACL Repair / Surgery",
      "detail": "Right Knee Surgery",
      "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
      "date": "2026-12-11T01:02Z",
@@ -26394,17 +26408,31 @@
      "missed": null
     },
     {
-     "player_id": "3975",
-     "player_name": "Stephen Curry",
-     "status": "Questionable",
+     "player_id": "6589",
+     "player_name": "Draymond Green",
+     "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Elbow Injury Management",
-     "detail": "Right Elbow",
-     "comment": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-     "date": "2026-12-22T15:02Z",
-     "return_date": "2026-12-22",
-     "value": 2.72,
-     "value_recent": 3.11,
+     "reason": "Injury/Illness - Left Abdominal Injury Management",
+     "detail": "Abdomen",
+     "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+     "date": "2026-12-22T20:23Z",
+     "return_date": "2026-12-23",
+     "value": 0.96,
+     "value_recent": 0.93,
+     "missed": 2
+    },
+    {
+     "player_id": "3213",
+     "player_name": "Al Horford",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Bilateral Low Back Injury Management",
+     "detail": "Back",
+     "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
+     "date": "2026-12-22T20:24Z",
+     "return_date": "2026-12-23",
+     "value": 0.61,
+     "value_recent": 0.61,
      "missed": 0
     },
     {
@@ -26422,20 +26450,6 @@
      "missed": 3
     },
     {
-     "player_id": "6589",
-     "player_name": "Draymond Green",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Abdominal Injury Management",
-     "detail": "Abdomen",
-     "comment": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-     "date": "2026-12-22T01:23Z",
-     "return_date": "2026-12-22",
-     "value": 0.96,
-     "value_recent": 0.93,
-     "missed": 2
-    },
-    {
      "player_id": "3134903",
      "player_name": "Gary Payton II",
      "status": "Questionable",
@@ -26450,17 +26464,17 @@
      "missed": 0
     },
     {
-     "player_id": "3213",
-     "player_name": "Al Horford",
-     "status": "Questionable",
+     "player_id": "4397886",
+     "player_name": "Charles Bassey",
+     "status": "Probable",
      "source": "official",
-     "reason": "Injury/Illness - Bilateral Low Back Injury Management",
-     "detail": "Back",
-     "comment": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
-     "date": "2026-12-22T01:23Z",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Bassey (illness) is expected to play Tuesday against Dallas.",
+     "date": "2026-12-22T20:27Z",
      "return_date": "2026-12-22",
-     "value": 0.61,
-     "value_recent": 0.61,
+     "value": 1.07,
+     "value_recent": 1.07,
      "missed": 0
     }
    ],
@@ -26638,7 +26652,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_10_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_04_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26771,5 +26785,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-22T21:24:22+00:00"
+ "published_at_utc": "2026-12-23T01:06:29+00:00"
 }
