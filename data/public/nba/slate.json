@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-22",
- "generated_at_utc": "2026-12-22T21:30:00+00:00",
+ "generated_at_utc": "2026-12-23T01:47:26+00:00",
  "data_through_utc": "2026-12-22T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -122,7 +122,7 @@
    "sport": "nba",
    "season": 2027,
    "game_state": "live",
-   "status_detail": "4:43 - 2nd",
+   "status_detail": "8:55 - 4th",
    "kickoff_utc": "2026-12-23T00:00Z",
    "away": "TOR",
    "home": "WSH",
@@ -136,8 +136,8 @@
    "home_record": "10-19",
    "away_split_record": "5-8",
    "home_split_record": "5-8",
-   "away_score": 39,
-   "home_score": 41,
+   "away_score": 85,
+   "home_score": 82,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / MNMT",
@@ -3261,7 +3261,7 @@
       "player_name": "Jakob Poeltl",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 25.9,
       "ppg": 10.6,
       "height_in": 84.0,
@@ -4432,6 +4432,20 @@
      "missed": 26
     },
     {
+     "player_id": "3134908",
+     "player_name": "Jakob Poeltl",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Oblique Strain",
+     "detail": "Right Oblique Strain",
+     "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+     "date": "2026-12-22T22:42Z",
+     "return_date": "2026-12-23",
+     "value": 1.47,
+     "value_recent": 1.39,
+     "missed": 1
+    },
+    {
      "player_id": "4431684",
      "player_name": "Trayce Jackson-Davis",
      "status": "Out",
@@ -4458,20 +4472,6 @@
      "value": 0.18,
      "value_recent": 0.0,
      "missed": 3
-    },
-    {
-     "player_id": "3134908",
-     "player_name": "Jakob Poeltl",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Oblique Strain",
-     "detail": "Right Oblique Strain",
-     "comment": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-     "date": "2026-12-21T21:31Z",
-     "return_date": "2026-12-22",
-     "value": 1.47,
-     "value_recent": 1.39,
-     "missed": 1
     }
    ],
    "home_form": {
@@ -7958,7 +7958,7 @@
       "player_name": "Tre Johnson",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5238230.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 18.8,
       "ppg": 8.1,
       "height_in": 77.0,
@@ -8722,20 +8722,6 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 25
-    },
-    {
-     "player_id": "5238230",
-     "player_name": "Tre Johnson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
-     "detail": "Right Knee Bruise",
-     "comment": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
-     "date": "2026-12-21T22:04Z",
-     "return_date": "2026-12-22",
-     "value": 0.55,
-     "value_recent": 0.6,
-     "missed": 1
     }
    ],
    "away_x_factor": {
@@ -8915,8 +8901,8 @@
    "id": "401910170",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/22 - 8:00 PM EST",
+   "game_state": "live",
+   "status_detail": "2:58 - 2nd",
    "kickoff_utc": "2026-12-23T01:00Z",
    "away": "DET",
    "home": "OKC",
@@ -8930,8 +8916,8 @@
    "home_record": "15-13",
    "away_split_record": "9-5",
    "home_split_record": "8-4",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 57,
+   "home_score": 54,
    "venue": "Paycom Center",
    "venue_city": "Oklahoma City, OK",
    "broadcast": "NBC / KSBI / Thunder App",
@@ -11888,7 +11874,7 @@
       "player_name": "John Collins",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 26.1,
       "ppg": 12.5,
       "height_in": 81.0,
@@ -13309,20 +13295,6 @@
      "date": null,
      "return_date": null,
      "value": null
-    },
-    {
-     "player_id": "3908845",
-     "player_name": "John Collins",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
-     "detail": "Hamstring",
-     "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
-     "date": "2026-12-22T18:48Z",
-     "return_date": "2026-12-22",
-     "value": 1.32,
-     "value_recent": 1.32,
-     "missed": 0
     }
    ],
    "home_form": {
@@ -17644,6 +17616,20 @@
      "missed": 25
     },
     {
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Low Back Spasms",
+     "detail": "Back Spasms",
+     "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
+     "date": "2026-12-22T23:17Z",
+     "return_date": "2026-12-23",
+     "value": 0.57,
+     "value_recent": 0.59,
+     "missed": 1
+    },
+    {
      "player_id": "5061603",
      "player_name": "Thomas Sorber",
      "status": "Out",
@@ -17654,20 +17640,6 @@
      "date": "2026-11-18T00:01Z",
      "return_date": "2027-01-31",
      "value": null
-    },
-    {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Low Back Spasms",
-     "detail": "Back Spasms",
-     "comment": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
-     "date": "2026-12-21T23:05Z",
-     "return_date": "2026-12-22",
-     "value": 0.57,
-     "value_recent": 0.59,
-     "missed": 1
     }
    ],
    "away_x_factor": {
@@ -21876,13 +21848,13 @@
      "value": 0.91
     },
     {
-     "player_id": "4593125",
-     "player_name": "Santi Aldama",
+     "player_id": "4873153",
+     "player_name": "Morez Johnson Jr.",
      "value": 0.86
     },
     {
-     "player_id": "4873153",
-     "player_name": "Morez Johnson Jr.",
+     "player_id": "4593125",
+     "player_name": "Santi Aldama",
      "value": 0.86
     },
     {
@@ -25589,7 +25561,7 @@
       "player_name": "Charles Bassey",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 18.2,
       "ppg": 9.5,
       "height_in": 81.0,
@@ -26448,34 +26420,6 @@
      "value": 1.11,
      "value_recent": 1.2,
      "missed": 3
-    },
-    {
-     "player_id": "3134903",
-     "player_name": "Gary Payton II",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Ankle Sprain",
-     "detail": "Left Ankle Sprain",
-     "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
-     "date": "2026-12-22T01:28Z",
-     "return_date": "2026-12-22",
-     "value": 0.62,
-     "value_recent": 0.61,
-     "missed": 0
-    },
-    {
-     "player_id": "4397886",
-     "player_name": "Charles Bassey",
-     "status": "Probable",
-     "source": "official",
-     "reason": "Injury/Illness - Illness",
-     "detail": "Illness",
-     "comment": "Bassey (illness) is expected to play Tuesday against Dallas.",
-     "date": "2026-12-22T20:27Z",
-     "return_date": "2026-12-22",
-     "value": 1.07,
-     "value_recent": 1.07,
-     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -26652,7 +26596,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_04_15PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26785,5 +26729,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-23T01:06:29+00:00"
+ "published_at_utc": "2026-12-23T02:11:56+00:00"
 }
