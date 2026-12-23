@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-22",
- "generated_at_utc": "2026-12-23T01:47:26+00:00",
+ "generated_at_utc": "2026-12-23T02:22:22+00:00",
  "data_through_utc": "2026-12-22T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910169",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "8:55 - 4th",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-23T00:00Z",
    "away": "TOR",
    "home": "WSH",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
    "away_color": "#d91244",
    "home_color": "#e31837",
-   "away_record": "12-16",
-   "home_record": "10-19",
+   "away_record": "12-17",
+   "home_record": "11-19",
    "away_split_record": "5-8",
    "home_split_record": "5-8",
-   "away_score": 85,
-   "home_score": 82,
+   "away_score": 102,
+   "home_score": 109,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / MNMT",
@@ -8901,8 +8901,8 @@
    "id": "401910170",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "2:58 - 2nd",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-23T01:00Z",
    "away": "DET",
    "home": "OKC",
@@ -8912,12 +8912,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
    "away_color": "#1d428a",
    "home_color": "#007ac1",
-   "away_record": "16-12",
-   "home_record": "15-13",
+   "away_record": "17-12",
+   "home_record": "15-14",
    "away_split_record": "9-5",
    "home_split_record": "8-4",
-   "away_score": 57,
-   "home_score": 54,
+   "away_score": 127,
+   "home_score": 117,
    "venue": "Paycom Center",
    "venue_city": "Oklahoma City, OK",
    "broadcast": "NBC / KSBI / Thunder App",
@@ -17534,13 +17534,13 @@
      "value": 0.64
     },
     {
-     "player_id": "4432185",
-     "player_name": "Micah Peavy",
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
      "value": 0.57
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
+     "player_id": "4432185",
+     "player_name": "Micah Peavy",
      "value": 0.57
     }
    ],
@@ -17819,8 +17819,8 @@
    "id": "401910171",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/22 - 10:30 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-23T03:30Z",
    "away": "DAL",
    "home": "GS",
@@ -17830,12 +17830,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
    "away_color": "#0064b1",
    "home_color": "#fdb927",
-   "away_record": "16-11",
-   "home_record": "15-13",
+   "away_record": "17-11",
+   "home_record": "15-14",
    "away_split_record": "6-6",
    "home_split_record": "10-2",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 128,
+   "home_score": 118,
    "venue": "Chase Center",
    "venue_city": "San Francisco, CA",
    "broadcast": "NBC / KFAA-TV / MavsTV",
@@ -20946,7 +20946,7 @@
       "player_name": "Naji Marshall",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 23.0,
       "ppg": 10.5,
       "height_in": 78.0,
@@ -21848,13 +21848,13 @@
      "value": 0.91
     },
     {
-     "player_id": "4873153",
-     "player_name": "Morez Johnson Jr.",
+     "player_id": "4593125",
+     "player_name": "Santi Aldama",
      "value": 0.86
     },
     {
-     "player_id": "4593125",
-     "player_name": "Santi Aldama",
+     "player_id": "4873153",
+     "player_name": "Morez Johnson Jr.",
      "value": 0.86
     },
     {
@@ -21963,10 +21963,10 @@
      "status": "Questionable",
      "source": "official",
      "reason": "Injury/Illness - Right Shoulder Stinger",
-     "detail": "Right Shoulder Stinger",
-     "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-     "date": "2026-12-22T00:38Z",
-     "return_date": "2026-12-22",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
      "value": 0.91,
      "value_recent": 0.91,
      "missed": 0
@@ -21991,10 +21991,10 @@
      "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Right Knee Sprain",
-     "detail": "Right Knee Strain",
-     "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-     "date": "2026-12-22T00:35Z",
-     "return_date": "2026-12-22",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
      "value": 0.42,
      "value_recent": 0.0,
      "missed": 23
@@ -26596,7 +26596,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_45PM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -26729,5 +26729,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-23T02:11:56+00:00"
+ "published_at_utc": "2026-12-23T07:41:25+00:00"
 }

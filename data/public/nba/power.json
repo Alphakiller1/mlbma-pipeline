@@ -2,139 +2,92 @@
  "schema": "chase-public-nba-power/1",
  "sport": "nba",
  "season": 2027,
- "games": 435,
- "through": "2026-12-21",
+ "games": 438,
+ "through": "2026-12-22",
  "units": "points per 100 possessions",
- "home_court": 1.196,
- "league_mean": 111.172,
+ "home_court": 1.194,
+ "league_mean": 111.237,
  "teams": {
-  "TOR": {
+  "ORL": {
    "net": {
-    "value": 2.07,
-    "rank": 10,
+    "value": 0.39,
+    "rank": 16,
     "of": 30
    },
    "offense": {
-    "value": 112.32,
-    "rank": 9,
+    "value": 110.1,
+    "rank": 22,
     "of": 30
    },
    "defense": {
-    "value": 110.25,
-    "rank": 10,
+    "value": 109.71,
+    "rank": 9,
     "of": 30
    },
    "schedule": {
-    "value": 0.27,
-    "rank": 10,
+    "value": -1.03,
+    "rank": 29,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.3,
-    "rank": 10,
+    "value": 110.71,
+    "rank": 27,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.03,
-    "rank": 12,
+    "value": 111.74,
+    "rank": 27,
     "of": 30
    },
    "luck": {
-    "value": -0.1243,
-    "rank": 2,
+    "value": 0.0039,
+    "rank": 13,
     "of": 30
    },
    "record": {
-    "wins": 12,
-    "losses": 16,
+    "wins": 15,
+    "losses": 13,
     "ties": 0,
     "games": 28
    },
    "expected_record": {
-    "wins": 15.5,
-    "losses": 12.5
-   }
-  },
-  "MIN": {
-   "net": {
-    "value": 4.77,
-    "rank": 4,
-    "of": 30
-   },
-   "offense": {
-    "value": 111.97,
-    "rank": 13,
-    "of": 30
-   },
-   "defense": {
-    "value": 107.2,
-    "rank": 3,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.75,
-    "rank": 23,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.85,
-    "rank": 22,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.6,
-    "rank": 23,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0087,
-    "rank": 14,
-    "of": 30
-   },
-   "record": {
-    "wins": 20,
-    "losses": 10,
-    "ties": 0,
-    "games": 30
-   },
-   "expected_record": {
-    "wins": 19.7,
-    "losses": 10.3
+    "wins": 14.9,
+    "losses": 13.1
    }
   },
   "UTAH": {
    "net": {
-    "value": -4.81,
+    "value": -4.83,
     "rank": 25,
     "of": 30
    },
    "offense": {
-    "value": 108.43,
+    "value": 108.46,
     "rank": 28,
     "of": 30
    },
    "defense": {
-    "value": 113.24,
+    "value": 113.29,
     "rank": 23,
     "of": 30
    },
    "schedule": {
-    "value": 1.6,
+    "value": 1.59,
     "rank": 2,
     "of": 30
    },
    "schedule_offense": {
-    "value": 112.27,
+    "value": 112.31,
     "rank": 1,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.66,
+    "value": 110.72,
     "rank": 5,
     "of": 30
    },
    "luck": {
-    "value": -0.0873,
+    "value": -0.087,
     "rank": 7,
     "of": 30
    },
@@ -149,20 +102,161 @@
     "losses": 20.4
    }
   },
-  "BKN": {
+  "NO": {
    "net": {
-    "value": -5.01,
-    "rank": 26,
+    "value": -6.3,
+    "rank": 28,
     "of": 30
    },
    "offense": {
-    "value": 108.86,
-    "rank": 23,
+    "value": 108.56,
+    "rank": 27,
     "of": 30
    },
    "defense": {
-    "value": 113.87,
-    "rank": 26,
+    "value": 114.86,
+    "rank": 28,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.66,
+    "rank": 22,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.86,
+    "rank": 25,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.52,
+    "rank": 21,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.0889,
+    "rank": 5,
+    "of": 30
+   },
+   "record": {
+    "wins": 8,
+    "losses": 23,
+    "ties": 0,
+    "games": 31
+   },
+   "expected_record": {
+    "wins": 10.8,
+    "losses": 20.2
+   }
+  },
+  "LAC": {
+   "net": {
+    "value": -4.82,
+    "rank": 24,
+    "of": 30
+   },
+   "offense": {
+    "value": 107.94,
+    "rank": 29,
+    "of": 30
+   },
+   "defense": {
+    "value": 112.76,
+    "rank": 22,
+    "of": 30
+   },
+   "schedule": {
+    "value": 1.28,
+    "rank": 4,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.99,
+    "rank": 3,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 110.71,
+    "rank": 4,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.1494,
+    "rank": 1,
+    "of": 30
+   },
+   "record": {
+    "wins": 5,
+    "losses": 23,
+    "ties": 0,
+    "games": 28
+   },
+   "expected_record": {
+    "wins": 9.2,
+    "losses": 18.8
+   }
+  },
+  "PHX": {
+   "net": {
+    "value": 0.27,
+    "rank": 17,
+    "of": 30
+   },
+   "offense": {
+    "value": 112.08,
+    "rank": 11,
+    "of": 30
+   },
+   "defense": {
+    "value": 111.81,
+    "rank": 19,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.27,
+    "rank": 9,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.35,
+    "rank": 11,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.08,
+    "rank": 12,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.016,
+    "rank": 15,
+    "of": 30
+   },
+   "record": {
+    "wins": 15,
+    "losses": 14,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 14.5,
+    "losses": 14.5
+   }
+  },
+  "POR": {
+   "net": {
+    "value": 2.29,
+    "rank": 9,
+    "of": 30
+   },
+   "offense": {
+    "value": 110.9,
+    "rank": 17,
+    "of": 30
+   },
+   "defense": {
+    "value": 108.6,
+    "rank": 5,
     "of": 30
    },
    "schedule": {
@@ -171,17 +265,111 @@
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.84,
-    "rank": 23,
+    "value": 111.25,
+    "rank": 14,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.72,
+    "value": 111.13,
+    "rank": 13,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.0282,
+    "rank": 18,
+    "of": 30
+   },
+   "record": {
+    "wins": 17,
+    "losses": 12,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 16.2,
+    "losses": 12.8
+   }
+  },
+  "BOS": {
+   "net": {
+    "value": 6.82,
+    "rank": 2,
+    "of": 30
+   },
+   "offense": {
+    "value": 113.63,
+    "rank": 5,
+    "of": 30
+   },
+   "defense": {
+    "value": 106.82,
+    "rank": 2,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.74,
+    "rank": 24,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.68,
+    "rank": 29,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.42,
+    "rank": 18,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.0352,
+    "rank": 21,
+    "of": 30
+   },
+   "record": {
+    "wins": 22,
+    "losses": 8,
+    "ties": 0,
+    "games": 30
+   },
+   "expected_record": {
+    "wins": 20.9,
+    "losses": 9.1
+   }
+  },
+  "BKN": {
+   "net": {
+    "value": -5.01,
+    "rank": 26,
+    "of": 30
+   },
+   "offense": {
+    "value": 108.87,
+    "rank": 23,
+    "of": 30
+   },
+   "defense": {
+    "value": 113.88,
+    "rank": 26,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.15,
+    "rank": 13,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.96,
+    "rank": 22,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 110.81,
     "rank": 6,
     "of": 30
    },
    "luck": {
-    "value": 0.0234,
+    "value": 0.0244,
     "rank": 17,
     "of": 30
    },
@@ -196,86 +384,86 @@
     "losses": 18.7
    }
   },
-  "CHA": {
+  "MIL": {
    "net": {
-    "value": -1.71,
-    "rank": 22,
+    "value": -7.63,
+    "rank": 29,
     "of": 30
    },
    "offense": {
-    "value": 108.69,
-    "rank": 25,
+    "value": 108.58,
+    "rank": 26,
     "of": 30
    },
    "defense": {
-    "value": 110.4,
-    "rank": 11,
+    "value": 116.2,
+    "rank": 30,
     "of": 30
    },
    "schedule": {
-    "value": -0.27,
-    "rank": 19,
+    "value": 1.74,
+    "rank": 1,
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.93,
-    "rank": 21,
+    "value": 112.04,
+    "rank": 2,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.2,
-    "rank": 16,
+    "value": 110.3,
+    "rank": 1,
     "of": 30
    },
    "luck": {
-    "value": -0.1093,
-    "rank": 3,
+    "value": -0.0883,
+    "rank": 6,
     "of": 30
    },
    "record": {
-    "wins": 10,
-    "losses": 18,
+    "wins": 5,
+    "losses": 26,
     "ties": 0,
-    "games": 28
+    "games": 31
    },
    "expected_record": {
-    "wins": 13.1,
-    "losses": 14.9
+    "wins": 7.7,
+    "losses": 23.3
    }
   },
   "CLE": {
    "net": {
     "value": -0.31,
-    "rank": 19,
+    "rank": 18,
     "of": 30
    },
    "offense": {
-    "value": 113.23,
+    "value": 113.24,
     "rank": 7,
     "of": 30
    },
    "defense": {
-    "value": 113.54,
+    "value": 113.55,
     "rank": 24,
     "of": 30
    },
    "schedule": {
-    "value": 0.11,
-    "rank": 16,
+    "value": 0.12,
+    "rank": 14,
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.95,
+    "value": 111.05,
     "rank": 19,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.85,
+    "value": 110.93,
     "rank": 7,
     "of": 30
    },
    "luck": {
-    "value": -0.0602,
+    "value": -0.0597,
     "rank": 9,
     "of": 30
    },
@@ -290,151 +478,104 @@
     "losses": 15.2
    }
   },
-  "GS": {
+  "SA": {
    "net": {
-    "value": -0.31,
-    "rank": 18,
+    "value": 7.92,
+    "rank": 1,
     "of": 30
    },
    "offense": {
-    "value": 111.07,
-    "rank": 16,
+    "value": 113.71,
+    "rank": 4,
     "of": 30
    },
    "defense": {
-    "value": 111.38,
-    "rank": 17,
+    "value": 105.79,
+    "rank": 1,
     "of": 30
    },
    "schedule": {
-    "value": -0.09,
-    "rank": 17,
+    "value": -1.26,
+    "rank": 30,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.46,
-    "rank": 8,
+    "value": 110.7,
+    "rank": 28,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.55,
-    "rank": 22,
+    "value": 111.96,
+    "rank": 30,
     "of": 30
    },
    "luck": {
-    "value": 0.0474,
+    "value": 0.0401,
     "rank": 23,
     "of": 30
    },
    "record": {
-    "wins": 15,
-    "losses": 13,
+    "wins": 25,
+    "losses": 7,
     "ties": 0,
-    "games": 28
+    "games": 32
    },
    "expected_record": {
-    "wins": 13.7,
-    "losses": 14.3
+    "wins": 23.7,
+    "losses": 8.3
    }
   },
-  "MEM": {
+  "MIN": {
    "net": {
-    "value": 1.69,
-    "rank": 13,
+    "value": 4.73,
+    "rank": 4,
     "of": 30
    },
    "offense": {
-    "value": 112.1,
-    "rank": 11,
+    "value": 111.98,
+    "rank": 14,
     "of": 30
    },
    "defense": {
-    "value": 110.41,
-    "rank": 12,
+    "value": 107.25,
+    "rank": 3,
     "of": 30
    },
    "schedule": {
-    "value": -0.98,
-    "rank": 28,
+    "value": -0.79,
+    "rank": 25,
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.72,
-    "rank": 26,
+    "value": 110.89,
+    "rank": 23,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.7,
-    "rank": 27,
+    "value": 111.67,
+    "rank": 24,
     "of": 30
    },
    "luck": {
-    "value": 0.0681,
-    "rank": 26,
+    "value": 0.0085,
+    "rank": 14,
     "of": 30
    },
    "record": {
     "wins": 20,
-    "losses": 11,
+    "losses": 10,
     "ties": 0,
-    "games": 31
+    "games": 30
    },
    "expected_record": {
-    "wins": 17.9,
-    "losses": 13.1
-   }
-  },
-  "OKC": {
-   "net": {
-    "value": 3.96,
-    "rank": 5,
-    "of": 30
-   },
-   "offense": {
-    "value": 112.49,
-    "rank": 8,
-    "of": 30
-   },
-   "defense": {
-    "value": 108.53,
-    "rank": 5,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.77,
-    "rank": 24,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.93,
-    "rank": 20,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.7,
-    "rank": 26,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.0888,
-    "rank": 6,
-    "of": 30
-   },
-   "record": {
-    "wins": 15,
-    "losses": 13,
-    "ties": 0,
-    "games": 28
-   },
-   "expected_record": {
-    "wins": 17.5,
-    "losses": 10.5
+    "wins": 19.7,
+    "losses": 10.3
    }
   },
   "LAL": {
    "net": {
-    "value": 3.77,
-    "rank": 6,
+    "value": 3.73,
+    "rank": 7,
     "of": 30
    },
    "offense": {
@@ -443,23 +584,23 @@
     "of": 30
    },
    "defense": {
-    "value": 110.99,
+    "value": 111.03,
     "rank": 15,
     "of": 30
    },
    "schedule": {
-    "value": -0.91,
+    "value": -0.94,
     "rank": 27,
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.47,
+    "value": 110.52,
     "rank": 30,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.38,
-    "rank": 20,
+    "value": 111.47,
+    "rank": 19,
     "of": 30
    },
    "luck": {
@@ -478,322 +619,134 @@
     "losses": 10.8
    }
   },
-  "SA": {
+  "OKC": {
    "net": {
-    "value": 7.95,
-    "rank": 1,
-    "of": 30
-   },
-   "offense": {
-    "value": 113.71,
-    "rank": 4,
-    "of": 30
-   },
-   "defense": {
-    "value": 105.76,
-    "rank": 1,
-    "of": 30
-   },
-   "schedule": {
-    "value": -1.25,
-    "rank": 30,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.62,
-    "rank": 28,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.87,
-    "rank": 29,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.04,
-    "rank": 22,
-    "of": 30
-   },
-   "record": {
-    "wins": 25,
-    "losses": 7,
-    "ties": 0,
-    "games": 32
-   },
-   "expected_record": {
-    "wins": 23.7,
-    "losses": 8.3
-   }
-  },
-  "HOU": {
-   "net": {
-    "value": 6.18,
-    "rank": 3,
-    "of": 30
-   },
-   "offense": {
-    "value": 116.6,
-    "rank": 1,
-    "of": 30
-   },
-   "defense": {
-    "value": 110.41,
-    "rank": 13,
-    "of": 30
-   },
-   "schedule": {
-    "value": 0.18,
-    "rank": 12,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.4,
-    "rank": 9,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.22,
-    "rank": 17,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0552,
-    "rank": 24,
-    "of": 30
-   },
-   "record": {
-    "wins": 21,
-    "losses": 8,
-    "ties": 0,
-    "games": 29
-   },
-   "expected_record": {
-    "wins": 19.4,
-    "losses": 9.6
-   }
-  },
-  "DET": {
-   "net": {
-    "value": 3.5,
-    "rank": 7,
-    "of": 30
-   },
-   "offense": {
-    "value": 111.38,
-    "rank": 14,
-    "of": 30
-   },
-   "defense": {
-    "value": 107.88,
-    "rank": 4,
-    "of": 30
-   },
-   "schedule": {
-    "value": 0.13,
-    "rank": 14,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.26,
-    "rank": 13,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.12,
-    "rank": 15,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.023,
-    "rank": 12,
-    "of": 30
-   },
-   "record": {
-    "wins": 16,
-    "losses": 12,
-    "ties": 0,
-    "games": 28
-   },
-   "expected_record": {
-    "wins": 16.6,
-    "losses": 11.4
-   }
-  },
-  "NO": {
-   "net": {
-    "value": -6.26,
-    "rank": 28,
-    "of": 30
-   },
-   "offense": {
-    "value": 108.57,
-    "rank": 26,
-    "of": 30
-   },
-   "defense": {
-    "value": 114.83,
-    "rank": 28,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.63,
-    "rank": 21,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.8,
-    "rank": 24,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.43,
-    "rank": 21,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.0892,
-    "rank": 4,
-    "of": 30
-   },
-   "record": {
-    "wins": 8,
-    "losses": 23,
-    "ties": 0,
-    "games": 31
-   },
-   "expected_record": {
-    "wins": 10.8,
-    "losses": 20.2
-   }
-  },
-  "POR": {
-   "net": {
-    "value": 2.32,
-    "rank": 9,
-    "of": 30
-   },
-   "offense": {
-    "value": 110.89,
-    "rank": 17,
-    "of": 30
-   },
-   "defense": {
-    "value": 108.57,
+    "value": 3.8,
     "rank": 6,
     "of": 30
    },
-   "schedule": {
-    "value": 0.15,
-    "rank": 13,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.19,
-    "rank": 14,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.04,
-    "rank": 13,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0282,
-    "rank": 19,
-    "of": 30
-   },
-   "record": {
-    "wins": 17,
-    "losses": 12,
-    "ties": 0,
-    "games": 29
-   },
-   "expected_record": {
-    "wins": 16.2,
-    "losses": 12.8
-   }
-  },
-  "ORL": {
-   "net": {
-    "value": 0.38,
-    "rank": 16,
-    "of": 30
-   },
    "offense": {
-    "value": 110.06,
-    "rank": 22,
+    "value": 112.85,
+    "rank": 8,
     "of": 30
    },
    "defense": {
-    "value": 109.68,
-    "rank": 9,
+    "value": 109.04,
+    "rank": 7,
     "of": 30
    },
    "schedule": {
-    "value": -1.08,
-    "rank": 29,
+    "value": -0.62,
+    "rank": 21,
     "of": 30
    },
    "schedule_offense": {
-    "value": 110.64,
-    "rank": 27,
+    "value": 110.98,
+    "rank": 21,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.71,
-    "rank": 28,
+    "value": 111.6,
+    "rank": 23,
     "of": 30
    },
    "luck": {
-    "value": 0.0033,
-    "rank": 13,
+    "value": -0.1005,
+    "rank": 4,
     "of": 30
    },
    "record": {
     "wins": 15,
-    "losses": 13,
+    "losses": 14,
     "ties": 0,
-    "games": 28
+    "games": 29
    },
    "expected_record": {
-    "wins": 14.9,
-    "losses": 13.1
+    "wins": 17.9,
+    "losses": 11.1
    }
   },
-  "IND": {
+  "MEM": {
    "net": {
-    "value": -1.25,
-    "rank": 21,
+    "value": 1.66,
+    "rank": 13,
     "of": 30
    },
    "offense": {
-    "value": 110.54,
-    "rank": 20,
+    "value": 112.1,
+    "rank": 10,
     "of": 30
    },
    "defense": {
-    "value": 111.79,
-    "rank": 18,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.37,
-    "rank": 20,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.3,
+    "value": 110.44,
     "rank": 11,
     "of": 30
    },
+   "schedule": {
+    "value": -1.01,
+    "rank": 28,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.78,
+    "rank": 26,
+    "of": 30
+   },
    "schedule_defense": {
-    "value": 111.67,
-    "rank": 25,
+    "value": 111.79,
+    "rank": 28,
     "of": 30
    },
    "luck": {
-    "value": -0.0575,
+    "value": 0.0681,
+    "rank": 26,
+    "of": 30
+   },
+   "record": {
+    "wins": 20,
+    "losses": 11,
+    "ties": 0,
+    "games": 31
+   },
+   "expected_record": {
+    "wins": 17.9,
+    "losses": 13.1
+   }
+  },
+  "TOR": {
+   "net": {
+    "value": 1.73,
+    "rank": 11,
+    "of": 30
+   },
+   "offense": {
+    "value": 112.04,
+    "rank": 13,
+    "of": 30
+   },
+   "defense": {
+    "value": 110.31,
     "rank": 10,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.1,
+    "rank": 16,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.28,
+    "rank": 13,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.18,
+    "rank": 15,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.1336,
+    "rank": 2,
     "of": 30
    },
    "record": {
@@ -803,43 +756,90 @@
     "games": 29
    },
    "expected_record": {
-    "wins": 13.7,
-    "losses": 15.3
+    "wins": 15.9,
+    "losses": 13.1
+   }
+  },
+  "CHA": {
+   "net": {
+    "value": -1.69,
+    "rank": 22,
+    "of": 30
+   },
+   "offense": {
+    "value": 108.76,
+    "rank": 25,
+    "of": 30
+   },
+   "defense": {
+    "value": 110.45,
+    "rank": 12,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.23,
+    "rank": 18,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.98,
+    "rank": 20,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.21,
+    "rank": 16,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.1085,
+    "rank": 3,
+    "of": 30
+   },
+   "record": {
+    "wins": 10,
+    "losses": 18,
+    "ties": 0,
+    "games": 28
+   },
+   "expected_record": {
+    "wins": 13.0,
+    "losses": 15.0
    }
   },
   "PHI": {
    "net": {
-    "value": -1.19,
+    "value": -1.18,
     "rank": 20,
     "of": 30
    },
    "offense": {
-    "value": 111.21,
-    "rank": 15,
+    "value": 111.24,
+    "rank": 16,
     "of": 30
    },
    "defense": {
-    "value": 112.4,
+    "value": 112.42,
     "rank": 20,
     "of": 30
    },
    "schedule": {
-    "value": 0.19,
+    "value": 0.23,
     "rank": 11,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.15,
-    "rank": 17,
+    "value": 111.25,
+    "rank": 15,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.96,
+    "value": 111.03,
     "rank": 10,
     "of": 30
    },
    "luck": {
-    "value": 0.1898,
+    "value": 0.1907,
     "rank": 30,
     "of": 30
    },
@@ -854,274 +854,39 @@
     "losses": 15.5
    }
   },
-  "LAC": {
-   "net": {
-    "value": -4.77,
-    "rank": 24,
-    "of": 30
-   },
-   "offense": {
-    "value": 107.95,
-    "rank": 29,
-    "of": 30
-   },
-   "defense": {
-    "value": 112.72,
-    "rank": 22,
-    "of": 30
-   },
-   "schedule": {
-    "value": 1.33,
-    "rank": 4,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.93,
-    "rank": 3,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 110.6,
-    "rank": 4,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.1496,
-    "rank": 1,
-    "of": 30
-   },
-   "record": {
-    "wins": 5,
-    "losses": 23,
-    "ties": 0,
-    "games": 28
-   },
-   "expected_record": {
-    "wins": 9.2,
-    "losses": 18.8
-   }
-  },
-  "BOS": {
-   "net": {
-    "value": 6.78,
-    "rank": 2,
-    "of": 30
-   },
-   "offense": {
-    "value": 113.6,
-    "rank": 5,
-    "of": 30
-   },
-   "defense": {
-    "value": 106.82,
-    "rank": 2,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.81,
-    "rank": 25,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.56,
-    "rank": 29,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.37,
-    "rank": 18,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0346,
-    "rank": 21,
-    "of": 30
-   },
-   "record": {
-    "wins": 22,
-    "losses": 8,
-    "ties": 0,
-    "games": 30
-   },
-   "expected_record": {
-    "wins": 21.0,
-    "losses": 9.0
-   }
-  },
-  "MIL": {
-   "net": {
-    "value": -7.6,
-    "rank": 29,
-    "of": 30
-   },
-   "offense": {
-    "value": 108.55,
-    "rank": 27,
-    "of": 30
-   },
-   "defense": {
-    "value": 116.15,
-    "rank": 30,
-    "of": 30
-   },
-   "schedule": {
-    "value": 1.75,
-    "rank": 1,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.99,
-    "rank": 2,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 110.24,
-    "rank": 1,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.089,
-    "rank": 5,
-    "of": 30
-   },
-   "record": {
-    "wins": 5,
-    "losses": 26,
-    "ties": 0,
-    "games": 31
-   },
-   "expected_record": {
-    "wins": 7.8,
-    "losses": 23.2
-   }
-  },
-  "MIA": {
-   "net": {
-    "value": 2.52,
-    "rank": 8,
-    "of": 30
-   },
-   "offense": {
-    "value": 113.28,
-    "rank": 6,
-    "of": 30
-   },
-   "defense": {
-    "value": 110.76,
-    "rank": 14,
-    "of": 30
-   },
-   "schedule": {
-    "value": -0.87,
-    "rank": 26,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 110.76,
-    "rank": 25,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 111.63,
-    "rank": 24,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0883,
-    "rank": 28,
-    "of": 30
-   },
-   "record": {
-    "wins": 20,
-    "losses": 9,
-    "ties": 0,
-    "games": 29
-   },
-   "expected_record": {
-    "wins": 17.4,
-    "losses": 11.6
-   }
-  },
-  "WSH": {
-   "net": {
-    "value": -5.45,
-    "rank": 27,
-    "of": 30
-   },
-   "offense": {
-    "value": 108.73,
-    "rank": 24,
-    "of": 30
-   },
-   "defense": {
-    "value": 114.18,
-    "rank": 27,
-    "of": 30
-   },
-   "schedule": {
-    "value": 0.86,
-    "rank": 5,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.14,
-    "rank": 18,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 110.28,
-    "rank": 3,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.024,
-    "rank": 18,
-    "of": 30
-   },
-   "record": {
-    "wins": 10,
-    "losses": 19,
-    "ties": 0,
-    "games": 29
-   },
-   "expected_record": {
-    "wins": 9.3,
-    "losses": 19.7
-   }
-  },
   "NY": {
    "net": {
-    "value": 1.71,
+    "value": 1.72,
     "rank": 12,
     "of": 30
    },
    "offense": {
-    "value": 110.78,
+    "value": 110.84,
     "rank": 19,
     "of": 30
    },
    "defense": {
-    "value": 109.07,
+    "value": 109.13,
     "rank": 8,
     "of": 30
    },
    "schedule": {
-    "value": -0.72,
-    "rank": 22,
+    "value": -0.71,
+    "rank": 23,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.18,
-    "rank": 15,
+    "value": 111.21,
+    "rank": 18,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.91,
-    "rank": 30,
+    "value": 111.92,
+    "rank": 29,
     "of": 30
    },
    "luck": {
-    "value": -0.0473,
+    "value": -0.0472,
     "rank": 11,
     "of": 30
    },
@@ -1136,39 +901,180 @@
     "losses": 12.6
    }
   },
-  "ATL": {
+  "MIA": {
    "net": {
-    "value": 2.02,
-    "rank": 11,
+    "value": 2.53,
+    "rank": 8,
     "of": 30
    },
    "offense": {
-    "value": 110.81,
+    "value": 113.3,
+    "rank": 6,
+    "of": 30
+   },
+   "defense": {
+    "value": 110.77,
+    "rank": 14,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.84,
+    "rank": 26,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 110.87,
+    "rank": 24,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.71,
+    "rank": 25,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.0889,
+    "rank": 27,
+    "of": 30
+   },
+   "record": {
+    "wins": 20,
+    "losses": 9,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 17.4,
+    "losses": 11.6
+   }
+  },
+  "GS": {
+   "net": {
+    "value": -0.48,
+    "rank": 19,
+    "of": 30
+   },
+   "offense": {
+    "value": 111.33,
+    "rank": 15,
+    "of": 30
+   },
+   "defense": {
+    "value": 111.8,
+    "rank": 18,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.07,
+    "rank": 17,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.51,
+    "rank": 8,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.59,
+    "rank": 22,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.0328,
+    "rank": 19,
+    "of": 30
+   },
+   "record": {
+    "wins": 15,
+    "losses": 14,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 14.0,
+    "losses": 15.0
+   }
+  },
+  "DET": {
+   "net": {
+    "value": 3.88,
+    "rank": 5,
+    "of": 30
+   },
+   "offense": {
+    "value": 112.04,
+    "rank": 12,
+    "of": 30
+   },
+   "defense": {
+    "value": 108.16,
+    "rank": 4,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.27,
+    "rank": 10,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.32,
+    "rank": 12,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.05,
+    "rank": 11,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.0138,
+    "rank": 12,
+    "of": 30
+   },
+   "record": {
+    "wins": 17,
+    "losses": 12,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 17.4,
+    "losses": 11.6
+   }
+  },
+  "ATL": {
+   "net": {
+    "value": 2.03,
+    "rank": 10,
+    "of": 30
+   },
+   "offense": {
+    "value": 110.85,
     "rank": 18,
     "of": 30
    },
    "defense": {
-    "value": 108.79,
-    "rank": 7,
+    "value": 108.82,
+    "rank": 6,
     "of": 30
    },
    "schedule": {
-    "value": 0.42,
+    "value": 0.45,
     "rank": 8,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.52,
-    "rank": 6,
+    "value": 111.59,
+    "rank": 5,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.1,
+    "value": 111.15,
     "rank": 14,
     "of": 30
    },
    "luck": {
-    "value": 0.0624,
+    "value": 0.0626,
     "rank": 25,
     "of": 30
    },
@@ -1179,154 +1085,154 @@
     "games": 28
    },
    "expected_record": {
-    "wins": 15.3,
-    "losses": 12.7
+    "wins": 15.2,
+    "losses": 12.8
    }
   },
-  "PHX": {
+  "WSH": {
    "net": {
-    "value": 0.3,
+    "value": -5.09,
+    "rank": 27,
+    "of": 30
+   },
+   "offense": {
+    "value": 108.78,
+    "rank": 24,
+    "of": 30
+   },
+   "defense": {
+    "value": 113.87,
+    "rank": 25,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.89,
+    "rank": 5,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.24,
     "rank": 17,
     "of": 30
    },
-   "offense": {
-    "value": 112.1,
-    "rank": 10,
-    "of": 30
-   },
-   "defense": {
-    "value": 111.8,
-    "rank": 19,
-    "of": 30
-   },
-   "schedule": {
-    "value": 0.29,
-    "rank": 9,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.26,
-    "rank": 12,
-    "of": 30
-   },
    "schedule_defense": {
-    "value": 110.96,
-    "rank": 11,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.0157,
-    "rank": 15,
-    "of": 30
-   },
-   "record": {
-    "wins": 15,
-    "losses": 14,
-    "ties": 0,
-    "games": 29
-   },
-   "expected_record": {
-    "wins": 14.5,
-    "losses": 14.5
-   }
-  },
-  "SAC": {
-   "net": {
-    "value": -9.77,
-    "rank": 30,
-    "of": 30
-   },
-   "offense": {
-    "value": 106.23,
-    "rank": 30,
-    "of": 30
-   },
-   "defense": {
-    "value": 116.0,
-    "rank": 29,
-    "of": 30
-   },
-   "schedule": {
-    "value": 1.5,
-    "rank": 3,
-    "of": 30
-   },
-   "schedule_offense": {
-    "value": 111.76,
-    "rank": 4,
-    "of": 30
-   },
-   "schedule_defense": {
-    "value": 110.26,
+    "value": 110.34,
     "rank": 2,
     "of": 30
    },
    "luck": {
-    "value": -0.0669,
-    "rank": 8,
+    "value": 0.0364,
+    "rank": 22,
     "of": 30
    },
    "record": {
-    "wins": 4,
-    "losses": 24,
+    "wins": 11,
+    "losses": 19,
     "ties": 0,
-    "games": 28
+    "games": 30
    },
    "expected_record": {
-    "wins": 5.9,
-    "losses": 22.1
+    "wins": 9.9,
+    "losses": 20.1
    }
   },
-  "DAL": {
+  "CHI": {
    "net": {
-    "value": 0.83,
-    "rank": 15,
+    "value": -3.63,
+    "rank": 23,
     "of": 30
    },
    "offense": {
-    "value": 112.02,
-    "rank": 12,
+    "value": 110.29,
+    "rank": 21,
     "of": 30
    },
    "defense": {
-    "value": 111.19,
-    "rank": 16,
+    "value": 113.91,
+    "rank": 27,
     "of": 30
    },
    "schedule": {
-    "value": 0.58,
-    "rank": 7,
+    "value": 0.63,
+    "rank": 6,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.5,
-    "rank": 7,
+    "value": 111.58,
+    "rank": 6,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.92,
+    "value": 110.95,
     "rank": 8,
     "of": 30
    },
    "luck": {
-    "value": 0.0844,
-    "rank": 27,
+    "value": 0.0349,
+    "rank": 20,
     "of": 30
    },
    "record": {
-    "wins": 16,
-    "losses": 11,
+    "wins": 12,
+    "losses": 17,
     "ties": 0,
-    "games": 27
+    "games": 29
    },
    "expected_record": {
-    "wins": 13.7,
-    "losses": 13.3
+    "wins": 11.0,
+    "losses": 18.0
+   }
+  },
+  "IND": {
+   "net": {
+    "value": -1.24,
+    "rank": 21,
+    "of": 30
+   },
+   "offense": {
+    "value": 110.57,
+    "rank": 20,
+    "of": 30
+   },
+   "defense": {
+    "value": 111.8,
+    "rank": 17,
+    "of": 30
+   },
+   "schedule": {
+    "value": -0.34,
+    "rank": 20,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.39,
+    "rank": 10,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.73,
+    "rank": 26,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.0568,
+    "rank": 10,
+    "of": 30
+   },
+   "record": {
+    "wins": 12,
+    "losses": 17,
+    "ties": 0,
+    "games": 29
+   },
+   "expected_record": {
+    "wins": 13.6,
+    "losses": 15.4
    }
   },
   "DEN": {
    "net": {
-    "value": 1.32,
+    "value": 1.27,
     "rank": 14,
     "of": 30
    },
@@ -1336,27 +1242,27 @@
     "of": 30
    },
    "defense": {
-    "value": 112.67,
+    "value": 112.71,
     "rank": 21,
     "of": 30
    },
    "schedule": {
-    "value": -0.2,
-    "rank": 18,
+    "value": -0.23,
+    "rank": 19,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.18,
+    "value": 111.24,
     "rank": 16,
     "of": 30
    },
    "schedule_defense": {
-    "value": 111.38,
-    "rank": 19,
+    "value": 111.47,
+    "rank": 20,
     "of": 30
    },
    "luck": {
-    "value": 0.0161,
+    "value": 0.0164,
     "rank": 16,
     "of": 30
    },
@@ -1371,56 +1277,177 @@
     "losses": 12.4
    }
   },
-  "CHI": {
+  "DAL": {
    "net": {
-    "value": -3.64,
-    "rank": 23,
+    "value": 1.06,
+    "rank": 15,
     "of": 30
    },
    "offense": {
-    "value": 110.22,
-    "rank": 21,
+    "value": 112.49,
+    "rank": 9,
     "of": 30
    },
    "defense": {
-    "value": 113.86,
-    "rank": 25,
+    "value": 111.43,
+    "rank": 16,
     "of": 30
    },
    "schedule": {
-    "value": 0.61,
-    "rank": 6,
+    "value": 0.52,
+    "rank": 7,
     "of": 30
    },
    "schedule_offense": {
-    "value": 111.55,
-    "rank": 5,
+    "value": 111.53,
+    "rank": 7,
     "of": 30
    },
    "schedule_defense": {
-    "value": 110.94,
+    "value": 111.01,
     "rank": 9,
     "of": 30
    },
    "luck": {
-    "value": 0.0344,
-    "rank": 20,
+    "value": 0.0921,
+    "rank": 28,
     "of": 30
    },
    "record": {
-    "wins": 12,
-    "losses": 17,
+    "wins": 17,
+    "losses": 11,
+    "ties": 0,
+    "games": 28
+   },
+   "expected_record": {
+    "wins": 14.4,
+    "losses": 13.6
+   }
+  },
+  "HOU": {
+   "net": {
+    "value": 6.16,
+    "rank": 3,
+    "of": 30
+   },
+   "offense": {
+    "value": 116.62,
+    "rank": 1,
+    "of": 30
+   },
+   "defense": {
+    "value": 110.46,
+    "rank": 13,
+    "of": 30
+   },
+   "schedule": {
+    "value": 0.16,
+    "rank": 12,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.44,
+    "rank": 9,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 111.28,
+    "rank": 17,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.0551,
+    "rank": 24,
+    "of": 30
+   },
+   "record": {
+    "wins": 21,
+    "losses": 8,
     "ties": 0,
     "games": 29
    },
    "expected_record": {
-    "wins": 11.0,
-    "losses": 18.0
+    "wins": 19.4,
+    "losses": 9.6
+   }
+  },
+  "SAC": {
+   "net": {
+    "value": -9.81,
+    "rank": 30,
+    "of": 30
+   },
+   "offense": {
+    "value": 106.23,
+    "rank": 30,
+    "of": 30
+   },
+   "defense": {
+    "value": 116.04,
+    "rank": 29,
+    "of": 30
+   },
+   "schedule": {
+    "value": 1.47,
+    "rank": 3,
+    "of": 30
+   },
+   "schedule_offense": {
+    "value": 111.82,
+    "rank": 4,
+    "of": 30
+   },
+   "schedule_defense": {
+    "value": 110.35,
+    "rank": 3,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.0665,
+    "rank": 8,
+    "of": 30
+   },
+   "record": {
+    "wins": 4,
+    "losses": 24,
+    "ties": 0,
+    "games": 28
+   },
+   "expected_record": {
+    "wins": 5.9,
+    "losses": 22.1
    }
   }
  },
  "logs": {
   "DET": [
+   {
+    "id": "401910170",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "OKC",
+    "home": false,
+    "neutral": false,
+    "points": 127,
+    "opp_points": 117,
+    "adj_points": 118.9,
+    "opp_adj_points": 111.5,
+    "off_rtg": {
+     "value": 136.5,
+     "rank": 1,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 122.8,
+     "rank": 23,
+     "of": 26
+    },
+    "pace": {
+     "value": 94.1,
+     "rank": 23,
+     "of": 26
+    }
+   },
    {
     "id": "401910156",
     "date": "2026-12-20",
@@ -1430,7 +1457,7 @@
     "neutral": false,
     "points": 115,
     "opp_points": 118,
-    "adj_points": 111.2,
+    "adj_points": 111.4,
     "opp_adj_points": 115.0,
     "off_rtg": {
      "value": 111.9,
@@ -1457,7 +1484,7 @@
     "neutral": false,
     "points": 118,
     "opp_points": 109,
-    "adj_points": 111.6,
+    "adj_points": 111.8,
     "opp_adj_points": 109.3,
     "off_rtg": {
      "value": 118.4,
@@ -1484,7 +1511,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 120,
-    "adj_points": 104.2,
+    "adj_points": 104.4,
     "opp_adj_points": 117.0,
     "off_rtg": {
      "value": 110.1,
@@ -1511,7 +1538,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 108,
-    "adj_points": 104.2,
+    "adj_points": 104.3,
     "opp_adj_points": 106.3,
     "off_rtg": {
      "value": 110.3,
@@ -1538,7 +1565,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 122,
-    "adj_points": 109.3,
+    "adj_points": 109.5,
     "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 108.7,
@@ -1565,7 +1592,7 @@
     "neutral": false,
     "points": 110,
     "opp_points": 93,
-    "adj_points": 115.7,
+    "adj_points": 115.9,
     "opp_adj_points": 98.3,
     "off_rtg": {
      "value": 111.2,
@@ -1592,7 +1619,7 @@
     "neutral": false,
     "points": 103,
     "opp_points": 117,
-    "adj_points": 102.0,
+    "adj_points": 102.1,
     "opp_adj_points": 116.6,
     "off_rtg": {
      "value": 109.4,
@@ -1619,7 +1646,7 @@
     "neutral": false,
     "points": 97,
     "opp_points": 89,
-    "adj_points": 104.4,
+    "adj_points": 104.6,
     "opp_adj_points": 93.1,
     "off_rtg": {
      "value": 101.1,
@@ -1646,7 +1673,7 @@
     "neutral": false,
     "points": 112,
     "opp_points": 99,
-    "adj_points": 110.2,
+    "adj_points": 110.4,
     "opp_adj_points": 103.2,
     "off_rtg": {
      "value": 110.4,
@@ -1673,7 +1700,7 @@
     "neutral": false,
     "points": 101,
     "opp_points": 108,
-    "adj_points": 103.1,
+    "adj_points": 103.3,
     "opp_adj_points": 106.9,
     "off_rtg": {
      "value": 110.4,
@@ -1700,7 +1727,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 98,
-    "adj_points": 115.9,
+    "adj_points": 116.1,
     "opp_adj_points": 101.3,
     "off_rtg": {
      "value": 108.7,
@@ -1727,7 +1754,7 @@
     "neutral": false,
     "points": 104,
     "opp_points": 86,
-    "adj_points": 101.5,
+    "adj_points": 101.7,
     "opp_adj_points": 87.7,
     "off_rtg": {
      "value": 111.1,
@@ -1754,8 +1781,8 @@
     "neutral": false,
     "points": 97,
     "opp_points": 107,
-    "adj_points": 96.4,
-    "opp_adj_points": 109.0,
+    "adj_points": 96.6,
+    "opp_adj_points": 109.1,
     "off_rtg": {
      "value": 96.8,
      "rank": 93,
@@ -1781,8 +1808,8 @@
     "neutral": false,
     "points": 102,
     "opp_points": 105,
-    "adj_points": 102.2,
-    "opp_adj_points": 105.2,
+    "adj_points": 102.4,
+    "opp_adj_points": 105.3,
     "off_rtg": {
      "value": 111.8,
      "rank": 49,
@@ -1808,8 +1835,8 @@
     "neutral": false,
     "points": 122,
     "opp_points": 109,
-    "adj_points": 113.0,
-    "opp_adj_points": 106.1,
+    "adj_points": 113.2,
+    "opp_adj_points": 106.2,
     "off_rtg": {
      "value": 125.9,
      "rank": 14,
@@ -1835,7 +1862,7 @@
     "neutral": false,
     "points": 105,
     "opp_points": 93,
-    "adj_points": 109.8,
+    "adj_points": 109.9,
     "opp_adj_points": 100.8,
     "off_rtg": {
      "value": 111.4,
@@ -1862,7 +1889,7 @@
     "neutral": false,
     "points": 117,
     "opp_points": 137,
-    "adj_points": 117.5,
+    "adj_points": 117.7,
     "opp_adj_points": 133.1,
     "off_rtg": {
      "value": 113.5,
@@ -1889,7 +1916,7 @@
     "neutral": false,
     "points": 144,
     "opp_points": 140,
-    "adj_points": 142.3,
+    "adj_points": 142.5,
     "opp_adj_points": 136.8,
     "off_rtg": {
      "value": 125.0,
@@ -1916,7 +1943,7 @@
     "neutral": false,
     "points": 122,
     "opp_points": 111,
-    "adj_points": 125.0,
+    "adj_points": 125.2,
     "opp_adj_points": 117.4,
     "off_rtg": {
      "value": 116.6,
@@ -1943,7 +1970,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 121,
-    "adj_points": 115.0,
+    "adj_points": 115.2,
     "opp_adj_points": 119.4,
     "off_rtg": {
      "value": 118.6,
@@ -1970,7 +1997,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 112,
-    "adj_points": 106.5,
+    "adj_points": 106.7,
     "opp_adj_points": 109.7,
     "off_rtg": {
      "value": 104.8,
@@ -1997,7 +2024,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 91,
-    "adj_points": 117.0,
+    "adj_points": 117.2,
     "opp_adj_points": 95.0,
     "off_rtg": {
      "value": 127.0,
@@ -2024,8 +2051,8 @@
     "neutral": false,
     "points": 110,
     "opp_points": 94,
-    "adj_points": 114.3,
-    "opp_adj_points": 97.5,
+    "adj_points": 114.5,
+    "opp_adj_points": 97.6,
     "off_rtg": {
      "value": 104.4,
      "rank": 67,
@@ -2051,7 +2078,7 @@
     "neutral": false,
     "points": 97,
     "opp_points": 89,
-    "adj_points": 95.3,
+    "adj_points": 95.5,
     "opp_adj_points": 89.3,
     "off_rtg": {
      "value": 105.7,
@@ -2078,7 +2105,7 @@
     "neutral": false,
     "points": 97,
     "opp_points": 111,
-    "adj_points": 106.0,
+    "adj_points": 106.2,
     "opp_adj_points": 112.0,
     "off_rtg": {
      "value": 100.5,
@@ -2105,7 +2132,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 93,
-    "adj_points": 105.3,
+    "adj_points": 105.5,
     "opp_adj_points": 98.7,
     "off_rtg": {
      "value": 106.0,
@@ -2132,7 +2159,7 @@
     "neutral": false,
     "points": 128,
     "opp_points": 111,
-    "adj_points": 121.5,
+    "adj_points": 121.7,
     "opp_adj_points": 117.0,
     "off_rtg": {
      "value": 121.0,
@@ -2159,7 +2186,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 113,
-    "adj_points": 118.8,
+    "adj_points": 119.0,
     "opp_adj_points": 110.8,
     "off_rtg": {
      "value": 117.4,
@@ -2189,7 +2216,7 @@
     "points": 118,
     "opp_points": 115,
     "adj_points": 115.0,
-    "opp_adj_points": 111.2,
+    "opp_adj_points": 111.4,
     "off_rtg": {
      "value": 116.2,
      "rank": 34,
@@ -2216,7 +2243,7 @@
     "points": 144,
     "opp_points": 129,
     "adj_points": 134.3,
-    "opp_adj_points": 124.2,
+    "opp_adj_points": 124.3,
     "off_rtg": {
      "value": 136.4,
      "rank": 3,
@@ -2270,7 +2297,7 @@
     "points": 134,
     "opp_points": 103,
     "adj_points": 126.3,
-    "opp_adj_points": 105.8,
+    "opp_adj_points": 105.9,
     "off_rtg": {
      "value": 137.6,
      "rank": 1,
@@ -2378,7 +2405,7 @@
     "points": 117,
     "opp_points": 103,
     "adj_points": 116.6,
-    "opp_adj_points": 102.0,
+    "opp_adj_points": 102.1,
     "off_rtg": {
      "value": 117.9,
      "rank": 23,
@@ -2432,7 +2459,7 @@
     "points": 125,
     "opp_points": 101,
     "adj_points": 122.5,
-    "opp_adj_points": 102.6,
+    "opp_adj_points": 102.7,
     "off_rtg": {
      "value": 121.6,
      "rank": 10,
@@ -2647,8 +2674,8 @@
     "neutral": false,
     "points": 131,
     "opp_points": 94,
-    "adj_points": 127.0,
-    "opp_adj_points": 93.9,
+    "adj_points": 127.1,
+    "opp_adj_points": 94.1,
     "off_rtg": {
      "value": 135.0,
      "rank": 4,
@@ -2729,7 +2756,7 @@
     "points": 117,
     "opp_points": 97,
     "adj_points": 117.4,
-    "opp_adj_points": 96.7,
+    "opp_adj_points": 96.8,
     "off_rtg": {
      "value": 128.3,
      "rank": 6,
@@ -2972,7 +2999,7 @@
     "points": 113,
     "opp_points": 121,
     "adj_points": 110.8,
-    "opp_adj_points": 118.8,
+    "opp_adj_points": 119.0,
     "off_rtg": {
      "value": 113.9,
      "rank": 31,
@@ -3004,18 +3031,18 @@
     "opp_adj_points": 105.5,
     "off_rtg": {
      "value": 105.7,
-     "rank": 14,
-     "of": 20
+     "rank": 19,
+     "of": 26
     },
     "def_rtg": {
      "value": 113.1,
-     "rank": 14,
-     "of": 20
+     "rank": 16,
+     "of": 26
     },
     "pace": {
      "value": 94.6,
-     "rank": 17,
-     "of": 20
+     "rank": 21,
+     "of": 26
     }
    },
    {
@@ -3027,7 +3054,7 @@
     "neutral": false,
     "points": 105,
     "opp_points": 108,
-    "adj_points": 102.9,
+    "adj_points": 103.0,
     "opp_adj_points": 103.8,
     "off_rtg": {
      "value": 107.6,
@@ -3055,7 +3082,7 @@
     "points": 114,
     "opp_points": 113,
     "adj_points": 114.2,
-    "opp_adj_points": 112.4,
+    "opp_adj_points": 112.5,
     "off_rtg": {
      "value": 114.8,
      "rank": 43,
@@ -3244,7 +3271,7 @@
     "points": 108,
     "opp_points": 132,
     "adj_points": 113.1,
-    "opp_adj_points": 123.9,
+    "opp_adj_points": 124.0,
     "off_rtg": {
      "value": 104.7,
      "rank": 72,
@@ -3298,7 +3325,7 @@
     "points": 121,
     "opp_points": 102,
     "adj_points": 115.4,
-    "opp_adj_points": 107.3,
+    "opp_adj_points": 107.4,
     "off_rtg": {
      "value": 127.9,
      "rank": 6,
@@ -3433,7 +3460,7 @@
     "points": 112,
     "opp_points": 108,
     "adj_points": 111.5,
-    "opp_adj_points": 111.2,
+    "opp_adj_points": 111.3,
     "off_rtg": {
      "value": 107.4,
      "rank": 65,
@@ -3649,7 +3676,7 @@
     "points": 133,
     "opp_points": 127,
     "adj_points": 125.3,
-    "opp_adj_points": 123.5,
+    "opp_adj_points": 123.6,
     "off_rtg": {
      "value": 120.0,
      "rank": 23,
@@ -3676,7 +3703,7 @@
     "points": 111,
     "opp_points": 97,
     "adj_points": 112.0,
-    "opp_adj_points": 106.0,
+    "opp_adj_points": 106.2,
     "off_rtg": {
      "value": 111.8,
      "rank": 46,
@@ -3789,18 +3816,18 @@
     "opp_adj_points": 104.5,
     "off_rtg": {
      "value": 106.1,
-     "rank": 13,
-     "of": 20
+     "rank": 18,
+     "of": 26
     },
     "def_rtg": {
      "value": 110.9,
-     "rank": 11,
-     "of": 20
+     "rank": 13,
+     "of": 26
     },
     "pace": {
      "value": 93.5,
-     "rank": 19,
-     "of": 20
+     "rank": 25,
+     "of": 26
     }
    },
    {
@@ -3813,7 +3840,7 @@
     "points": 111,
     "opp_points": 108,
     "adj_points": 108.4,
-    "opp_adj_points": 107.1,
+    "opp_adj_points": 107.2,
     "off_rtg": {
      "value": 120.5,
      "rank": 22,
@@ -3894,7 +3921,7 @@
     "points": 93,
     "opp_points": 110,
     "adj_points": 98.3,
-    "opp_adj_points": 115.7,
+    "opp_adj_points": 115.9,
     "off_rtg": {
      "value": 98.5,
      "rank": 60,
@@ -4029,7 +4056,7 @@
     "points": 111,
     "opp_points": 87,
     "adj_points": 107.5,
-    "opp_adj_points": 100.5,
+    "opp_adj_points": 100.6,
     "off_rtg": {
      "value": 107.3,
      "rank": 62,
@@ -4218,7 +4245,7 @@
     "points": 123,
     "opp_points": 112,
     "adj_points": 119.3,
-    "opp_adj_points": 110.1,
+    "opp_adj_points": 110.2,
     "off_rtg": {
      "value": 126.6,
      "rank": 11,
@@ -4272,7 +4299,7 @@
     "points": 127,
     "opp_points": 121,
     "adj_points": 123.2,
-    "opp_adj_points": 125.1,
+    "opp_adj_points": 125.2,
     "off_rtg": {
      "value": 128.3,
      "rank": 7,
@@ -4326,7 +4353,7 @@
     "points": 112,
     "opp_points": 106,
     "adj_points": 109.7,
-    "opp_adj_points": 106.5,
+    "opp_adj_points": 106.7,
     "off_rtg": {
      "value": 108.4,
      "rank": 66,
@@ -4461,7 +4488,7 @@
     "points": 93,
     "opp_points": 106,
     "adj_points": 98.7,
-    "opp_adj_points": 105.3,
+    "opp_adj_points": 105.5,
     "off_rtg": {
      "value": 91.1,
      "rank": 81,
@@ -4574,18 +4601,18 @@
     "opp_adj_points": 108.2,
     "off_rtg": {
      "value": 117.6,
-     "rank": 4,
-     "of": 20
+     "rank": 8,
+     "of": 26
     },
     "def_rtg": {
      "value": 103.7,
-     "rank": 6,
-     "of": 20
+     "rank": 7,
+     "of": 26
     },
     "pace": {
      "value": 99.9,
      "rank": 13,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -4787,7 +4814,7 @@
     "points": 129,
     "opp_points": 122,
     "adj_points": 129.6,
-    "opp_adj_points": 124.0,
+    "opp_adj_points": 124.1,
     "off_rtg": {
      "value": 127.5,
      "rank": 4,
@@ -4813,8 +4840,8 @@
     "neutral": false,
     "points": 120,
     "opp_points": 109,
-    "adj_points": 121.0,
-    "opp_adj_points": 109.0,
+    "adj_points": 121.1,
+    "opp_adj_points": 109.1,
     "off_rtg": {
      "value": 120.0,
      "rank": 14,
@@ -4949,7 +4976,7 @@
     "points": 123,
     "opp_points": 107,
     "adj_points": 121.3,
-    "opp_adj_points": 111.0,
+    "opp_adj_points": 111.1,
     "off_rtg": {
      "value": 128.1,
      "rank": 5,
@@ -5030,7 +5057,7 @@
     "points": 93,
     "opp_points": 105,
     "adj_points": 100.8,
-    "opp_adj_points": 109.8,
+    "opp_adj_points": 109.9,
     "off_rtg": {
      "value": 97.7,
      "rank": 89,
@@ -5219,7 +5246,7 @@
     "points": 112,
     "opp_points": 111,
     "adj_points": 122.2,
-    "opp_adj_points": 110.0,
+    "opp_adj_points": 110.1,
     "off_rtg": {
      "value": 111.8,
      "rank": 52,
@@ -5354,7 +5381,7 @@
     "points": 122,
     "opp_points": 106,
     "adj_points": 122.1,
-    "opp_adj_points": 104.6,
+    "opp_adj_points": 104.7,
     "off_rtg": {
      "value": 116.1,
      "rank": 27,
@@ -5408,7 +5435,7 @@
     "points": 104,
     "opp_points": 116,
     "adj_points": 107.1,
-    "opp_adj_points": 111.4,
+    "opp_adj_points": 111.5,
     "off_rtg": {
      "value": 96.3,
      "rank": 73,
@@ -5427,6 +5454,33 @@
    }
   ],
   "OKC": [
+   {
+    "id": "401910170",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "DET",
+    "home": true,
+    "neutral": false,
+    "points": 117,
+    "opp_points": 127,
+    "adj_points": 111.5,
+    "opp_adj_points": 118.9,
+    "off_rtg": {
+     "value": 122.8,
+     "rank": 4,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 136.5,
+     "rank": 26,
+     "of": 26
+    },
+    "pace": {
+     "value": 94.1,
+     "rank": 23,
+     "of": 26
+    }
+   },
    {
     "id": "401910154",
     "date": "2026-12-20",
@@ -5463,7 +5517,7 @@
     "neutral": false,
     "points": 109,
     "opp_points": 121,
-    "adj_points": 112.0,
+    "adj_points": 112.1,
     "opp_adj_points": 112.6,
     "off_rtg": {
      "value": 119.2,
@@ -5490,7 +5544,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 102,
-    "adj_points": 120.7,
+    "adj_points": 120.9,
     "opp_adj_points": 101.2,
     "off_rtg": {
      "value": 108.8,
@@ -5517,8 +5571,8 @@
     "neutral": false,
     "points": 116,
     "opp_points": 110,
-    "adj_points": 116.7,
-    "opp_adj_points": 111.2,
+    "adj_points": 116.8,
+    "opp_adj_points": 111.3,
     "off_rtg": {
      "value": 114.7,
      "rank": 20,
@@ -5544,7 +5598,7 @@
     "neutral": false,
     "points": 123,
     "opp_points": 104,
-    "adj_points": 119.6,
+    "adj_points": 119.7,
     "opp_adj_points": 102.1,
     "off_rtg": {
      "value": 129.9,
@@ -5571,7 +5625,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 117,
-    "adj_points": 108.6,
+    "adj_points": 108.7,
     "opp_adj_points": 114.7,
     "off_rtg": {
      "value": 109.8,
@@ -5598,7 +5652,7 @@
     "neutral": false,
     "points": 111,
     "opp_points": 119,
-    "adj_points": 113.1,
+    "adj_points": 113.2,
     "opp_adj_points": 118.6,
     "off_rtg": {
      "value": 111.2,
@@ -5625,7 +5679,7 @@
     "neutral": false,
     "points": 109,
     "opp_points": 101,
-    "adj_points": 109.3,
+    "adj_points": 109.4,
     "opp_adj_points": 100.8,
     "off_rtg": {
      "value": 120.4,
@@ -5652,8 +5706,8 @@
     "neutral": false,
     "points": 111,
     "opp_points": 119,
-    "adj_points": 108.0,
-    "opp_adj_points": 119.2,
+    "adj_points": 108.1,
+    "opp_adj_points": 119.3,
     "off_rtg": {
      "value": 112.2,
      "rank": 41,
@@ -5679,7 +5733,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 113,
-    "adj_points": 108.6,
+    "adj_points": 108.8,
     "opp_adj_points": 109.8,
     "off_rtg": {
      "value": 105.0,
@@ -5706,7 +5760,7 @@
     "neutral": false,
     "points": 120,
     "opp_points": 125,
-    "adj_points": 119.0,
+    "adj_points": 119.1,
     "opp_adj_points": 122.0,
     "off_rtg": {
      "value": 119.7,
@@ -5733,7 +5787,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 123,
-    "adj_points": 108.6,
+    "adj_points": 108.7,
     "opp_adj_points": 119.5,
     "off_rtg": {
      "value": 109.3,
@@ -5760,8 +5814,8 @@
     "neutral": false,
     "points": 126,
     "opp_points": 120,
-    "adj_points": 125.0,
-    "opp_adj_points": 114.7,
+    "adj_points": 125.2,
+    "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 125.0,
      "rank": 20,
@@ -5787,7 +5841,7 @@
     "neutral": false,
     "points": 112,
     "opp_points": 117,
-    "adj_points": 115.1,
+    "adj_points": 115.2,
     "opp_adj_points": 112.7,
     "off_rtg": {
      "value": 103.5,
@@ -5814,7 +5868,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 103,
-    "adj_points": 126.0,
+    "adj_points": 126.1,
     "opp_adj_points": 104.5,
     "off_rtg": {
      "value": 122.2,
@@ -5841,8 +5895,8 @@
     "neutral": false,
     "points": 112,
     "opp_points": 113,
-    "adj_points": 115.1,
-    "opp_adj_points": 111.1,
+    "adj_points": 115.2,
+    "opp_adj_points": 111.2,
     "off_rtg": {
      "value": 107.3,
      "rank": 66,
@@ -5868,7 +5922,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 118,
-    "adj_points": 110.2,
+    "adj_points": 110.3,
     "opp_adj_points": 112.5,
     "off_rtg": {
      "value": 105.6,
@@ -5895,7 +5949,7 @@
     "neutral": false,
     "points": 103,
     "opp_points": 123,
-    "adj_points": 102.8,
+    "adj_points": 102.9,
     "opp_adj_points": 118.5,
     "off_rtg": {
      "value": 106.3,
@@ -5922,7 +5976,7 @@
     "neutral": false,
     "points": 114,
     "opp_points": 75,
-    "adj_points": 114.0,
+    "adj_points": 114.1,
     "opp_adj_points": 88.0,
     "off_rtg": {
      "value": 110.8,
@@ -5949,8 +6003,8 @@
     "neutral": false,
     "points": 128,
     "opp_points": 97,
-    "adj_points": 123.9,
-    "opp_adj_points": 104.8,
+    "adj_points": 124.1,
+    "opp_adj_points": 104.9,
     "off_rtg": {
      "value": 120.7,
      "rank": 19,
@@ -5976,8 +6030,8 @@
     "neutral": false,
     "points": 124,
     "opp_points": 116,
-    "adj_points": 120.9,
-    "opp_adj_points": 112.8,
+    "adj_points": 121.0,
+    "opp_adj_points": 112.9,
     "off_rtg": {
      "value": 116.5,
      "rank": 30,
@@ -6003,7 +6057,7 @@
     "neutral": false,
     "points": 117,
     "opp_points": 112,
-    "adj_points": 114.0,
+    "adj_points": 114.2,
     "opp_adj_points": 113.8,
     "off_rtg": {
      "value": 115.7,
@@ -6030,7 +6084,7 @@
     "neutral": false,
     "points": 98,
     "opp_points": 119,
-    "adj_points": 98.9,
+    "adj_points": 99.1,
     "opp_adj_points": 113.9,
     "off_rtg": {
      "value": 102.5,
@@ -6057,8 +6111,8 @@
     "neutral": false,
     "points": 96,
     "opp_points": 120,
-    "adj_points": 105.1,
-    "opp_adj_points": 119.2,
+    "adj_points": 105.2,
+    "opp_adj_points": 119.4,
     "off_rtg": {
      "value": 96.9,
      "rank": 88,
@@ -6084,7 +6138,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 114,
-    "adj_points": 122.9,
+    "adj_points": 123.0,
     "opp_adj_points": 114.7,
     "off_rtg": {
      "value": 120.5,
@@ -6138,7 +6192,7 @@
     "neutral": false,
     "points": 96,
     "opp_points": 84,
-    "adj_points": 101.4,
+    "adj_points": 101.6,
     "opp_adj_points": 89.8,
     "off_rtg": {
      "value": 98.8,
@@ -6165,7 +6219,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 104,
-    "adj_points": 111.4,
+    "adj_points": 111.5,
     "opp_adj_points": 107.1,
     "off_rtg": {
      "value": 107.6,
@@ -6198,18 +6252,18 @@
     "opp_adj_points": 120.7,
     "off_rtg": {
      "value": 118.3,
-     "rank": 3,
-     "of": 20
+     "rank": 7,
+     "of": 26
     },
     "def_rtg": {
      "value": 111.5,
-     "rank": 12,
-     "of": 20
+     "rank": 14,
+     "of": 26
     },
     "pace": {
      "value": 108.8,
      "rank": 1,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -6411,7 +6465,7 @@
     "points": 125,
     "opp_points": 121,
     "adj_points": 124.6,
-    "opp_adj_points": 117.7,
+    "opp_adj_points": 117.8,
     "off_rtg": {
      "value": 116.4,
      "rank": 25,
@@ -6546,7 +6600,7 @@
     "points": 123,
     "opp_points": 113,
     "adj_points": 119.5,
-    "opp_adj_points": 108.6,
+    "opp_adj_points": 108.7,
     "off_rtg": {
      "value": 125.2,
      "rank": 19,
@@ -6627,7 +6681,7 @@
     "points": 137,
     "opp_points": 117,
     "adj_points": 133.1,
-    "opp_adj_points": 117.5,
+    "opp_adj_points": 117.7,
     "off_rtg": {
      "value": 129.7,
      "rank": 7,
@@ -6653,7 +6707,7 @@
     "neutral": false,
     "points": 133,
     "opp_points": 121,
-    "adj_points": 132.2,
+    "adj_points": 132.3,
     "opp_adj_points": 119.6,
     "off_rtg": {
      "value": 132.6,
@@ -6735,7 +6789,7 @@
     "points": 100,
     "opp_points": 120,
     "adj_points": 103.9,
-    "opp_adj_points": 118.0,
+    "opp_adj_points": 118.1,
     "off_rtg": {
      "value": 91.6,
      "rank": 103,
@@ -6870,7 +6924,7 @@
     "points": 109,
     "opp_points": 113,
     "adj_points": 113.5,
-    "opp_adj_points": 114.8,
+    "opp_adj_points": 115.0,
     "off_rtg": {
      "value": 101.9,
      "rank": 78,
@@ -6896,7 +6950,7 @@
     "neutral": false,
     "points": 110,
     "opp_points": 115,
-    "adj_points": 106.8,
+    "adj_points": 106.9,
     "opp_adj_points": 111.9,
     "off_rtg": {
      "value": 107.8,
@@ -6924,7 +6978,7 @@
     "points": 111,
     "opp_points": 128,
     "adj_points": 117.0,
-    "opp_adj_points": 121.5,
+    "opp_adj_points": 121.7,
     "off_rtg": {
      "value": 102.5,
      "rank": 62,
@@ -6983,18 +7037,18 @@
     "opp_adj_points": 118.8,
     "off_rtg": {
      "value": 113.9,
-     "rank": 6,
-     "of": 20
+     "rank": 10,
+     "of": 26
     },
     "def_rtg": {
      "value": 116.8,
-     "rank": 16,
-     "of": 20
+     "rank": 18,
+     "of": 26
     },
     "pace": {
      "value": 100.5,
      "rank": 11,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -7087,7 +7141,7 @@
     "neutral": false,
     "points": 131,
     "opp_points": 119,
-    "adj_points": 123.3,
+    "adj_points": 123.4,
     "opp_adj_points": 116.2,
     "off_rtg": {
      "value": 134.6,
@@ -7115,7 +7169,7 @@
     "points": 106,
     "opp_points": 109,
     "adj_points": 109.0,
-    "opp_adj_points": 109.4,
+    "opp_adj_points": 109.5,
     "off_rtg": {
      "value": 102.4,
      "rank": 51,
@@ -7195,7 +7249,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 104,
-    "adj_points": 111.0,
+    "adj_points": 111.1,
     "opp_adj_points": 112.0,
     "off_rtg": {
      "value": 116.4,
@@ -7222,7 +7276,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 98,
-    "adj_points": 118.8,
+    "adj_points": 118.9,
     "opp_adj_points": 97.1,
     "off_rtg": {
      "value": 110.2,
@@ -7277,7 +7331,7 @@
     "points": 113,
     "opp_points": 106,
     "adj_points": 109.8,
-    "opp_adj_points": 108.6,
+    "opp_adj_points": 108.8,
     "off_rtg": {
      "value": 112.4,
      "rank": 40,
@@ -7466,7 +7520,7 @@
     "points": 133,
     "opp_points": 94,
     "adj_points": 128.1,
-    "opp_adj_points": 99.4,
+    "opp_adj_points": 99.5,
     "off_rtg": {
      "value": 123.9,
      "rank": 21,
@@ -7709,7 +7763,7 @@
     "points": 117,
     "opp_points": 94,
     "adj_points": 112.6,
-    "opp_adj_points": 99.5,
+    "opp_adj_points": 99.6,
     "off_rtg": {
      "value": 113.6,
      "rank": 33,
@@ -7795,18 +7849,18 @@
     "opp_adj_points": 106.1,
     "off_rtg": {
      "value": 111.7,
-     "rank": 8,
-     "of": 20
+     "rank": 12,
+     "of": 26
     },
     "def_rtg": {
      "value": 110.1,
-     "rank": 10,
-     "of": 20
+     "rank": 11,
+     "of": 26
     },
     "pace": {
      "value": 97.8,
-     "rank": 15,
-     "of": 20
+     "rank": 19,
+     "of": 26
     }
    },
    {
@@ -7954,7 +8008,7 @@
     "points": 117,
     "opp_points": 113,
     "adj_points": 114.7,
-    "opp_adj_points": 108.6,
+    "opp_adj_points": 108.7,
     "off_rtg": {
      "value": 118.6,
      "rank": 19,
@@ -8035,7 +8089,7 @@
     "points": 103,
     "opp_points": 95,
     "adj_points": 101.4,
-    "opp_adj_points": 103.4,
+    "opp_adj_points": 103.5,
     "off_rtg": {
      "value": 111.4,
      "rank": 45,
@@ -8170,7 +8224,7 @@
     "points": 118,
     "opp_points": 114,
     "adj_points": 120.1,
-    "opp_adj_points": 115.0,
+    "opp_adj_points": 115.1,
     "off_rtg": {
      "value": 110.5,
      "rank": 54,
@@ -8250,7 +8304,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 114,
-    "adj_points": 119.7,
+    "adj_points": 119.8,
     "opp_adj_points": 111.5,
     "off_rtg": {
      "value": 120.2,
@@ -8278,7 +8332,7 @@
     "points": 121,
     "opp_points": 116,
     "adj_points": 119.4,
-    "opp_adj_points": 115.0,
+    "opp_adj_points": 115.2,
     "off_rtg": {
      "value": 118.0,
      "rank": 28,
@@ -8332,7 +8386,7 @@
     "points": 116,
     "opp_points": 103,
     "adj_points": 116.2,
-    "opp_adj_points": 104.9,
+    "opp_adj_points": 105.0,
     "off_rtg": {
      "value": 119.9,
      "rank": 23,
@@ -8386,7 +8440,7 @@
     "points": 131,
     "opp_points": 125,
     "adj_points": 122.8,
-    "opp_adj_points": 127.8,
+    "opp_adj_points": 127.9,
     "off_rtg": {
      "value": 120.1,
      "rank": 21,
@@ -8521,7 +8575,7 @@
     "points": 125,
     "opp_points": 117,
     "adj_points": 121.4,
-    "opp_adj_points": 113.5,
+    "opp_adj_points": 113.6,
     "off_rtg": {
      "value": 121.4,
      "rank": 8,
@@ -8568,6 +8622,33 @@
   ],
   "GS": [
    {
+    "id": "401910171",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "DAL",
+    "home": true,
+    "neutral": false,
+    "points": 118,
+    "opp_points": 128,
+    "adj_points": 116.4,
+    "opp_adj_points": 123.1,
+    "off_rtg": {
+     "value": 119.1,
+     "rank": 6,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 132.4,
+     "rank": 25,
+     "of": 26
+    },
+    "pace": {
+     "value": 97.9,
+     "rank": 17,
+     "of": 26
+    }
+   },
+   {
     "id": "401910157",
     "date": "2026-12-20",
     "week": "2026-12-14",
@@ -8576,7 +8657,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 101,
-    "adj_points": 121.5,
+    "adj_points": 121.6,
     "opp_adj_points": 100.8,
     "off_rtg": {
      "value": 113.9,
@@ -8604,7 +8685,7 @@
     "points": 112,
     "opp_points": 115,
     "adj_points": 110.1,
-    "opp_adj_points": 114.7,
+    "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 112.8,
      "rank": 52,
@@ -8630,7 +8711,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 129,
-    "adj_points": 112.0,
+    "adj_points": 112.1,
     "opp_adj_points": 119.2,
     "off_rtg": {
      "value": 103.2,
@@ -8657,7 +8738,7 @@
     "neutral": false,
     "points": 129,
     "opp_points": 135,
-    "adj_points": 121.6,
+    "adj_points": 121.7,
     "opp_adj_points": 131.2,
     "off_rtg": {
      "value": 129.7,
@@ -8711,7 +8792,7 @@
     "neutral": false,
     "points": 142,
     "opp_points": 117,
-    "adj_points": 133.6,
+    "adj_points": 133.7,
     "opp_adj_points": 119.4,
     "off_rtg": {
      "value": 135.8,
@@ -8792,7 +8873,7 @@
     "neutral": false,
     "points": 105,
     "opp_points": 103,
-    "adj_points": 106.3,
+    "adj_points": 106.4,
     "opp_adj_points": 103.1,
     "off_rtg": {
      "value": 107.8,
@@ -8820,7 +8901,7 @@
     "points": 94,
     "opp_points": 116,
     "adj_points": 97.2,
-    "opp_adj_points": 121.3,
+    "opp_adj_points": 121.4,
     "off_rtg": {
      "value": 90.8,
      "rank": 93,
@@ -8927,8 +9008,8 @@
     "neutral": false,
     "points": 94,
     "opp_points": 116,
-    "adj_points": 103.2,
-    "opp_adj_points": 111.7,
+    "adj_points": 103.3,
+    "opp_adj_points": 111.9,
     "off_rtg": {
      "value": 90.8,
      "rank": 102,
@@ -9008,7 +9089,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 115,
-    "adj_points": 110.8,
+    "adj_points": 110.9,
     "opp_adj_points": 115.6,
     "off_rtg": {
      "value": 112.0,
@@ -9062,7 +9143,7 @@
     "neutral": false,
     "points": 126,
     "opp_points": 119,
-    "adj_points": 120.5,
+    "adj_points": 120.6,
     "opp_adj_points": 122.0,
     "off_rtg": {
      "value": 114.9,
@@ -9089,7 +9170,7 @@
     "neutral": false,
     "points": 120,
     "opp_points": 100,
-    "adj_points": 118.0,
+    "adj_points": 118.1,
     "opp_adj_points": 103.9,
     "off_rtg": {
      "value": 116.5,
@@ -9143,7 +9224,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 112,
-    "adj_points": 118.0,
+    "adj_points": 118.1,
     "opp_adj_points": 110.8,
     "off_rtg": {
      "value": 129.0,
@@ -9252,7 +9333,7 @@
     "points": 122,
     "opp_points": 131,
     "adj_points": 118.7,
-    "opp_adj_points": 130.0,
+    "opp_adj_points": 130.1,
     "off_rtg": {
      "value": 118.4,
      "rank": 19,
@@ -9279,7 +9360,7 @@
     "points": 108,
     "opp_points": 111,
     "adj_points": 107.6,
-    "opp_adj_points": 110.8,
+    "opp_adj_points": 110.9,
     "off_rtg": {
      "value": 111.6,
      "rank": 40,
@@ -9338,18 +9419,18 @@
     "opp_adj_points": 106.2,
     "off_rtg": {
      "value": 130.6,
-     "rank": 1,
-     "of": 20
+     "rank": 3,
+     "of": 26
     },
     "def_rtg": {
      "value": 96.9,
      "rank": 4,
-     "of": 20
+     "of": 26
     },
     "pace": {
      "value": 105.2,
      "rank": 5,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -9415,7 +9496,7 @@
     "neutral": false,
     "points": 112,
     "opp_points": 130,
-    "adj_points": 109.5,
+    "adj_points": 109.6,
     "opp_adj_points": 120.7,
     "off_rtg": {
      "value": 114.3,
@@ -9551,7 +9632,7 @@
     "points": 104,
     "opp_points": 96,
     "adj_points": 101.8,
-    "opp_adj_points": 99.9,
+    "opp_adj_points": 100.0,
     "off_rtg": {
      "value": 104.3,
      "rank": 57,
@@ -9578,7 +9659,7 @@
     "points": 108,
     "opp_points": 101,
     "adj_points": 106.9,
-    "opp_adj_points": 103.1,
+    "opp_adj_points": 103.3,
     "off_rtg": {
      "value": 116.3,
      "rank": 25,
@@ -9632,7 +9713,7 @@
     "points": 86,
     "opp_points": 104,
     "adj_points": 87.7,
-    "opp_adj_points": 101.5,
+    "opp_adj_points": 101.7,
     "off_rtg": {
      "value": 89.1,
      "rank": 94,
@@ -9848,7 +9929,7 @@
     "points": 119,
     "opp_points": 126,
     "adj_points": 122.0,
-    "opp_adj_points": 120.5,
+    "opp_adj_points": 120.6,
     "off_rtg": {
      "value": 106.0,
      "rank": 71,
@@ -9983,7 +10064,7 @@
     "points": 99,
     "opp_points": 129,
     "adj_points": 102.8,
-    "opp_adj_points": 123.2,
+    "opp_adj_points": 123.3,
     "off_rtg": {
      "value": 95.4,
      "rank": 90,
@@ -10147,7 +10228,7 @@
     "points": 122,
     "opp_points": 115,
     "adj_points": 125.0,
-    "opp_adj_points": 117.0,
+    "opp_adj_points": 117.1,
     "off_rtg": {
      "value": 114.7,
      "rank": 44,
@@ -10335,7 +10416,7 @@
     "neutral": false,
     "points": 132,
     "opp_points": 108,
-    "adj_points": 123.9,
+    "adj_points": 124.0,
     "opp_adj_points": 113.1,
     "off_rtg": {
      "value": 133.2,
@@ -10389,8 +10470,8 @@
     "neutral": false,
     "points": 107,
     "opp_points": 97,
-    "adj_points": 109.0,
-    "opp_adj_points": 96.4,
+    "adj_points": 109.1,
+    "opp_adj_points": 96.6,
     "off_rtg": {
      "value": 104.8,
      "rank": 69,
@@ -10444,7 +10525,7 @@
     "points": 117,
     "opp_points": 112,
     "adj_points": 112.7,
-    "opp_adj_points": 115.1,
+    "opp_adj_points": 115.2,
     "off_rtg": {
      "value": 112.2,
      "rank": 47,
@@ -10470,7 +10551,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 106,
-    "adj_points": 116.2,
+    "adj_points": 116.3,
     "opp_adj_points": 107.6,
     "off_rtg": {
      "value": 107.7,
@@ -10498,7 +10579,7 @@
     "points": 117,
     "opp_points": 125,
     "adj_points": 125.8,
-    "opp_adj_points": 122.2,
+    "opp_adj_points": 122.3,
     "off_rtg": {
      "value": 97.7,
      "rank": 95,
@@ -10525,7 +10606,7 @@
     "points": 114,
     "opp_points": 124,
     "adj_points": 111.5,
-    "opp_adj_points": 119.7,
+    "opp_adj_points": 119.8,
     "off_rtg": {
      "value": 107.4,
      "rank": 64,
@@ -10660,7 +10741,7 @@
     "points": 99,
     "opp_points": 121,
     "adj_points": 109.0,
-    "opp_adj_points": 119.2,
+    "opp_adj_points": 119.3,
     "off_rtg": {
      "value": 93.3,
      "rank": 92,
@@ -10740,7 +10821,7 @@
     "neutral": false,
     "points": 110,
     "opp_points": 120,
-    "adj_points": 114.1,
+    "adj_points": 114.2,
     "opp_adj_points": 122.3,
     "off_rtg": {
      "value": 102.6,
@@ -10767,7 +10848,7 @@
     "neutral": false,
     "points": 114,
     "opp_points": 121,
-    "adj_points": 120.2,
+    "adj_points": 120.3,
     "opp_adj_points": 117.6,
     "off_rtg": {
      "value": 111.5,
@@ -10795,7 +10876,7 @@
     "points": 128,
     "opp_points": 81,
     "adj_points": 125.6,
-    "opp_adj_points": 90.7,
+    "opp_adj_points": 90.8,
     "off_rtg": {
      "value": 121.1,
      "rank": 9,
@@ -10842,6 +10923,33 @@
   ],
   "WSH": [
    {
+    "id": "401910169",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "TOR",
+    "home": true,
+    "neutral": false,
+    "points": 109,
+    "opp_points": 102,
+    "adj_points": 108.6,
+    "opp_adj_points": 100.1,
+    "off_rtg": {
+     "value": 110.6,
+     "rank": 15,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 102.5,
+     "rank": 6,
+     "of": 26
+    },
+    "pace": {
+     "value": 99.1,
+     "rank": 15,
+     "of": 26
+    }
+   },
+   {
     "id": "401910149",
     "date": "2026-12-20",
     "week": "2026-12-14",
@@ -10878,7 +10986,7 @@
     "points": 108,
     "opp_points": 105,
     "adj_points": 103.8,
-    "opp_adj_points": 102.9,
+    "opp_adj_points": 103.0,
     "off_rtg": {
      "value": 112.3,
      "rank": 55,
@@ -10931,7 +11039,7 @@
     "neutral": false,
     "points": 103,
     "opp_points": 134,
-    "adj_points": 105.8,
+    "adj_points": 105.9,
     "opp_adj_points": 126.3,
     "off_rtg": {
      "value": 109.6,
@@ -11039,7 +11147,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 125,
-    "adj_points": 117.7,
+    "adj_points": 117.8,
     "opp_adj_points": 124.6,
     "off_rtg": {
      "value": 110.7,
@@ -11283,7 +11391,7 @@
     "points": 140,
     "opp_points": 144,
     "adj_points": 136.8,
-    "opp_adj_points": 142.3,
+    "opp_adj_points": 142.5,
     "off_rtg": {
      "value": 117.9,
      "rank": 39,
@@ -11337,7 +11445,7 @@
     "points": 111,
     "opp_points": 122,
     "adj_points": 117.4,
-    "opp_adj_points": 125.0,
+    "opp_adj_points": 125.2,
     "off_rtg": {
      "value": 104.4,
      "rank": 80,
@@ -11364,7 +11472,7 @@
     "points": 75,
     "opp_points": 114,
     "adj_points": 88.0,
-    "opp_adj_points": 114.0,
+    "opp_adj_points": 114.1,
     "off_rtg": {
      "value": 73.8,
      "rank": 108,
@@ -11499,7 +11607,7 @@
     "points": 111,
     "opp_points": 121,
     "adj_points": 115.0,
-    "opp_adj_points": 118.5,
+    "opp_adj_points": 118.6,
     "off_rtg": {
      "value": 116.3,
      "rank": 32,
@@ -11639,18 +11747,18 @@
     "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 103.7,
-     "rank": 15,
-     "of": 20
+     "rank": 20,
+     "of": 26
     },
     "def_rtg": {
      "value": 117.6,
-     "rank": 17,
-     "of": 20
+     "rank": 19,
+     "of": 26
     },
     "pace": {
      "value": 99.9,
      "rank": 13,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -11663,7 +11771,7 @@
     "points": 101,
     "opp_points": 116,
     "adj_points": 100.8,
-    "opp_adj_points": 121.5,
+    "opp_adj_points": 121.6,
     "off_rtg": {
      "value": 100.5,
      "rank": 102,
@@ -11689,7 +11797,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 119,
-    "adj_points": 115.8,
+    "adj_points": 115.9,
     "opp_adj_points": 114.0,
     "off_rtg": {
      "value": 108.6,
@@ -11716,7 +11824,7 @@
     "neutral": false,
     "points": 111,
     "opp_points": 122,
-    "adj_points": 109.2,
+    "adj_points": 109.3,
     "opp_adj_points": 123.8,
     "off_rtg": {
      "value": 104.8,
@@ -11744,7 +11852,7 @@
     "points": 104,
     "opp_points": 119,
     "adj_points": 97.5,
-    "opp_adj_points": 121.0,
+    "opp_adj_points": 121.1,
     "off_rtg": {
      "value": 107.3,
      "rank": 76,
@@ -11905,8 +12013,8 @@
     "neutral": false,
     "points": 119,
     "opp_points": 111,
-    "adj_points": 119.2,
-    "opp_adj_points": 108.0,
+    "adj_points": 119.3,
+    "opp_adj_points": 108.1,
     "off_rtg": {
      "value": 124.1,
      "rank": 11,
@@ -11933,7 +12041,7 @@
     "points": 98,
     "opp_points": 113,
     "adj_points": 101.3,
-    "opp_adj_points": 115.9,
+    "opp_adj_points": 116.1,
     "off_rtg": {
      "value": 97.3,
      "rank": 87,
@@ -11959,7 +12067,7 @@
     "neutral": false,
     "points": 97,
     "opp_points": 104,
-    "adj_points": 105.0,
+    "adj_points": 105.1,
     "opp_adj_points": 110.1,
     "off_rtg": {
      "value": 97.9,
@@ -11987,7 +12095,7 @@
     "points": 116,
     "opp_points": 111,
     "adj_points": 109.1,
-    "opp_adj_points": 110.4,
+    "opp_adj_points": 110.5,
     "off_rtg": {
      "value": 114.2,
      "rank": 31,
@@ -12041,7 +12149,7 @@
     "points": 114,
     "opp_points": 124,
     "adj_points": 112.8,
-    "opp_adj_points": 120.6,
+    "opp_adj_points": 120.7,
     "off_rtg": {
      "value": 106.1,
      "rank": 66,
@@ -12095,7 +12203,7 @@
     "points": 106,
     "opp_points": 113,
     "adj_points": 107.6,
-    "opp_adj_points": 116.2,
+    "opp_adj_points": 116.3,
     "off_rtg": {
      "value": 99.1,
      "rank": 91,
@@ -12202,7 +12310,7 @@
     "neutral": false,
     "points": 97,
     "opp_points": 117,
-    "adj_points": 96.7,
+    "adj_points": 96.8,
     "opp_adj_points": 117.4,
     "off_rtg": {
      "value": 106.4,
@@ -12229,8 +12337,8 @@
     "neutral": false,
     "points": 107,
     "opp_points": 121,
-    "adj_points": 112.3,
-    "opp_adj_points": 123.7,
+    "adj_points": 112.4,
+    "opp_adj_points": 123.8,
     "off_rtg": {
      "value": 107.0,
      "rank": 68,
@@ -12474,22 +12582,22 @@
     "neutral": false,
     "points": 112,
     "opp_points": 95,
-    "adj_points": 106.5,
+    "adj_points": 106.6,
     "opp_adj_points": 105.5,
     "off_rtg": {
      "value": 107.6,
-     "rank": 12,
-     "of": 20
+     "rank": 17,
+     "of": 26
     },
     "def_rtg": {
      "value": 91.3,
      "rank": 3,
-     "of": 20
+     "of": 26
     },
     "pace": {
      "value": 104.0,
      "rank": 9,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -12556,7 +12664,7 @@
     "points": 118,
     "opp_points": 124,
     "adj_points": 112.5,
-    "opp_adj_points": 123.7,
+    "opp_adj_points": 123.8,
     "off_rtg": {
      "value": 120.5,
      "rank": 21,
@@ -12583,7 +12691,7 @@
     "points": 108,
     "opp_points": 106,
     "adj_points": 106.3,
-    "opp_adj_points": 104.2,
+    "opp_adj_points": 104.3,
     "off_rtg": {
      "value": 114.1,
      "rank": 47,
@@ -12691,7 +12799,7 @@
     "points": 119,
     "opp_points": 111,
     "adj_points": 118.6,
-    "opp_adj_points": 113.1,
+    "opp_adj_points": 113.2,
     "off_rtg": {
      "value": 115.6,
      "rank": 28,
@@ -12718,7 +12826,7 @@
     "points": 101,
     "opp_points": 109,
     "adj_points": 100.8,
-    "opp_adj_points": 109.3,
+    "opp_adj_points": 109.4,
     "off_rtg": {
      "value": 107.9,
      "rank": 49,
@@ -12772,7 +12880,7 @@
     "points": 100,
     "opp_points": 124,
     "adj_points": 101.7,
-    "opp_adj_points": 121.0,
+    "opp_adj_points": 121.1,
     "off_rtg": {
      "value": 106.9,
      "rank": 63,
@@ -12799,7 +12907,7 @@
     "points": 104,
     "opp_points": 97,
     "adj_points": 110.1,
-    "opp_adj_points": 105.0,
+    "opp_adj_points": 105.1,
     "off_rtg": {
      "value": 105.6,
      "rank": 68,
@@ -12988,7 +13096,7 @@
     "points": 93,
     "opp_points": 130,
     "adj_points": 98.9,
-    "opp_adj_points": 125.8,
+    "opp_adj_points": 125.9,
     "off_rtg": {
      "value": 93.6,
      "rank": 102,
@@ -13122,8 +13230,8 @@
     "neutral": false,
     "points": 94,
     "opp_points": 110,
-    "adj_points": 97.5,
-    "opp_adj_points": 114.3,
+    "adj_points": 97.6,
+    "opp_adj_points": 114.5,
     "off_rtg": {
      "value": 90.9,
      "rank": 94,
@@ -13203,7 +13311,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 125,
-    "adj_points": 117.0,
+    "adj_points": 117.1,
     "opp_adj_points": 121.7,
     "off_rtg": {
      "value": 109.1,
@@ -13263,18 +13371,18 @@
     "opp_adj_points": 98.6,
     "off_rtg": {
      "value": 110.9,
-     "rank": 10,
-     "of": 20
+     "rank": 14,
+     "of": 26
     },
     "def_rtg": {
      "value": 106.1,
-     "rank": 8,
-     "of": 20
+     "rank": 9,
+     "of": 26
     },
     "pace": {
      "value": 93.5,
-     "rank": 19,
-     "of": 20
+     "rank": 25,
+     "of": 26
     }
    },
    {
@@ -13314,7 +13422,7 @@
     "points": 121,
     "opp_points": 109,
     "adj_points": 112.6,
-    "opp_adj_points": 112.0,
+    "opp_adj_points": 112.1,
     "off_rtg": {
      "value": 131.9,
      "rank": 9,
@@ -13340,7 +13448,7 @@
     "neutral": false,
     "points": 109,
     "opp_points": 86,
-    "adj_points": 105.3,
+    "adj_points": 105.4,
     "opp_adj_points": 90.0,
     "off_rtg": {
      "value": 118.0,
@@ -13368,7 +13476,7 @@
     "points": 110,
     "opp_points": 99,
     "adj_points": 105.3,
-    "opp_adj_points": 101.4,
+    "opp_adj_points": 101.5,
     "off_rtg": {
      "value": 116.0,
      "rank": 35,
@@ -13449,7 +13557,7 @@
     "points": 111,
     "opp_points": 117,
     "adj_points": 108.5,
-    "opp_adj_points": 118.5,
+    "opp_adj_points": 118.6,
     "off_rtg": {
      "value": 112.4,
      "rank": 26,
@@ -13637,7 +13745,7 @@
     "neutral": false,
     "points": 114,
     "opp_points": 118,
-    "adj_points": 115.0,
+    "adj_points": 115.1,
     "opp_adj_points": 120.1,
     "off_rtg": {
      "value": 109.8,
@@ -13800,7 +13908,7 @@
     "points": 91,
     "opp_points": 124,
     "adj_points": 95.0,
-    "opp_adj_points": 117.0,
+    "opp_adj_points": 117.2,
     "off_rtg": {
      "value": 89.8,
      "rank": 106,
@@ -13881,7 +13989,7 @@
     "points": 89,
     "opp_points": 97,
     "adj_points": 89.3,
-    "opp_adj_points": 95.3,
+    "opp_adj_points": 95.5,
     "off_rtg": {
      "value": 93.3,
      "rank": 91,
@@ -13935,7 +14043,7 @@
     "points": 115,
     "opp_points": 110,
     "adj_points": 111.9,
-    "opp_adj_points": 106.8,
+    "opp_adj_points": 106.9,
     "off_rtg": {
      "value": 109.5,
      "rank": 47,
@@ -13961,7 +14069,7 @@
     "neutral": false,
     "points": 81,
     "opp_points": 128,
-    "adj_points": 90.7,
+    "adj_points": 90.8,
     "opp_adj_points": 125.6,
     "off_rtg": {
      "value": 80.8,
@@ -14009,6 +14117,33 @@
   ],
   "TOR": [
    {
+    "id": "401910169",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "WSH",
+    "home": false,
+    "neutral": false,
+    "points": 102,
+    "opp_points": 109,
+    "adj_points": 100.1,
+    "opp_adj_points": 108.6,
+    "off_rtg": {
+     "value": 102.5,
+     "rank": 21,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 110.6,
+     "rank": 12,
+     "of": 26
+    },
+    "pace": {
+     "value": 99.1,
+     "rank": 15,
+     "of": 26
+    }
+   },
+   {
     "id": "401910150",
     "date": "2026-12-20",
     "week": "2026-12-14",
@@ -14017,7 +14152,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 106,
-    "adj_points": 111.6,
+    "adj_points": 111.7,
     "opp_adj_points": 104.2,
     "off_rtg": {
      "value": 106.9,
@@ -14044,7 +14179,7 @@
     "neutral": false,
     "points": 115,
     "opp_points": 112,
-    "adj_points": 114.7,
+    "adj_points": 114.8,
     "opp_adj_points": 110.1,
     "off_rtg": {
      "value": 118.1,
@@ -14098,7 +14233,7 @@
     "neutral": false,
     "points": 99,
     "opp_points": 110,
-    "adj_points": 101.4,
+    "adj_points": 101.5,
     "opp_adj_points": 105.3,
     "off_rtg": {
      "value": 102.8,
@@ -14125,8 +14260,8 @@
     "neutral": false,
     "points": 110,
     "opp_points": 116,
-    "adj_points": 111.2,
-    "opp_adj_points": 116.7,
+    "adj_points": 111.3,
+    "opp_adj_points": 116.8,
     "off_rtg": {
      "value": 107.2,
      "rank": 44,
@@ -14179,7 +14314,7 @@
     "neutral": false,
     "points": 117,
     "opp_points": 111,
-    "adj_points": 118.5,
+    "adj_points": 118.6,
     "opp_adj_points": 108.5,
     "off_rtg": {
      "value": 116.0,
@@ -14206,8 +14341,8 @@
     "neutral": false,
     "points": 109,
     "opp_points": 120,
-    "adj_points": 109.0,
-    "opp_adj_points": 121.0,
+    "adj_points": 109.1,
+    "opp_adj_points": 121.1,
     "off_rtg": {
      "value": 107.2,
      "rank": 53,
@@ -14260,7 +14395,7 @@
     "neutral": false,
     "points": 118,
     "opp_points": 105,
-    "adj_points": 117.2,
+    "adj_points": 117.3,
     "opp_adj_points": 108.5,
     "off_rtg": {
      "value": 122.7,
@@ -14287,7 +14422,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 100,
-    "adj_points": 121.0,
+    "adj_points": 121.1,
     "opp_adj_points": 101.7,
     "off_rtg": {
      "value": 132.6,
@@ -14314,7 +14449,7 @@
     "neutral": false,
     "points": 111,
     "opp_points": 116,
-    "adj_points": 110.4,
+    "adj_points": 110.5,
     "opp_adj_points": 109.1,
     "off_rtg": {
      "value": 109.2,
@@ -14341,8 +14476,8 @@
     "neutral": false,
     "points": 105,
     "opp_points": 102,
-    "adj_points": 105.2,
-    "opp_adj_points": 102.2,
+    "adj_points": 105.3,
+    "opp_adj_points": 102.4,
     "off_rtg": {
      "value": 119.1,
      "rank": 27,
@@ -14422,7 +14557,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 112,
-    "adj_points": 111.2,
+    "adj_points": 111.3,
     "opp_adj_points": 111.5,
     "off_rtg": {
      "value": 101.5,
@@ -14449,7 +14584,7 @@
     "neutral": false,
     "points": 112,
     "opp_points": 123,
-    "adj_points": 110.1,
+    "adj_points": 110.2,
     "opp_adj_points": 119.3,
     "off_rtg": {
      "value": 111.4,
@@ -14503,7 +14638,7 @@
     "neutral": false,
     "points": 102,
     "opp_points": 118,
-    "adj_points": 103.0,
+    "adj_points": 103.1,
     "opp_adj_points": 111.4,
     "off_rtg": {
      "value": 105.7,
@@ -14530,8 +14665,8 @@
     "neutral": false,
     "points": 121,
     "opp_points": 107,
-    "adj_points": 123.7,
-    "opp_adj_points": 112.3,
+    "adj_points": 123.8,
+    "opp_adj_points": 112.4,
     "off_rtg": {
      "value": 112.4,
      "rank": 51,
@@ -14557,7 +14692,7 @@
     "neutral": false,
     "points": 109,
     "opp_points": 128,
-    "adj_points": 109.3,
+    "adj_points": 109.4,
     "opp_adj_points": 126.1,
     "off_rtg": {
      "value": 109.3,
@@ -14584,7 +14719,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 118,
-    "adj_points": 130.5,
+    "adj_points": 130.6,
     "opp_adj_points": 117.7,
     "off_rtg": {
      "value": 120.1,
@@ -14611,7 +14746,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 131,
-    "adj_points": 127.8,
+    "adj_points": 127.9,
     "opp_adj_points": 122.8,
     "off_rtg": {
      "value": 114.7,
@@ -14665,7 +14800,7 @@
     "neutral": false,
     "points": 129,
     "opp_points": 99,
-    "adj_points": 123.2,
+    "adj_points": 123.3,
     "opp_adj_points": 102.8,
     "off_rtg": {
      "value": 118.7,
@@ -14692,7 +14827,7 @@
     "neutral": false,
     "points": 94,
     "opp_points": 117,
-    "adj_points": 99.5,
+    "adj_points": 99.6,
     "opp_adj_points": 112.6,
     "off_rtg": {
      "value": 91.0,
@@ -14746,7 +14881,7 @@
     "neutral": false,
     "points": 135,
     "opp_points": 92,
-    "adj_points": 134.8,
+    "adj_points": 134.9,
     "opp_adj_points": 106.6,
     "off_rtg": {
      "value": 119.2,
@@ -14779,18 +14914,18 @@
     "opp_adj_points": 128.1,
     "off_rtg": {
      "value": 111.5,
-     "rank": 9,
-     "of": 20
+     "rank": 13,
+     "of": 26
     },
     "def_rtg": {
      "value": 118.3,
-     "rank": 18,
-     "of": 20
+     "rank": 20,
+     "of": 26
     },
     "pace": {
      "value": 108.8,
      "rank": 1,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -15045,7 +15180,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 107,
-    "adj_points": 108.2,
+    "adj_points": 108.3,
     "opp_adj_points": 106.2,
     "off_rtg": {
      "value": 110.6,
@@ -15099,7 +15234,7 @@
     "neutral": false,
     "points": 122,
     "opp_points": 108,
-    "adj_points": 117.6,
+    "adj_points": 117.7,
     "opp_adj_points": 111.1,
     "off_rtg": {
      "value": 119.0,
@@ -15208,7 +15343,7 @@
     "points": 115,
     "opp_points": 126,
     "adj_points": 120.8,
-    "opp_adj_points": 129.9,
+    "opp_adj_points": 130.0,
     "off_rtg": {
      "value": 106.2,
      "rank": 65,
@@ -15261,7 +15396,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 117,
-    "adj_points": 122.2,
+    "adj_points": 122.3,
     "opp_adj_points": 125.8,
     "off_rtg": {
      "value": 108.5,
@@ -15315,7 +15450,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 127,
-    "adj_points": 125.1,
+    "adj_points": 125.2,
     "opp_adj_points": 123.2,
     "off_rtg": {
      "value": 118.5,
@@ -15423,7 +15558,7 @@
     "neutral": false,
     "points": 127,
     "opp_points": 133,
-    "adj_points": 123.5,
+    "adj_points": 123.6,
     "opp_adj_points": 125.3,
     "off_rtg": {
      "value": 117.4,
@@ -15532,7 +15667,7 @@
     "points": 92,
     "opp_points": 135,
     "adj_points": 106.6,
-    "opp_adj_points": 134.8,
+    "opp_adj_points": 134.9,
     "off_rtg": {
      "value": 82.4,
      "rank": 85,
@@ -15561,21 +15696,21 @@
     "points": 102,
     "opp_points": 90,
     "adj_points": 104.2,
-    "opp_adj_points": 92.4,
+    "opp_adj_points": 92.5,
     "off_rtg": {
      "value": 99.6,
-     "rank": 16,
-     "of": 20
+     "rank": 22,
+     "of": 26
     },
     "def_rtg": {
      "value": 84.9,
      "rank": 2,
-     "of": 20
+     "of": 26
     },
     "pace": {
      "value": 104.2,
      "rank": 7,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -15669,7 +15804,7 @@
     "points": 135,
     "opp_points": 129,
     "adj_points": 131.2,
-    "opp_adj_points": 121.6,
+    "opp_adj_points": 121.7,
     "off_rtg": {
      "value": 135.5,
      "rank": 4,
@@ -15777,7 +15912,7 @@
     "points": 89,
     "opp_points": 97,
     "adj_points": 93.1,
-    "opp_adj_points": 104.4,
+    "opp_adj_points": 104.6,
     "off_rtg": {
      "value": 91.6,
      "rank": 79,
@@ -15830,7 +15965,7 @@
     "neutral": false,
     "points": 95,
     "opp_points": 103,
-    "adj_points": 103.4,
+    "adj_points": 103.5,
     "opp_adj_points": 101.4,
     "off_rtg": {
      "value": 100.0,
@@ -15992,7 +16127,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 121,
-    "adj_points": 121.2,
+    "adj_points": 121.3,
     "opp_adj_points": 119.4,
     "off_rtg": {
      "value": 125.6,
@@ -16128,7 +16263,7 @@
     "points": 118,
     "opp_points": 102,
     "adj_points": 111.4,
-    "opp_adj_points": 103.0,
+    "opp_adj_points": 103.1,
     "off_rtg": {
      "value": 126.4,
      "rank": 12,
@@ -16154,8 +16289,8 @@
     "neutral": false,
     "points": 97,
     "opp_points": 128,
-    "adj_points": 104.8,
-    "opp_adj_points": 123.9,
+    "adj_points": 104.9,
+    "opp_adj_points": 124.1,
     "off_rtg": {
      "value": 91.0,
      "rank": 105,
@@ -16262,7 +16397,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 103,
-    "adj_points": 118.8,
+    "adj_points": 118.9,
     "opp_adj_points": 112.0,
     "off_rtg": {
      "value": 120.1,
@@ -16290,7 +16425,7 @@
     "points": 110,
     "opp_points": 105,
     "adj_points": 105.3,
-    "opp_adj_points": 107.4,
+    "opp_adj_points": 107.5,
     "off_rtg": {
      "value": 108.2,
      "rank": 55,
@@ -16343,7 +16478,7 @@
     "neutral": false,
     "points": 111,
     "opp_points": 108,
-    "adj_points": 110.8,
+    "adj_points": 110.9,
     "opp_adj_points": 107.6,
     "off_rtg": {
      "value": 106.0,
@@ -16426,7 +16561,7 @@
     "neutral": false,
     "points": 129,
     "opp_points": 144,
-    "adj_points": 124.2,
+    "adj_points": 124.3,
     "opp_adj_points": 134.3,
     "off_rtg": {
      "value": 118.3,
@@ -16724,7 +16859,7 @@
     "points": 114,
     "opp_points": 116,
     "adj_points": 112.3,
-    "opp_adj_points": 113.5,
+    "opp_adj_points": 113.6,
     "off_rtg": {
      "value": 112.9,
      "rank": 44,
@@ -16967,7 +17102,7 @@
     "points": 100,
     "opp_points": 112,
     "adj_points": 97.0,
-    "opp_adj_points": 114.9,
+    "opp_adj_points": 115.0,
     "off_rtg": {
      "value": 98.9,
      "rank": 92,
@@ -17047,7 +17182,7 @@
     "neutral": false,
     "points": 90,
     "opp_points": 112,
-    "adj_points": 94.0,
+    "adj_points": 94.1,
     "opp_adj_points": 109.6,
     "off_rtg": {
      "value": 87.9,
@@ -17101,7 +17236,7 @@
     "neutral": false,
     "points": 105,
     "opp_points": 110,
-    "adj_points": 107.4,
+    "adj_points": 107.5,
     "opp_adj_points": 105.3,
     "off_rtg": {
      "value": 101.9,
@@ -17211,22 +17346,22 @@
     "neutral": false,
     "points": 90,
     "opp_points": 102,
-    "adj_points": 92.4,
+    "adj_points": 92.5,
     "opp_adj_points": 104.2,
     "off_rtg": {
      "value": 84.9,
-     "rank": 19,
-     "of": 20
+     "rank": 25,
+     "of": 26
     },
     "def_rtg": {
      "value": 99.6,
      "rank": 5,
-     "of": 20
+     "of": 26
     },
     "pace": {
      "value": 104.2,
      "rank": 7,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -17292,7 +17427,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 114,
-    "adj_points": 112.4,
+    "adj_points": 112.5,
     "opp_adj_points": 114.2,
     "off_rtg": {
      "value": 114.6,
@@ -17589,8 +17724,8 @@
     "neutral": false,
     "points": 120,
     "opp_points": 126,
-    "adj_points": 114.7,
-    "opp_adj_points": 125.0,
+    "adj_points": 114.8,
+    "opp_adj_points": 125.2,
     "off_rtg": {
      "value": 113.7,
      "rank": 41,
@@ -17616,8 +17751,8 @@
     "neutral": false,
     "points": 109,
     "opp_points": 122,
-    "adj_points": 106.1,
-    "opp_adj_points": 113.0,
+    "adj_points": 106.2,
+    "opp_adj_points": 113.2,
     "off_rtg": {
      "value": 110.9,
      "rank": 53,
@@ -17886,7 +18021,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 99,
-    "adj_points": 119.2,
+    "adj_points": 119.3,
     "opp_adj_points": 109.0,
     "off_rtg": {
      "value": 113.7,
@@ -18054,18 +18189,18 @@
     "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 110.1,
-     "rank": 11,
-     "of": 20
+     "rank": 16,
+     "of": 26
     },
     "def_rtg": {
      "value": 111.7,
-     "rank": 13,
-     "of": 20
+     "rank": 15,
+     "of": 26
     },
     "pace": {
      "value": 97.8,
-     "rank": 15,
-     "of": 20
+     "rank": 19,
+     "of": 26
     }
    },
    {
@@ -18132,7 +18267,7 @@
     "points": 129,
     "opp_points": 106,
     "adj_points": 119.2,
-    "opp_adj_points": 112.0,
+    "opp_adj_points": 112.1,
     "off_rtg": {
      "value": 126.4,
      "rank": 12,
@@ -18159,7 +18294,7 @@
     "points": 122,
     "opp_points": 108,
     "adj_points": 114.8,
-    "opp_adj_points": 109.3,
+    "opp_adj_points": 109.5,
     "off_rtg": {
      "value": 122.5,
      "rank": 12,
@@ -18294,7 +18429,7 @@
     "points": 107,
     "opp_points": 108,
     "adj_points": 106.2,
-    "opp_adj_points": 108.2,
+    "opp_adj_points": 108.3,
     "off_rtg": {
      "value": 109.7,
      "rank": 55,
@@ -18320,7 +18455,7 @@
     "neutral": false,
     "points": 87,
     "opp_points": 111,
-    "adj_points": 100.5,
+    "adj_points": 100.6,
     "opp_adj_points": 107.5,
     "off_rtg": {
      "value": 86.1,
@@ -18348,7 +18483,7 @@
     "points": 125,
     "opp_points": 120,
     "adj_points": 122.0,
-    "opp_adj_points": 119.0,
+    "opp_adj_points": 119.1,
     "off_rtg": {
      "value": 121.8,
      "rank": 14,
@@ -18429,7 +18564,7 @@
     "points": 104,
     "opp_points": 119,
     "adj_points": 106.9,
-    "opp_adj_points": 110.2,
+    "opp_adj_points": 110.3,
     "off_rtg": {
      "value": 106.8,
      "rank": 64,
@@ -18537,7 +18672,7 @@
     "points": 122,
     "opp_points": 125,
     "adj_points": 118.4,
-    "opp_adj_points": 122.6,
+    "opp_adj_points": 122.7,
     "off_rtg": {
      "value": 114.7,
      "rank": 49,
@@ -18780,7 +18915,7 @@
     "points": 105,
     "opp_points": 121,
     "adj_points": 112.3,
-    "opp_adj_points": 117.2,
+    "opp_adj_points": 117.3,
     "off_rtg": {
      "value": 96.9,
      "rank": 72,
@@ -18836,7 +18971,7 @@
     "points": 106,
     "opp_points": 108,
     "adj_points": 104.2,
-    "opp_adj_points": 111.6,
+    "opp_adj_points": 111.7,
     "off_rtg": {
      "value": 105.6,
      "rank": 83,
@@ -18890,7 +19025,7 @@
     "points": 122,
     "opp_points": 111,
     "adj_points": 123.8,
-    "opp_adj_points": 109.2,
+    "opp_adj_points": 109.3,
     "off_rtg": {
      "value": 117.2,
      "rank": 31,
@@ -19133,7 +19268,7 @@
     "points": 116,
     "opp_points": 104,
     "adj_points": 114.8,
-    "opp_adj_points": 107.8,
+    "opp_adj_points": 107.9,
     "off_rtg": {
      "value": 118.9,
      "rank": 23,
@@ -19186,7 +19321,7 @@
     "neutral": false,
     "points": 119,
     "opp_points": 104,
-    "adj_points": 110.2,
+    "adj_points": 110.3,
     "opp_adj_points": 106.9,
     "off_rtg": {
      "value": 118.4,
@@ -19295,7 +19430,7 @@
     "points": 115,
     "opp_points": 108,
     "adj_points": 115.6,
-    "opp_adj_points": 110.8,
+    "opp_adj_points": 110.9,
     "off_rtg": {
      "value": 116.9,
      "rank": 42,
@@ -19349,7 +19484,7 @@
     "points": 99,
     "opp_points": 102,
     "adj_points": 102.0,
-    "opp_adj_points": 102.6,
+    "opp_adj_points": 102.7,
     "off_rtg": {
      "value": 97.7,
      "rank": 98,
@@ -19430,7 +19565,7 @@
     "points": 119,
     "opp_points": 98,
     "adj_points": 113.9,
-    "opp_adj_points": 98.9,
+    "opp_adj_points": 99.1,
     "off_rtg": {
      "value": 122.5,
      "rank": 14,
@@ -19456,8 +19591,8 @@
     "neutral": false,
     "points": 111,
     "opp_points": 116,
-    "adj_points": 117.2,
-    "opp_adj_points": 115.8,
+    "adj_points": 117.3,
+    "opp_adj_points": 115.9,
     "off_rtg": {
      "value": 107.2,
      "rank": 60,
@@ -19511,7 +19646,7 @@
     "points": 120,
     "opp_points": 110,
     "adj_points": 122.3,
-    "opp_adj_points": 114.1,
+    "opp_adj_points": 114.2,
     "off_rtg": {
      "value": 114.2,
      "rank": 38,
@@ -19538,7 +19673,7 @@
     "points": 121,
     "opp_points": 114,
     "adj_points": 117.6,
-    "opp_adj_points": 120.2,
+    "opp_adj_points": 120.3,
     "off_rtg": {
      "value": 118.5,
      "rank": 16,
@@ -19592,7 +19727,7 @@
     "points": 128,
     "opp_points": 110,
     "adj_points": 124.4,
-    "opp_adj_points": 115.0,
+    "opp_adj_points": 115.1,
     "off_rtg": {
      "value": 130.6,
      "rank": 1,
@@ -19611,6 +19746,33 @@
    }
   ],
   "DAL": [
+   {
+    "id": "401910171",
+    "date": "2026-12-22",
+    "week": "2026-12-21",
+    "opp": "GS",
+    "home": false,
+    "neutral": false,
+    "points": 128,
+    "opp_points": 118,
+    "adj_points": 123.1,
+    "opp_adj_points": 116.4,
+    "off_rtg": {
+     "value": 132.4,
+     "rank": 2,
+     "of": 26
+    },
+    "def_rtg": {
+     "value": 119.1,
+     "rank": 21,
+     "of": 26
+    },
+    "pace": {
+     "value": 97.9,
+     "rank": 17,
+     "of": 26
+    }
+   },
    {
     "id": "401910147",
     "date": "2026-12-19",
@@ -19647,7 +19809,7 @@
     "neutral": false,
     "points": 108,
     "opp_points": 111,
-    "adj_points": 107.1,
+    "adj_points": 107.2,
     "opp_adj_points": 108.4,
     "off_rtg": {
      "value": 112.3,
@@ -19674,7 +19836,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 118,
-    "adj_points": 123.7,
+    "adj_points": 123.8,
     "opp_adj_points": 112.5,
     "off_rtg": {
      "value": 132.6,
@@ -19701,7 +19863,7 @@
     "neutral": false,
     "points": 119,
     "opp_points": 104,
-    "adj_points": 121.0,
+    "adj_points": 121.1,
     "opp_adj_points": 97.5,
     "off_rtg": {
      "value": 124.7,
@@ -19728,7 +19890,7 @@
     "neutral": false,
     "points": 129,
     "opp_points": 95,
-    "adj_points": 124.5,
+    "adj_points": 124.6,
     "opp_adj_points": 103.9,
     "off_rtg": {
      "value": 126.2,
@@ -19755,7 +19917,7 @@
     "neutral": false,
     "points": 122,
     "opp_points": 129,
-    "adj_points": 124.0,
+    "adj_points": 124.1,
     "opp_adj_points": 129.6,
     "off_rtg": {
      "value": 120.0,
@@ -19782,7 +19944,7 @@
     "neutral": false,
     "points": 96,
     "opp_points": 104,
-    "adj_points": 99.9,
+    "adj_points": 100.0,
     "opp_adj_points": 101.8,
     "off_rtg": {
      "value": 99.0,
@@ -19809,7 +19971,7 @@
     "neutral": false,
     "points": 101,
     "opp_points": 125,
-    "adj_points": 102.6,
+    "adj_points": 102.7,
     "opp_adj_points": 122.5,
     "off_rtg": {
      "value": 100.0,
@@ -19836,7 +19998,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 109,
-    "adj_points": 114.2,
+    "adj_points": 114.3,
     "opp_adj_points": 107.6,
     "off_rtg": {
      "value": 112.0,
@@ -19863,7 +20025,7 @@
     "neutral": false,
     "points": 120,
     "opp_points": 101,
-    "adj_points": 124.1,
+    "adj_points": 124.2,
     "opp_adj_points": 102.9,
     "off_rtg": {
      "value": 113.4,
@@ -19890,7 +20052,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 114,
-    "adj_points": 113.5,
+    "adj_points": 113.6,
     "opp_adj_points": 112.3,
     "off_rtg": {
      "value": 114.3,
@@ -19917,7 +20079,7 @@
     "neutral": false,
     "points": 110,
     "opp_points": 100,
-    "adj_points": 109.6,
+    "adj_points": 109.7,
     "opp_adj_points": 102.0,
     "off_rtg": {
      "value": 114.6,
@@ -19944,8 +20106,8 @@
     "neutral": false,
     "points": 116,
     "opp_points": 94,
-    "adj_points": 111.7,
-    "opp_adj_points": 103.2,
+    "adj_points": 111.9,
+    "opp_adj_points": 103.3,
     "off_rtg": {
      "value": 115.6,
      "rank": 35,
@@ -19971,8 +20133,8 @@
     "neutral": false,
     "points": 94,
     "opp_points": 131,
-    "adj_points": 93.9,
-    "opp_adj_points": 127.0,
+    "adj_points": 94.1,
+    "opp_adj_points": 127.1,
     "off_rtg": {
      "value": 96.4,
      "rank": 97,
@@ -19998,7 +20160,7 @@
     "neutral": false,
     "points": 117,
     "opp_points": 127,
-    "adj_points": 118.6,
+    "adj_points": 118.7,
     "opp_adj_points": 125.1,
     "off_rtg": {
      "value": 115.1,
@@ -20025,7 +20187,7 @@
     "neutral": false,
     "points": 94,
     "opp_points": 133,
-    "adj_points": 99.4,
+    "adj_points": 99.5,
     "opp_adj_points": 128.1,
     "off_rtg": {
      "value": 89.4,
@@ -20052,7 +20214,7 @@
     "neutral": false,
     "points": 125,
     "opp_points": 122,
-    "adj_points": 122.6,
+    "adj_points": 122.7,
     "opp_adj_points": 118.4,
     "off_rtg": {
      "value": 121.4,
@@ -20079,7 +20241,7 @@
     "neutral": false,
     "points": 130,
     "opp_points": 93,
-    "adj_points": 125.8,
+    "adj_points": 125.9,
     "opp_adj_points": 98.9,
     "off_rtg": {
      "value": 126.6,
@@ -20106,7 +20268,7 @@
     "neutral": false,
     "points": 112,
     "opp_points": 100,
-    "adj_points": 114.9,
+    "adj_points": 115.0,
     "opp_adj_points": 97.0,
     "off_rtg": {
      "value": 110.2,
@@ -20133,7 +20295,7 @@
     "neutral": false,
     "points": 111,
     "opp_points": 112,
-    "adj_points": 110.0,
+    "adj_points": 110.1,
     "opp_adj_points": 122.2,
     "off_rtg": {
      "value": 107.3,
@@ -20160,7 +20322,7 @@
     "neutral": false,
     "points": 100,
     "opp_points": 115,
-    "adj_points": 106.0,
+    "adj_points": 106.1,
     "opp_adj_points": 109.6,
     "off_rtg": {
      "value": 100.6,
@@ -20187,8 +20349,8 @@
     "neutral": false,
     "points": 116,
     "opp_points": 111,
-    "adj_points": 115.8,
-    "opp_adj_points": 117.2,
+    "adj_points": 115.9,
+    "opp_adj_points": 117.3,
     "off_rtg": {
      "value": 117.3,
      "rank": 30,
@@ -20214,8 +20376,8 @@
     "neutral": false,
     "points": 120,
     "opp_points": 96,
-    "adj_points": 119.2,
-    "opp_adj_points": 105.1,
+    "adj_points": 119.4,
+    "opp_adj_points": 105.2,
     "off_rtg": {
      "value": 120.5,
      "rank": 17,
@@ -20241,7 +20403,7 @@
     "neutral": false,
     "points": 113,
     "opp_points": 109,
-    "adj_points": 114.8,
+    "adj_points": 115.0,
     "opp_adj_points": 113.5,
     "off_rtg": {
      "value": 108.5,
@@ -20268,7 +20430,7 @@
     "neutral": false,
     "points": 106,
     "opp_points": 122,
-    "adj_points": 104.6,
+    "adj_points": 104.7,
     "opp_adj_points": 122.1,
     "off_rtg": {
      "value": 102.4,
@@ -20295,7 +20457,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 105,
-    "adj_points": 117.2,
+    "adj_points": 117.3,
     "opp_adj_points": 112.3,
     "off_rtg": {
      "value": 118.5,
@@ -20322,7 +20484,7 @@
     "neutral": false,
     "points": 110,
     "opp_points": 128,
-    "adj_points": 115.0,
+    "adj_points": 115.1,
     "opp_adj_points": 124.4,
     "off_rtg": {
      "value": 105.3,
@@ -20352,21 +20514,21 @@
     "points": 95,
     "opp_points": 112,
     "adj_points": 105.5,
-    "opp_adj_points": 106.5,
+    "opp_adj_points": 106.6,
     "off_rtg": {
      "value": 91.3,
-     "rank": 18,
-     "of": 20
+     "rank": 24,
+     "of": 26
     },
     "def_rtg": {
      "value": 107.6,
-     "rank": 9,
-     "of": 20
+     "rank": 10,
+     "of": 26
     },
     "pace": {
      "value": 104.0,
      "rank": 9,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -20487,7 +20649,7 @@
     "points": 95,
     "opp_points": 129,
     "adj_points": 103.9,
-    "opp_adj_points": 124.5,
+    "opp_adj_points": 124.6,
     "off_rtg": {
      "value": 86.9,
      "rank": 68,
@@ -20568,7 +20730,7 @@
     "points": 104,
     "opp_points": 113,
     "adj_points": 112.0,
-    "opp_adj_points": 111.0,
+    "opp_adj_points": 111.1,
     "off_rtg": {
      "value": 100.4,
      "rank": 71,
@@ -20621,7 +20783,7 @@
     "neutral": false,
     "points": 116,
     "opp_points": 94,
-    "adj_points": 121.3,
+    "adj_points": 121.4,
     "opp_adj_points": 97.2,
     "off_rtg": {
      "value": 113.6,
@@ -20729,7 +20891,7 @@
     "neutral": false,
     "points": 124,
     "opp_points": 114,
-    "adj_points": 120.6,
+    "adj_points": 120.7,
     "opp_adj_points": 112.8,
     "off_rtg": {
      "value": 119.1,
@@ -20810,7 +20972,7 @@
     "neutral": false,
     "points": 120,
     "opp_points": 107,
-    "adj_points": 113.7,
+    "adj_points": 113.8,
     "opp_adj_points": 108.0,
     "off_rtg": {
      "value": 118.1,
@@ -20838,7 +21000,7 @@
     "points": 118,
     "opp_points": 108,
     "adj_points": 112.5,
-    "opp_adj_points": 110.2,
+    "opp_adj_points": 110.3,
     "off_rtg": {
      "value": 117.5,
      "rank": 40,
@@ -20865,7 +21027,7 @@
     "points": 123,
     "opp_points": 103,
     "adj_points": 118.5,
-    "opp_adj_points": 102.8,
+    "opp_adj_points": 102.9,
     "off_rtg": {
      "value": 122.5,
      "rank": 25,
@@ -21000,7 +21162,7 @@
     "points": 112,
     "opp_points": 90,
     "adj_points": 109.6,
-    "opp_adj_points": 94.0,
+    "opp_adj_points": 94.1,
     "off_rtg": {
      "value": 107.7,
      "rank": 58,
@@ -21027,7 +21189,7 @@
     "points": 103,
     "opp_points": 124,
     "adj_points": 112.0,
-    "opp_adj_points": 118.8,
+    "opp_adj_points": 118.9,
     "off_rtg": {
      "value": 97.7,
      "rank": 85,
@@ -21140,18 +21302,18 @@
     "opp_adj_points": 110.9,
     "off_rtg": {
      "value": 116.8,
-     "rank": 5,
-     "of": 20
+     "rank": 9,
+     "of": 26
     },
     "def_rtg": {
      "value": 113.9,
-     "rank": 15,
-     "of": 20
+     "rank": 17,
+     "of": 26
     },
     "pace": {
      "value": 100.5,
      "rank": 11,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -21191,7 +21353,7 @@
     "points": 119,
     "opp_points": 113,
     "adj_points": 114.0,
-    "opp_adj_points": 115.8,
+    "opp_adj_points": 115.9,
     "off_rtg": {
      "value": 113.8,
      "rank": 50,
@@ -21218,7 +21380,7 @@
     "points": 120,
     "opp_points": 108,
     "adj_points": 117.0,
-    "opp_adj_points": 104.2,
+    "opp_adj_points": 104.4,
     "off_rtg": {
      "value": 122.6,
      "rank": 20,
@@ -21272,7 +21434,7 @@
     "points": 119,
     "opp_points": 131,
     "adj_points": 116.2,
-    "opp_adj_points": 123.3,
+    "opp_adj_points": 123.4,
     "off_rtg": {
      "value": 121.4,
      "rank": 13,
@@ -21299,7 +21461,7 @@
     "points": 104,
     "opp_points": 123,
     "adj_points": 102.1,
-    "opp_adj_points": 119.6,
+    "opp_adj_points": 119.7,
     "off_rtg": {
      "value": 111.2,
      "rank": 33,
@@ -21434,7 +21596,7 @@
     "points": 109,
     "opp_points": 113,
     "adj_points": 107.6,
-    "opp_adj_points": 114.2,
+    "opp_adj_points": 114.3,
     "off_rtg": {
      "value": 111.0,
      "rank": 49,
@@ -21703,7 +21865,7 @@
     "neutral": false,
     "points": 102,
     "opp_points": 99,
-    "adj_points": 102.6,
+    "adj_points": 102.7,
     "opp_adj_points": 102.0,
     "off_rtg": {
      "value": 105.3,
@@ -21812,7 +21974,7 @@
     "points": 120,
     "opp_points": 127,
     "adj_points": 115.0,
-    "opp_adj_points": 117.2,
+    "opp_adj_points": 117.3,
     "off_rtg": {
      "value": 121.4,
      "rank": 16,
@@ -21839,7 +22001,7 @@
     "points": 114,
     "opp_points": 125,
     "adj_points": 114.7,
-    "opp_adj_points": 122.9,
+    "opp_adj_points": 123.0,
     "off_rtg": {
      "value": 112.9,
      "rank": 43,
@@ -21865,7 +22027,7 @@
     "neutral": false,
     "points": 131,
     "opp_points": 122,
-    "adj_points": 130.0,
+    "adj_points": 130.1,
     "opp_adj_points": 118.7,
     "off_rtg": {
      "value": 126.4,
@@ -21921,22 +22083,22 @@
     "neutral": false,
     "points": 88,
     "opp_points": 126,
-    "adj_points": 93.3,
+    "adj_points": 93.4,
     "opp_adj_points": 124.6,
     "off_rtg": {
      "value": 82.2,
-     "rank": 20,
-     "of": 20
+     "rank": 26,
+     "of": 26
     },
     "def_rtg": {
      "value": 120.6,
-     "rank": 19,
-     "of": 20
+     "rank": 22,
+     "of": 26
     },
     "pace": {
      "value": 105.8,
      "rank": 3,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -22003,7 +22165,7 @@
     "points": 86,
     "opp_points": 109,
     "adj_points": 90.0,
-    "opp_adj_points": 105.3,
+    "opp_adj_points": 105.4,
     "off_rtg": {
      "value": 90.3,
      "rank": 109,
@@ -22165,7 +22327,7 @@
     "points": 103,
     "opp_points": 105,
     "adj_points": 103.1,
-    "opp_adj_points": 106.3,
+    "opp_adj_points": 106.4,
     "off_rtg": {
      "value": 109.0,
      "rank": 57,
@@ -22245,7 +22407,7 @@
     "neutral": false,
     "points": 104,
     "opp_points": 116,
-    "adj_points": 107.8,
+    "adj_points": 107.9,
     "opp_adj_points": 114.8,
     "off_rtg": {
      "value": 103.3,
@@ -22273,7 +22435,7 @@
     "points": 100,
     "opp_points": 110,
     "adj_points": 102.0,
-    "opp_adj_points": 109.6,
+    "opp_adj_points": 109.7,
     "off_rtg": {
      "value": 106.9,
      "rank": 63,
@@ -22380,8 +22542,8 @@
     "neutral": false,
     "points": 113,
     "opp_points": 112,
-    "adj_points": 111.1,
-    "opp_adj_points": 115.1,
+    "adj_points": 111.2,
+    "opp_adj_points": 115.2,
     "off_rtg": {
      "value": 115.0,
      "rank": 48,
@@ -22489,7 +22651,7 @@
     "points": 118,
     "opp_points": 125,
     "adj_points": 117.7,
-    "opp_adj_points": 130.5,
+    "opp_adj_points": 130.6,
     "off_rtg": {
      "value": 109.4,
      "rank": 63,
@@ -22516,7 +22678,7 @@
     "points": 112,
     "opp_points": 124,
     "adj_points": 110.8,
-    "opp_adj_points": 118.0,
+    "opp_adj_points": 118.1,
     "off_rtg": {
      "value": 112.7,
      "rank": 44,
@@ -22623,7 +22785,7 @@
     "neutral": false,
     "points": 117,
     "opp_points": 125,
-    "adj_points": 113.5,
+    "adj_points": 113.6,
     "opp_adj_points": 121.4,
     "off_rtg": {
      "value": 107.3,
@@ -22683,18 +22845,18 @@
     "opp_adj_points": 130.4,
     "off_rtg": {
      "value": 96.9,
-     "rank": 17,
-     "of": 20
+     "rank": 23,
+     "of": 26
     },
     "def_rtg": {
      "value": 130.6,
-     "rank": 20,
-     "of": 20
+     "rank": 24,
+     "of": 26
     },
     "pace": {
      "value": 105.2,
      "rank": 5,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -22761,7 +22923,7 @@
     "points": 102,
     "opp_points": 113,
     "adj_points": 101.2,
-    "opp_adj_points": 120.7,
+    "opp_adj_points": 120.9,
     "off_rtg": {
      "value": 99.5,
      "rank": 103,
@@ -22814,7 +22976,7 @@
     "neutral": false,
     "points": 109,
     "opp_points": 106,
-    "adj_points": 109.4,
+    "adj_points": 109.5,
     "opp_adj_points": 109.0,
     "off_rtg": {
      "value": 107.0,
@@ -22923,7 +23085,7 @@
     "points": 98,
     "opp_points": 116,
     "adj_points": 97.1,
-    "opp_adj_points": 118.8,
+    "opp_adj_points": 118.9,
     "off_rtg": {
      "value": 95.4,
      "rank": 89,
@@ -22976,7 +23138,7 @@
     "neutral": false,
     "points": 107,
     "opp_points": 123,
-    "adj_points": 111.0,
+    "adj_points": 111.1,
     "opp_adj_points": 121.3,
     "off_rtg": {
      "value": 111.3,
@@ -23085,7 +23247,7 @@
     "points": 103,
     "opp_points": 125,
     "adj_points": 104.5,
-    "opp_adj_points": 126.0,
+    "opp_adj_points": 126.1,
     "off_rtg": {
      "value": 99.2,
      "rank": 90,
@@ -23112,7 +23274,7 @@
     "points": 107,
     "opp_points": 120,
     "adj_points": 108.0,
-    "opp_adj_points": 113.7,
+    "opp_adj_points": 113.8,
     "off_rtg": {
      "value": 105.8,
      "rank": 73,
@@ -23219,7 +23381,7 @@
     "neutral": false,
     "points": 103,
     "opp_points": 116,
-    "adj_points": 104.9,
+    "adj_points": 105.0,
     "opp_adj_points": 116.2,
     "off_rtg": {
      "value": 97.8,
@@ -23247,7 +23409,7 @@
     "points": 115,
     "opp_points": 100,
     "adj_points": 109.6,
-    "opp_adj_points": 106.0,
+    "opp_adj_points": 106.1,
     "off_rtg": {
      "value": 116.6,
      "rank": 29,
@@ -23441,18 +23603,18 @@
     "opp_adj_points": 101.6,
     "off_rtg": {
      "value": 113.1,
-     "rank": 7,
-     "of": 20
+     "rank": 11,
+     "of": 26
     },
     "def_rtg": {
      "value": 105.7,
-     "rank": 7,
-     "of": 20
+     "rank": 8,
+     "of": 26
     },
     "pace": {
      "value": 94.6,
-     "rank": 17,
-     "of": 20
+     "rank": 21,
+     "of": 26
     }
    },
    {
@@ -23492,7 +23654,7 @@
     "points": 109,
     "opp_points": 118,
     "adj_points": 109.3,
-    "opp_adj_points": 111.6,
+    "opp_adj_points": 111.8,
     "off_rtg": {
      "value": 116.0,
      "rank": 36,
@@ -23519,7 +23681,7 @@
     "points": 130,
     "opp_points": 112,
     "adj_points": 120.7,
-    "opp_adj_points": 109.5,
+    "opp_adj_points": 109.6,
     "off_rtg": {
      "value": 130.0,
      "rank": 10,
@@ -23734,7 +23896,7 @@
     "neutral": false,
     "points": 102,
     "opp_points": 121,
-    "adj_points": 107.3,
+    "adj_points": 107.4,
     "opp_adj_points": 115.4,
     "off_rtg": {
      "value": 100.7,
@@ -23762,7 +23924,7 @@
     "points": 108,
     "opp_points": 122,
     "adj_points": 111.1,
-    "opp_adj_points": 117.6,
+    "opp_adj_points": 117.7,
     "off_rtg": {
      "value": 111.2,
      "rank": 47,
@@ -23816,7 +23978,7 @@
     "points": 121,
     "opp_points": 124,
     "adj_points": 119.4,
-    "opp_adj_points": 121.2,
+    "opp_adj_points": 121.3,
     "off_rtg": {
      "value": 127.6,
      "rank": 10,
@@ -23842,7 +24004,7 @@
     "neutral": false,
     "points": 126,
     "opp_points": 115,
-    "adj_points": 129.9,
+    "adj_points": 130.0,
     "opp_adj_points": 120.8,
     "off_rtg": {
      "value": 112.3,
@@ -23870,7 +24032,7 @@
     "points": 127,
     "opp_points": 117,
     "adj_points": 125.1,
-    "opp_adj_points": 118.6,
+    "opp_adj_points": 118.7,
     "off_rtg": {
      "value": 124.6,
      "rank": 18,
@@ -23897,7 +24059,7 @@
     "points": 121,
     "opp_points": 133,
     "adj_points": 119.6,
-    "opp_adj_points": 132.2,
+    "opp_adj_points": 132.3,
     "off_rtg": {
      "value": 121.0,
      "rank": 30,
@@ -24031,8 +24193,8 @@
     "neutral": false,
     "points": 116,
     "opp_points": 124,
-    "adj_points": 112.8,
-    "opp_adj_points": 120.9,
+    "adj_points": 112.9,
+    "opp_adj_points": 121.0,
     "off_rtg": {
      "value": 110.1,
      "rank": 61,
@@ -24059,7 +24221,7 @@
     "points": 112,
     "opp_points": 117,
     "adj_points": 113.8,
-    "opp_adj_points": 114.0,
+    "opp_adj_points": 114.2,
     "off_rtg": {
      "value": 114.8,
      "rank": 41,
@@ -24139,7 +24301,7 @@
     "neutral": false,
     "points": 121,
     "opp_points": 111,
-    "adj_points": 118.5,
+    "adj_points": 118.6,
     "opp_adj_points": 115.0,
     "off_rtg": {
      "value": 122.6,
@@ -24194,7 +24356,7 @@
     "points": 125,
     "opp_points": 121,
     "adj_points": 121.7,
-    "opp_adj_points": 117.0,
+    "opp_adj_points": 117.1,
     "off_rtg": {
      "value": 113.9,
      "rank": 30,
@@ -24250,21 +24412,21 @@
     "points": 126,
     "opp_points": 88,
     "adj_points": 124.6,
-    "opp_adj_points": 93.3,
+    "opp_adj_points": 93.4,
     "off_rtg": {
      "value": 120.6,
-     "rank": 2,
-     "of": 20
+     "rank": 5,
+     "of": 26
     },
     "def_rtg": {
      "value": 82.2,
      "rank": 1,
-     "of": 20
+     "of": 26
     },
     "pace": {
      "value": 105.8,
      "rank": 3,
-     "of": 20
+     "of": 26
     }
    },
    {
@@ -24303,7 +24465,7 @@
     "neutral": false,
     "points": 115,
     "opp_points": 122,
-    "adj_points": 117.0,
+    "adj_points": 117.1,
     "opp_adj_points": 125.0,
     "off_rtg": {
      "value": 105.3,
@@ -24385,7 +24547,7 @@
     "points": 117,
     "opp_points": 142,
     "adj_points": 119.4,
-    "opp_adj_points": 133.6,
+    "opp_adj_points": 133.7,
     "off_rtg": {
      "value": 113.9,
      "rank": 21,
@@ -24466,7 +24628,7 @@
     "points": 99,
     "opp_points": 112,
     "adj_points": 103.2,
-    "opp_adj_points": 110.2,
+    "opp_adj_points": 110.4,
     "off_rtg": {
      "value": 95.6,
      "rank": 78,
@@ -24493,7 +24655,7 @@
     "points": 105,
     "opp_points": 118,
     "adj_points": 108.5,
-    "opp_adj_points": 117.2,
+    "opp_adj_points": 117.3,
     "off_rtg": {
      "value": 106.3,
      "rank": 65,
@@ -24547,7 +24709,7 @@
     "points": 101,
     "opp_points": 120,
     "adj_points": 102.9,
-    "opp_adj_points": 124.1,
+    "opp_adj_points": 124.2,
     "off_rtg": {
      "value": 99.4,
      "rank": 83,
@@ -24790,7 +24952,7 @@
     "points": 128,
     "opp_points": 109,
     "adj_points": 126.1,
-    "opp_adj_points": 109.3,
+    "opp_adj_points": 109.4,
     "off_rtg": {
      "value": 130.8,
      "rank": 3,
@@ -24843,7 +25005,7 @@
     "neutral": false,
     "points": 127,
     "opp_points": 120,
-    "adj_points": 117.2,
+    "adj_points": 117.3,
     "opp_adj_points": 115.0,
     "off_rtg": {
      "value": 126.7,
@@ -24952,7 +25114,7 @@
     "points": 84,
     "opp_points": 96,
     "adj_points": 89.8,
-    "opp_adj_points": 101.4,
+    "opp_adj_points": 101.6,
     "off_rtg": {
      "value": 88.7,
      "rank": 83,
@@ -24972,1146 +25134,6 @@
   ]
  },
  "regression": {
-  "TOR": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": 0.39,
-    "rank": 16,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 1.87,
-    "rank": 11,
-    "of": 30
-   },
-   "luck": {
-    "value": -1.48,
-    "rank": 2,
-    "of": 30
-   },
-   "close": {
-    "wins": 3,
-    "losses": 5,
-    "value": -1.0,
-    "rank": 6,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 312.0,
-     "expected": 319.98,
-     "attempts": 928.0,
-     "luck": {
-      "value": -0.43,
-      "rank": 3,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 539.0,
-     "expected": 541.8,
-     "attempts": 722.0,
-     "luck": {
-      "value": -0.05,
-      "rank": 3,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 345.0,
-     "expected": 332.8,
-     "attempts": 932.0,
-     "luck": {
-      "value": -0.65,
-      "rank": 7,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 615.0,
-     "expected": 595.37,
-     "attempts": 759.0,
-     "luck": {
-      "value": -0.35,
-      "rank": 1,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "MIN": {
-   "games": 30,
-   "close_within": 5,
-   "margin": {
-    "value": 7.07,
-    "rank": 4,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 6.42,
-    "rank": 4,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.64,
-    "rank": 25,
-    "of": 30
-   },
-   "close": {
-    "wins": 4,
-    "losses": 6,
-    "value": -1.0,
-    "rank": 6,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 417.0,
-     "expected": 402.81,
-     "attempts": 1076.0,
-     "luck": {
-      "value": 0.71,
-      "rank": 30,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 513.0,
-     "expected": 521.17,
-     "attempts": 748.0,
-     "luck": {
-      "value": -0.14,
-      "rank": 1,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 361.0,
-     "expected": 368.68,
-     "attempts": 1037.0,
-     "luck": {
-      "value": 0.38,
-      "rank": 21,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 559.0,
-     "expected": 540.23,
-     "attempts": 694.0,
-     "luck": {
-      "value": -0.31,
-      "rank": 3,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "UTAH": {
-   "games": 30,
-   "close_within": 5,
-   "margin": {
-    "value": -6.6,
-    "rank": 27,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -6.17,
-    "rank": 26,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.43,
-    "rank": 9,
-    "of": 30
-   },
-   "close": {
-    "wins": 3,
-    "losses": 4,
-    "value": -0.5,
-    "rank": 11,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 394.0,
-     "expected": 394.64,
-     "attempts": 1113.0,
-     "luck": {
-      "value": -0.03,
-      "rank": 15,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 555.0,
-     "expected": 557.68,
-     "attempts": 742.0,
-     "luck": {
-      "value": -0.04,
-      "rank": 4,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 404.0,
-     "expected": 401.25,
-     "attempts": 1125.0,
-     "luck": {
-      "value": -0.14,
-      "rank": 14,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 681.0,
-     "expected": 668.03,
-     "attempts": 857.0,
-     "luck": {
-      "value": -0.22,
-      "rank": 5,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "BKN": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": -4.34,
-    "rank": 23,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -4.38,
-    "rank": 24,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.03,
-    "rank": 16,
-    "of": 30
-   },
-   "close": {
-    "wins": 4,
-    "losses": 5,
-    "value": -0.5,
-    "rank": 11,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 445.0,
-     "expected": 436.48,
-     "attempts": 1190.0,
-     "luck": {
-      "value": 0.44,
-      "rank": 28,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 572.0,
-     "expected": 571.45,
-     "attempts": 729.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 17,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 396.0,
-     "expected": 390.5,
-     "attempts": 1102.0,
-     "luck": {
-      "value": -0.28,
-      "rank": 12,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 617.0,
-     "expected": 609.4,
-     "attempts": 779.0,
-     "luck": {
-      "value": -0.13,
-      "rank": 7,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "CHA": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": -4.54,
-    "rank": 24,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -2.79,
-    "rank": 22,
-    "of": 30
-   },
-   "luck": {
-    "value": -1.74,
-    "rank": 1,
-    "of": 30
-   },
-   "close": {
-    "wins": 1,
-    "losses": 5,
-    "value": -2.0,
-    "rank": 3,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 408.0,
-     "expected": 415.92,
-     "attempts": 1206.0,
-     "luck": {
-      "value": -0.42,
-      "rank": 4,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 458.0,
-     "expected": 454.77,
-     "attempts": 561.0,
-     "luck": {
-      "value": 0.06,
-      "rank": 28,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 381.0,
-     "expected": 352.98,
-     "attempts": 990.0,
-     "luck": {
-      "value": -1.5,
-      "rank": 1,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 480.0,
-     "expected": 487.05,
-     "attempts": 625.0,
-     "luck": {
-      "value": 0.13,
-      "rank": 24,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "CLE": {
-   "games": 30,
-   "close_within": 5,
-   "margin": {
-    "value": -2.0,
-    "rank": 21,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -1.15,
-    "rank": 20,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.85,
-    "rank": 5,
-    "of": 30
-   },
-   "close": {
-    "wins": 3,
-    "losses": 5,
-    "value": -1.0,
-    "rank": 6,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 431.0,
-     "expected": 426.78,
-     "attempts": 1182.0,
-     "luck": {
-      "value": 0.21,
-      "rank": 22,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 559.0,
-     "expected": 559.93,
-     "attempts": 728.0,
-     "luck": {
-      "value": -0.02,
-      "rank": 9,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 439.0,
-     "expected": 420.23,
-     "attempts": 1182.0,
-     "luck": {
-      "value": -0.94,
-      "rank": 3,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 571.0,
-     "expected": 564.8,
-     "attempts": 726.0,
-     "luck": {
-      "value": -0.1,
-      "rank": 9,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "GS": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": 0.0,
-    "rank": 18,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -0.33,
-    "rank": 19,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.33,
-    "rank": 24,
-    "of": 30
-   },
-   "close": {
-    "wins": 5,
-    "losses": 3,
-    "value": 1.0,
-    "rank": 22,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 422.0,
-     "expected": 418.33,
-     "attempts": 1161.0,
-     "luck": {
-      "value": 0.2,
-      "rank": 20,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 526.0,
-     "expected": 525.01,
-     "attempts": 666.0,
-     "luck": {
-      "value": 0.02,
-      "rank": 22,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 380.0,
-     "expected": 384.66,
-     "attempts": 1080.0,
-     "luck": {
-      "value": 0.25,
-      "rank": 19,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 502.0,
-     "expected": 494.71,
-     "attempts": 633.0,
-     "luck": {
-      "value": -0.13,
-      "rank": 8,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "MEM": {
-   "games": 31,
-   "close_within": 5,
-   "margin": {
-    "value": 5.77,
-    "rank": 5,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 4.49,
-    "rank": 6,
-    "of": 30
-   },
-   "luck": {
-    "value": 1.29,
-    "rank": 28,
-    "of": 30
-   },
-   "close": {
-    "wins": 4,
-    "losses": 3,
-    "value": 0.5,
-    "rank": 18,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 441.0,
-     "expected": 435.15,
-     "attempts": 1198.0,
-     "luck": {
-      "value": 0.28,
-      "rank": 24,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 574.0,
-     "expected": 569.12,
-     "attempts": 688.0,
-     "luck": {
-      "value": 0.08,
-      "rank": 30,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 384.0,
-     "expected": 403.77,
-     "attempts": 1139.0,
-     "luck": {
-      "value": 0.96,
-      "rank": 28,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 564.0,
-     "expected": 562.14,
-     "attempts": 724.0,
-     "luck": {
-      "value": -0.03,
-      "rank": 13,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "OKC": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": 2.57,
-    "rank": 10,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 3.24,
-    "rank": 8,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.67,
-    "rank": 6,
-    "of": 30
-   },
-   "close": {
-    "wins": 1,
-    "losses": 4,
-    "value": -1.5,
-    "rank": 4,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 323.0,
-     "expected": 322.72,
-     "attempts": 907.0,
-     "luck": {
-      "value": 0.02,
-      "rank": 17,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 481.0,
-     "expected": 480.68,
-     "attempts": 615.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 15,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 431.0,
-     "expected": 423.41,
-     "attempts": 1195.0,
-     "luck": {
-      "value": -0.41,
-      "rank": 10,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 471.0,
-     "expected": 455.26,
-     "attempts": 586.0,
-     "luck": {
-      "value": -0.28,
-      "rank": 4,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "LAL": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": 5.66,
-    "rank": 6,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 5.34,
-    "rank": 5,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.32,
-    "rank": 23,
-    "of": 30
-   },
-   "close": {
-    "wins": 6,
-    "losses": 3,
-    "value": 1.5,
-    "rank": 26,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 401.0,
-     "expected": 399.11,
-     "attempts": 1115.0,
-     "luck": {
-      "value": 0.1,
-      "rank": 18,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 639.0,
-     "expected": 639.01,
-     "attempts": 821.0,
-     "luck": {
-      "value": -0.0,
-      "rank": 11,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 391.0,
-     "expected": 390.56,
-     "attempts": 1101.0,
-     "luck": {
-      "value": -0.02,
-      "rank": 16,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 531.0,
-     "expected": 545.13,
-     "attempts": 706.0,
-     "luck": {
-      "value": 0.24,
-      "rank": 27,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "SA": {
-   "games": 32,
-   "close_within": 5,
-   "margin": {
-    "value": 9.47,
-    "rank": 1,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 9.78,
-    "rank": 1,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.31,
-    "rank": 10,
-    "of": 30
-   },
-   "close": {
-    "wins": 5,
-    "losses": 3,
-    "value": 1.0,
-    "rank": 22,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 406.0,
-     "expected": 413.76,
-     "attempts": 1199.0,
-     "luck": {
-      "value": -0.36,
-      "rank": 6,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 634.0,
-     "expected": 632.13,
-     "attempts": 793.0,
-     "luck": {
-      "value": 0.03,
-      "rank": 24,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 398.0,
-     "expected": 397.4,
-     "attempts": 1119.0,
-     "luck": {
-      "value": -0.03,
-      "rank": 15,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 493.0,
-     "expected": 496.5,
-     "attempts": 643.0,
-     "luck": {
-      "value": 0.05,
-      "rank": 19,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "HOU": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": 8.59,
-    "rank": 3,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 6.73,
-    "rank": 3,
-    "of": 30
-   },
-   "luck": {
-    "value": 1.85,
-    "rank": 30,
-    "of": 30
-   },
-   "close": {
-    "wins": 3,
-    "losses": 3,
-    "value": 0.0,
-    "rank": 13,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 361.0,
-     "expected": 355.03,
-     "attempts": 977.0,
-     "luck": {
-      "value": 0.31,
-      "rank": 25,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 580.0,
-     "expected": 579.43,
-     "attempts": 739.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 18,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 358.0,
-     "expected": 388.48,
-     "attempts": 1096.0,
-     "luck": {
-      "value": 1.58,
-      "rank": 30,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 492.0,
-     "expected": 489.54,
-     "attempts": 627.0,
-     "luck": {
-      "value": -0.04,
-      "rank": 11,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "DET": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": 3.75,
-    "rank": 7,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 2.58,
-    "rank": 10,
-    "of": 30
-   },
-   "luck": {
-    "value": 1.17,
-    "rank": 27,
-    "of": 30
-   },
-   "close": {
-    "wins": 1,
-    "losses": 4,
-    "value": -1.5,
-    "rank": 4,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 376.0,
-     "expected": 369.53,
-     "attempts": 1015.0,
-     "luck": {
-      "value": 0.35,
-      "rank": 27,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 503.0,
-     "expected": 502.98,
-     "attempts": 646.0,
-     "luck": {
-      "value": 0.0,
-      "rank": 12,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 328.0,
-     "expected": 344.8,
-     "attempts": 971.0,
-     "luck": {
-      "value": 0.9,
-      "rank": 27,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 538.0,
-     "expected": 533.82,
-     "attempts": 683.0,
-     "luck": {
-      "value": -0.07,
-      "rank": 10,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "NO": {
-   "games": 31,
-   "close_within": 5,
-   "margin": {
-    "value": -6.16,
-    "rank": 25,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -6.35,
-    "rank": 27,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.19,
-    "rank": 19,
-    "of": 30
-   },
-   "close": {
-    "wins": 2,
-    "losses": 7,
-    "value": -2.5,
-    "rank": 1,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 320.0,
-     "expected": 327.95,
-     "attempts": 951.0,
-     "luck": {
-      "value": -0.38,
-      "rank": 5,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 745.0,
-     "expected": 743.11,
-     "attempts": 932.0,
-     "luck": {
-      "value": 0.03,
-      "rank": 25,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 424.0,
-     "expected": 435.19,
-     "attempts": 1221.0,
-     "luck": {
-      "value": 0.54,
-      "rank": 24,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 686.0,
-     "expected": 686.04,
-     "attempts": 876.0,
-     "luck": {
-      "value": 0.0,
-      "rank": 14,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "POR": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": 2.69,
-    "rank": 9,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 2.85,
-    "rank": 9,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.16,
-    "rank": 14,
-    "of": 30
-   },
-   "close": {
-    "wins": 2,
-    "losses": 2,
-    "value": 0.0,
-    "rank": 13,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 437.0,
-     "expected": 442.61,
-     "attempts": 1272.0,
-     "luck": {
-      "value": -0.29,
-      "rank": 9,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 579.0,
-     "expected": 580.55,
-     "attempts": 761.0,
-     "luck": {
-      "value": -0.03,
-      "rank": 6,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 355.0,
-     "expected": 364.24,
-     "attempts": 1024.0,
-     "luck": {
-      "value": 0.48,
-      "rank": 22,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 633.0,
-     "expected": 614.3,
-     "attempts": 791.0,
-     "luck": {
-      "value": -0.32,
-      "rank": 2,
-      "of": 30
-     }
-    }
-   ]
-  },
   "ORL": {
    "games": 28,
    "close_within": 5,
@@ -26121,12 +25143,12 @@
     "of": 30
    },
    "adjusted_margin": {
-    "value": 1.17,
+    "value": 1.15,
     "rank": 15,
     "of": 30
    },
    "luck": {
-    "value": -0.28,
+    "value": -0.26,
     "rank": 12,
     "of": 30
    },
@@ -26142,10 +25164,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 401.0,
-     "expected": 396.2,
+     "expected": 396.38,
      "attempts": 1095.0,
      "luck": {
-      "value": 0.26,
+      "value": 0.25,
       "rank": 23,
       "of": 30
      }
@@ -26154,11 +25176,11 @@
      "key": "free",
      "kind": "rate",
      "actual": 487.0,
-     "expected": 486.82,
+     "expected": 486.85,
      "attempts": 624.0,
      "luck": {
       "value": 0.0,
-      "rank": 14,
+      "rank": 13,
       "of": 30
      }
     },
@@ -26166,10 +25188,10 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 380.0,
-     "expected": 367.93,
+     "expected": 368.39,
      "attempts": 1034.0,
      "luck": {
-      "value": -0.65,
+      "value": -0.62,
       "rank": 8,
       "of": 30
      }
@@ -26178,7 +25200,7 @@
      "key": "opp_free",
      "kind": "rate",
      "actual": 515.0,
-     "expected": 520.95,
+     "expected": 521.17,
      "attempts": 673.0,
      "luck": {
       "value": 0.11,
@@ -26188,153 +25210,153 @@
     }
    ]
   },
-  "IND": {
-   "games": 29,
+  "UTAH": {
+   "games": 30,
    "close_within": 5,
    "margin": {
-    "value": 0.1,
-    "rank": 17,
+    "value": -6.6,
+    "rank": 27,
     "of": 30
    },
    "adjusted_margin": {
-    "value": 0.39,
-    "rank": 17,
+    "value": -6.18,
+    "rank": 26,
     "of": 30
    },
    "luck": {
-    "value": -0.28,
-    "rank": 11,
+    "value": -0.42,
+    "rank": 9,
     "of": 30
    },
    "close": {
-    "wins": 4,
-    "losses": 6,
-    "value": -1.0,
-    "rank": 6,
+    "wins": 3,
+    "losses": 4,
+    "value": -0.5,
+    "rank": 11,
     "of": 30
    },
    "parts": [
     {
      "key": "three",
      "kind": "rate",
-     "actual": 360.0,
-     "expected": 361.08,
-     "attempts": 1020.0,
+     "actual": 394.0,
+     "expected": 394.82,
+     "attempts": 1113.0,
      "luck": {
-      "value": -0.06,
-      "rank": 13,
+      "value": -0.04,
+      "rank": 15,
       "of": 30
      }
     },
     {
      "key": "free",
      "kind": "rate",
-     "actual": 528.0,
-     "expected": 528.37,
-     "attempts": 682.0,
+     "actual": 555.0,
+     "expected": 557.71,
+     "attempts": 742.0,
      "luck": {
-      "value": -0.01,
-      "rank": 10,
+      "value": -0.05,
+      "rank": 3,
       "of": 30
      }
     },
     {
      "key": "opp_three",
      "kind": "rate",
-     "actual": 406.0,
-     "expected": 399.48,
-     "attempts": 1127.0,
+     "actual": 404.0,
+     "expected": 401.61,
+     "attempts": 1125.0,
      "luck": {
-      "value": -0.34,
-      "rank": 11,
+      "value": -0.12,
+      "rank": 14,
       "of": 30
      }
     },
     {
      "key": "opp_free",
      "kind": "rate",
-     "actual": 507.0,
-     "expected": 513.71,
-     "attempts": 655.0,
+     "actual": 681.0,
+     "expected": 667.98,
+     "attempts": 857.0,
      "luck": {
-      "value": 0.12,
-      "rank": 22,
+      "value": -0.22,
+      "rank": 6,
       "of": 30
      }
     }
    ]
   },
-  "PHI": {
-   "games": 29,
+  "NO": {
+   "games": 31,
    "close_within": 5,
    "margin": {
-    "value": -1.24,
-    "rank": 20,
+    "value": -6.16,
+    "rank": 26,
     "of": 30
    },
    "adjusted_margin": {
-    "value": -1.47,
-    "rank": 21,
+    "value": -6.36,
+    "rank": 27,
     "of": 30
    },
    "luck": {
-    "value": 0.23,
+    "value": 0.2,
     "rank": 20,
     "of": 30
    },
    "close": {
-    "wins": 6,
-    "losses": 0,
-    "value": 3.0,
-    "rank": 30,
+    "wins": 2,
+    "losses": 7,
+    "value": -2.5,
+    "rank": 1,
     "of": 30
    },
    "parts": [
     {
      "key": "three",
      "kind": "rate",
-     "actual": 328.0,
-     "expected": 334.86,
-     "attempts": 967.0,
+     "actual": 320.0,
+     "expected": 328.11,
+     "attempts": 951.0,
      "luck": {
-      "value": -0.35,
-      "rank": 8,
+      "value": -0.39,
+      "rank": 4,
       "of": 30
      }
     },
     {
      "key": "free",
      "kind": "rate",
-     "actual": 583.0,
-     "expected": 580.74,
-     "attempts": 725.0,
+     "actual": 745.0,
+     "expected": 743.13,
+     "attempts": 932.0,
      "luck": {
-      "value": 0.04,
-      "rank": 27,
+      "value": 0.03,
+      "rank": 25,
       "of": 30
      }
     },
     {
      "key": "opp_three",
      "kind": "rate",
-     "actual": 372.0,
-     "expected": 377.33,
-     "attempts": 1058.0,
+     "actual": 424.0,
+     "expected": 435.6,
+     "attempts": 1221.0,
      "luck": {
-      "value": 0.28,
-      "rank": 20,
+      "value": 0.56,
+      "rank": 24,
       "of": 30
      }
     },
     {
      "key": "opp_free",
      "kind": "rate",
-     "actual": 485.0,
-     "expected": 500.44,
-     "attempts": 643.0,
+     "actual": 686.0,
+     "expected": 686.25,
+     "attempts": 876.0,
      "luck": {
-      "value": 0.27,
-      "rank": 28,
+      "value": 0.0,
+      "rank": 14,
       "of": 30
      }
     }
@@ -26349,13 +25371,13 @@
     "of": 30
    },
    "adjusted_margin": {
-    "value": -7.99,
+    "value": -8.01,
     "rank": 28,
     "of": 30
    },
    "luck": {
-    "value": 0.06,
-    "rank": 17,
+    "value": 0.08,
+    "rank": 18,
     "of": 30
    },
    "close": {
@@ -26370,10 +25392,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 378.0,
-     "expected": 372.07,
+     "expected": 372.24,
      "attempts": 1024.0,
      "luck": {
-      "value": 0.32,
+      "value": 0.31,
       "rank": 26,
       "of": 30
      }
@@ -26382,7 +25404,7 @@
      "key": "free",
      "kind": "rate",
      "actual": 502.0,
-     "expected": 500.84,
+     "expected": 500.87,
      "attempts": 634.0,
      "luck": {
       "value": 0.02,
@@ -26394,10 +25416,10 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 371.0,
-     "expected": 357.92,
+     "expected": 358.3,
      "attempts": 1006.0,
      "luck": {
-      "value": -0.7,
+      "value": -0.68,
       "rank": 5,
       "of": 30
      }
@@ -26406,11 +25428,163 @@
      "key": "opp_free",
      "kind": "rate",
      "actual": 497.0,
-     "expected": 520.83,
+     "expected": 521.16,
      "attempts": 674.0,
      "luck": {
       "value": 0.43,
       "rank": 30,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "PHX": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": -0.62,
+    "rank": 19,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -0.15,
+    "rank": 18,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.47,
+    "rank": 8,
+    "of": 30
+   },
+   "close": {
+    "wins": 3,
+    "losses": 2,
+    "value": 0.5,
+    "rank": 18,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 364.0,
+     "expected": 360.81,
+     "attempts": 1002.0,
+     "luck": {
+      "value": 0.17,
+      "rank": 19,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 509.0,
+     "expected": 508.93,
+     "attempts": 653.0,
+     "luck": {
+      "value": 0.0,
+      "rank": 12,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 387.0,
+     "expected": 370.28,
+     "attempts": 1040.0,
+     "luck": {
+      "value": -0.86,
+      "rank": 4,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 540.0,
+     "expected": 553.11,
+     "attempts": 712.0,
+     "luck": {
+      "value": 0.23,
+      "rank": 26,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "POR": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 2.69,
+    "rank": 9,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 2.84,
+    "rank": 10,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.15,
+    "rank": 14,
+    "of": 30
+   },
+   "close": {
+    "wins": 2,
+    "losses": 2,
+    "value": 0.0,
+    "rank": 13,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 437.0,
+     "expected": 442.79,
+     "attempts": 1272.0,
+     "luck": {
+      "value": -0.3,
+      "rank": 9,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 579.0,
+     "expected": 580.58,
+     "attempts": 761.0,
+     "luck": {
+      "value": -0.03,
+      "rank": 6,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 355.0,
+     "expected": 364.6,
+     "attempts": 1024.0,
+     "luck": {
+      "value": 0.5,
+      "rank": 23,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 633.0,
+     "expected": 614.4,
+     "attempts": 791.0,
+     "luck": {
+      "value": -0.32,
+      "rank": 1,
       "of": 30
      }
     }
@@ -26425,12 +25599,12 @@
     "of": 30
    },
    "adjusted_margin": {
-    "value": 7.66,
+    "value": 7.63,
     "rank": 2,
     "of": 30
    },
    "luck": {
-    "value": 1.68,
+    "value": 1.71,
     "rank": 29,
     "of": 30
    },
@@ -26446,10 +25620,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 496.0,
-     "expected": 485.75,
+     "expected": 485.93,
      "attempts": 1316.0,
      "luck": {
-      "value": 0.51,
+      "value": 0.5,
       "rank": 29,
       "of": 30
      }
@@ -26458,7 +25632,7 @@
      "key": "free",
      "kind": "rate",
      "actual": 489.0,
-     "expected": 490.65,
+     "expected": 490.68,
      "attempts": 644.0,
      "luck": {
       "value": -0.03,
@@ -26470,10 +25644,10 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 405.0,
-     "expected": 429.7,
+     "expected": 430.43,
      "attempts": 1217.0,
      "luck": {
-      "value": 1.24,
+      "value": 1.27,
       "rank": 29,
       "of": 30
      }
@@ -26482,11 +25656,87 @@
      "key": "opp_free",
      "kind": "rate",
      "actual": 534.0,
-     "expected": 531.46,
+     "expected": 531.57,
      "attempts": 678.0,
      "luck": {
       "value": -0.04,
+      "rank": 11,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "BKN": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": -4.34,
+    "rank": 23,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -4.41,
+    "rank": 24,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.06,
+    "rank": 16,
+    "of": 30
+   },
+   "close": {
+    "wins": 4,
+    "losses": 5,
+    "value": -0.5,
+    "rank": 11,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 445.0,
+     "expected": 436.66,
+     "attempts": 1190.0,
+     "luck": {
+      "value": 0.43,
+      "rank": 28,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 572.0,
+     "expected": 571.48,
+     "attempts": 729.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 17,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 396.0,
+     "expected": 391.12,
+     "attempts": 1102.0,
+     "luck": {
+      "value": -0.25,
       "rank": 12,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 617.0,
+     "expected": 609.7,
+     "attempts": 779.0,
+     "luck": {
+      "value": -0.13,
+      "rank": 7,
       "of": 30
      }
     }
@@ -26501,12 +25751,12 @@
     "of": 30
    },
    "adjusted_margin": {
-    "value": -10.12,
+    "value": -10.14,
     "rank": 29,
     "of": 30
    },
    "luck": {
-    "value": -0.65,
+    "value": -0.63,
     "rank": 7,
     "of": 30
    },
@@ -26522,10 +25772,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 465.0,
-     "expected": 465.23,
+     "expected": 465.41,
      "attempts": 1310.0,
      "luck": {
-      "value": -0.01,
+      "value": -0.02,
       "rank": 16,
       "of": 30
      }
@@ -26534,7 +25784,7 @@
      "key": "free",
      "kind": "rate",
      "actual": 493.0,
-     "expected": 494.52,
+     "expected": 494.55,
      "attempts": 648.0,
      "luck": {
       "value": -0.02,
@@ -26546,8 +25796,540 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 466.0,
-     "expected": 452.45,
+     "expected": 452.95,
      "attempts": 1271.0,
+     "luck": {
+      "value": -0.63,
+      "rank": 7,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 618.0,
+     "expected": 620.86,
+     "attempts": 800.0,
+     "luck": {
+      "value": 0.05,
+      "rank": 18,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "CLE": {
+   "games": 30,
+   "close_within": 5,
+   "margin": {
+    "value": -2.0,
+    "rank": 21,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -1.17,
+    "rank": 20,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.83,
+    "rank": 6,
+    "of": 30
+   },
+   "close": {
+    "wins": 3,
+    "losses": 5,
+    "value": -1.0,
+    "rank": 6,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 431.0,
+     "expected": 426.96,
+     "attempts": 1182.0,
+     "luck": {
+      "value": 0.2,
+      "rank": 22,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 559.0,
+     "expected": 559.95,
+     "attempts": 728.0,
+     "luck": {
+      "value": -0.02,
+      "rank": 9,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 439.0,
+     "expected": 420.76,
+     "attempts": 1182.0,
+     "luck": {
+      "value": -0.91,
+      "rank": 3,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 571.0,
+     "expected": 564.93,
+     "attempts": 726.0,
+     "luck": {
+      "value": -0.1,
+      "rank": 8,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "SA": {
+   "games": 32,
+   "close_within": 5,
+   "margin": {
+    "value": 9.47,
+    "rank": 1,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 9.75,
+    "rank": 1,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.29,
+    "rank": 10,
+    "of": 30
+   },
+   "close": {
+    "wins": 5,
+    "losses": 3,
+    "value": 1.0,
+    "rank": 22,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 406.0,
+     "expected": 413.94,
+     "attempts": 1199.0,
+     "luck": {
+      "value": -0.37,
+      "rank": 6,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 634.0,
+     "expected": 632.15,
+     "attempts": 793.0,
+     "luck": {
+      "value": 0.03,
+      "rank": 24,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 398.0,
+     "expected": 397.95,
+     "attempts": 1119.0,
+     "luck": {
+      "value": -0.0,
+      "rank": 16,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 493.0,
+     "expected": 496.85,
+     "attempts": 643.0,
+     "luck": {
+      "value": 0.06,
+      "rank": 19,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "MIN": {
+   "games": 30,
+   "close_within": 5,
+   "margin": {
+    "value": 7.07,
+    "rank": 4,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 6.41,
+    "rank": 4,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.66,
+    "rank": 25,
+    "of": 30
+   },
+   "close": {
+    "wins": 4,
+    "losses": 6,
+    "value": -1.0,
+    "rank": 6,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 417.0,
+     "expected": 402.98,
+     "attempts": 1076.0,
+     "luck": {
+      "value": 0.7,
+      "rank": 30,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 513.0,
+     "expected": 521.19,
+     "attempts": 748.0,
+     "luck": {
+      "value": -0.14,
+      "rank": 1,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 361.0,
+     "expected": 369.02,
+     "attempts": 1037.0,
+     "luck": {
+      "value": 0.4,
+      "rank": 21,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 559.0,
+     "expected": 540.41,
+     "attempts": 694.0,
+     "luck": {
+      "value": -0.31,
+      "rank": 3,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "LAL": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 5.66,
+    "rank": 6,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 5.32,
+    "rank": 5,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.33,
+    "rank": 24,
+    "of": 30
+   },
+   "close": {
+    "wins": 6,
+    "losses": 3,
+    "value": 1.5,
+    "rank": 26,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 401.0,
+     "expected": 399.29,
+     "attempts": 1115.0,
+     "luck": {
+      "value": 0.09,
+      "rank": 18,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 639.0,
+     "expected": 639.03,
+     "attempts": 821.0,
+     "luck": {
+      "value": -0.0,
+      "rank": 11,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 391.0,
+     "expected": 390.95,
+     "attempts": 1101.0,
+     "luck": {
+      "value": -0.0,
+      "rank": 15,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 531.0,
+     "expected": 545.43,
+     "attempts": 706.0,
+     "luck": {
+      "value": 0.25,
+      "rank": 27,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "OKC": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 2.14,
+    "rank": 12,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 2.98,
+    "rank": 8,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.84,
+    "rank": 5,
+    "of": 30
+   },
+   "close": {
+    "wins": 1,
+    "losses": 4,
+    "value": -1.5,
+    "rank": 4,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 334.0,
+     "expected": 332.46,
+     "attempts": 929.0,
+     "luck": {
+      "value": 0.08,
+      "rank": 17,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 499.0,
+     "expected": 498.49,
+     "attempts": 636.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 16,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 451.0,
+     "expected": 439.13,
+     "attempts": 1237.0,
+     "luck": {
+      "value": -0.61,
+      "rank": 9,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 486.0,
+     "expected": 467.91,
+     "attempts": 602.0,
+     "luck": {
+      "value": -0.31,
+      "rank": 2,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "MEM": {
+   "games": 31,
+   "close_within": 5,
+   "margin": {
+    "value": 5.77,
+    "rank": 5,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 4.47,
+    "rank": 6,
+    "of": 30
+   },
+   "luck": {
+    "value": 1.3,
+    "rank": 28,
+    "of": 30
+   },
+   "close": {
+    "wins": 4,
+    "losses": 3,
+    "value": 0.5,
+    "rank": 18,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 441.0,
+     "expected": 435.33,
+     "attempts": 1198.0,
+     "luck": {
+      "value": 0.27,
+      "rank": 24,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 574.0,
+     "expected": 569.14,
+     "attempts": 688.0,
+     "luck": {
+      "value": 0.08,
+      "rank": 30,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 384.0,
+     "expected": 404.18,
+     "attempts": 1139.0,
+     "luck": {
+      "value": 0.98,
+      "rank": 28,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 564.0,
+     "expected": 562.37,
+     "attempts": 724.0,
+     "luck": {
+      "value": -0.03,
+      "rank": 13,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "TOR": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 0.14,
+    "rank": 16,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 1.57,
+    "rank": 13,
+    "of": 30
+   },
+   "luck": {
+    "value": -1.43,
+    "rank": 2,
+    "of": 30
+   },
+   "close": {
+    "wins": 3,
+    "losses": 5,
+    "value": -1.0,
+    "rank": 6,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 323.0,
+     "expected": 331.31,
+     "attempts": 961.0,
+     "luck": {
+      "value": -0.43,
+      "rank": 3,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 562.0,
+     "expected": 564.23,
+     "attempts": 746.0,
+     "luck": {
+      "value": -0.04,
+      "rank": 4,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 355.0,
+     "expected": 342.24,
+     "attempts": 958.0,
      "luck": {
       "value": -0.66,
       "rank": 6,
@@ -26557,12 +26339,240 @@
     {
      "key": "opp_free",
      "kind": "rate",
-     "actual": 618.0,
-     "expected": 620.4,
-     "attempts": 800.0,
+     "actual": 632.0,
+     "expected": 614.24,
+     "attempts": 783.0,
+     "luck": {
+      "value": -0.31,
+      "rank": 4,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "CHA": {
+   "games": 28,
+   "close_within": 5,
+   "margin": {
+    "value": -4.54,
+    "rank": 24,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -2.81,
+    "rank": 22,
+    "of": 30
+   },
+   "luck": {
+    "value": -1.72,
+    "rank": 1,
+    "of": 30
+   },
+   "close": {
+    "wins": 1,
+    "losses": 5,
+    "value": -2.0,
+    "rank": 3,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 408.0,
+     "expected": 416.1,
+     "attempts": 1206.0,
+     "luck": {
+      "value": -0.43,
+      "rank": 2,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 458.0,
+     "expected": 454.8,
+     "attempts": 561.0,
+     "luck": {
+      "value": 0.06,
+      "rank": 28,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 381.0,
+     "expected": 353.44,
+     "attempts": 990.0,
+     "luck": {
+      "value": -1.48,
+      "rank": 1,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 480.0,
+     "expected": 487.4,
+     "attempts": 625.0,
+     "luck": {
+      "value": 0.13,
+      "rank": 24,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "PHI": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": -1.24,
+    "rank": 20,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -1.49,
+    "rank": 21,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.25,
+    "rank": 21,
+    "of": 30
+   },
+   "close": {
+    "wins": 6,
+    "losses": 0,
+    "value": 3.0,
+    "rank": 30,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 328.0,
+     "expected": 335.03,
+     "attempts": 967.0,
+     "luck": {
+      "value": -0.36,
+      "rank": 8,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 583.0,
+     "expected": 580.76,
+     "attempts": 725.0,
      "luck": {
       "value": 0.04,
-      "rank": 18,
+      "rank": 27,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 372.0,
+     "expected": 377.85,
+     "attempts": 1058.0,
+     "luck": {
+      "value": 0.3,
+      "rank": 20,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 485.0,
+     "expected": 500.8,
+     "attempts": 643.0,
+     "luck": {
+      "value": 0.27,
+      "rank": 28,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "NY": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 2.45,
+    "rank": 10,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 1.33,
+    "rank": 14,
+    "of": 30
+   },
+   "luck": {
+    "value": 1.12,
+    "rank": 27,
+    "of": 30
+   },
+   "close": {
+    "wins": 4,
+    "losses": 6,
+    "value": -1.0,
+    "rank": 6,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 426.0,
+     "expected": 422.36,
+     "attempts": 1171.0,
+     "luck": {
+      "value": 0.19,
+      "rank": 20,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 464.0,
+     "expected": 463.22,
+     "attempts": 589.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 20,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 398.0,
+     "expected": 410.31,
+     "attempts": 1155.0,
+     "luck": {
+      "value": 0.64,
+      "rank": 25,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 509.0,
+     "expected": 525.49,
+     "attempts": 678.0,
+     "luck": {
+      "value": 0.28,
+      "rank": 29,
       "of": 30
      }
     }
@@ -26577,12 +26587,12 @@
     "of": 30
    },
    "adjusted_margin": {
-    "value": 3.92,
+    "value": 3.89,
     "rank": 7,
     "of": 30
    },
    "luck": {
-    "value": -0.99,
+    "value": -0.96,
     "rank": 3,
     "of": 30
    },
@@ -26598,10 +26608,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 414.0,
-     "expected": 414.73,
+     "expected": 414.91,
      "attempts": 1170.0,
      "luck": {
-      "value": -0.04,
+      "value": -0.05,
       "rank": 14,
       "of": 30
      }
@@ -26610,7 +26620,7 @@
      "key": "free",
      "kind": "rate",
      "actual": 613.0,
-     "expected": 616.95,
+     "expected": 616.98,
      "attempts": 835.0,
      "luck": {
       "value": -0.07,
@@ -26622,10 +26632,10 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 418.0,
-     "expected": 399.75,
+     "expected": 400.32,
      "attempts": 1123.0,
      "luck": {
-      "value": -0.94,
+      "value": -0.91,
       "rank": 2,
       "of": 30
      }
@@ -26634,26 +26644,254 @@
      "key": "opp_free",
      "kind": "rate",
      "actual": 504.0,
-     "expected": 507.66,
+     "expected": 507.86,
      "attempts": 653.0,
      "luck": {
-      "value": 0.06,
+      "value": 0.07,
       "rank": 20,
       "of": 30
      }
     }
    ]
   },
-  "WSH": {
+  "GS": {
    "games": 29,
    "close_within": 5,
    "margin": {
-    "value": -6.38,
-    "rank": 26,
+    "value": -0.34,
+    "rank": 18,
     "of": 30
    },
    "adjusted_margin": {
-    "value": -5.48,
+    "value": -0.52,
+    "rank": 19,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.18,
+    "rank": 19,
+    "of": 30
+   },
+   "close": {
+    "wins": 5,
+    "losses": 3,
+    "value": 1.0,
+    "rank": 22,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 437.0,
+     "expected": 433.15,
+     "attempts": 1200.0,
+     "luck": {
+      "value": 0.2,
+      "rank": 21,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 539.0,
+     "expected": 537.99,
+     "attempts": 682.0,
+     "luck": {
+      "value": 0.02,
+      "rank": 22,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 398.0,
+     "expected": 399.12,
+     "attempts": 1121.0,
+     "luck": {
+      "value": 0.06,
+      "rank": 17,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 518.0,
+     "expected": 512.41,
+     "attempts": 655.0,
+     "luck": {
+      "value": -0.1,
+      "rank": 10,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "DET": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 3.97,
+    "rank": 7,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 2.91,
+    "rank": 9,
+    "of": 30
+   },
+   "luck": {
+    "value": 1.05,
+    "rank": 26,
+    "of": 30
+   },
+   "close": {
+    "wins": 1,
+    "losses": 4,
+    "value": -1.5,
+    "rank": 4,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 396.0,
+     "expected": 387.74,
+     "attempts": 1057.0,
+     "luck": {
+      "value": 0.43,
+      "rank": 27,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 518.0,
+     "expected": 517.67,
+     "attempts": 662.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 14,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 339.0,
+     "expected": 352.86,
+     "attempts": 993.0,
+     "luck": {
+      "value": 0.72,
+      "rank": 26,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 556.0,
+     "expected": 550.26,
+     "attempts": 704.0,
+     "luck": {
+      "value": -0.1,
+      "rank": 9,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "ATL": {
+   "games": 28,
+   "close_within": 5,
+   "margin": {
+    "value": 1.93,
+    "rank": 13,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 1.65,
+    "rank": 12,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.27,
+    "rank": 23,
+    "of": 30
+   },
+   "close": {
+    "wins": 5,
+    "losses": 1,
+    "value": 2.0,
+    "rank": 28,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 395.0,
+     "expected": 406.39,
+     "attempts": 1193.0,
+     "luck": {
+      "value": -0.61,
+      "rank": 1,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 457.0,
+     "expected": 456.56,
+     "attempts": 583.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 15,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 352.0,
+     "expected": 368.12,
+     "attempts": 1032.0,
+     "luck": {
+      "value": 0.86,
+      "rank": 27,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 506.0,
+     "expected": 506.74,
+     "attempts": 650.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 17,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "WSH": {
+   "games": 30,
+   "close_within": 5,
+   "margin": {
+    "value": -5.93,
+    "rank": 25,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -5.03,
     "rank": 25,
     "of": 30
    },
@@ -26673,11 +26911,11 @@
     {
      "key": "three",
      "kind": "rate",
-     "actual": 332.0,
-     "expected": 336.2,
-     "attempts": 961.0,
+     "actual": 342.0,
+     "expected": 345.97,
+     "attempts": 987.0,
      "luck": {
-      "value": -0.22,
+      "value": -0.2,
       "rank": 10,
       "of": 30
      }
@@ -26685,492 +26923,36 @@
     {
      "key": "free",
      "kind": "rate",
-     "actual": 567.0,
-     "expected": 566.2,
-     "attempts": 720.0,
+     "actual": 584.0,
+     "expected": 583.45,
+     "attempts": 744.0,
      "luck": {
       "value": 0.01,
-      "rank": 19,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 407.0,
-     "expected": 397.53,
-     "attempts": 1117.0,
-     "luck": {
-      "value": -0.49,
-      "rank": 9,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 497.0,
-     "expected": 484.85,
-     "attempts": 623.0,
-     "luck": {
-      "value": -0.21,
-      "rank": 6,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "NY": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": 2.45,
-    "rank": 11,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 1.33,
-    "rank": 14,
-    "of": 30
-   },
-   "luck": {
-    "value": 1.11,
-    "rank": 26,
-    "of": 30
-   },
-   "close": {
-    "wins": 4,
-    "losses": 6,
-    "value": -1.0,
-    "rank": 6,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 426.0,
-     "expected": 422.18,
-     "attempts": 1171.0,
-     "luck": {
-      "value": 0.2,
-      "rank": 21,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 464.0,
-     "expected": 463.2,
-     "attempts": 589.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 20,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 398.0,
-     "expected": 410.01,
-     "attempts": 1155.0,
-     "luck": {
-      "value": 0.62,
-      "rank": 25,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 509.0,
-     "expected": 525.31,
-     "attempts": 678.0,
-     "luck": {
-      "value": 0.28,
-      "rank": 29,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "ATL": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": 1.93,
-    "rank": 13,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 1.66,
-    "rank": 13,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.26,
-    "rank": 22,
-    "of": 30
-   },
-   "close": {
-    "wins": 5,
-    "losses": 1,
-    "value": 2.0,
-    "rank": 28,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 395.0,
-     "expected": 406.21,
-     "attempts": 1193.0,
-     "luck": {
-      "value": -0.6,
-      "rank": 1,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 457.0,
-     "expected": 456.53,
-     "attempts": 583.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 16,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 352.0,
-     "expected": 367.76,
-     "attempts": 1032.0,
-     "luck": {
-      "value": 0.84,
-      "rank": 26,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 506.0,
-     "expected": 506.66,
-     "attempts": 650.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 17,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "PHX": {
-   "games": 29,
-   "close_within": 5,
-   "margin": {
-    "value": -0.62,
-    "rank": 19,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -0.13,
-    "rank": 18,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.49,
-    "rank": 8,
-    "of": 30
-   },
-   "close": {
-    "wins": 3,
-    "losses": 2,
-    "value": 0.5,
-    "rank": 18,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 364.0,
-     "expected": 360.64,
-     "attempts": 1002.0,
-     "luck": {
-      "value": 0.17,
-      "rank": 19,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 509.0,
-     "expected": 508.91,
-     "attempts": 653.0,
-     "luck": {
-      "value": 0.0,
-      "rank": 13,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 387.0,
-     "expected": 369.79,
-     "attempts": 1040.0,
-     "luck": {
-      "value": -0.89,
-      "rank": 4,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 540.0,
-     "expected": 552.9,
-     "attempts": 712.0,
-     "luck": {
-      "value": 0.22,
-      "rank": 26,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "SAC": {
-   "games": 28,
-   "close_within": 5,
-   "margin": {
-    "value": -12.14,
-    "rank": 30,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": -11.92,
-    "rank": 30,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.23,
-    "rank": 13,
-    "of": 30
-   },
-   "close": {
-    "wins": 2,
-    "losses": 1,
-    "value": 0.5,
-    "rank": 18,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 326.0,
-     "expected": 332.67,
-     "attempts": 960.0,
-     "luck": {
-      "value": -0.36,
-      "rank": 7,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 470.0,
-     "expected": 471.43,
-     "attempts": 617.0,
-     "luck": {
-      "value": -0.03,
-      "rank": 7,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 371.0,
-     "expected": 373.81,
-     "attempts": 1050.0,
-     "luck": {
-      "value": 0.15,
       "rank": 18,
       "of": 30
      }
     },
     {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 607.0,
-     "expected": 607.31,
-     "attempts": 779.0,
-     "luck": {
-      "value": 0.01,
-      "rank": 16,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "DAL": {
-   "games": 27,
-   "close_within": 5,
-   "margin": {
-    "value": 2.07,
-    "rank": 12,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 1.85,
-    "rank": 12,
-    "of": 30
-   },
-   "luck": {
-    "value": 0.23,
-    "rank": 21,
-    "of": 30
-   },
-   "close": {
-    "wins": 5,
-    "losses": 2,
-    "value": 1.5,
-    "rank": 26,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 326.0,
-     "expected": 334.49,
-     "attempts": 972.0,
-     "luck": {
-      "value": -0.47,
-      "rank": 2,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 515.0,
-     "expected": 513.05,
-     "attempts": 643.0,
-     "luck": {
-      "value": 0.04,
-      "rank": 26,
-      "of": 30
-     }
-    },
-    {
      "key": "opp_three",
      "kind": "rate",
-     "actual": 368.0,
-     "expected": 376.84,
-     "attempts": 1055.0,
+     "actual": 418.0,
+     "expected": 409.29,
+     "attempts": 1150.0,
      "luck": {
-      "value": 0.49,
-      "rank": 23,
+      "value": -0.44,
+      "rank": 10,
       "of": 30
      }
     },
     {
      "key": "opp_free",
      "kind": "rate",
-     "actual": 463.0,
-     "expected": 472.28,
-     "attempts": 608.0,
+     "actual": 520.0,
+     "expected": 503.51,
+     "attempts": 647.0,
      "luck": {
-      "value": 0.17,
-      "rank": 25,
-      "of": 30
-     }
-    }
-   ]
-  },
-  "DEN": {
-   "games": 27,
-   "close_within": 5,
-   "margin": {
-    "value": 0.48,
-    "rank": 15,
-    "of": 30
-   },
-   "adjusted_margin": {
-    "value": 0.63,
-    "rank": 16,
-    "of": 30
-   },
-   "luck": {
-    "value": -0.15,
-    "rank": 15,
-    "of": 30
-   },
-   "close": {
-    "wins": 2,
-    "losses": 0,
-    "value": 1.0,
-    "rank": 22,
-    "of": 30
-   },
-   "parts": [
-    {
-     "key": "three",
-     "kind": "rate",
-     "actual": 301.0,
-     "expected": 303.83,
-     "attempts": 864.0,
-     "luck": {
-      "value": -0.16,
-      "rank": 11,
-      "of": 30
-     }
-    },
-    {
-     "key": "free",
-     "kind": "rate",
-     "actual": 566.0,
-     "expected": 562.34,
-     "attempts": 690.0,
-     "luck": {
-      "value": 0.07,
-      "rank": 29,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_three",
-     "kind": "rate",
-     "actual": 379.0,
-     "expected": 375.78,
-     "attempts": 1061.0,
-     "luck": {
-      "value": -0.18,
-      "rank": 13,
-      "of": 30
-     }
-    },
-    {
-     "key": "opp_free",
-     "kind": "rate",
-     "actual": 453.0,
-     "expected": 459.32,
-     "attempts": 589.0,
-     "luck": {
-      "value": 0.12,
-      "rank": 23,
+      "value": -0.27,
+      "rank": 5,
       "of": 30
      }
     }
@@ -27190,8 +26972,8 @@
     "of": 30
    },
    "luck": {
-    "value": 0.06,
-    "rank": 18,
+    "value": 0.07,
+    "rank": 17,
     "of": 30
    },
    "close": {
@@ -27206,10 +26988,10 @@
      "key": "three",
      "kind": "rate",
      "actual": 410.0,
-     "expected": 411.74,
+     "expected": 411.92,
      "attempts": 1166.0,
      "luck": {
-      "value": -0.09,
+      "value": -0.1,
       "rank": 12,
       "of": 30
      }
@@ -27218,7 +27000,7 @@
      "key": "free",
      "kind": "rate",
      "actual": 549.0,
-     "expected": 548.19,
+     "expected": 548.22,
      "attempts": 697.0,
      "luck": {
       "value": 0.01,
@@ -27230,11 +27012,11 @@
      "key": "opp_three",
      "kind": "rate",
      "actual": 361.0,
-     "expected": 363.64,
+     "expected": 363.88,
      "attempts": 1021.0,
      "luck": {
-      "value": 0.14,
-      "rank": 17,
+      "value": 0.15,
+      "rank": 18,
       "of": 30
      }
     },
@@ -27242,16 +27024,396 @@
      "key": "opp_free",
      "kind": "rate",
      "actual": 581.0,
-     "expected": 581.17,
+     "expected": 581.31,
      "attempts": 751.0,
      "luck": {
-      "value": 0.0,
+      "value": 0.01,
       "rank": 15,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "IND": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 0.1,
+    "rank": 17,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 0.37,
+    "rank": 17,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.26,
+    "rank": 11,
+    "of": 30
+   },
+   "close": {
+    "wins": 4,
+    "losses": 6,
+    "value": -1.0,
+    "rank": 6,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 360.0,
+     "expected": 361.25,
+     "attempts": 1020.0,
+     "luck": {
+      "value": -0.06,
+      "rank": 13,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 528.0,
+     "expected": 528.39,
+     "attempts": 682.0,
+     "luck": {
+      "value": -0.01,
+      "rank": 10,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 406.0,
+     "expected": 400.03,
+     "attempts": 1127.0,
+     "luck": {
+      "value": -0.31,
+      "rank": 11,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 507.0,
+     "expected": 513.71,
+     "attempts": 655.0,
+     "luck": {
+      "value": 0.12,
+      "rank": 22,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "DEN": {
+   "games": 27,
+   "close_within": 5,
+   "margin": {
+    "value": 0.48,
+    "rank": 15,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 0.61,
+    "rank": 16,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.13,
+    "rank": 15,
+    "of": 30
+   },
+   "close": {
+    "wins": 2,
+    "losses": 0,
+    "value": 1.0,
+    "rank": 22,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 301.0,
+     "expected": 303.99,
+     "attempts": 864.0,
+     "luck": {
+      "value": -0.17,
+      "rank": 11,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 566.0,
+     "expected": 562.37,
+     "attempts": 690.0,
+     "luck": {
+      "value": 0.07,
+      "rank": 29,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 379.0,
+     "expected": 376.26,
+     "attempts": 1061.0,
+     "luck": {
+      "value": -0.15,
+      "rank": 13,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 453.0,
+     "expected": 459.71,
+     "attempts": 589.0,
+     "luck": {
+      "value": 0.12,
+      "rank": 23,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "DAL": {
+   "games": 28,
+   "close_within": 5,
+   "margin": {
+    "value": 2.36,
+    "rank": 11,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 2.1,
+    "rank": 11,
+    "of": 30
+   },
+   "luck": {
+    "value": 0.25,
+    "rank": 22,
+    "of": 30
+   },
+   "close": {
+    "wins": 5,
+    "losses": 2,
+    "value": 1.5,
+    "rank": 26,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 344.0,
+     "expected": 351.0,
+     "attempts": 1013.0,
+     "luck": {
+      "value": -0.37,
+      "rank": 5,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 531.0,
+     "expected": 529.28,
+     "attempts": 665.0,
+     "luck": {
+      "value": 0.03,
+      "rank": 26,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 383.0,
+     "expected": 391.16,
+     "attempts": 1094.0,
+     "luck": {
+      "value": 0.44,
+      "rank": 22,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 476.0,
+     "expected": 484.98,
+     "attempts": 624.0,
+     "luck": {
+      "value": 0.16,
+      "rank": 25,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "HOU": {
+   "games": 29,
+   "close_within": 5,
+   "margin": {
+    "value": 8.59,
+    "rank": 3,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": 6.72,
+    "rank": 3,
+    "of": 30
+   },
+   "luck": {
+    "value": 1.87,
+    "rank": 30,
+    "of": 30
+   },
+   "close": {
+    "wins": 3,
+    "losses": 3,
+    "value": 0.0,
+    "rank": 13,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 361.0,
+     "expected": 355.2,
+     "attempts": 977.0,
+     "luck": {
+      "value": 0.3,
+      "rank": 25,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 580.0,
+     "expected": 579.46,
+     "attempts": 739.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 19,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 358.0,
+     "expected": 388.91,
+     "attempts": 1096.0,
+     "luck": {
+      "value": 1.6,
+      "rank": 30,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 492.0,
+     "expected": 489.66,
+     "attempts": 627.0,
+     "luck": {
+      "value": -0.04,
+      "rank": 12,
+      "of": 30
+     }
+    }
+   ]
+  },
+  "SAC": {
+   "games": 28,
+   "close_within": 5,
+   "margin": {
+    "value": -12.14,
+    "rank": 30,
+    "of": 30
+   },
+   "adjusted_margin": {
+    "value": -11.93,
+    "rank": 30,
+    "of": 30
+   },
+   "luck": {
+    "value": -0.21,
+    "rank": 13,
+    "of": 30
+   },
+   "close": {
+    "wins": 2,
+    "losses": 1,
+    "value": 0.5,
+    "rank": 18,
+    "of": 30
+   },
+   "parts": [
+    {
+     "key": "three",
+     "kind": "rate",
+     "actual": 326.0,
+     "expected": 332.84,
+     "attempts": 960.0,
+     "luck": {
+      "value": -0.37,
+      "rank": 7,
+      "of": 30
+     }
+    },
+    {
+     "key": "free",
+     "kind": "rate",
+     "actual": 470.0,
+     "expected": 471.46,
+     "attempts": 617.0,
+     "luck": {
+      "value": -0.03,
+      "rank": 7,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_three",
+     "kind": "rate",
+     "actual": 371.0,
+     "expected": 374.19,
+     "attempts": 1050.0,
+     "luck": {
+      "value": 0.17,
+      "rank": 19,
+      "of": 30
+     }
+    },
+    {
+     "key": "opp_free",
+     "kind": "rate",
+     "actual": 607.0,
+     "expected": 607.39,
+     "attempts": 779.0,
+     "luck": {
+      "value": 0.01,
+      "rank": 16,
       "of": 30
      }
     }
    ]
   }
  },
- "generated_at_utc": "2026-12-22T06:34:30+00:00"
+ "generated_at_utc": "2026-12-23T07:41:28+00:00"
 }
