@@ -63,11 +63,14 @@ function board(list) {
 board(games).then(host => {
   const ids = [...host.innerHTML.matchAll(/matchup\.html\?game=([^&"]+)/g)].map(m => decodeURIComponent(m[1]));
   const ended = list => list.every(g => !ids.includes(String(g.id)));
-  return board(games.slice(0, 1)).then(empty => ({
+  // Two empties that must not read alike: a slate whose only game is over, and
+  // a slate with no game on it at all (CBB goes dark from Christmas Eve).
+  return board(games.slice(0, 1)).then(empty => board([]).then(none => ({
     shown: [...new Set(ids)], ended: ended([games[0]]), kept: [games[1].id, games[2].id].map(String),
     count: (host.innerHTML.match(/(\d+) games<\/span>/) || [])[1],
-    emptyState: empty.attrs['data-state'], emptyText: empty.innerHTML
-  }));
+    emptyState: empty.attrs['data-state'], emptyText: empty.innerHTML,
+    noneState: none.attrs['data-state'], noneText: none.innerHTML
+  })));
 }).then(out => {
   // A day-by-day desk whose games are all over opens on the next day, once.
   const asked = [];
@@ -102,6 +105,16 @@ class EndedGamesLeaveTheBoardTests(unittest.TestCase):
         self.assertEqual(out["emptyState"], "empty")
         self.assertIn("Every game on this slate has finished", out["emptyText"])
         self.assertIn('data-empty="ended"', out["emptyText"])
+
+    def test_a_slate_with_no_game_on_it_says_none_is_scheduled(self):
+        """Not "adjust the filters": nobody scheduled a game. The deploy gate
+        waits for a card or a declared empty state, and an undeclared one froze
+        every desk's data for 17 hours on 2026-12-24."""
+        out = self.run_harness()
+        self.assertEqual(out["noneState"], "empty")
+        self.assertIn("No CFB games scheduled", out["noneText"])
+        self.assertIn('data-empty="none"', out["noneText"])
+        self.assertNotIn("Adjust the date, filters, or search.", out["noneText"])
 
 
 if __name__ == "__main__":

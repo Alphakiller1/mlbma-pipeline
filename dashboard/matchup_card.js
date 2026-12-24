@@ -1521,16 +1521,28 @@
     var controlHost = document.querySelector('[data-desk-toolbar-host]');
     var allEnded = !shown.length && !desk.results && !showsEnded(desk) && (desk.games || []).length > 0 &&
       (desk.games || []).every(function (game) { return gameEnded(desk.sport, game, Date.now()); });
+    // A published slate carrying no game at all is not a filtered-out board.
+    // College basketball goes dark from Christmas Eve and every league has off
+    // days, so "adjust the filters" sent the reader after a game nobody had
+    // scheduled. It also left the empty state undeclared, and the deploy gate
+    // waits for a card or a declared empty state: on 2026-12-24 it saw neither,
+    // timed out, and froze every desk's data for 17 hours. A failed fetch never
+    // reaches here - loadGames rejects and mount paints .ca-error-state.
+    var noneScheduled = !shown.length && !desk.results && !showsEnded(desk) && !allEnded &&
+      !(desk.games || []).length;
     var searching = String(desk.query || '').trim();
-    var empty = searching && !desk.completedLoading && !allEnded
+    var empty = searching && !desk.completedLoading && !allEnded && !noneScheduled
       ? ['No matching ' + desk.sport.toUpperCase() + ' games', 'Try a different search or clear the field.']
       : desk.results ? (desk.completedLoading ? ['Loading completed games', ''] :
       ['No completed games', 'Final scores will appear here when games finish.'])
       : allEnded ? ['Every game on this slate has finished', DATE_DESKS[desk.sport]
         ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
+      : noneScheduled ? ['No ' + desk.sport.toUpperCase() + ' games scheduled', DATE_DESKS[desk.sport]
+        ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
       : ['No matching games', 'Adjust the date, filters, or search.'];
+    var emptyKind = allEnded ? 'ended' : noneScheduled ? 'none' : '';
     var body = renderGroups(desk.sport, shown) +
-      (!shown.length ? '<div class="ca-empty-state"' + (allEnded ? ' data-empty="ended"' : '') + '><h2>' + empty[0] +
+      (!shown.length ? '<div class="ca-empty-state"' + (emptyKind ? ' data-empty="' + emptyKind + '"' : '') + '><h2>' + empty[0] +
         '</h2>' + (empty[1] ? '<p>' + empty[1] + '</p>' : '') +
         (allEnded && COMPLETED_DESKS[desk.sport] && !desk.embedded
           ? '<button type="button" class="ca-desk-chip" data-slate-view="completed">View completed games</button>' : '') + '</div>' : '');
