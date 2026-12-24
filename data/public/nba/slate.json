@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-23",
- "generated_at_utc": "2026-12-23T11:30:38+00:00",
+ "generated_at_utc": "2026-12-23T19:01:37+00:00",
  "data_through_utc": "2026-12-23T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910172",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/23 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "11:18 - 1st",
    "kickoff_utc": "2026-12-24T00:00Z",
    "away": "DET",
    "home": "ATL",
@@ -136,8 +136,8 @@
    "home_record": "17-11",
    "away_split_record": "10-5",
    "home_split_record": "7-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 0,
+   "home_score": 4,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "NBA League Pass",
@@ -4440,6 +4440,11 @@
      "player_id": "2990962",
      "player_name": "Taurean Prince",
      "value": 0.23
+    },
+    {
+     "player_id": "5107818",
+     "player_name": "Isaac Jones",
+     "value": 0.11
     }
    ],
    "away_injuries": [
@@ -4447,8 +4452,8 @@
      "player_id": "4432166",
      "player_name": "Cade Cunningham",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Knee Tendinopathy",
      "detail": "Right Knee",
      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
      "date": "2026-12-10T20:24Z",
@@ -4461,12 +4466,12 @@
      "player_id": "4433621",
      "player_name": "Jalen Duren",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Injury Management",
      "detail": "Right Hamstring",
-     "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
-     "date": "2026-12-21T23:09Z",
-     "return_date": "2026-12-23",
+     "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
+     "date": "2026-12-23T18:36Z",
+     "return_date": "2026-12-26",
      "value": 1.12,
      "value_recent": 0.0,
      "missed": 3
@@ -4475,8 +4480,8 @@
      "player_id": "2990962",
      "player_name": "Taurean Prince",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Knee Arthroscopy",
      "detail": "Right Knee Surgery",
      "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
      "date": "2026-11-24T18:33Z",
@@ -4484,6 +4489,32 @@
      "value": 0.23,
      "value_recent": 0.0,
      "missed": 17
+    },
+    {
+     "player_id": "5107818",
+     "player_name": "Isaac Jones",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.11,
+     "value_recent": 0.0,
+     "missed": 4
+    },
+    {
+     "player_id": "5037878",
+     "player_name": "Ugonna Onyenso",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": null
     }
    ],
    "home_form": {
@@ -9074,8 +9105,8 @@
    "id": "401910173",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/23 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "11:55 - 1st",
    "kickoff_utc": "2026-12-24T00:00Z",
    "away": "CHA",
    "home": "ORL",
@@ -9089,8 +9120,8 @@
    "home_record": "15-13",
    "away_split_record": "2-9",
    "home_split_record": "3-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 0,
+   "home_score": 0,
    "venue": "Kia Center",
    "venue_city": "Orlando, FL",
    "broadcast": "NBA League Pass",
@@ -17457,6 +17488,11 @@
      "player_id": "3133635",
      "player_name": "Jevon Carter",
      "value": 0.49
+    },
+    {
+     "player_id": "5239561",
+     "player_name": "Jase Richardson",
+     "value": 0.26
     }
    ],
    "home_injuries": [
@@ -17481,8 +17517,8 @@
      "source": "official",
      "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle Sprain",
-     "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
-     "date": "2026-12-21T16:18Z",
+     "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
+     "date": "2026-12-23T16:18Z",
      "return_date": "2026-12-29",
      "value": 2.61,
      "value_recent": 2.63,
@@ -17529,6 +17565,20 @@
      "value": 0.6,
      "value_recent": 0.0,
      "missed": null
+    },
+    {
+     "player_id": "5239561",
+     "player_name": "Jase Richardson",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Concussion",
+     "detail": "Concussion",
+     "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+     "date": "2026-12-23T17:24Z",
+     "return_date": "2026-12-26",
+     "value": 0.26,
+     "value_recent": 0.21,
+     "missed": 0
     },
     {
      "player_id": "5107251",
@@ -17720,8 +17770,8 @@
    "id": "401910174",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/23 - 7:00 PM EST",
+   "game_state": "live",
+   "status_detail": "11:21 - 1st",
    "kickoff_utc": "2026-12-24T00:00Z",
    "away": "CLE",
    "home": "WSH",
@@ -17735,8 +17785,8 @@
    "home_record": "11-19",
    "away_split_record": "4-9",
    "home_split_record": "6-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 2,
+   "home_score": 0,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / MNMT",
@@ -21960,6 +22010,11 @@
      "value": 0.49
     },
     {
+     "player_id": "4702134",
+     "player_name": "Norchad Omier",
+     "value": 0.48
+    },
+    {
      "player_id": "4702099",
      "player_name": "Zack Austin",
      "value": 0.18
@@ -21986,6 +22041,34 @@
      "missed": null
     },
     {
+     "player_id": "4683747",
+     "player_name": "Jaylon Tyson",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Ankle Injury Management",
+     "detail": "Right Ankle",
+     "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+     "date": "2026-12-23T17:26Z",
+     "return_date": "2026-12-31",
+     "value": 0.75,
+     "value_recent": 0.68,
+     "missed": 3
+    },
+    {
+     "player_id": "4702134",
+     "player_name": "Norchad Omier",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.48,
+     "value_recent": 0.37,
+     "missed": 0
+    },
+    {
      "player_id": "4702099",
      "player_name": "Zack Austin",
      "status": "Out",
@@ -21998,20 +22081,6 @@
      "value": 0.18,
      "value_recent": 0.18,
      "missed": 5
-    },
-    {
-     "player_id": "4997530",
-     "player_name": "Khalifa Diop",
-     "status": "Out",
-     "source": "official",
-     "reason": "G League - On Assignment",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.06,
-     "value_recent": 0.0,
-     "missed": 7
     },
     {
      "player_id": "5106261",
@@ -22040,20 +22109,6 @@
      "value": 1.11,
      "value_recent": 1.12,
      "missed": 1
-    },
-    {
-     "player_id": "4683747",
-     "player_name": "Jaylon Tyson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Ankle Injury Management",
-     "detail": "Left Ankle",
-     "comment": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards.",
-     "date": "2026-12-22T22:04Z",
-     "return_date": "2026-12-23",
-     "value": 0.75,
-     "value_recent": 0.68,
-     "missed": 3
     }
    ],
    "home_form": {
@@ -24825,7 +24880,7 @@
       "player_name": "Anthony Davis",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 34.6,
       "ppg": 24.3,
       "height_in": 82.0,
@@ -26284,8 +26339,8 @@
      "player_id": "4606840",
      "player_name": "Jamir Watkins",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left ACL Repair / Surgery",
      "detail": "Left Knee Surgery",
      "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
      "date": "2026-07-30T20:11Z",
@@ -26298,8 +26353,8 @@
      "player_id": "4997537",
      "player_name": "Tristan Vukcevic",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Hip Impingement",
      "detail": "Left Hip Pinched Nerve",
      "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
      "date": "2026-12-02T20:48Z",
@@ -26312,8 +26367,8 @@
      "player_id": "4432907",
      "player_name": "Justin Champagnie",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Foot Surgery",
      "detail": "Right Foot Not Specified",
      "comment": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
      "date": "2026-10-28T18:38Z",
@@ -26321,6 +26376,20 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 26
+    },
+    {
+     "player_id": "6583",
+     "player_name": "Anthony Davis",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Mid back Soreness",
+     "detail": "Back Soreness",
+     "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
+     "date": "2026-12-23T17:34Z",
+     "return_date": "2026-12-23",
+     "value": 3.05,
+     "value_recent": 2.95,
+     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -30059,7 +30128,7 @@
       "player_name": "Ja Morant",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 29.8,
       "ppg": 18.2,
       "height_in": 74.0,
@@ -30645,6 +30714,20 @@
      "missed": 11
     },
     {
+     "player_id": "4279888",
+     "player_name": "Ja Morant",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Nasal Fracture",
+     "detail": "Nose Bruise",
+     "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
+     "date": "2026-12-23T18:19Z",
+     "return_date": "2026-12-26",
+     "value": 1.59,
+     "value_recent": 1.59,
+     "missed": 0
+    },
+    {
      "player_id": "4706557",
      "player_name": "Chris Youngblood",
      "status": "Out",
@@ -30671,20 +30754,6 @@
      "value": 0.34,
      "value_recent": 0.0,
      "missed": 22
-    },
-    {
-     "player_id": "4279888",
-     "player_name": "Ja Morant",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Nasal Fracture",
-     "detail": "Nose Bruise",
-     "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
-     "date": "2026-12-22T22:09Z",
-     "return_date": "2026-12-23",
-     "value": 1.59,
-     "value_recent": 1.59,
-     "missed": 0
     },
     {
      "player_id": "4066211",
@@ -35021,6 +35090,20 @@
    ],
    "home_injuries": [
     {
+     "player_id": "4702745",
+     "player_name": "Amari Williams",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Wisdom Teeth Extraction",
+     "detail": "Teeth Surgery",
+     "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+     "date": "2026-12-23T16:32Z",
+     "return_date": "2026-12-25",
+     "value": 0.09,
+     "value_recent": 0.0,
+     "missed": 4
+    },
+    {
      "player_id": "4433188",
      "player_name": "Devin Carter",
      "status": "Questionable",
@@ -35047,20 +35130,6 @@
      "value": 0.13,
      "value_recent": 0.0,
      "missed": 3
-    },
-    {
-     "player_id": "4702745",
-     "player_name": "Amari Williams",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.09,
-     "value_recent": 0.0,
-     "missed": 4
     },
     {
      "player_id": "4397424",
@@ -42128,7 +42197,7 @@
       "player_name": "Day'Ron Sharpe",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png",
-      "status": "Day-To-Day",
+      "status": null,
       "mpg": 25.8,
       "ppg": 9.1,
       "height_in": 82.0,
@@ -43829,20 +43898,6 @@
      "value": 1.21,
      "value_recent": 0.0,
      "missed": 14
-    },
-    {
-     "player_id": "4432194",
-     "player_name": "Day'Ron Sharpe",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Hip Impingement",
-     "detail": "Right Hip",
-     "comment": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-     "date": "2026-12-22T22:18Z",
-     "return_date": "2026-12-23",
-     "value": 1.54,
-     "value_recent": 1.45,
-     "missed": 1
     }
    ],
    "away_x_factor": {
@@ -47788,7 +47843,7 @@
       "player_name": "Patrick Williams",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 20.1,
       "ppg": 6.6,
       "height_in": 79.0,
@@ -48297,6 +48352,20 @@
    ],
    "away_injuries": [
     {
+     "player_id": "5095151",
+     "player_name": "Caleb Wilson",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Metacarpal Fracture",
+     "detail": "Right Hand",
+     "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
+     "date": "2026-12-23T16:27Z",
+     "return_date": "2026-12-26",
+     "value": 1.59,
+     "value_recent": 0.0,
+     "missed": 19
+    },
+    {
      "player_id": "4397189",
      "player_name": "Jalen Smith",
      "status": "Out",
@@ -48311,31 +48380,31 @@
      "missed": 2
     },
     {
-     "player_id": "5095151",
-     "player_name": "Caleb Wilson",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Right Metacarpal Fracture",
-     "detail": "Right Hand",
-     "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
-     "date": "2026-12-22T19:54Z",
-     "return_date": "2026-12-23",
-     "value": 1.59,
-     "value_recent": 0.0,
-     "missed": 19
-    },
-    {
      "player_id": "5242496",
      "player_name": "Noa Essengue",
-     "status": "Questionable",
+     "status": "Doubtful",
      "source": "official",
      "reason": "Injury/Illness - Left Hip Contusion",
-     "detail": "Hip",
-     "comment": "Essengue (hip) is questionable for Wednesday's game against Miami.",
-     "date": "2026-12-22T20:08Z",
+     "detail": "Left Hip Bruise",
+     "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
+     "date": "2026-12-23T16:24Z",
      "return_date": "2026-12-23",
      "value": 0.61,
      "value_recent": 0.63,
+     "missed": 0
+    },
+    {
+     "player_id": "4431687",
+     "player_name": "Patrick Williams",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+     "detail": "Right Hamstring Soreness",
+     "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
+     "date": "2026-12-23T16:27Z",
+     "return_date": "2026-12-23",
+     "value": 0.74,
+     "value_recent": 0.74,
      "missed": 0
     }
    ],
@@ -52639,13 +52708,13 @@
      "value": 0.42
     },
     {
-     "player_id": "4431772",
-     "player_name": "Myron Gardner",
+     "player_id": "2528210",
+     "player_name": "Tim Hardaway Jr.",
      "value": 0.38
     },
     {
-     "player_id": "2528210",
-     "player_name": "Tim Hardaway Jr.",
+     "player_id": "4431772",
+     "player_name": "Myron Gardner",
      "value": 0.38
     },
     {
@@ -52669,50 +52738,7 @@
      "value": 0.05
     }
    ],
-   "home_injuries": [
-    {
-     "player_id": "4431786",
-     "player_name": "Keshad Johnson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.1,
-     "value_recent": 0.0,
-     "missed": 6
-    },
-    {
-     "player_id": "4700818",
-     "player_name": "Vladislav Goldin",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.08,
-     "value_recent": 0.0,
-     "missed": null
-    },
-    {
-     "player_id": "4837356",
-     "player_name": "Tre Donaldson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.05,
-     "value_recent": 0.0,
-     "missed": 2
-    }
-   ],
+   "home_injuries": [],
    "away_x_factor": {
     "schema": "nba-x-factor/1",
     "score": 0.56,
@@ -57186,13 +57212,13 @@
      "value": 0.75
     },
     {
-     "player_id": "4432811",
-     "player_name": "Josh Green",
+     "player_id": "4432174",
+     "player_name": "Cam Thomas",
      "value": 0.7
     },
     {
-     "player_id": "4432174",
-     "player_name": "Cam Thomas",
+     "player_id": "4432811",
+     "player_name": "Josh Green",
      "value": 0.7
     },
     {
@@ -61464,13 +61490,13 @@
      "value": 0.46
     },
     {
-     "player_id": "4277869",
-     "player_name": "Jose Alvarado",
+     "player_id": "4433225",
+     "player_name": "Tyler Kolek",
      "value": 0.44
     },
     {
-     "player_id": "4433225",
-     "player_name": "Tyler Kolek",
+     "player_id": "4277869",
+     "player_name": "Jose Alvarado",
      "value": 0.44
     },
     {
@@ -70359,7 +70385,7 @@
      "player_name": "Ariel Hukporti",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+     "reason": "Injury/Illness - Right Achilles Tendon",
      "detail": "Right Achilles Surgery",
      "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
      "date": "2026-10-06T19:17Z",
@@ -70371,12 +70397,12 @@
     {
      "player_id": "5099752",
      "player_name": "Rayan Rupert",
-     "status": "Doubtful",
+     "status": "Probable",
      "source": "official",
      "reason": "Personal Reasons",
      "detail": "Personal",
-     "comment": "Rupert (personal) is doubtful to play Wednesday against the Rockets.",
-     "date": "2026-12-22T22:07Z",
+     "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
+     "date": "2026-12-23T17:06Z",
      "return_date": "2026-12-23",
      "value": 0.34,
      "value_recent": 0.0,
@@ -73893,7 +73919,7 @@
       "player_name": "Jakob Poeltl",
       "position": "C",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 25.9,
       "ppg": 10.6,
       "height_in": 84.0,
@@ -74834,6 +74860,11 @@
      "player_id": "4431684",
      "player_name": "Trayce Jackson-Davis",
      "value": 0.37
+    },
+    {
+     "player_id": "4432737",
+     "player_name": "Jaden Bradley",
+     "value": 0.18
     }
    ],
    "away_injuries": [
@@ -74841,8 +74872,8 @@
      "player_id": "4433134",
      "player_name": "Scottie Barnes",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Knee Strain",
      "detail": "Right Knee",
      "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
      "date": "2026-12-20T19:05Z",
@@ -74855,8 +74886,8 @@
      "player_id": "6450",
      "player_name": "Kawhi Leonard",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Knee Surgery",
      "detail": "Left Knee Surgery",
      "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
      "date": "2026-12-17T19:26Z",
@@ -74866,25 +74897,11 @@
      "missed": 27
     },
     {
-     "player_id": "3134908",
-     "player_name": "Jakob Poeltl",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Oblique Strain",
-     "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-     "date": "2026-12-22T22:42Z",
-     "return_date": "2026-12-23",
-     "value": 1.47,
-     "value_recent": 1.42,
-     "missed": 2
-    },
-    {
      "player_id": "4431684",
      "player_name": "Trayce Jackson-Davis",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle Sprain",
      "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
      "date": "2026-12-21T21:33Z",
@@ -74892,6 +74909,48 @@
      "value": 0.37,
      "value_recent": 0.0,
      "missed": 8
+    },
+    {
+     "player_id": "4432737",
+     "player_name": "Jaden Bradley",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.18,
+     "value_recent": 0.0,
+     "missed": 4
+    },
+    {
+     "player_id": "3134908",
+     "player_name": "Jakob Poeltl",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Oblique Strain",
+     "detail": "Right Oblique Strain",
+     "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+     "date": "2026-12-23T15:00Z",
+     "return_date": "2026-12-23",
+     "value": 1.47,
+     "value_recent": 1.42,
+     "missed": 2
+    },
+    {
+     "player_id": "4431893",
+     "player_name": "Jamison Battle",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left Ankle Sprain",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 1.03,
+     "value_recent": 1.12,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -79215,20 +79274,6 @@
      "value": null
     },
     {
-     "player_id": "5112087",
-     "player_name": "Jaylen Wells",
-     "status": "Doubtful",
-     "source": "official",
-     "reason": "Injury/Illness - Neck Soreness",
-     "detail": "Neck Soreness",
-     "comment": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
-     "date": "2026-12-22T23:11Z",
-     "return_date": "2026-12-23",
-     "value": 0.8,
-     "value_recent": 0.8,
-     "missed": 0
-    },
-    {
      "player_id": "4903027",
      "player_name": "Cedric Coward",
      "status": "Questionable",
@@ -79240,6 +79285,20 @@
      "return_date": "2026-12-23",
      "value": 1.87,
      "value_recent": 1.87,
+     "missed": 0
+    },
+    {
+     "player_id": "5112087",
+     "player_name": "Jaylen Wells",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Neck Soreness",
+     "detail": "Neck Soreness",
+     "comment": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
+     "date": "2026-12-22T23:11Z",
+     "return_date": "2026-12-23",
+     "value": 0.8,
+     "value_recent": 0.8,
      "missed": 0
     },
     {
@@ -82999,7 +83058,7 @@
       "player_name": "Terrence Shannon Jr.",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 24.7,
       "ppg": 13.7,
       "height_in": 78.0,
@@ -83761,6 +83820,20 @@
      "missed": null
     },
     {
+     "player_id": "4432847",
+     "player_name": "Terrence Shannon Jr.",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Wrist Contusion",
+     "detail": "Left Wrist Bruise",
+     "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+     "date": "2026-12-23T17:14Z",
+     "return_date": "2026-12-25",
+     "value": 1.29,
+     "value_recent": 1.4,
+     "missed": 0
+    },
+    {
      "player_id": "5279133",
      "player_name": "Joan Beringer",
      "status": "Out",
@@ -83775,20 +83848,6 @@
      "missed": 3
     },
     {
-     "player_id": "5061585",
-     "player_name": "Isaiah Evans",
-     "status": "Out",
-     "source": "official",
-     "reason": "G League - On Assignment",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.1,
-     "value_recent": 0.0,
-     "missed": 4
-    },
-    {
      "player_id": "4592492",
      "player_name": "Bones Hyland",
      "status": "Questionable",
@@ -83801,20 +83860,6 @@
      "value": 1.5,
      "value_recent": 1.65,
      "missed": 1
-    },
-    {
-     "player_id": "4432847",
-     "player_name": "Terrence Shannon Jr.",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Wrist Contusion",
-     "detail": "Left Wrist Bruise",
-     "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
-     "date": "2026-12-22T23:06Z",
-     "return_date": "2026-12-23",
-     "value": 1.29,
-     "value_recent": 1.4,
-     "missed": 0
     }
    ],
    "home_form": {
@@ -88087,6 +88132,20 @@
    ],
    "home_injuries": [
     {
+     "player_id": "4395725",
+     "player_name": "Tyler Herro",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Lumbar Spine Spasm",
+     "detail": "Back Spasms",
+     "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
+     "date": "2026-12-22T22:55Z",
+     "return_date": "2026-12-23",
+     "value": 1.69,
+     "value_recent": 1.36,
+     "missed": 3
+    },
+    {
      "player_id": "4432848",
      "player_name": "Jaime Jaquez Jr.",
      "status": "Out",
@@ -88126,20 +88185,6 @@
      "return_date": "2026-12-27",
      "value": 0.37,
      "value_recent": 0.47,
-     "missed": 3
-    },
-    {
-     "player_id": "4395725",
-     "player_name": "Tyler Herro",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Lumbar Spine Spasm",
-     "detail": "Back Spasms",
-     "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
-     "date": "2026-12-22T22:55Z",
-     "return_date": "2026-12-23",
-     "value": 1.69,
-     "value_recent": 1.36,
      "missed": 3
     },
     {
@@ -92674,20 +92719,6 @@
      "missed": 26
     },
     {
-     "player_id": "4432823",
-     "player_name": "Jaylin Williams",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Back Spasms",
-     "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
-     "date": "2026-12-22T23:17Z",
-     "return_date": "2026-12-23",
-     "value": 0.57,
-     "value_recent": 0.59,
-     "missed": 2
-    },
-    {
      "player_id": "5061603",
      "player_name": "Thomas Sorber",
      "status": "Out",
@@ -92698,6 +92729,20 @@
      "date": "2026-11-18T00:01Z",
      "return_date": "2027-01-31",
      "value": null
+    },
+    {
+     "player_id": "4432823",
+     "player_name": "Jaylin Williams",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Back Spasms",
+     "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
+     "date": "2026-12-23T15:01Z",
+     "return_date": "2026-12-23",
+     "value": 0.57,
+     "value_recent": 0.59,
+     "missed": 2
     }
    ],
    "home_form": {
@@ -95275,7 +95320,7 @@
       "player_name": "Zion Williamson",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-      "status": null,
+      "status": "Out",
       "mpg": 33.7,
       "ppg": 22.5,
       "height_in": 78.0,
@@ -96963,6 +97008,20 @@
    ],
    "home_injuries": [
     {
+     "player_id": "4395628",
+     "player_name": "Zion Williamson",
+     "status": "Out",
+     "source": "official",
+     "reason": "Personal Reasons",
+     "detail": "Personal",
+     "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+     "date": "2026-12-23T17:51Z",
+     "return_date": "2026-12-26",
+     "value": 2.39,
+     "value_recent": 2.39,
+     "missed": 0
+    },
+    {
      "player_id": "4703115",
      "player_name": "Jaron Pierre Jr.",
      "status": "Out",
@@ -96987,6 +97046,20 @@
      "date": "2026-12-19T22:31Z",
      "return_date": "2026-12-26",
      "value": 0.44,
+     "value_recent": 0.0,
+     "missed": 9
+    },
+    {
+     "player_id": "4997538",
+     "player_name": "Karlo Matkovic",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Achilles Tendinitis",
+     "detail": "Left Achilles Soreness",
+     "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+     "date": "2026-12-23T17:46Z",
+     "return_date": "2026-12-26",
+     "value": 0.43,
      "value_recent": 0.0,
      "missed": 9
     },
@@ -97031,20 +97104,6 @@
      "value": 0.15,
      "value_recent": 0.0,
      "missed": 16
-    },
-    {
-     "player_id": "4997538",
-     "player_name": "Karlo Matkovic",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Achilles Tendinitis",
-     "detail": "Left Achilles Soreness",
-     "comment": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder.",
-     "date": "2026-12-22T22:34Z",
-     "return_date": "2026-12-23",
-     "value": 0.43,
-     "value_recent": 0.0,
-     "missed": 9
     }
    ],
    "away_x_factor": {
@@ -104158,7 +104217,7 @@
       "player_name": "Miles Bridges",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 29.8,
       "ppg": 15.3,
       "height_in": 79.0,
@@ -105857,7 +105916,7 @@
      "player_name": "Dillon Brooks",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Knee Tendon Strain",
+     "reason": "Injury/Illness - Left Knee Tendon",
      "detail": "Left Knee Strain",
      "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
      "date": "2026-12-23T00:20Z",
@@ -105886,10 +105945,10 @@
      "status": "Questionable",
      "source": "official",
      "reason": "Injury/Illness - Left Foot/Ankle Sprain",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
+     "detail": "Foot",
+     "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
+     "date": "2026-12-23T17:16Z",
+     "return_date": "2026-12-23",
      "value": 1.79,
      "value_recent": 1.79,
      "missed": 0
@@ -123154,7 +123213,7 @@
      "player_name": "Domantas Sabonis",
      "status": "Questionable",
      "source": "official",
-     "reason": "Injury/Illness - Left Left Thigh Soreness",
+     "reason": "Injury/Illness - Left Thigh Soreness",
      "detail": "Left Thigh Soreness",
      "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
      "date": "2026-12-23T01:21Z",
@@ -127323,7 +127382,7 @@
       "player_name": "Stephen Curry",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 28.2,
       "ppg": 28.9,
       "height_in": 74.0,
@@ -127703,20 +127762,6 @@
    ],
    "away_injuries": [
     {
-     "player_id": "3975",
-     "player_name": "Stephen Curry",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Elbow",
-     "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-     "date": "2026-12-22T20:21Z",
-     "return_date": "2026-12-23",
-     "value": 2.72,
-     "value_recent": 3.11,
-     "missed": 1
-    },
-    {
      "player_id": "6430",
      "player_name": "Jimmy Butler III",
      "status": "Out",
@@ -127787,14 +127832,28 @@
      "missed": 3
     },
     {
+     "player_id": "3975",
+     "player_name": "Stephen Curry",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Right Elbow",
+     "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+     "date": "2026-12-23T15:01Z",
+     "return_date": "2026-12-23",
+     "value": 2.72,
+     "value_recent": 3.11,
+     "missed": 1
+    },
+    {
      "player_id": "3213",
      "player_name": "Al Horford",
-     "status": "Out",
+     "status": "Day-To-Day",
      "source": "espn",
      "reason": null,
      "detail": "Back",
      "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
-     "date": "2026-12-22T20:24Z",
+     "date": "2026-12-23T15:01Z",
      "return_date": "2026-12-23",
      "value": 0.61,
      "value_recent": 0.58,
@@ -131940,13 +131999,13 @@
      "value": 0.63
     },
     {
-     "player_id": "5075626",
-     "player_name": "Baba Miller",
+     "player_id": "4702352",
+     "player_name": "Kobe Sanders",
      "value": 0.59
     },
     {
-     "player_id": "4702352",
-     "player_name": "Kobe Sanders",
+     "player_id": "5075626",
+     "player_name": "Baba Miller",
      "value": 0.59
     },
     {
@@ -132192,7 +132251,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -132325,5 +132384,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-23T18:56:39+00:00"
+ "published_at_utc": "2026-12-24T00:11:50+00:00"
 }
