@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-25",
- "generated_at_utc": "2026-12-24T09:25:48+00:00",
+ "generated_at_utc": "2026-12-24T17:17:48+00:00",
  "data_through_utc": "2026-12-24T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -8617,13 +8617,13 @@
      "value": 0.43
     },
     {
-     "player_id": "6585",
-     "player_name": "Andre Drummond",
+     "player_id": "4433225",
+     "player_name": "Tyler Kolek",
      "value": 0.42
     },
     {
-     "player_id": "4433225",
-     "player_name": "Tyler Kolek",
+     "player_id": "6585",
+     "player_name": "Andre Drummond",
      "value": 0.42
     },
     {
@@ -35099,20 +35099,6 @@
      "missed": 27
     },
     {
-     "player_id": "3934673",
-     "player_name": "Donte DiVincenzo",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Achilles Surgery",
-     "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-     "date": "2026-12-20T18:24Z",
-     "return_date": "2027-01-03",
-     "value": 1.75,
-     "value_recent": 0.0,
-     "missed": null
-    },
-    {
      "player_id": "4432847",
      "player_name": "Terrence Shannon Jr.",
      "status": "Out",
@@ -43917,13 +43903,13 @@
      "value": 0.78
     },
     {
-     "player_id": "4897262",
-     "player_name": "Will Richard",
+     "player_id": "2990969",
+     "player_name": "Georges Niang",
      "value": 0.56
     },
     {
-     "player_id": "2990969",
-     "player_name": "Georges Niang",
+     "player_id": "4897262",
+     "player_name": "Will Richard",
      "value": 0.56
     }
    ],
@@ -44159,7 +44145,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_15AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_12_15PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -44292,5 +44278,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-24T17:11:58+00:00"
+ "published_at_utc": "2026-12-24T22:45:42+00:00"
 }
