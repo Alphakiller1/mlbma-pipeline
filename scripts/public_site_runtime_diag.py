@@ -117,7 +117,12 @@ REGRESSION_AUDIT = r"""(id) => {
 }"""
 
 
-ENDED_STATE = '.ca-empty-state[data-empty="ended"]'
+# An empty board must declare which kind of empty it is. Waiting only for a card
+# or the ended state crashed this gate on 2026-12-24: college basketball goes
+# dark from Christmas Eve, the CBB slate carried no game at all, and the 45 s
+# timeout failed the whole job - so NFL, CFB, NBA and CBB data all sat 17 hours
+# behind a green publish. One selector, so it still composes with a host prefix.
+SETTLED_STATE = '.ca-empty-state[data-empty]'
 
 
 # wrangler's dev server drops a connection now and then under this crawl's
@@ -279,11 +284,13 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
             # A game leaves the cards once it ends (2026-11-21); a board whose games
             # have all finished shows its ended state instead (CBB opens on the next
             # day, so that is the NFL between its last game and the week's rollover).
-            page.wait_for_selector(f"#openingCbbSlate .ca-matchup-card, #openingCbbSlate {ENDED_STATE}", timeout=timeout_ms)
-            page.wait_for_selector(f"#openingNflSlate .ca-matchup-card, #openingNflSlate {ENDED_STATE}", timeout=timeout_ms)
+            page.wait_for_selector(f"#openingCbbSlate .ca-matchup-card, #openingCbbSlate {SETTLED_STATE}", timeout=timeout_ms)
+            page.wait_for_selector(f"#openingNflSlate .ca-matchup-card, #openingNflSlate {SETTLED_STATE}", timeout=timeout_ms)
             if not page.locator("#openingCbbSlate .ca-matchup-card").count():
-                check(f"{width}px CBB board says every game has finished",
-                      page.locator(f"#openingCbbSlate {ENDED_STATE}").count() == 1)
+                states = page.locator("#openingCbbSlate .ca-empty-state")
+                kind = states.first.get_attribute("data-empty") if states.count() else None
+                check(f"{width}px CBB board explains its empty slate",
+                      states.count() == 1 and kind in ("ended", "none"), f"data-empty={kind}")
                 context.close()
                 continue
             # The crest checks read naturalWidth, which is 0 until the image has
@@ -335,8 +342,8 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
             # valid transition to the desk's ended state, not a zero-card
             # layout regression.
             if metrics["cards"] == 0 and page.locator(
-                    f"#openingCbbSlate {ENDED_STATE}").count() == 1:
-                check(f"{width}px CBB board says every game has finished", True)
+                    f"#openingCbbSlate {SETTLED_STATE}").count() == 1:
+                check(f"{width}px CBB board explains its empty slate", True)
                 context.close()
                 continue
             check(f"{width}px no horizontal overflow", metrics["overflow"] <= 1, str(metrics))
@@ -432,9 +439,9 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
                     check(f"{width}px first expansion opens", first_open)
                     check(f"{width}px one expansion at a time", open_count == 1, f"open={open_count}")
                 except Exception:
-                    if page.locator(f"#openingCbbSlate {ENDED_STATE}").count() != 1:
+                    if page.locator(f"#openingCbbSlate {SETTLED_STATE}").count() != 1:
                         raise
-                    check(f"{width}px CBB board refreshed to finished during expansion", True)
+                    check(f"{width}px CBB board emptied during expansion", True)
             context.close()
 
         context = browser.new_context(viewport={"width": 1440, "height": 900})
@@ -615,7 +622,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         context = browser.new_context(viewport={"width": 1280, "height": 900})
         page = context.new_page()
         page.goto(base_url.rstrip("/") + "/nfl/", wait_until="domcontentloaded", timeout=timeout_ms)
-        page.wait_for_selector(f".ca-matchup-card, {ENDED_STATE}", timeout=timeout_ms)
+        page.wait_for_selector(f".ca-matchup-card, {SETTLED_STATE}", timeout=timeout_ms)
         nfl_text = page.locator("main").inner_text()
         for term in ("lineup", "bullpen", "probable starter", "era"):
             check(f"NFL omits MLB-only {term}", term not in nfl_text.lower())
@@ -1061,7 +1068,7 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         page.set_viewport_size({"width": 1280, "height": 900})
 
         page.goto(base_url.rstrip("/") + "/cfb/", wait_until="domcontentloaded", timeout=timeout_ms)
-        page.wait_for_selector(f".ca-matchup-card, {ENDED_STATE}", timeout=timeout_ms)
+        page.wait_for_selector(f".ca-matchup-card, {SETTLED_STATE}", timeout=timeout_ms)
         cfb_detail_url = first_detail_url(page, base_url, "cfb")
         check("CFB full-detail link exists",
               cfb_detail_url.startswith("/cfb/matchup.html?game="), cfb_detail_url)
