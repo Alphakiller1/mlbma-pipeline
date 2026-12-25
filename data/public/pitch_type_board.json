@@ -1,276 +1,10 @@
 {
   "schema": "chase-public-pitch-type/1",
   "sport": "mlb",
-  "generated_at_utc": "2026-12-24T18:52:36Z",
+  "generated_at_utc": "2026-12-25T18:53:08Z",
   "note": "How each club has hit each pitch type, and where that ranks among clubs with a comparable sample. Descriptive of the season already played; pitch-type specific team hitting has been measured on this data and does not persist between windows, so it is never a read on what happens next.",
   "minimum_pitches": 150,
   "teams": {
-    "CHC": {
-      "EP": {
-        "name": "Eephus",
-        "pitches": 238,
-        "xwoba": {
-          "value": 0.457,
-          "better": "high",
-          "rank": 1,
-          "of": 1
-        },
-        "contact_rate": {
-          "value": 93.8,
-          "better": "high",
-          "rank": 1,
-          "of": 1
-        },
-        "batting_avg": {
-          "value": 0.494,
-          "better": "high",
-          "rank": 1,
-          "of": 1
-        }
-      },
-      "UNK": {
-        "name": "Unknown",
-        "pitches": 164,
-        "xwoba": {
-          "value": 0.0,
-          "better": "high",
-          "rank": 2,
-          "of": 11
-        },
-        "contact_rate": {
-          "value": 75.0,
-          "better": "high",
-          "rank": 8,
-          "of": 11
-        },
-        "batting_avg": {
-          "value": 0.0,
-          "better": "high",
-          "rank": 9,
-          "of": 11
-        }
-      },
-      "FS": {
-        "name": "Split-Finger",
-        "pitches": 1100,
-        "xwoba": {
-          "value": 0.346,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 68.6,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.271,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 678,
-        "xwoba": {
-          "value": 0.297,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.9,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.202,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11651,
-        "xwoba": {
-          "value": 0.335,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.6,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.251,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3593,
-        "xwoba": {
-          "value": 0.289,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 75.7,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.236,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        }
-      },
-      "FC": {
-        "name": "Cutter",
-        "pitches": 2846,
-        "xwoba": {
-          "value": 0.381,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.0,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.263,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 317,
-        "xwoba": {
-          "value": 0.272,
-          "better": "high",
-          "rank": 9,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 70.1,
-          "better": "high",
-          "rank": 11,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.191,
-          "better": "high",
-          "rank": 10,
-          "of": 15
-        }
-      },
-      "CH": {
-        "name": "Changeup",
-        "pitches": 4661,
-        "xwoba": {
-          "value": 0.283,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.0,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.211,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        }
-      },
-      "SL": {
-        "name": "Slider",
-        "pitches": 5825,
-        "xwoba": {
-          "value": 0.311,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.2,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.242,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        }
-      },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6712,
-        "xwoba": {
-          "value": 0.366,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 90.0,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.296,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        }
-      },
-      "CU": {
-        "name": "Curveball",
-        "pitches": 2610,
-        "xwoba": {
-          "value": 0.263,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.1,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.201,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        }
-      }
-    },
     "ATH": {
       "UNK": {
         "name": "Unknown",
@@ -313,72 +47,6 @@
           "value": 0.192,
           "better": "high",
           "rank": 21,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 676,
-        "xwoba": {
-          "value": 0.275,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 65.7,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.263,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 10960,
-        "xwoba": {
-          "value": 0.345,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.6,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.25,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3032,
-        "xwoba": {
-          "value": 0.246,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 67.3,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.181,
-          "better": "high",
-          "rank": 29,
           "of": 30
         }
       },
@@ -448,25 +116,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 7268,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 10960,
         "xwoba": {
-          "value": 0.316,
+          "value": 0.345,
           "better": "high",
-          "rank": 29,
+          "rank": 10,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.0,
+          "value": 79.6,
           "better": "high",
           "rank": 23,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.272,
+          "value": 0.25,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3032,
+        "xwoba": {
+          "value": 0.246,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 67.3,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.181,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 676,
+        "xwoba": {
+          "value": 0.275,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 65.7,
           "better": "high",
           "rank": 18,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.263,
+          "better": "high",
+          "rank": 12,
           "of": 30
         }
       },
@@ -489,6 +201,294 @@
           "value": 0.199,
           "better": "high",
           "rank": 26,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 7268,
+        "xwoba": {
+          "value": 0.316,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.0,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.272,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        }
+      }
+    },
+    "CHC": {
+      "UNK": {
+        "name": "Unknown",
+        "pitches": 164,
+        "xwoba": {
+          "value": 0.0,
+          "better": "high",
+          "rank": 2,
+          "of": 11
+        },
+        "contact_rate": {
+          "value": 75.0,
+          "better": "high",
+          "rank": 8,
+          "of": 11
+        },
+        "batting_avg": {
+          "value": 0.0,
+          "better": "high",
+          "rank": 9,
+          "of": 11
+        }
+      },
+      "FS": {
+        "name": "Split-Finger",
+        "pitches": 1100,
+        "xwoba": {
+          "value": 0.346,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 68.6,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.271,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        }
+      },
+      "FC": {
+        "name": "Cutter",
+        "pitches": 2846,
+        "xwoba": {
+          "value": 0.381,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 81.0,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.263,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        }
+      },
+      "CH": {
+        "name": "Changeup",
+        "pitches": 4661,
+        "xwoba": {
+          "value": 0.283,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.0,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.211,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        }
+      },
+      "EP": {
+        "name": "Eephus",
+        "pitches": 238,
+        "xwoba": {
+          "value": 0.457,
+          "better": "high",
+          "rank": 1,
+          "of": 1
+        },
+        "contact_rate": {
+          "value": 93.8,
+          "better": "high",
+          "rank": 1,
+          "of": 1
+        },
+        "batting_avg": {
+          "value": 0.494,
+          "better": "high",
+          "rank": 1,
+          "of": 1
+        }
+      },
+      "SL": {
+        "name": "Slider",
+        "pitches": 5825,
+        "xwoba": {
+          "value": 0.311,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.2,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.242,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        }
+      },
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11651,
+        "xwoba": {
+          "value": 0.335,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 83.6,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.251,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 317,
+        "xwoba": {
+          "value": 0.272,
+          "better": "high",
+          "rank": 9,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 70.1,
+          "better": "high",
+          "rank": 11,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.191,
+          "better": "high",
+          "rank": 10,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3593,
+        "xwoba": {
+          "value": 0.289,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 75.7,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.236,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 678,
+        "xwoba": {
+          "value": 0.297,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.9,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.202,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        }
+      },
+      "CU": {
+        "name": "Curveball",
+        "pitches": 2610,
+        "xwoba": {
+          "value": 0.263,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.1,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.201,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6712,
+        "xwoba": {
+          "value": 0.366,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 90.0,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.296,
+          "better": "high",
+          "rank": 4,
           "of": 30
         }
       }
@@ -535,72 +535,6 @@
           "value": 0.186,
           "better": "high",
           "rank": 22,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 578,
-        "xwoba": {
-          "value": 0.331,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.4,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.283,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11763,
-        "xwoba": {
-          "value": 0.344,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.3,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.24,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2592,
-        "xwoba": {
-          "value": 0.288,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 70.8,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.209,
-          "better": "high",
-          "rank": 13,
           "of": 30
         }
       },
@@ -670,25 +604,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6227,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11763,
         "xwoba": {
-          "value": 0.358,
+          "value": 0.344,
           "better": "high",
           "rank": 11,
           "of": 30
         },
         "contact_rate": {
-          "value": 85.4,
+          "value": 79.3,
           "better": "high",
-          "rank": 30,
+          "rank": 26,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.264,
+          "value": 0.24,
           "better": "high",
-          "rank": 25,
+          "rank": 19,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2592,
+        "xwoba": {
+          "value": 0.288,
+          "better": "high",
+          "rank": 6,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 70.8,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.209,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 578,
+        "xwoba": {
+          "value": 0.331,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.4,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.283,
+          "better": "high",
+          "rank": 5,
           "of": 30
         }
       },
@@ -711,6 +689,28 @@
           "value": 0.213,
           "better": "high",
           "rank": 14,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6227,
+        "xwoba": {
+          "value": 0.358,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 85.4,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.264,
+          "better": "high",
+          "rank": 25,
           "of": 30
         }
       }
@@ -760,72 +760,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 550,
-        "xwoba": {
-          "value": 0.292,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 76.3,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.339,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11817,
-        "xwoba": {
-          "value": 0.336,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.1,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.254,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2859,
-        "xwoba": {
-          "value": 0.245,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.3,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.192,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3294,
@@ -846,28 +780,6 @@
           "better": "high",
           "rank": 29,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 184,
-        "xwoba": {
-          "value": 0.345,
-          "better": "high",
-          "rank": 3,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 80.4,
-          "better": "high",
-          "rank": 1,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.207,
-          "better": "high",
-          "rank": 9,
-          "of": 15
         }
       },
       "CH": {
@@ -914,25 +826,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5895,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11817,
         "xwoba": {
-          "value": 0.341,
+          "value": 0.336,
           "better": "high",
-          "rank": 25,
+          "rank": 14,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.0,
+          "value": 83.1,
           "better": "high",
-          "rank": 17,
+          "rank": 7,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.27,
+          "value": 0.254,
           "better": "high",
-          "rank": 21,
+          "rank": 10,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 184,
+        "xwoba": {
+          "value": 0.345,
+          "better": "high",
+          "rank": 3,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 80.4,
+          "better": "high",
+          "rank": 1,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.207,
+          "better": "high",
+          "rank": 9,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2859,
+        "xwoba": {
+          "value": 0.245,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.3,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.192,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 550,
+        "xwoba": {
+          "value": 0.292,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 76.3,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.339,
+          "better": "high",
+          "rank": 1,
           "of": 30
         }
       },
@@ -955,6 +933,28 @@
           "value": 0.21,
           "better": "high",
           "rank": 18,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5895,
+        "xwoba": {
+          "value": 0.341,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.0,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.27,
+          "better": "high",
+          "rank": 21,
           "of": 30
         }
       }
@@ -1001,72 +1001,6 @@
           "value": 0.268,
           "better": "high",
           "rank": 4,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 562,
-        "xwoba": {
-          "value": 0.264,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 67.7,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.267,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11068,
-        "xwoba": {
-          "value": 0.329,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.3,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.236,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3456,
-        "xwoba": {
-          "value": 0.24,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 67.3,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.201,
-          "better": "high",
-          "rank": 17,
           "of": 30
         }
       },
@@ -1136,25 +1070,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6534,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11068,
         "xwoba": {
-          "value": 0.351,
+          "value": 0.329,
           "better": "high",
-          "rank": 18,
+          "rank": 23,
           "of": 30
         },
         "contact_rate": {
-          "value": 89.8,
+          "value": 79.3,
           "better": "high",
-          "rank": 7,
+          "rank": 27,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.29,
+          "value": 0.236,
           "better": "high",
-          "rank": 7,
+          "rank": 24,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3456,
+        "xwoba": {
+          "value": 0.24,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 67.3,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.201,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 562,
+        "xwoba": {
+          "value": 0.264,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 67.7,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.267,
+          "better": "high",
+          "rank": 8,
           "of": 30
         }
       },
@@ -1177,6 +1155,28 @@
           "value": 0.222,
           "better": "high",
           "rank": 12,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6534,
+        "xwoba": {
+          "value": 0.351,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 89.8,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.29,
+          "better": "high",
+          "rank": 7,
           "of": 30
         }
       }
@@ -1223,72 +1223,6 @@
           "value": 0.182,
           "better": "high",
           "rank": 24,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 477,
-        "xwoba": {
-          "value": 0.243,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 66.4,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.267,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 12053,
-        "xwoba": {
-          "value": 0.336,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.9,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.239,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3326,
-        "xwoba": {
-          "value": 0.257,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 66.1,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.216,
-          "better": "high",
-          "rank": 7,
           "of": 30
         }
       },
@@ -1358,25 +1292,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5928,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 12053,
         "xwoba": {
-          "value": 0.337,
+          "value": 0.336,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 79.9,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.239,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3326,
+        "xwoba": {
+          "value": 0.257,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 66.1,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.216,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 477,
+        "xwoba": {
+          "value": 0.243,
           "better": "high",
           "rank": 26,
           "of": 30
         },
         "contact_rate": {
-          "value": 86.3,
+          "value": 66.4,
           "better": "high",
-          "rank": 28,
+          "rank": 16,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.256,
+          "value": 0.267,
           "better": "high",
-          "rank": 28,
+          "rank": 9,
           "of": 30
         }
       },
@@ -1399,6 +1377,28 @@
           "value": 0.196,
           "better": "high",
           "rank": 27,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5928,
+        "xwoba": {
+          "value": 0.337,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 86.3,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.256,
+          "better": "high",
+          "rank": 28,
           "of": 30
         }
       }
@@ -1445,72 +1445,6 @@
           "value": 0.212,
           "better": "high",
           "rank": 13,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 521,
-        "xwoba": {
-          "value": 0.346,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 73.3,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.231,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11793,
-        "xwoba": {
-          "value": 0.355,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.6,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.256,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2865,
-        "xwoba": {
-          "value": 0.28,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.8,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.237,
-          "better": "high",
-          "rank": 4,
           "of": 30
         }
       },
@@ -1580,25 +1514,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5797,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11793,
         "xwoba": {
-          "value": 0.377,
+          "value": 0.355,
           "better": "high",
-          "rank": 2,
+          "rank": 3,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.8,
+          "value": 81.6,
           "better": "high",
-          "rank": 13,
+          "rank": 15,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.286,
+          "value": 0.256,
           "better": "high",
-          "rank": 10,
+          "rank": 7,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2865,
+        "xwoba": {
+          "value": 0.28,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.8,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.237,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 521,
+        "xwoba": {
+          "value": 0.346,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 73.3,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.231,
+          "better": "high",
+          "rank": 18,
           "of": 30
         }
       },
@@ -1621,6 +1599,28 @@
           "value": 0.223,
           "better": "high",
           "rank": 9,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5797,
+        "xwoba": {
+          "value": 0.377,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.8,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.286,
+          "better": "high",
+          "rank": 10,
           "of": 30
         }
       }
@@ -1667,72 +1667,6 @@
           "value": 0.169,
           "better": "high",
           "rank": 26,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 461,
-        "xwoba": {
-          "value": 0.326,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 75.1,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.295,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 12213,
-        "xwoba": {
-          "value": 0.349,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 82.0,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.278,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3112,
-        "xwoba": {
-          "value": 0.279,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.9,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.208,
-          "better": "high",
-          "rank": 14,
           "of": 30
         }
       },
@@ -1802,25 +1736,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6528,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 12213,
         "xwoba": {
-          "value": 0.356,
+          "value": 0.349,
           "better": "high",
-          "rank": 14,
+          "rank": 7,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.7,
+          "value": 82.0,
           "better": "high",
-          "rank": 14,
+          "rank": 10,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.282,
+          "value": 0.278,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3112,
+        "xwoba": {
+          "value": 0.279,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.9,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.208,
           "better": "high",
           "rank": 14,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 461,
+        "xwoba": {
+          "value": 0.326,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 75.1,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.295,
+          "better": "high",
+          "rank": 4,
           "of": 30
         }
       },
@@ -1843,6 +1821,28 @@
           "value": 0.222,
           "better": "high",
           "rank": 10,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6528,
+        "xwoba": {
+          "value": 0.356,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.7,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.282,
+          "better": "high",
+          "rank": 14,
           "of": 30
         }
       }
@@ -1892,72 +1892,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 564,
-        "xwoba": {
-          "value": 0.311,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 62.7,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.143,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11341,
-        "xwoba": {
-          "value": 0.334,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.9,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.229,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2887,
-        "xwoba": {
-          "value": 0.262,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.4,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.194,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3091,
@@ -1978,28 +1912,6 @@
           "better": "high",
           "rank": 16,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 155,
-        "xwoba": {
-          "value": 0.214,
-          "better": "high",
-          "rank": 15,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 74.1,
-          "better": "high",
-          "rank": 6,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.167,
-          "better": "high",
-          "rank": 11,
-          "of": 15
         }
       },
       "CH": {
@@ -2046,25 +1958,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6093,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11341,
         "xwoba": {
-          "value": 0.364,
+          "value": 0.334,
           "better": "high",
-          "rank": 7,
+          "rank": 18,
           "of": 30
         },
         "contact_rate": {
-          "value": 86.8,
+          "value": 79.9,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.229,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 155,
+        "xwoba": {
+          "value": 0.214,
+          "better": "high",
+          "rank": 15,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 74.1,
+          "better": "high",
+          "rank": 6,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.167,
+          "better": "high",
+          "rank": 11,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2887,
+        "xwoba": {
+          "value": 0.262,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.4,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.194,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 564,
+        "xwoba": {
+          "value": 0.311,
+          "better": "high",
+          "rank": 6,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 62.7,
           "better": "high",
           "rank": 26,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.266,
+          "value": 0.143,
           "better": "high",
-          "rank": 24,
+          "rank": 30,
           "of": 30
         }
       },
@@ -2087,6 +2065,28 @@
           "value": 0.212,
           "better": "high",
           "rank": 16,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6093,
+        "xwoba": {
+          "value": 0.364,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 86.8,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.266,
+          "better": "high",
+          "rank": 24,
           "of": 30
         }
       }
@@ -2131,72 +2131,6 @@
         },
         "batting_avg": {
           "value": 0.192,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 677,
-        "xwoba": {
-          "value": 0.26,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 65.7,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.154,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11308,
-        "xwoba": {
-          "value": 0.344,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.6,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.235,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2828,
-        "xwoba": {
-          "value": 0.279,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.5,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.198,
           "better": "high",
           "rank": 20,
           "of": 30
@@ -2268,25 +2202,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6042,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11308,
         "xwoba": {
-          "value": 0.356,
+          "value": 0.344,
           "better": "high",
-          "rank": 15,
+          "rank": 12,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.0,
+          "value": 79.6,
           "better": "high",
-          "rank": 24,
+          "rank": 25,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.269,
+          "value": 0.235,
           "better": "high",
-          "rank": 23,
+          "rank": 25,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2828,
+        "xwoba": {
+          "value": 0.279,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.5,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.198,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 677,
+        "xwoba": {
+          "value": 0.26,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 65.7,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.154,
+          "better": "high",
+          "rank": 29,
           "of": 30
         }
       },
@@ -2309,6 +2287,28 @@
           "value": 0.238,
           "better": "high",
           "rank": 3,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6042,
+        "xwoba": {
+          "value": 0.356,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.0,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.269,
+          "better": "high",
+          "rank": 23,
           "of": 30
         }
       }
@@ -2355,72 +2355,6 @@
           "value": 0.255,
           "better": "high",
           "rank": 5,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 701,
-        "xwoba": {
-          "value": 0.245,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 75.7,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.244,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 12382,
-        "xwoba": {
-          "value": 0.31,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.8,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.244,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2393,
-        "xwoba": {
-          "value": 0.258,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 76.7,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.213,
-          "better": "high",
-          "rank": 10,
           "of": 30
         }
       },
@@ -2490,25 +2424,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5864,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 12382,
         "xwoba": {
-          "value": 0.316,
+          "value": 0.31,
           "better": "high",
           "rank": 30,
           "of": 30
         },
         "contact_rate": {
-          "value": 91.8,
+          "value": 83.8,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.244,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2393,
+        "xwoba": {
+          "value": 0.258,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 76.7,
           "better": "high",
           "rank": 1,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.299,
+          "value": 0.213,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 701,
+        "xwoba": {
+          "value": 0.245,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 75.7,
           "better": "high",
           "rank": 2,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.244,
+          "better": "high",
+          "rank": 14,
           "of": 30
         }
       },
@@ -2533,6 +2511,28 @@
           "rank": 19,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5864,
+        "xwoba": {
+          "value": 0.316,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 91.8,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.299,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        }
       }
     },
     "BAL": {
@@ -2555,72 +2555,6 @@
           "value": 0.218,
           "better": "high",
           "rank": 10,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 477,
-        "xwoba": {
-          "value": 0.213,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 60.4,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.158,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11533,
-        "xwoba": {
-          "value": 0.357,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.6,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.23,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3319,
-        "xwoba": {
-          "value": 0.256,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.8,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.181,
-          "better": "high",
-          "rank": 30,
           "of": 30
         }
       },
@@ -2690,25 +2624,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6097,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11533,
         "xwoba": {
-          "value": 0.377,
+          "value": 0.357,
           "better": "high",
-          "rank": 1,
+          "rank": 2,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.5,
+          "value": 81.6,
           "better": "high",
-          "rank": 19,
+          "rank": 14,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.284,
+          "value": 0.23,
           "better": "high",
-          "rank": 12,
+          "rank": 27,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3319,
+        "xwoba": {
+          "value": 0.256,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.8,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.181,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 477,
+        "xwoba": {
+          "value": 0.213,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 60.4,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.158,
+          "better": "high",
+          "rank": 26,
           "of": 30
         }
       },
@@ -2733,6 +2711,28 @@
           "rank": 30,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6097,
+        "xwoba": {
+          "value": 0.377,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.5,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.284,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        }
       }
     },
     "SF": {
@@ -2755,72 +2755,6 @@
           "value": 0.297,
           "better": "high",
           "rank": 1,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 623,
-        "xwoba": {
-          "value": 0.255,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.4,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.157,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11911,
-        "xwoba": {
-          "value": 0.313,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.3,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.246,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2867,
-        "xwoba": {
-          "value": 0.297,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.0,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.224,
-          "better": "high",
-          "rank": 6,
           "of": 30
         }
       },
@@ -2890,25 +2824,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6619,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11911,
         "xwoba": {
-          "value": 0.333,
+          "value": 0.313,
           "better": "high",
-          "rank": 27,
+          "rank": 29,
           "of": 30
         },
         "contact_rate": {
-          "value": 89.4,
+          "value": 79.3,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.246,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2867,
+        "xwoba": {
+          "value": 0.297,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.0,
           "better": "high",
           "rank": 8,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.288,
+          "value": 0.224,
           "better": "high",
-          "rank": 8,
+          "rank": 6,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 623,
+        "xwoba": {
+          "value": 0.255,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.4,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.157,
+          "better": "high",
+          "rank": 27,
           "of": 30
         }
       },
@@ -2931,6 +2909,28 @@
           "value": 0.222,
           "better": "high",
           "rank": 11,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6619,
+        "xwoba": {
+          "value": 0.333,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 89.4,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.288,
+          "better": "high",
+          "rank": 8,
           "of": 30
         }
       }
@@ -2958,72 +2958,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 337,
-        "xwoba": {
-          "value": 0.34,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.0,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.314,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11396,
-        "xwoba": {
-          "value": 0.332,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.1,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.237,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3493,
-        "xwoba": {
-          "value": 0.275,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.3,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.214,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2624,
@@ -3044,28 +2978,6 @@
           "better": "high",
           "rank": 11,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 219,
-        "xwoba": {
-          "value": 0.232,
-          "better": "high",
-          "rank": 12,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 73.1,
-          "better": "high",
-          "rank": 8,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.149,
-          "better": "high",
-          "rank": 12,
-          "of": 15
         }
       },
       "CH": {
@@ -3112,25 +3024,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6591,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11396,
         "xwoba": {
-          "value": 0.36,
+          "value": 0.332,
           "better": "high",
-          "rank": 9,
+          "rank": 21,
           "of": 30
         },
         "contact_rate": {
-          "value": 86.1,
+          "value": 81.1,
           "better": "high",
-          "rank": 29,
+          "rank": 17,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.263,
+          "value": 0.237,
           "better": "high",
-          "rank": 27,
+          "rank": 23,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 219,
+        "xwoba": {
+          "value": 0.232,
+          "better": "high",
+          "rank": 12,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 73.1,
+          "better": "high",
+          "rank": 8,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.149,
+          "better": "high",
+          "rank": 12,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3493,
+        "xwoba": {
+          "value": 0.275,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.3,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.214,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 337,
+        "xwoba": {
+          "value": 0.34,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.0,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.314,
+          "better": "high",
+          "rank": 2,
           "of": 30
         }
       },
@@ -3155,6 +3133,28 @@
           "rank": 20,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6591,
+        "xwoba": {
+          "value": 0.36,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 86.1,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.263,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        }
       }
     },
     "TOR": {
@@ -3177,72 +3177,6 @@
           "value": 0.288,
           "better": "high",
           "rank": 2,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 681,
-        "xwoba": {
-          "value": 0.266,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 68.0,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.244,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 10738,
-        "xwoba": {
-          "value": 0.322,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.3,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.255,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3011,
-        "xwoba": {
-          "value": 0.229,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.2,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.194,
-          "better": "high",
-          "rank": 24,
           "of": 30
         }
       },
@@ -3312,23 +3246,67 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 7009,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 10738,
         "xwoba": {
-          "value": 0.318,
+          "value": 0.322,
           "better": "high",
-          "rank": 28,
+          "rank": 27,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.5,
+          "value": 83.3,
           "better": "high",
-          "rank": 15,
+          "rank": 6,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.282,
+          "value": 0.255,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3011,
+        "xwoba": {
+          "value": 0.229,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.2,
+          "better": "high",
+          "rank": 6,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.194,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 681,
+        "xwoba": {
+          "value": 0.266,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 68.0,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.244,
           "better": "high",
           "rank": 13,
           "of": 30
@@ -3353,6 +3331,28 @@
           "value": 0.202,
           "better": "high",
           "rank": 24,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 7009,
+        "xwoba": {
+          "value": 0.318,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.5,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.282,
+          "better": "high",
+          "rank": 13,
           "of": 30
         }
       }
@@ -3380,72 +3380,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 569,
-        "xwoba": {
-          "value": 0.204,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 62.3,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.221,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11533,
-        "xwoba": {
-          "value": 0.326,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 80.1,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.232,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3471,
-        "xwoba": {
-          "value": 0.293,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 73.7,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.238,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3247,
@@ -3466,28 +3400,6 @@
           "better": "high",
           "rank": 27,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 304,
-        "xwoba": {
-          "value": 0.282,
-          "better": "high",
-          "rank": 8,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 68.1,
-          "better": "high",
-          "rank": 12,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.227,
-          "better": "high",
-          "rank": 6,
-          "of": 15
         }
       },
       "CH": {
@@ -3534,25 +3446,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6160,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11533,
         "xwoba": {
-          "value": 0.355,
+          "value": 0.326,
           "better": "high",
-          "rank": 16,
+          "rank": 25,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.0,
+          "value": 80.1,
           "better": "high",
-          "rank": 16,
+          "rank": 19,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.285,
+          "value": 0.232,
           "better": "high",
-          "rank": 11,
+          "rank": 26,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 304,
+        "xwoba": {
+          "value": 0.282,
+          "better": "high",
+          "rank": 8,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 68.1,
+          "better": "high",
+          "rank": 12,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.227,
+          "better": "high",
+          "rank": 6,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3471,
+        "xwoba": {
+          "value": 0.293,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 73.7,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.238,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 569,
+        "xwoba": {
+          "value": 0.204,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 62.3,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.221,
+          "better": "high",
+          "rank": 20,
           "of": 30
         }
       },
@@ -3575,6 +3553,28 @@
           "value": 0.236,
           "better": "high",
           "rank": 4,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6160,
+        "xwoba": {
+          "value": 0.355,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.0,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.285,
+          "better": "high",
+          "rank": 11,
           "of": 30
         }
       }
@@ -3602,72 +3602,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 492,
-        "xwoba": {
-          "value": 0.3,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.0,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.272,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11661,
-        "xwoba": {
-          "value": 0.333,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 78.2,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.217,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3330,
-        "xwoba": {
-          "value": 0.237,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 68.6,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.193,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2438,
@@ -3688,28 +3622,6 @@
           "better": "high",
           "rank": 13,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 265,
-        "xwoba": {
-          "value": 0.31,
-          "better": "high",
-          "rank": 5,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 78.6,
-          "better": "high",
-          "rank": 2,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.309,
-          "better": "high",
-          "rank": 2,
-          "of": 15
         }
       },
       "CH": {
@@ -3756,25 +3668,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6610,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11661,
         "xwoba": {
-          "value": 0.363,
+          "value": 0.333,
           "better": "high",
-          "rank": 8,
+          "rank": 19,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.2,
+          "value": 78.2,
           "better": "high",
-          "rank": 21,
+          "rank": 30,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.269,
+          "value": 0.217,
           "better": "high",
-          "rank": 22,
+          "rank": 30,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 265,
+        "xwoba": {
+          "value": 0.31,
+          "better": "high",
+          "rank": 5,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 78.6,
+          "better": "high",
+          "rank": 2,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.309,
+          "better": "high",
+          "rank": 2,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3330,
+        "xwoba": {
+          "value": 0.237,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 68.6,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.193,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 492,
+        "xwoba": {
+          "value": 0.3,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.0,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.272,
+          "better": "high",
+          "rank": 7,
           "of": 30
         }
       },
@@ -3797,6 +3775,28 @@
           "value": 0.193,
           "better": "high",
           "rank": 28,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6610,
+        "xwoba": {
+          "value": 0.363,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.2,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.269,
+          "better": "high",
+          "rank": 22,
           "of": 30
         }
       }
@@ -3824,72 +3824,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 602,
-        "xwoba": {
-          "value": 0.273,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 65.8,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.304,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11430,
-        "xwoba": {
-          "value": 0.331,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 84.3,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.245,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3620,
-        "xwoba": {
-          "value": 0.265,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 70.5,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.211,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3357,
@@ -3910,28 +3844,6 @@
           "better": "high",
           "rank": 24,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 241,
-        "xwoba": {
-          "value": 0.293,
-          "better": "high",
-          "rank": 6,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 72.6,
-          "better": "high",
-          "rank": 9,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.123,
-          "better": "high",
-          "rank": 14,
-          "of": 15
         }
       },
       "CH": {
@@ -3978,25 +3890,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5483,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11430,
         "xwoba": {
-          "value": 0.347,
+          "value": 0.331,
           "better": "high",
-          "rank": 21,
+          "rank": 22,
           "of": 30
         },
         "contact_rate": {
-          "value": 90.7,
+          "value": 84.3,
           "better": "high",
           "rank": 2,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.27,
+          "value": 0.245,
           "better": "high",
-          "rank": 20,
+          "rank": 16,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 241,
+        "xwoba": {
+          "value": 0.293,
+          "better": "high",
+          "rank": 6,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 72.6,
+          "better": "high",
+          "rank": 9,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.123,
+          "better": "high",
+          "rank": 14,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3620,
+        "xwoba": {
+          "value": 0.265,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 70.5,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.211,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 602,
+        "xwoba": {
+          "value": 0.273,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 65.8,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.304,
+          "better": "high",
+          "rank": 3,
           "of": 30
         }
       },
@@ -4019,6 +3997,28 @@
           "value": 0.211,
           "better": "high",
           "rank": 17,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5483,
+        "xwoba": {
+          "value": 0.347,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 90.7,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.27,
+          "better": "high",
+          "rank": 20,
           "of": 30
         }
       }
@@ -4046,72 +4046,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 622,
-        "xwoba": {
-          "value": 0.227,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 61.2,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.161,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11649,
-        "xwoba": {
-          "value": 0.329,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.3,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.258,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2983,
-        "xwoba": {
-          "value": 0.265,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 67.6,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.197,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2584,
@@ -4132,28 +4066,6 @@
           "better": "high",
           "rank": 14,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 226,
-        "xwoba": {
-          "value": 0.286,
-          "better": "high",
-          "rank": 7,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 64.1,
-          "better": "high",
-          "rank": 14,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.128,
-          "better": "high",
-          "rank": 13,
-          "of": 15
         }
       },
       "CH": {
@@ -4200,25 +4112,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 4994,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11649,
         "xwoba": {
-          "value": 0.354,
+          "value": 0.329,
           "better": "high",
-          "rank": 17,
+          "rank": 24,
           "of": 30
         },
         "contact_rate": {
-          "value": 89.1,
+          "value": 81.3,
           "better": "high",
-          "rank": 11,
+          "rank": 16,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.282,
+          "value": 0.258,
           "better": "high",
-          "rank": 15,
+          "rank": 6,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 226,
+        "xwoba": {
+          "value": 0.286,
+          "better": "high",
+          "rank": 7,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 64.1,
+          "better": "high",
+          "rank": 14,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.128,
+          "better": "high",
+          "rank": 13,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2983,
+        "xwoba": {
+          "value": 0.265,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 67.6,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.197,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 622,
+        "xwoba": {
+          "value": 0.227,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 61.2,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.161,
+          "better": "high",
+          "rank": 25,
           "of": 30
         }
       },
@@ -4243,6 +4221,28 @@
           "rank": 2,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 4994,
+        "xwoba": {
+          "value": 0.354,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 89.1,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.282,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        }
       }
     },
     "MIA": {
@@ -4265,72 +4265,6 @@
           "value": 0.242,
           "better": "high",
           "rank": 6,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 610,
-        "xwoba": {
-          "value": 0.281,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 58.2,
-          "better": "high",
-          "rank": 30,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.209,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 10786,
-        "xwoba": {
-          "value": 0.345,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 82.7,
-          "better": "high",
-          "rank": 9,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.261,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3034,
-        "xwoba": {
-          "value": 0.256,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.9,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.185,
-          "better": "high",
-          "rank": 28,
           "of": 30
         }
       },
@@ -4400,25 +4334,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6220,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 10786,
         "xwoba": {
-          "value": 0.348,
+          "value": 0.345,
           "better": "high",
-          "rank": 20,
+          "rank": 9,
           "of": 30
         },
         "contact_rate": {
-          "value": 90.5,
+          "value": 82.7,
           "better": "high",
-          "rank": 3,
+          "rank": 9,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.271,
+          "value": 0.261,
           "better": "high",
-          "rank": 19,
+          "rank": 4,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3034,
+        "xwoba": {
+          "value": 0.256,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.9,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.185,
+          "better": "high",
+          "rank": 28,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 610,
+        "xwoba": {
+          "value": 0.281,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 58.2,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.209,
+          "better": "high",
+          "rank": 22,
           "of": 30
         }
       },
@@ -4441,6 +4419,28 @@
           "value": 0.204,
           "better": "high",
           "rank": 22,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6220,
+        "xwoba": {
+          "value": 0.348,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 90.5,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.271,
+          "better": "high",
+          "rank": 19,
           "of": 30
         }
       }
@@ -4468,72 +4468,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 634,
-        "xwoba": {
-          "value": 0.287,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 64.9,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.211,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11009,
-        "xwoba": {
-          "value": 0.344,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 80.3,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.239,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3213,
-        "xwoba": {
-          "value": 0.267,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 68.4,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.203,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2674,
@@ -4554,28 +4488,6 @@
           "better": "high",
           "rank": 9,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 156,
-        "xwoba": {
-          "value": 0.354,
-          "better": "high",
-          "rank": 2,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 73.9,
-          "better": "high",
-          "rank": 7,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.324,
-          "better": "high",
-          "rank": 1,
-          "of": 15
         }
       },
       "CH": {
@@ -4622,25 +4534,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6929,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11009,
         "xwoba": {
           "value": 0.344,
           "better": "high",
-          "rank": 23,
+          "rank": 13,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.5,
+          "value": 80.3,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.239,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 156,
+        "xwoba": {
+          "value": 0.354,
+          "better": "high",
+          "rank": 2,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 73.9,
+          "better": "high",
+          "rank": 7,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.324,
+          "better": "high",
+          "rank": 1,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3213,
+        "xwoba": {
+          "value": 0.267,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 68.4,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.203,
+          "better": "high",
+          "rank": 16,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 634,
+        "xwoba": {
+          "value": 0.287,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 64.9,
           "better": "high",
           "rank": 20,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.263,
+          "value": 0.211,
           "better": "high",
-          "rank": 26,
+          "rank": 21,
           "of": 30
         }
       },
@@ -4665,6 +4643,28 @@
           "rank": 23,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6929,
+        "xwoba": {
+          "value": 0.344,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.5,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.263,
+          "better": "high",
+          "rank": 26,
+          "of": 30
+        }
       }
     },
     "MIN": {
@@ -4685,72 +4685,6 @@
         },
         "batting_avg": {
           "value": 0.186,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 593,
-        "xwoba": {
-          "value": 0.244,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 63.8,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.233,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11270,
-        "xwoba": {
-          "value": 0.332,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.0,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.256,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3084,
-        "xwoba": {
-          "value": 0.232,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 67.6,
-          "better": "high",
-          "rank": 27,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.196,
           "better": "high",
           "rank": 23,
           "of": 30
@@ -4822,23 +4756,67 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5681,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11270,
         "xwoba": {
-          "value": 0.357,
+          "value": 0.332,
           "better": "high",
-          "rank": 13,
+          "rank": 20,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.7,
+          "value": 83.0,
           "better": "high",
-          "rank": 18,
+          "rank": 8,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.274,
+          "value": 0.256,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3084,
+        "xwoba": {
+          "value": 0.232,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 67.6,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.196,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 593,
+        "xwoba": {
+          "value": 0.244,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 63.8,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.233,
           "better": "high",
           "rank": 17,
           "of": 30
@@ -4863,6 +4841,28 @@
           "value": 0.225,
           "better": "high",
           "rank": 8,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5681,
+        "xwoba": {
+          "value": 0.357,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.7,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.274,
+          "better": "high",
+          "rank": 17,
           "of": 30
         }
       }
@@ -4890,72 +4890,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 554,
-        "xwoba": {
-          "value": 0.307,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 63.0,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.278,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11601,
-        "xwoba": {
-          "value": 0.346,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.7,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.267,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3210,
-        "xwoba": {
-          "value": 0.261,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 68.6,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.198,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3000,
@@ -4976,28 +4910,6 @@
           "better": "high",
           "rank": 26,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 199,
-        "xwoba": {
-          "value": 0.358,
-          "better": "high",
-          "rank": 1,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 70.9,
-          "better": "high",
-          "rank": 10,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.259,
-          "better": "high",
-          "rank": 4,
-          "of": 15
         }
       },
       "CH": {
@@ -5044,25 +4956,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6235,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11601,
         "xwoba": {
-          "value": 0.36,
+          "value": 0.346,
           "better": "high",
-          "rank": 10,
+          "rank": 8,
           "of": 30
         },
         "contact_rate": {
-          "value": 89.2,
+          "value": 81.7,
           "better": "high",
-          "rank": 9,
+          "rank": 12,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.252,
+          "value": 0.267,
           "better": "high",
-          "rank": 29,
+          "rank": 3,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 199,
+        "xwoba": {
+          "value": 0.358,
+          "better": "high",
+          "rank": 1,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 70.9,
+          "better": "high",
+          "rank": 10,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.259,
+          "better": "high",
+          "rank": 4,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3210,
+        "xwoba": {
+          "value": 0.261,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 68.6,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.198,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 554,
+        "xwoba": {
+          "value": 0.307,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 63.0,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.278,
+          "better": "high",
+          "rank": 6,
           "of": 30
         }
       },
@@ -5087,6 +5065,28 @@
           "rank": 7,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6235,
+        "xwoba": {
+          "value": 0.36,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 89.2,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.252,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        }
       }
     },
     "BOS": {
@@ -5109,72 +5109,6 @@
           "value": 0.21,
           "better": "high",
           "rank": 14,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 636,
-        "xwoba": {
-          "value": 0.301,
-          "better": "high",
-          "rank": 8,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 73.8,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.244,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 12031,
-        "xwoba": {
-          "value": 0.322,
-          "better": "high",
-          "rank": 26,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 79.6,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.239,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 2594,
-        "xwoba": {
-          "value": 0.252,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.7,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.214,
-          "better": "high",
-          "rank": 9,
           "of": 30
         }
       },
@@ -5244,25 +5178,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5929,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 12031,
         "xwoba": {
-          "value": 0.366,
+          "value": 0.322,
           "better": "high",
-          "rank": 5,
+          "rank": 26,
           "of": 30
         },
         "contact_rate": {
-          "value": 88.9,
+          "value": 79.6,
           "better": "high",
-          "rank": 12,
+          "rank": 24,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.29,
+          "value": 0.239,
           "better": "high",
-          "rank": 6,
+          "rank": 22,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 2594,
+        "xwoba": {
+          "value": 0.252,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.7,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.214,
+          "better": "high",
+          "rank": 9,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 636,
+        "xwoba": {
+          "value": 0.301,
+          "better": "high",
+          "rank": 8,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 73.8,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.244,
+          "better": "high",
+          "rank": 15,
           "of": 30
         }
       },
@@ -5285,6 +5263,28 @@
           "value": 0.187,
           "better": "high",
           "rank": 29,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5929,
+        "xwoba": {
+          "value": 0.366,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 88.9,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.29,
+          "better": "high",
+          "rank": 6,
           "of": 30
         }
       }
@@ -5312,72 +5312,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 532,
-        "xwoba": {
-          "value": 0.257,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 62.9,
-          "better": "high",
-          "rank": 25,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.174,
-          "better": "high",
-          "rank": 24,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11022,
-        "xwoba": {
-          "value": 0.358,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 81.7,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.26,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3127,
-        "xwoba": {
-          "value": 0.309,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.7,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.208,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2768,
@@ -5398,28 +5332,6 @@
           "better": "high",
           "rank": 7,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 211,
-        "xwoba": {
-          "value": 0.337,
-          "better": "high",
-          "rank": 4,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 75.0,
-          "better": "high",
-          "rank": 5,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.255,
-          "better": "high",
-          "rank": 5,
-          "of": 15
         }
       },
       "CH": {
@@ -5466,25 +5378,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6099,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11022,
         "xwoba": {
-          "value": 0.346,
+          "value": 0.358,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 81.7,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.26,
+          "better": "high",
+          "rank": 5,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 211,
+        "xwoba": {
+          "value": 0.337,
+          "better": "high",
+          "rank": 4,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 75.0,
+          "better": "high",
+          "rank": 5,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.255,
+          "better": "high",
+          "rank": 5,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3127,
+        "xwoba": {
+          "value": 0.309,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 69.7,
+          "better": "high",
+          "rank": 20,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.208,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 532,
+        "xwoba": {
+          "value": 0.257,
           "better": "high",
           "rank": 22,
           "of": 30
         },
         "contact_rate": {
-          "value": 89.2,
+          "value": 62.9,
           "better": "high",
-          "rank": 10,
+          "rank": 25,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.249,
+          "value": 0.174,
           "better": "high",
-          "rank": 30,
+          "rank": 24,
           "of": 30
         }
       },
@@ -5509,6 +5487,28 @@
           "rank": 15,
           "of": 30
         }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6099,
+        "xwoba": {
+          "value": 0.346,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 89.2,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.249,
+          "better": "high",
+          "rank": 30,
+          "of": 30
+        }
       }
     },
     "TEX": {
@@ -5531,72 +5531,6 @@
           "value": 0.216,
           "better": "high",
           "rank": 12,
-          "of": 30
-        }
-      },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 642,
-        "xwoba": {
-          "value": 0.29,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 66.8,
-          "better": "high",
-          "rank": 15,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.238,
-          "better": "high",
-          "rank": 16,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11507,
-        "xwoba": {
-          "value": 0.316,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 80.0,
-          "better": "high",
-          "rank": 20,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.219,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3186,
-        "xwoba": {
-          "value": 0.271,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.0,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.252,
-          "better": "high",
-          "rank": 1,
           "of": 30
         }
       },
@@ -5666,25 +5600,69 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6188,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11507,
         "xwoba": {
-          "value": 0.343,
+          "value": 0.316,
           "better": "high",
-          "rank": 24,
+          "rank": 28,
           "of": 30
         },
         "contact_rate": {
-          "value": 86.9,
+          "value": 80.0,
           "better": "high",
-          "rank": 25,
+          "rank": 20,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.287,
+          "value": 0.219,
           "better": "high",
-          "rank": 9,
+          "rank": 29,
+          "of": 30
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3186,
+        "xwoba": {
+          "value": 0.271,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.0,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.252,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 642,
+        "xwoba": {
+          "value": 0.29,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 66.8,
+          "better": "high",
+          "rank": 15,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.238,
+          "better": "high",
+          "rank": 16,
           "of": 30
         }
       },
@@ -5707,6 +5685,28 @@
           "value": 0.208,
           "better": "high",
           "rank": 21,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6188,
+        "xwoba": {
+          "value": 0.343,
+          "better": "high",
+          "rank": 24,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 86.9,
+          "better": "high",
+          "rank": 25,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.287,
+          "better": "high",
+          "rank": 9,
           "of": 30
         }
       }
@@ -5734,72 +5734,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 648,
-        "xwoba": {
-          "value": 0.298,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 63.5,
-          "better": "high",
-          "rank": 23,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.267,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11046,
-        "xwoba": {
-          "value": 0.349,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 78.9,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.269,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3384,
-        "xwoba": {
-          "value": 0.268,
-          "better": "high",
-          "rank": 13,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.0,
-          "better": "high",
-          "rank": 7,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.198,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3345,
@@ -5820,28 +5754,6 @@
           "better": "high",
           "rank": 17,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 214,
-        "xwoba": {
-          "value": 0.232,
-          "better": "high",
-          "rank": 13,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 47.1,
-          "better": "high",
-          "rank": 15,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.211,
-          "better": "high",
-          "rank": 8,
-          "of": 15
         }
       },
       "CH": {
@@ -5888,25 +5800,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6493,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11046,
         "xwoba": {
-          "value": 0.358,
+          "value": 0.349,
           "better": "high",
-          "rank": 12,
+          "rank": 6,
           "of": 30
         },
         "contact_rate": {
-          "value": 86.6,
+          "value": 78.9,
           "better": "high",
-          "rank": 27,
+          "rank": 29,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.294,
+          "value": 0.269,
           "better": "high",
-          "rank": 5,
+          "rank": 2,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 214,
+        "xwoba": {
+          "value": 0.232,
+          "better": "high",
+          "rank": 13,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 47.1,
+          "better": "high",
+          "rank": 15,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.211,
+          "better": "high",
+          "rank": 8,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3384,
+        "xwoba": {
+          "value": 0.268,
+          "better": "high",
+          "rank": 13,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.0,
+          "better": "high",
+          "rank": 7,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.198,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 648,
+        "xwoba": {
+          "value": 0.298,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 63.5,
+          "better": "high",
+          "rank": 23,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.267,
+          "better": "high",
+          "rank": 10,
           "of": 30
         }
       },
@@ -5929,6 +5907,28 @@
           "value": 0.248,
           "better": "high",
           "rank": 1,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6493,
+        "xwoba": {
+          "value": 0.358,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 86.6,
+          "better": "high",
+          "rank": 27,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.294,
+          "better": "high",
+          "rank": 5,
           "of": 30
         }
       }
@@ -5956,72 +5956,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 510,
-        "xwoba": {
-          "value": 0.329,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 64.1,
-          "better": "high",
-          "rank": 21,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.264,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11126,
-        "xwoba": {
-          "value": 0.354,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 82.0,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.253,
-          "better": "high",
-          "rank": 11,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3371,
-        "xwoba": {
-          "value": 0.26,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 69.2,
-          "better": "high",
-          "rank": 22,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.199,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2793,
@@ -6042,28 +5976,6 @@
           "better": "high",
           "rank": 20,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 195,
-        "xwoba": {
-          "value": 0.219,
-          "better": "high",
-          "rank": 14,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 78.0,
-          "better": "high",
-          "rank": 3,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.212,
-          "better": "high",
-          "rank": 7,
-          "of": 15
         }
       },
       "CH": {
@@ -6110,25 +6022,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6726,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11126,
         "xwoba": {
-          "value": 0.351,
+          "value": 0.354,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 82.0,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.253,
+          "better": "high",
+          "rank": 11,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 195,
+        "xwoba": {
+          "value": 0.219,
+          "better": "high",
+          "rank": 14,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 78.0,
+          "better": "high",
+          "rank": 3,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.212,
+          "better": "high",
+          "rank": 7,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3371,
+        "xwoba": {
+          "value": 0.26,
           "better": "high",
           "rank": 19,
           "of": 30
         },
         "contact_rate": {
-          "value": 87.1,
+          "value": 69.2,
           "better": "high",
           "rank": 22,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.276,
+          "value": 0.199,
           "better": "high",
-          "rank": 16,
+          "rank": 18,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 510,
+        "xwoba": {
+          "value": 0.329,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 64.1,
+          "better": "high",
+          "rank": 21,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.264,
+          "better": "high",
+          "rank": 11,
           "of": 30
         }
       },
@@ -6151,6 +6129,28 @@
           "value": 0.228,
           "better": "high",
           "rank": 6,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6726,
+        "xwoba": {
+          "value": 0.351,
+          "better": "high",
+          "rank": 19,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 87.1,
+          "better": "high",
+          "rank": 22,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.276,
+          "better": "high",
+          "rank": 16,
           "of": 30
         }
       }
@@ -6178,72 +6178,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 487,
-        "xwoba": {
-          "value": 0.268,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 72.0,
-          "better": "high",
-          "rank": 6,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.226,
-          "better": "high",
-          "rank": 19,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 11532,
-        "xwoba": {
-          "value": 0.334,
-          "better": "high",
-          "rank": 17,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 84.6,
-          "better": "high",
-          "rank": 1,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.24,
-          "better": "high",
-          "rank": 18,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3225,
-        "xwoba": {
-          "value": 0.276,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 70.9,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.21,
-          "better": "high",
-          "rank": 12,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 2993,
@@ -6264,28 +6198,6 @@
           "better": "high",
           "rank": 5,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 161,
-        "xwoba": {
-          "value": 0.269,
-          "better": "high",
-          "rank": 10,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 77.8,
-          "better": "high",
-          "rank": 4,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.303,
-          "better": "high",
-          "rank": 3,
-          "of": 15
         }
       },
       "CH": {
@@ -6332,25 +6244,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 6193,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 11532,
         "xwoba": {
-          "value": 0.365,
+          "value": 0.334,
+          "better": "high",
+          "rank": 17,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 84.6,
+          "better": "high",
+          "rank": 1,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.24,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 161,
+        "xwoba": {
+          "value": 0.269,
+          "better": "high",
+          "rank": 10,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 77.8,
+          "better": "high",
+          "rank": 4,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.303,
+          "better": "high",
+          "rank": 3,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3225,
+        "xwoba": {
+          "value": 0.276,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 70.9,
+          "better": "high",
+          "rank": 14,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.21,
+          "better": "high",
+          "rank": 12,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 487,
+        "xwoba": {
+          "value": 0.268,
+          "better": "high",
+          "rank": 18,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 72.0,
           "better": "high",
           "rank": 6,
           "of": 30
         },
-        "contact_rate": {
-          "value": 90.0,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
         "batting_avg": {
-          "value": 0.301,
+          "value": 0.226,
           "better": "high",
-          "rank": 1,
+          "rank": 19,
           "of": 30
         }
       },
@@ -6373,6 +6351,28 @@
           "value": 0.231,
           "better": "high",
           "rank": 5,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 6193,
+        "xwoba": {
+          "value": 0.365,
+          "better": "high",
+          "rank": 6,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 90.0,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.301,
+          "better": "high",
+          "rank": 1,
           "of": 30
         }
       }
@@ -6400,72 +6400,6 @@
           "of": 30
         }
       },
-      "KC": {
-        "name": "Knuckle Curve",
-        "pitches": 543,
-        "xwoba": {
-          "value": 0.211,
-          "better": "high",
-          "rank": 29,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 71.2,
-          "better": "high",
-          "rank": 10,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.156,
-          "better": "high",
-          "rank": 28,
-          "of": 30
-        }
-      },
-      "FF": {
-        "name": "4-Seam Fastball",
-        "pitches": 12316,
-        "xwoba": {
-          "value": 0.353,
-          "better": "high",
-          "rank": 5,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 83.8,
-          "better": "high",
-          "rank": 3,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.25,
-          "better": "high",
-          "rank": 14,
-          "of": 30
-        }
-      },
-      "ST": {
-        "name": "Sweeper",
-        "pitches": 3078,
-        "xwoba": {
-          "value": 0.299,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        },
-        "contact_rate": {
-          "value": 73.1,
-          "better": "high",
-          "rank": 4,
-          "of": 30
-        },
-        "batting_avg": {
-          "value": 0.249,
-          "better": "high",
-          "rank": 2,
-          "of": 30
-        }
-      },
       "FC": {
         "name": "Cutter",
         "pitches": 3321,
@@ -6486,28 +6420,6 @@
           "better": "high",
           "rank": 25,
           "of": 30
-        }
-      },
-      "SV": {
-        "name": "Slurve",
-        "pitches": 185,
-        "xwoba": {
-          "value": 0.245,
-          "better": "high",
-          "rank": 11,
-          "of": 15
-        },
-        "contact_rate": {
-          "value": 67.1,
-          "better": "high",
-          "rank": 13,
-          "of": 15
-        },
-        "batting_avg": {
-          "value": 0.053,
-          "better": "high",
-          "rank": 15,
-          "of": 15
         }
       },
       "CH": {
@@ -6554,25 +6466,91 @@
           "of": 30
         }
       },
-      "SI": {
-        "name": "Sinker",
-        "pitches": 5783,
+      "FF": {
+        "name": "4-Seam Fastball",
+        "pitches": 12316,
         "xwoba": {
-          "value": 0.375,
+          "value": 0.353,
           "better": "high",
-          "rank": 3,
+          "rank": 5,
           "of": 30
         },
         "contact_rate": {
-          "value": 90.0,
+          "value": 83.8,
           "better": "high",
-          "rank": 6,
+          "rank": 3,
           "of": 30
         },
         "batting_avg": {
-          "value": 0.298,
+          "value": 0.25,
           "better": "high",
-          "rank": 3,
+          "rank": 14,
+          "of": 30
+        }
+      },
+      "SV": {
+        "name": "Slurve",
+        "pitches": 185,
+        "xwoba": {
+          "value": 0.245,
+          "better": "high",
+          "rank": 11,
+          "of": 15
+        },
+        "contact_rate": {
+          "value": 67.1,
+          "better": "high",
+          "rank": 13,
+          "of": 15
+        },
+        "batting_avg": {
+          "value": 0.053,
+          "better": "high",
+          "rank": 15,
+          "of": 15
+        }
+      },
+      "ST": {
+        "name": "Sweeper",
+        "pitches": 3078,
+        "xwoba": {
+          "value": 0.299,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 73.1,
+          "better": "high",
+          "rank": 4,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.249,
+          "better": "high",
+          "rank": 2,
+          "of": 30
+        }
+      },
+      "KC": {
+        "name": "Knuckle Curve",
+        "pitches": 543,
+        "xwoba": {
+          "value": 0.211,
+          "better": "high",
+          "rank": 29,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 71.2,
+          "better": "high",
+          "rank": 10,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.156,
+          "better": "high",
+          "rank": 28,
           "of": 30
         }
       },
@@ -6595,6 +6573,28 @@
           "value": 0.217,
           "better": "high",
           "rank": 13,
+          "of": 30
+        }
+      },
+      "SI": {
+        "name": "Sinker",
+        "pitches": 5783,
+        "xwoba": {
+          "value": 0.375,
+          "better": "high",
+          "rank": 3,
+          "of": 30
+        },
+        "contact_rate": {
+          "value": 90.0,
+          "better": "high",
+          "rank": 6,
+          "of": 30
+        },
+        "batting_avg": {
+          "value": 0.298,
+          "better": "high",
+          "rank": 3,
           "of": 30
         }
       }
