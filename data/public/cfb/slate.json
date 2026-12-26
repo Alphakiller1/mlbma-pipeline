@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-26T00:20:25Z",
-  "data_through_utc": "2026-12-26T00:20:25Z",
+  "generated_at_utc": "2026-12-26T02:25:14Z",
+  "data_through_utc": "2026-12-26T02:25:14Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -338145,6 +338145,20 @@
             "value": null
           },
           {
+            "player": "AJ Holloway",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 4,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Zahbari Sandy",
             "position": "S",
             "status": "Out",
@@ -344227,6 +344241,18 @@
       ],
       "away_injuries": {
         "players": [
+          {
+            "player": "Rashod Bradley",
+            "position": "EDGE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-25",
+            "updated": "2026-12-25",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
           {
             "player": "Luke Tepas",
             "position": "QB",
@@ -420518,6 +420544,18 @@
             "value_recent": 0.0
           },
           {
+            "player": "K.D. Arnold",
+            "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Aaron Williams",
             "position": "CB",
             "status": "Out",
@@ -492165,6 +492203,20 @@
       "home_injuries": {
         "players": [
           {
+            "player": "Matthew Traynor",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 1,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Carter Smith",
             "position": "QB",
             "status": "Out",
@@ -528763,6 +528815,32 @@
             "missed": 10,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Ja'Mard Jones Jr.",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Jhase Thomas",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 1,
+            "value_basis": "negligible"
           },
           {
             "player": "Landen Clark",
