@@ -19,6 +19,10 @@ TEAM_FIELDS = ("name", "conference", "logo", "color", "record", "score", "starte
 MATCHUP_FIELDS = ("id", "sport", "season", "away", "home", "kickoff_utc", "game_state",
                   "event_name", "venue", "venue_city", "neutral", "broadcast", "weather_temp", "weather_cond", "roof", "surface")
 OVERVIEW_RATES = ("off_sack_rate", "off_ypc", "def_ypc")
+# What a slate card prints (dashboard/matchup_card.js cfbArm, cfbAnalysis).
+CARD_RATES = ("off_ppg", "def_ppg", "off_yards_per_play")
+CARD_QB = ("player_id", "player_name", "position", "depth_rank")
+CARD_QB_LINE = ("completion_pct", "touchdowns", "yards_per_attempt")
 
 
 def read_slate(revision: str) -> dict:
@@ -54,6 +58,24 @@ def summary(row: dict) -> dict:
     return game
 
 
+def card(row: dict) -> dict:
+    """One game as the home page's CFB card shows it, without the desk's tables."""
+    game = fixture(row)
+    for side in ("away", "home"):
+        form = row.get(f"{side}_form")
+        if form:
+            game[f"{side}_form"] = {"rates": {k: form["rates"][k] for k in CARD_RATES if k in form["rates"]}}
+        for key in (f"{side}_adjusted_efficiency", f"{side}_injuries"):
+            if row.get(key):
+                game[key] = row[key]
+        if row.get(f"{side}_qbs"):
+            game[f"{side}_qbs"] = [
+                {**{k: qb[k] for k in CARD_QB if k in qb},
+                 "line": {k: v for k, v in (qb.get("line") or {}).items() if k in CARD_QB_LINE}}
+                for qb in row[f"{side}_qbs"]]
+    return game
+
+
 def write(path: Path, value: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, separators=(",", ":"), ensure_ascii=False, allow_nan=False), encoding="utf-8")
@@ -79,6 +101,11 @@ def build(site_root: Path, current: dict, archived: dict | None) -> int:
             write(stem.with_name(stem.name + "-evidence.json"),
                   {**meta, "games": [row], **({"power": slate["power"]} if slate.get("power") else {})})
     write(site_root / OUTPUT / "index.json", {"games": list(cards.values())})
+    write(site_root / OUTPUT / "cards.json", {
+        **{key: current[key] for key in ("schema", "sport", "season", "week", "generated_at_utc", "data_through_utc")
+           if key in current},
+        "games": [card(row) for row in current["games"]
+                  if row.get("kickoff_utc") and row.get("game_state") != "final"]})
     write(site_root / OUTPUT / "status.json", {"generated_at_utc": current["generated_at_utc"]})
     return len(cards)
 

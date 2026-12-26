@@ -284,8 +284,8 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
             # A game leaves the cards once it ends (2026-11-21); a board whose games
             # have all finished shows its ended state instead (CBB opens on the next
             # day, so that is the NFL between its last game and the week's rollover).
-            page.wait_for_selector(f"#openingCbbSlate .ca-matchup-card, #openingCbbSlate {SETTLED_STATE}", timeout=timeout_ms)
-            page.wait_for_selector(f"#openingNflSlate .ca-matchup-card, #openingNflSlate {SETTLED_STATE}", timeout=timeout_ms)
+            for desk in ("Cbb", "Nfl", "Cfb", "Nba"):
+                page.wait_for_selector(f"#opening{desk}Slate .ca-matchup-card, #opening{desk}Slate {SETTLED_STATE}", timeout=timeout_ms)
             if not page.locator("#openingCbbSlate .ca-matchup-card").count():
                 states = page.locator("#openingCbbSlate .ca-empty-state")
                 kind = states.first.get_attribute("data-empty") if states.count() else None

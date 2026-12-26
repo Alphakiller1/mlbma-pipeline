@@ -16,7 +16,6 @@ PRODUCTION_PAGES = {
     "bullpen_report.html": {"bullpen-profile-page"},
     "team_rankings.html": {"ca-bg-outfield"},
     "matchup_compare.html": {"ca-bg-compare"},
-    "glossary.html": {"ca-bg-outfield"},
     "team_card.html": {"ca-bg-catcher"},
 }
 

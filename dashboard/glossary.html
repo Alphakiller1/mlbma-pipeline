@@ -1,213 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-
-
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chase Analytics — Metric Glossary</title>
-  <link rel="stylesheet" href="/dashboard/assets/fonts/chase-fonts.css?v=20261226audit7">
-<link rel="stylesheet" href="/design/chase-tokens-v1.css?v=20261226audit7">
-<script src="design_layer_version.js?v=20261226audit7"></script>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65;min-height:100vh}
-.container{max-width:1100px;margin:0 auto;padding:32px 24px 80px}
-.glossary-page-header .ca-section-header{margin:0 0 18px}
-.glossary-page-header .ca-section-head .kicker{font-family:var(--font-display);font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ca-purple-light,#C4B0FF);margin:0 0 6px;line-height:1.35}
-.glossary-page-header .ca-section-head .title{font-family:var(--font-display);font-size:20px!important;font-weight:800;letter-spacing:-.012em;line-height:1.2;margin:0 0 2px;background:linear-gradient(180deg,#fff 0%,#e9eaf0 38%,#9da0ae 56%,#d7d9e2 72%,#fff 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
-.glossary-page-header .ca-section-head .purpose{font-size:16px;font-weight:600;line-height:1.55;color:var(--text-2);max-width:720px;margin-top:4px}
-.glossary-search{width:100%;max-width:420px;min-height:44px;box-sizing:border-box;margin:20px 0;padding:12px 14px;border-radius:10px;border:1px solid var(--border);background:var(--bg-2);color:var(--text);font-size:15px}
-.layer-label{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin:28px 0 12px}
-.section{background:var(--bg-2);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:16px}
-.section h2{font-size:22px;margin-bottom:12px;font-family:var(--font-display);letter-spacing:-.01em;font-weight:800}
-.reading-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.reading-step{background:var(--bg-3);border:1px solid var(--border);border-radius:10px;padding:14px;font-size:15.5px}
-.reading-step strong{display:block;color:var(--purple);margin-bottom:4px;font-size:16px}
-.metric-grid,.glossary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.card{background:var(--bg-3);border:1px solid var(--border);border-radius:10px;padding:16px}
-.card .term{font-weight:700;font-size:17px;color:var(--purple);margin-bottom:8px}
-.card p{font-size:16px;color:var(--text-2);line-height:1.55}
-.card .hi{color:var(--green);font-size:14px;margin-top:8px}
-.card .lo{color:var(--red);font-size:14px}
-.tier-table{width:100%;border-collapse:collapse;font-size:15.5px;margin-top:10px}
-.tier-table th,.tier-table td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:left}
-.tier-elite{color:var(--green)} .tier-mid{color:var(--gold)} .tier-weak{color:var(--red)}
-.formula{font-family:var(--mono);font-size:13.5px;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px;margin:8px 0;color:var(--text-2)}
-.archetype-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.alpha-list{columns:2;gap:24px;font-size:14px}
-.alpha-list li{break-inside:avoid;margin-bottom:8px;color:var(--text-2)}
-.alpha-list b{color:var(--text)}
-.alpha-list a{color:var(--purple-3);text-decoration:none}
-.alpha-list a:hover{text-decoration:underline}
-.glossary-term.hidden{display:none}
-.gloss-convention{margin-bottom:16px;padding:20px}
-.gloss-convention__lead{font-size:16.5px;color:var(--text-2);line-height:1.6;margin-bottom:12px;max-width:720px}
-.gloss-convention__note{font-size:15px;color:var(--text-3);margin-top:8px}
-.gloss-convention__list{font-size:15px;color:var(--text-2);margin:12px 0 0 18px;line-height:1.65}
-.gloss-convention__list code{font-family:var(--mono);font-size:11px;color:var(--text)}
-.gloss-convention .ca-metric-legend{margin:14px 0}
-.gloss-section-block{margin-bottom:20px}
-.gloss-metric-card__ramp{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
-
-  </style>
-<link rel="stylesheet" href="mlbma_ui.css?v=20261226audit7">
-<link rel="stylesheet" href="mlbma_design_system.css?v=20261226audit7">
-<link rel="stylesheet" href="theme.css?v=20261226audit7">
-<link rel="stylesheet" href="styles/chase-semantic.css?v=20261226audit7">
-<link rel="stylesheet" href="styles/chase-shell.css?v=20261226audit7&amp;rev=mobile-matchups-5">
-<link rel="stylesheet" href="chase_nav.css?v=20261226audit7">
-<script src="mlbma_config.js?v=20261226audit7"></script>
-<script src="mlbma_assets.js?v=20261226audit7"></script>
-<script src="mlbma_icons.js?v=20261226audit7"></script>
-<script src="mlbma_ui.js?v=20261226audit7" data-page="glossary.html"></script>
-<script src="glossary.js?v=20261226audit7"></script>  <link rel="icon" type="image/png" href="assets/chase-icon-filled.png">
-  <link rel="stylesheet" href="mlbma_backgrounds.css?v=20261226audit7">
-  <link rel="stylesheet" href="responsive.css?v=20261226audit7">
-  <style>
-    /* 2026-09-09 accessibility pass (visual audit B4/B5). This block sits after
-       the stylesheet links on purpose: the <style> higher in this head loads
-       before them and loses every cascade tie.
-       - h2 used #6D28D9 on the near-black ground: 2.67:1, under AA for large text.
-       - Several runs sat at 10-11.5px, below the 12px reading floor.
-       Inline term links stay inline: they are links inside a definition
-       sentence, which is the documented exception to the tap-target floor. */
-    .section h2,
-    .gloss-section h2 { color: var(--ca-violet-300, #C4B0FF); }
-    .glossary-page .kicker,
-    .glossary-page .chip,
-    .glossary-page .ca-metric-legend-title,
-    .glossary-page .ca-metric-legend-step,
-    .glossary-page .ca-datastatus-source,
-    .glossary-page .mlbma-footer-left,
-    .glossary-page .mlbma-footer-center,
-    .glossary-page .mlbma-footer-right,
-    .glossary-page .tier-table th { font-size: 12px; }
-    .glossary-page .val-chip.c-na { color: var(--text-2, #A4A8B6); }
-    /* --text-3 (#6E7383) is a settled palette value (tests/test_contrast.py)
-       and reads 3.89:1 on the card ground. It is fine as dim chrome, but these
-       are body copy on a reference page, so they take the meta role instead. */
-    .glossary-page .gloss-convention__note,
-    .glossary-page .gloss-metric-card__full,
-    .glossary-page .gloss-metric-card__def,
-    .glossary-page .mlbma-footer-left,
-    .glossary-page .mlbma-footer-center,
-    .glossary-page .mlbma-footer-right,
-    .glossary-page .ca-datastatus-source { color: var(--text-2, #A4A8B6); }
-
-    /* --- Glossary navigability (visual audit B5) ------------------------
-       At 390px this page is ~26,600px of continuous reference: 100 terms, 36
-       metric cards, 6 sections, and a search field that scrolls out of reach
-       after the first screen. The search is now sticky, and each section is a
-       disclosure on phones, so the page opens as a six-line index instead of a
-       wall. A live query force-opens every section so a match is never hidden
-       inside a collapsed one. */
-    .glossary-search {
-      position: sticky;
-      top: var(--shell-header-h, 64px);
-      z-index: 5;
-      width: 100%;
-      background: var(--surface-inset, #12141D);
-      border: 1px solid var(--border-default, #363B4D);
-      border-radius: var(--radius-pill, 999px);
-      padding: 10px 16px;
-      color: var(--text, #F5F6FA);
-      font-size: 14px;
-      min-height: 44px;
-    }
-    .glossary-result-count {
-      margin: 8px 0 0;
-      font-size: 12px;
-      color: var(--text-2, #A4A8B6);
-    }
-    .glossary-result-count[hidden], .glossary-page .gloss-no-match { display: none !important; }
-    @media (min-width: 768px) { #glossaryGuide { display: none; } }
-
-    @media (max-width: 767px) {
-      .glossary-page .gloss-toggle {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        width: 100%;
-        min-height: 44px;
-        cursor: pointer;
-        user-select: none;
-      }
-      .glossary-page .gloss-toggle::after {
-        content: "+";
-        flex: 0 0 auto;
-        font-size: 20px;
-        line-height: 1;
-        color: var(--text-2, #A4A8B6);
-      }
-      .glossary-page .gloss-toggle[aria-expanded="true"]::after { content: "−"; }
-      .glossary-page .gloss-collapsible { display: none; }
-      .glossary-page .gloss-collapsible.is-open { display: block; }
-      .glossary-page .glossary-page-header .purpose,
-      .glossary-page .gloss-toggle :is(.purpose, .kicker, .ca-section-icon) { display: none; }
-      .glossary-page .glossary-search {
-        top: var(--shell-header-h-phone);
-        z-index: 6;
-        font-size: var(--type-16);
-        border-radius: var(--radius-sm);
-        background: var(--surface-field);
-        margin-bottom: var(--space-3);
-      }
-      .glossary-page .gloss-section-block { margin: 0; }
-      .glossary-page .gloss-toggle {
-        border-bottom: 1px solid var(--border-default);
-        padding: var(--space-3) var(--space-2);
-        margin: 0;
-        min-height: 54px;
-        color: var(--text-primary);
-        font: 600 var(--type-16)/1.4 var(--font-ui);
-        text-transform: none;
-        letter-spacing: normal;
-        scroll-margin-top: calc(var(--shell-header-h-phone) + 4rem);
-      }
-      .glossary-page .gloss-toggle .ca-section-head { margin: 0; padding: 0; }
-      .glossary-page .gloss-toggle .ca-section-head .title {
-        font: 600 var(--type-16)/1.4 var(--font-ui) !important;
-        text-transform: none;
-        letter-spacing: normal;
-      }
-      .glossary-page .gloss-toggle .ca-section-head > :not(.ca-section-head__body) { display: none !important; }
-      .glossary-page .gloss-section.ca-board { padding: 0; border: 0; background: none; }
-      .glossary-page .gloss-metric-card .gloss-metric-card__grid { grid-template-columns: 1fr; gap: var(--space-3); }
-      .glossary-page .gloss-metric-card .gloss-metric-card__cell { font-size: var(--type-15); }
-      .glossary-page .gloss-metric-card__cell > :first-child { font-size: var(--type-13); }
-      .glossary-page .glossary-search { scroll-margin-top: var(--shell-header-h-phone); }
-      .glossary-page .alpha-list {
-        columns: 1;
-        list-style: none;
-        padding: 0;
-        font: 400 var(--type-15)/1.55 var(--font-ui);
-      }
-      .glossary-page .alpha-list li { padding-block: var(--space-2); border-bottom: 1px solid var(--border-default); }
-      .glossary-page .gloss-collapsible.section { padding: var(--space-3); }
-      .glossary-page .gloss-collapsible .formula { font: 500 var(--type-15)/1.55 var(--font-ui); }
-      .glossary-page .gloss-section .gloss-grid { padding: 0; }
-      .glossary-page .gloss-collapsible .card + .card { margin-top: var(--space-3); }
-      .glossary-page .tier-table :is(td, th) { font-size: var(--type-14); padding: var(--space-2) var(--space-1); }
-      .glossary-page .tier-table td:nth-child(2) { white-space: nowrap; }
-      .glossary-page .gloss-collapsible .gloss-metric-card__ramp { margin-block: var(--space-3); gap: var(--space-3); }
-      .glossary-page .gloss-collapsible .gloss-metric-card__ramp > * { font-size: var(--type-14); }
-      .glossary-page .gloss-toggle::after { color: var(--accent-text); }
-      .glossary-page .gloss-toggle[aria-expanded="true"] { background: var(--accent-soft); }
-      .glossary-page .gloss-collapsible { margin-block: var(--space-3); min-width: 0; }
-      .glossary-page .gloss-collapsible :is(.formula, .gloss-metric-card, .card) { overflow-wrap: break-word; }
-      .glossary-page .glossary-result-count { font-size: var(--type-14); margin: 0 0 var(--space-3); }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glossary — Chase Analytics</title>
+  <link rel="stylesheet" href="/dashboard/assets/fonts/chase-fonts.css?v=20261226home2">
+  <link rel="stylesheet" href="/design/chase-tokens-v1.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-semantic.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v=20261226home2&amp;rev=mobile-matchups-5">
+  <link rel="stylesheet" href="/dashboard/chase_nav.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v=20261226home2&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204">
+  <link rel="stylesheet" href="/dashboard/styles/chase-glossary.css?v=20261226home2">
+  <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
 </head>
-<body data-mode="entry" class="ca-bg-outfield glossary-page">
+<body data-mode="entry" data-ca-product="research">
 <!-- Chase Analytics navigation - synced via scripts/integrate_chase_nav.py -->
 <header class="chase-header" id="chaseHeader">
   <nav class="chase-nav">
     <a href="/" class="chase-logo" title="Chase Analytics — Home">
-      <img class="chase-nav-logo--icon" src="assets/chase-icon-filled.png" alt="" width="36" height="36">
+      <img class="chase-nav-logo--icon" src="/dashboard/assets/chase-icon-filled.png" alt="" width="36" height="36">
       <span class="chase-wordmark"><span>Chase</span><span class="chase-wordmark__accent">Analytics</span></span>
     </a>
     <div class="chase-nav-links">
@@ -247,7 +61,7 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
   aria-label="Main Menu" aria-hidden="true">
   <div class="chase-mobile-header">
     <a href="/" class="chase-logo" title="Chase Analytics">
-      <img class="chase-nav-logo--icon" src="assets/chase-icon-filled.png" alt="" width="36" height="36">
+      <img class="chase-nav-logo--icon" src="/dashboard/assets/chase-icon-filled.png" alt="" width="36" height="36">
       <span class="chase-wordmark"><span>Chase</span><span class="chase-wordmark__accent">Analytics</span></span>
     </a>
     <button type="button" class="chase-mobile-close" id="mobileClose" aria-label="Close Menu">
@@ -258,17 +72,17 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
     </button>
   </div>
   <div class="chase-mobile-brand" aria-hidden="true">
-    <img class="chase-mobile-brand-icon" src="assets/chase-icon-filled.png" alt="" width="24" height="24">
+    <img class="chase-mobile-brand-icon" src="/dashboard/assets/chase-icon-filled.png" alt="" width="24" height="24">
   </div>
   <div class="chase-mobile-nav">
     <a href="/" class="chase-mobile-link" data-nav="home">Home</a>
-    <a href="/#openingSlate" class="chase-mobile-link" data-nav="matchups">Matchups</a>
+    <a href="/#matchupDesk" class="chase-mobile-link" data-nav="matchups">Matchups</a>
     <a href="/nfl/" class="chase-mobile-link" data-nav="nfl">NFL</a>
     <a href="/cfb/" class="chase-mobile-link" data-nav="cfb">CFB</a>
     <a href="/nba/" class="chase-mobile-link" data-nav="nba">NBA</a>
     <a href="/cbb/" class="chase-mobile-link" data-nav="cbb">CBB</a>
     <a href="/model-center/" class="chase-mobile-link chase-mobile-link--model" data-nav="models">Model Center</a>
-    <a href="glossary.html" class="chase-mobile-link" data-nav="glossary">Glossary</a>
+    <a href="/dashboard/glossary.html" class="chase-mobile-link" data-nav="glossary">Glossary</a>
   </div>
   <div class="chase-mobile-status">
     <div class="chase-timestamp">
@@ -277,263 +91,172 @@ body{color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.65
     </div>
   </div>
 </div>
-  <div class="container">
-  <!-- Removed 2026-09-09: this rendered a 134x122 light-grey plaque on the dark
-       page, 100px below a sticky header that already carries the full Chase
-       Analytics wordmark. The plaque exists only because
-       chase-logo-stacked-light.png is dark art (measured mean RGB 73,68,87)
-       and needs a light ground to be legible - so the workaround, not the
-       brand, was what showed. chase-icon-filled.png / chase-icon-outline.png
-       are the transparent violet marks that work on dark if a mark is ever
-       wanted here. -->
-  <div id="glossaryPageHeader" class="glossary-page-header"></div>
-  <input type="search" class="glossary-search" id="glossarySearch" aria-label="Search the glossary" placeholder="Search terms, formulas, signals...">
-
-  <div class="layer-label" id="glossaryGuide">Color scale and reading guide</div>
-  <div id="glossaryConventions"></div>
-
-  <div class="layer-label">How to Read the Model</div>
-  <div class="section glossary-term" data-term="reading order status map pals archetype">
-    <div id="glossaryReadingHead"></div>
-    <div class="reading-grid">
-      <div class="reading-step"><strong>1. Status map</strong>Find the quadrant first: supported, cooling, process upside, or under-lean.</div>
-      <div class="reading-step"><strong>2. OSI + PALS</strong>Confirm raw offense with pitcher-adjusted context.</div>
-      <div class="reading-step"><strong>3. Archetype</strong>Use RCV/OBR shape to separate damage teams from traffic teams.</div>
-      <div class="reading-step"><strong>4. PP-Gap + projOSI</strong>Check whether process is ahead of results or results are stretched.</div>
-      <div class="reading-step"><strong>5. Context</strong>Finish with trend, platoon, pitcher hand, and sample size.</div>
+  <main class="ca-public-page ca-shell-main ca-gloss">
+    <header class="ca-public-page__head">
+      <div class="ca-public-page__copy">
+        <h1 class="ca-public-page__title">Glossary</h1>
+        <p class="ca-public-page__lede">What Every Stat, Rank And Color On The Matchup Pages Means.</p>
+      </div>
+    </header>
+    <div class="ca-gloss-tools">
+      <label class="ca-gloss-search"><span class="sr-only">Search the glossary</span>
+        <input type="search" id="glossarySearch" placeholder="Search terms, such as eFG% or havoc" autocomplete="off"></label>
+      <div class="ca-gloss-sports" role="group" aria-label="Filter by sport"><button type="button" class="ca-desk-chip is-on" data-gloss-sport="all" aria-pressed="true">All Sports</button><button type="button" class="ca-desk-chip" data-gloss-sport="nfl" aria-pressed="false">NFL</button><button type="button" class="ca-desk-chip" data-gloss-sport="cfb" aria-pressed="false">CFB</button><button type="button" class="ca-desk-chip" data-gloss-sport="nba" aria-pressed="false">NBA</button><button type="button" class="ca-desk-chip" data-gloss-sport="cbb" aria-pressed="false">CBB</button></div>
+      <span class="ca-gloss-count" id="glossaryCount" role="status">92 terms</span>
     </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossaryCoreHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossaryMetricCards"></div>
+    <div class="ca-gloss-layout">
+      <nav class="ca-gloss-toc" aria-label="Glossary sections"><a href="#reading">Reading The Desk</a><a href="#strength">Team Strength</a><a href="#luck">Luck And Volatility</a><a href="#schedule">Schedule, Travel And Injuries</a><a href="#football-efficiency">Football Efficiency</a><a href="#passing">Passing And Coverage</a><a href="#rushing">Rushing And The Line</a><a href="#basketball-efficiency">Basketball Efficiency</a><a href="#shots">Shots, Schemes And Players</a><a href="#resume">CBB Résumé</a></nav>
+      <div class="ca-gloss-body">
+        <section class="ca-gloss-section" aria-labelledby="reading">
+          <header class="ca-gloss-section__head"><h2 id="reading">Reading The Desk</h2><p>How ranks, colors and samples work on every page.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="rank" data-sports="nfl cfb nba cbb"><dt>Rank Pill</dt><dd>Where a team or player places in the league. For graded stats 1st is best, so a defense that allows the least ranks 1st. For blue style stats, the order is only most to least.</dd></div>
+          <div class="gloss-metric-card" id="colors" data-sports="nfl cfb nba cbb"><dt>Green To Red</dt><dd>League standing, in five steps. Green is the best 13% of the league, red the worst 13%, and the middle step is close to average.</dd></div>
+          <div class="gloss-metric-card" id="style-blue" data-sports="nfl cfb nba cbb"><dt>Blue Figures<span class="ca-gloss-meta"><span class="ca-gloss-read">Neutral</span></span></dt><dd>Style or usage, such as pace, personnel or shot share. Blue shows how much, and never means good or bad.</dd></div>
+          <div class="gloss-metric-card" id="percentile" data-sports="nfl cfb nba cbb"><dt>%ile<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The share of the league a team or player beats. The 90th percentile is better than 90% of the league.</dd></div>
+          <div class="gloss-metric-card" id="low-n" data-sports="nfl cfb nba cbb"><dt>Low n</dt><dd>The sample is too small to grade. The figure is shown without a rank or color.</dd></div>
+          <div class="gloss-metric-card" id="allowed" data-sports="nfl cfb nba cbb"><dt>Allowed<span class="ca-gloss-meta"><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>What a defense gives up. The same stat reads the other way for the offense that produces it.</dd></div>
+          <div class="gloss-metric-card" id="per" data-sports="nfl cfb nba cbb"><dt>/G, /100, /Play</dt><dd>Per game, per 100 possessions, and per play. Per-possession and per-play figures compare fast and slow teams fairly.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="strength">
+          <header class="ca-gloss-section__head"><h2 id="strength">Team Strength</h2><p>One rating for how good a team has been.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="power-ranking" data-sports="nfl cfb nba cbb"><dt>Power Ranking<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Every team ordered by Net: the margin it would be expected to post against an average opponent on a neutral field or floor.</dd></div>
+          <div class="gloss-metric-card" id="net" data-sports="nfl cfb nba cbb"><dt>Net<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Offense minus defense, adjusted for the opponents played and for luck.</dd></div>
+          <div class="gloss-metric-card" id="offense-rating" data-sports="nfl cfb nba cbb"><dt>Offense And Defense Ratings</dt><dd>Scoring against an average defense, and scoring allowed to an average offense. Higher is better on offense, lower on defense.</dd></div>
+          <div class="gloss-metric-card" id="expected-record" data-sports="nfl cfb nba cbb"><dt>Expected Record<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The record a team’s play supports, counted game by game.</dd></div>
+          <div class="gloss-metric-card" id="wins-above" data-sports="nfl cfb nba cbb"><dt>Wins Above<span class="ca-gloss-meta"><span class="ca-gloss-read">Neutral</span></span></dt><dd>Actual wins minus expected wins. Above zero, results have run ahead of the play. The list starts with the fewest.</dd></div>
+          <div class="gloss-metric-card" id="osi" data-sports="nfl cfb"><dt>OSI<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Offensive Strength Index. How strong an offense is expected to be from here, with 100 as the league average. Every 10 points is one standard deviation.</dd></div>
+          <div class="gloss-metric-card" id="dsi" data-sports="nfl cfb"><dt>DSI<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Defensive Strength Index. The same scale for a defense, so a higher number means a better defense.</dd></div>
+          <div class="gloss-metric-card" id="nsi" data-sports="nfl cfb"><dt>NSI<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Net Strength Index. The whole team on the same scale, fitted to predict the margins of later games.</dd></div>
+          <div class="gloss-metric-card" id="elo" data-sports="nfl cfb"><dt>Elo<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>A running rating that moves after every game by the result and the opponent’s strength.</dd></div>
+          <div class="gloss-metric-card" id="dvoa" data-sports="nfl"><dt>DVOA<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span></span></dt><dd>How much better or worse a team is per play than average, given the situation and opponent. Positive is good for an offense, negative for a defense.</dd></div>
+          <div class="gloss-metric-card" id="sp-plus" data-sports="cfb"><dt>SP+<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>A published college rating, in points against an average team, split into offense, defense and special teams. On defense, lower is better.</dd></div>
+          <div class="gloss-metric-card" id="fpi" data-sports="cfb"><dt>FPI<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>ESPN’s Football Power Index: expected margin against an average team on a neutral field.</dd></div>
+          <div class="gloss-metric-card" id="returning-ppa" data-sports="cfb"><dt>Returning PPA<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The share of last season’s offensive production that is back on the roster.</dd></div>
+          <div class="gloss-metric-card" id="roster-talent" data-sports="cfb"><dt>Roster Talent<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The 247Sports talent composite, built from the recruiting ratings of the players on the roster.</dd></div>
+          <div class="gloss-metric-card" id="t-rank" data-sports="cbb"><dt>T-Rank<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Bart Torvik’s team ranking, from adjusted offensive and defensive efficiency.</dd></div>
+          <div class="gloss-metric-card" id="barthag" data-sports="cbb"><dt>Barthag<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Torvik’s estimated chance of beating an average Division I team on a neutral floor.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="luck">
+          <header class="ca-gloss-section__head"><h2 id="luck">Luck And Volatility</h2><p>What is likely to repeat, and what is not.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="noise-adjusted" data-sports="nfl cfb nba cbb"><dt>Noise-Adj<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>A final score with the least repeatable part removed. In football, kicks are set to the league make rate for their distance and fumbles to their average outcome. In basketball, part of the hot or cold three-point and free-throw shooting is taken out.</dd></div>
+          <div class="gloss-metric-card" id="regression-watch" data-sports="nfl cfb nba cbb"><dt>Regression Watch</dt><dd>How much of a team’s margin came from luck, where it came from, and how the team has done in close games.</dd></div>
+          <div class="gloss-metric-card" id="margin-from-luck" data-sports="nfl cfb nba cbb"><dt>Margin From Luck<span class="ca-gloss-meta"><span class="ca-gloss-read">Neutral</span></span></dt><dd>Scoring margin minus noise-adjusted margin, per game. Above zero, results ran ahead of the play. Below zero, they ran behind it.</dd></div>
+          <div class="gloss-metric-card" id="close-games" data-sports="nfl cfb nba cbb"><dt>One-Score Record, Record Within 5<span class="ca-gloss-meta"><span class="ca-gloss-read">Neutral</span></span></dt><dd>The record in close games: one score in football, five points or fewer in basketball.</dd></div>
+          <div class="gloss-metric-card" id="predictability" data-sports="nfl cfb nba cbb"><dt>Predictability</dt><dd>How steady an offense’s scoring should be from game to game, as a percentile. 100 is the least volatile. Threes and explosive plays add volatility, and more possessions or plays reduce it. Defenses are not scored.</dd></div>
+          <div class="gloss-metric-card" id="off-curve" data-sports="nfl cfb nba cbb"><dt>Off-Curve</dt><dd>The chance an offense lands far from its usual level, beyond 1.5 league standard deviations. An average offense is at 13.4%.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="schedule">
+          <header class="ca-gloss-section__head"><h2 id="schedule">Schedule, Travel And Injuries</h2><p>The conditions around a game.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="sos" data-sports="nfl cfb nba cbb"><dt>Strength Of Schedule</dt><dd>The average strength of the opponents a team has played. 1st is the hardest schedule.</dd></div>
+          <div class="gloss-metric-card" id="x-factor" data-sports="nfl cfb nba cbb"><dt>X Factor Score<span class="ca-gloss-meta"><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>How many points of margin this week’s or day’s spot has been worth against an average game: travel and the next opponent in CFB, rest and schedule spot in the NFL, back-to-backs and schedule spot in the NBA, and travel in CBB.</dd></div>
+          <div class="gloss-metric-card" id="injury-value" data-sports="nfl cfb nba cbb"><dt>Value</dt><dd>The points of spread a team has given up without this player, measured from closing lines.</dd></div>
+          <div class="gloss-metric-card" id="play-rate" data-sports="nfl cfb nba cbb"><dt>Play Rate</dt><dd>How often players carrying this injury designation have gone on to play.</dd></div>
+          <div class="gloss-metric-card" id="expected-missing" data-sports="nfl cfb nba cbb"><dt>Expected Missing<span class="ca-gloss-meta"><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>Each listed player’s value times his chance of sitting, added up for the team.</dd></div>
+          <div class="gloss-metric-card" id="negligible" data-sports="nfl cfb nba cbb"><dt>Negligible</dt><dd>Too small to move a spread, or not a regular in any unit.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="football-efficiency">
+          <header class="ca-gloss-section__head"><h2 id="football-efficiency">Football Efficiency</h2><p>How well an offense moves the ball, and what a defense allows.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="epa" data-sports="nfl"><dt>EPA/Play<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Expected Points Added. How much each play changed the points a team should expect to score, given down, distance and field position.</dd></div>
+          <div class="gloss-metric-card" id="ppa" data-sports="cfb"><dt>PPA/Play<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Predicted Points Added. The college version of EPA.</dd></div>
+          <div class="gloss-metric-card" id="success-rate" data-sports="nfl cfb"><dt>Success%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The share of plays that kept the offense on schedule. In the NFL, that is a play with positive EPA. In college, it is 50% of the needed yards on 1st down, 70% on 2nd, and all of them on 3rd or 4th.</dd></div>
+          <div class="gloss-metric-card" id="explosive" data-sports="nfl"><dt>Explosive%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The share of plays that gained 20 yards or more. In the run-game tables, that is 10 yards or more.</dd></div>
+          <div class="gloss-metric-card" id="explosiveness" data-sports="cfb"><dt>Explosiveness<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The average PPA of an offense’s successful plays: how much it gains when a play works.</dd></div>
+          <div class="gloss-metric-card" id="turnover" data-sports="nfl cfb"><dt>Turnover%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>The share of plays or drives that ended in a giveaway. For a defense, forcing more is better.</dd></div>
+          <div class="gloss-metric-card" id="scoring-opp" data-sports="cfb"><dt>Pts/Scoring Opp<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Points per drive that reached a first down inside the opponent’s 40.</dd></div>
+          <div class="gloss-metric-card" id="downs" data-sports="cfb"><dt>Standard And Passing Downs<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span></span></dt><dd>Passing downs are 2nd and 8 or more, and 3rd or 4th and 5 or more. All others are standard downs.</dd></div>
+          <div class="gloss-metric-card" id="red-zone" data-sports="nfl cfb"><dt>Red Zone Trip Rate, Score%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>How often drives get inside the 20, and how often those trips end in points.</dd></div>
+          <div class="gloss-metric-card" id="neutral-pass" data-sports="nfl"><dt>Neutral Pass Rate<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>How often an offense drops back on 1st and 2nd down while either team still has a real chance to win, leaving out the last two minutes of each half.</dd></div>
+          <div class="gloss-metric-card" id="sec-snap" data-sports="nfl cfb"><dt>Sec/Snap<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>Game-clock seconds between snaps on a drive. A lower number is a faster offense.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="passing">
+          <header class="ca-gloss-section__head"><h2 id="passing">Passing And Coverage</h2><p>Quarterbacks, receivers and the looks they face.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="epa-dropback" data-sports="nfl"><dt>EPA/Dropback, EPA/DB<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Expected Points Added on each play where the quarterback dropped back, including sacks and scrambles.</dd></div>
+          <div class="gloss-metric-card" id="pa-epa" data-sports="nfl"><dt>PA EPA<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>EPA on play-action dropbacks.</dd></div>
+          <div class="gloss-metric-card" id="man-zone" data-sports="nfl"><dt>Man, Zone<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>Man coverage puts a defender on each receiver. Zone coverage gives each defender an area.</dd></div>
+          <div class="gloss-metric-card" id="single-high" data-sports="nfl"><dt>Single High, Two High<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>One deep safety in the middle of the field, or two splitting it. Also called middle of the field closed (MFC) and open (MFO).</dd></div>
+          <div class="gloss-metric-card" id="cover-numbers" data-sports="nfl"><dt>Cover 0 To Cover 6<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>Coverage names. Covers 0 to 4 are named for the number of deep defenders. Cover 2 Man adds man coverage underneath, and Cover 6 plays Cover 4 on one side and Cover 2 on the other.</dd></div>
+          <div class="gloss-metric-card" id="blitz" data-sports="nfl"><dt>Blitz<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>The share of dropbacks where the defense sent an extra rusher.</dd></div>
+          <div class="gloss-metric-card" id="pocket" data-sports="nfl"><dt>Clean Pocket, Pressured<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span></span></dt><dd>Results when the quarterback had time, and when the rush got to him.</dd></div>
+          <div class="gloss-metric-card" id="hurried" data-sports="cfb"><dt>Hurried Or Sacked%<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>The share of dropbacks where the official scorer recorded a hurry or a sack. For a defense, higher is better.</dd></div>
+          <div class="gloss-metric-card" id="adot" data-sports="nfl cfb"><dt>aDOT, Air Yds<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>How far downfield passes travel in the air. aDOT is the average depth of target.</dd></div>
+          <div class="gloss-metric-card" id="air-share" data-sports="nfl"><dt>Air Yds Share<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>A receiver’s share of his team’s passing distance in the air.</dd></div>
+          <div class="gloss-metric-card" id="cushion" data-sports="nfl"><dt>Cushion<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>Yards between a receiver and his defender at the snap.</dd></div>
+          <div class="gloss-metric-card" id="separation" data-sports="nfl"><dt>Separation<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Yards between a receiver and the nearest defender when the ball arrives.</dd></div>
+          <div class="gloss-metric-card" id="yac" data-sports="nfl cfb"><dt>YAC, YAC vs Exp<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Yards after the catch, and how that compares with what the catch should have gained.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="rushing">
+          <header class="ca-gloss-section__head"><h2 id="rushing">Rushing And The Line</h2><p>The run game and the players in front of it.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="line-yds" data-sports="nfl cfb"><dt>Line Yds<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The part of a run credited to the line. Short gains count in full and long gains count less.</dd></div>
+          <div class="gloss-metric-card" id="second-level" data-sports="cfb"><dt>2nd-Level, Open-Field Yds/Rush<span class="ca-gloss-meta"><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Yards gained 5 to 10 past the line, and yards gained beyond 10.</dd></div>
+          <div class="gloss-metric-card" id="ybc" data-sports="nfl"><dt>Yds Before Contact<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Rushing yards gained before the first defender makes contact.</dd></div>
+          <div class="gloss-metric-card" id="stuff" data-sports="nfl cfb"><dt>Stuff%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>The share of runs stopped at or behind the line. For a defense, higher is better.</dd></div>
+          <div class="gloss-metric-card" id="short-yd" data-sports="nfl cfb"><dt>Short-Yd Conv%, Power Success%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>How often runs convert with two yards or fewer to go on 3rd or 4th down.</dd></div>
+          <div class="gloss-metric-card" id="havoc" data-sports="nfl cfb"><dt>Havoc%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-sport">CFB</span></span></dt><dd>The share of plays a defense wrecks with a tackle for loss, forced fumble, interception or sack. College also counts passes broken up, and splits it between the front seven and the secondary.</dd></div>
+          <div class="gloss-metric-card" id="box" data-sports="nfl"><dt>Light Box, Stacked Box<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>Defenders near the line: six or fewer is light, eight or more is stacked.</dd></div>
+          <div class="gloss-metric-card" id="personnel" data-sports="nfl"><dt>11, 12 And 21 Personnel<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>The backs and tight ends on the field. The first digit is running backs and the second is tight ends, so 11 is one of each with three receivers.</dd></div>
+          <div class="gloss-metric-card" id="net-punt" data-sports="nfl"><dt>Net Punt<span class="ca-gloss-meta"><span class="ca-gloss-sport">NFL</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Punt distance minus the return and any touchback.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="basketball-efficiency">
+          <header class="ca-gloss-section__head"><h2 id="basketball-efficiency">Basketball Efficiency</h2><p>Scoring and possessions.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="pts-100" data-sports="nba cbb"><dt>Pts/100, Opp Pts/100<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span></span></dt><dd>Points scored and allowed per 100 possessions. Higher is better on offense, lower on defense.</dd></div>
+          <div class="gloss-metric-card" id="net-100" data-sports="nba"><dt>Net/100<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Points scored minus points allowed, per 100 possessions.</dd></div>
+          <div class="gloss-metric-card" id="pace" data-sports="nba cbb"><dt>Pace, Tempo<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>How fast a team plays: possessions per game, or seconds per possession.</dd></div>
+          <div class="gloss-metric-card" id="tempo-shift" data-sports="cbb"><dt>Tempo Shift<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>How much a team’s games speed up or slow down with the opponent’s own tempo.</dd></div>
+          <div class="gloss-metric-card" id="efg" data-sports="nba cbb"><dt>eFG%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Effective field-goal percentage. A made three counts 1.5 times a made two, because it is worth more.</dd></div>
+          <div class="gloss-metric-card" id="xefg" data-sports="cbb"><dt>xeFG%<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The eFG% a team’s mix of rim shots, other twos and threes would produce at average Division I make rates.</dd></div>
+          <div class="gloss-metric-card" id="predicted-efg" data-sports="cbb"><dt>Predicted eFG%<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The shooting expected from here, blending a team’s eFG% so far with its shot mix.</dd></div>
+          <div class="gloss-metric-card" id="ts" data-sports="nba cbb"><dt>TS%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>True shooting percentage. Scoring efficiency across twos, threes and free throws together.</dd></div>
+          <div class="gloss-metric-card" id="tov" data-sports="nba cbb"><dt>TOV%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Lower Is Better</span></span></dt><dd>The share of possessions that end in a turnover. For a defense, forcing more is better.</dd></div>
+          <div class="gloss-metric-card" id="oreb" data-sports="nba cbb"><dt>OREB%, ORB%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>The share of its own misses a team rebounds. DRB% is the share of opponent misses it rebounds.</dd></div>
+          <div class="gloss-metric-card" id="ftr" data-sports="nba cbb"><dt>FT Rate, FTM/FGA<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>How often a team gets to the line, or scores there, for each field-goal attempt.</dd></div>
+          <div class="gloss-metric-card" id="second-chance" data-sports="cbb"><dt>2nd-Chance Pts/G<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Points scored after an offensive rebound, per game.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="shots">
+          <header class="ca-gloss-section__head"><h2 id="shots">Shots, Schemes And Players</h2><p>How a team plays, and who does it.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="3pa-share" data-sports="nba cbb"><dt>3PA Share<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>The share of a team’s shots that are threes.</dd></div>
+          <div class="gloss-metric-card" id="assisted" data-sports="nba"><dt>Assisted FG%<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>The share of made shots that came from a pass.</dd></div>
+          <div class="gloss-metric-card" id="play-types" data-sports="nba"><dt>Play Types, PPP<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Isolation, pick and roll, spot up and others, with points per possession on each.</dd></div>
+          <div class="gloss-metric-card" id="on-off" data-sports="nba"><dt>On/Off<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span></span></dt><dd>How the team does with a player on the floor against how it does without him.</dd></div>
+          <div class="gloss-metric-card" id="closest-defender" data-sports="nba"><dt>Closest Defender<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span></span></dt><dd>Shooting by how near the closest defender was.</dd></div>
+          <div class="gloss-metric-card" id="usage" data-sports="nba cbb"><dt>Usage<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>The share of his team’s possessions a player finishes with a shot, free throws or a turnover while he is on the floor.</dd></div>
+          <div class="gloss-metric-card" id="bpm" data-sports="nba"><dt>Box Plus-Minus<span class="ca-gloss-meta"><span class="ca-gloss-sport">NBA</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>A player’s estimated points of impact per 100 possessions from the box score, against an average player.</dd></div>
+          <div class="gloss-metric-card" id="backcourt" data-sports="cbb"><dt>Backcourt Turnovers/100<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span></span></dt><dd>Turnovers within 10 seconds of the other team scoring, per 100 such possessions. A sign of full-court pressure.</dd></div>
+          <div class="gloss-metric-card" id="defense-lineup" data-sports="cbb"><dt>Defense Lineup (G-F-C)<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Neutral</span></span></dt><dd>How many guards, forwards and centers were on the floor for the defense.</dd></div>
+          </dl>
+        </section>
+        <section class="ca-gloss-section" aria-labelledby="resume">
+          <header class="ca-gloss-section__head"><h2 id="resume">CBB Résumé</h2><p>What the tournament committee looks at.</p></header>
+          <dl class="ca-gloss-grid">
+          <div class="gloss-metric-card" id="net-ranking" data-sports="cbb"><dt>NET<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span></span></dt><dd>The NCAA’s own team ranking, used to select and seed the tournament field. 1st is best.</dd></div>
+          <div class="gloss-metric-card" id="quadrants" data-sports="cbb"><dt>Quadrants 1 To 4<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span></span></dt><dd>Games grouped by the opponent’s NET ranking and the site. Quadrant 1 is the hardest.</dd></div>
+          <div class="gloss-metric-card" id="wab" data-sports="cbb"><dt>Wins Above Bubble<span class="ca-gloss-meta"><span class="ca-gloss-sport">CBB</span><span class="ca-gloss-read">Higher Is Better</span></span></dt><dd>Wins beyond what a team on the edge of the tournament would be expected to have against the same schedule.</dd></div>
+          </dl>
+        </section>
+        <p class="ca-empty-state" id="glossaryEmpty" hidden>No terms match. Try another word or sport.</p>
+      </div>
     </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossarySurfaceHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossarySurfaceCards"></div>
-    </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossarySpHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossarySpCards"></div>
-    </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossaryBpHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossaryBpCards"></div>
-    </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossaryTrendHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossaryTrendCards"></div>
-    </div>
-  </div>
-
-  <div class="gloss-section-block">
-    <div id="glossaryFlagsHead"></div>
-    <div class="gloss-section ca-board" style="padding:20px;">
-      <div class="gloss-grid" id="glossaryFlagsCards"></div>
-    </div>
-  </div>
-
-  <div class="layer-label">Numerical Interpretation</div>
-  <div class="section">
-    <h2>OSI tiers</h2>
-    <table class="tier-table"><thead><tr><th>Tier</th><th>Range</th><th>Read</th></tr></thead><tbody>
-      <tr class="tier-elite"><td>Elite</td><td>85+</td><td>Full offensive strength</td></tr>
-      <tr><td>Strong</td><td>75—84</td><td>Reliable top-tier unit</td></tr>
-      <tr class="tier-mid"><td>Dangerous</td><td>65—74</td><td>Real upside, more matchup-sensitive</td></tr>
-      <tr><td>Average / volatile</td><td>50—64</td><td>Needs context confirmation</td></tr>
-      <tr class="tier-weak"><td>Weak</td><td>&lt;50</td><td>Limited run paths</td></tr>
-    </tbody></table>
-    <h2 style="margin-top:16px">Pitching Score tiers</h2>
-    <table class="tier-table"><thead><tr><th>Tier</th><th>Range</th></tr></thead><tbody>
-      <tr class="tier-elite"><td>Ace</td><td>85+</td></tr><tr><td>Solid</td><td>70—84</td></tr>
-      <tr class="tier-mid"><td>Average</td><td>55—69</td></tr><tr class="tier-weak"><td>Volatile</td><td>&lt;55</td></tr>
-    </tbody></table>
-    <p style="margin-top:12px;font-size:12px;color:var(--text-2)">Sample-size rule: use YTD for baseline, L30/L14 for confirmation, and L7 as momentum only.</p>
-  </div>
-
-  <div class="layer-label">All Formulas</div>
-  <div class="section">
-    <div class="formula"><strong>ABQ</strong> = 30% Discipline + 35% Contact + 20% Pitch Pressure + 15% K Avoidance</div>
-    <div class="formula"><strong>RCV</strong> = 35% wRC+ + 32% Barrel/park + 20% ISO/park + 13% HardHit/park</div>
-    <div class="formula"><strong>OBR</strong> = 65% xwOBA + 35% BB%</div>
-    <div class="formula"><strong>OSI</strong> = 43% RCV + 37% ABQ + 20% OBR</div>
-    <div class="formula"><strong>projOSI</strong> = OSI + clip((xwOBA - wOBA) × 450, -8, +8)</div>
-    <div class="formula"><strong>OOR</strong> = 55% HvR + 45% HvL</div>
-    <div class="formula"><strong>PALS</strong> = (BA+ + PTF+) / 2</div>
-    <p style="font-size:12px;color:var(--text-2);margin-top:8px">Metrics are pool-normalized to 0—100 within the active leaderboard sample. Park factors adjust barrel/ISO/hard-hit for home environment.</p>
-  </div>
-
-  <div class="layer-label">Nine Signal Definitions</div>
-  <div class="metric-grid">
-    <div class="card glossary-term" data-term="signal 1 k obr"><div class="term">Signal 1 — K% vs OBR</div><p><b>Read:</b> Low-K arm against a lineup with on-base floor.</p><p><b>Use:</b> Traffic, team total, and over context.</p></div>
-    <div class="card glossary-term" data-term="signal 2 bb abq"><div class="term">Signal 2 — BB% vs ABQ</div><p><b>Read:</b> Command risk against a patient lineup.</p><p><b>Use:</b> Walk/traffic pressure or pitcher edge if command is clean.</p></div>
-    <div class="card glossary-term" data-term="signal 3 hr9 rcv"><div class="term">Signal 3 — HR/9 vs RCV</div><p><b>Read:</b> Homer risk against damage quality.</p><p><b>Use:</b> HR props, totals, and slug-heavy lineup spots.</p></div>
-    <div class="card glossary-term" data-term="signal 4 osi pitch"><div class="term">Signal 4 — OSI vs Pitching Score</div><p><b>Read:</b> Offense strength versus staff suppression.</p><p><b>Use:</b> Primary matchup gap.</p></div>
-    <div class="card glossary-term" data-term="signal 5 pals projosi"><div class="term">Signal 5 — PALS + projOSI</div><p><b>Read:</b> Schedule-adjusted quality plus regression support.</p><p><b>Use:</b> Buy-low or fade confirmation.</p></div>
-    <div class="card glossary-term" data-term="signal 6 obr bb"><div class="term">Signal 6 — OBR + BB%</div><p><b>Read:</b> Table-setting against walk risk.</p><p><b>Use:</b> Run creation paths without needing homers.</p></div>
-    <div class="card glossary-term" data-term="signal 7 platoon abq"><div class="term">Signal 7 — ABQ platoon</div><p><b>Read:</b> Handedness-specific plate-process edge.</p><p><b>Use:</b> Lineup construction and SP hand context.</p></div>
-    <div class="card glossary-term" data-term="signal 8 archetype rcv obr"><div class="term">Signal 8 — RCV archetype</div><p><b>Read:</b> Damage/traffic profile label.</p><p><b>Use:</b> Decide whether the team wins through slug or base traffic.</p></div>
-    <div class="card glossary-term" data-term="signal 9 schedule oor"><div class="term">Signal 9 — Schedule OOR</div><p><b>Read:</b> Opponent difficulty versus baseline.</p><p><b>Use:</b> Separate real form from soft/tough schedule noise.</p></div>
-  </div>
-  <div class="section"><p style="font-size:12px;color:var(--text-2)"><strong>Convergence:</strong> Fired signals sum weighted votes (PP-Gap counts double). Play flag at 4+ weighted convergence.</p></div>
-
-  <div class="layer-label">Archetype System (9 profiles)</div>
-  <div class="archetype-grid">
-    <div class="card glossary-term" data-term="elite engine high high"><div class="term">Elite Engine</div><p>High RCV + High OBR — complete profile. ML/over lean.</p></div>
-    <div class="card glossary-term" data-term="power leverage"><div class="term">Power Leverage</div><p>High/Mid — slug-first. Over F5 if SP vulnerable.</p></div>
-    <div class="card glossary-term" data-term="boom bust"><div class="term">Boom-or-Bust</div><p>High/Low — volatile overs, risky unders.</p></div>
-    <div class="card glossary-term" data-term="table setter"><div class="term">Table Setter Plus</div><p>Mid/High — grind, RL +0.5.</p></div>
-    <div class="card glossary-term" data-term="balanced mid mid"><div class="term">Balanced</div><p>Mid/Mid — neutral, use signals.</p></div>
-    <div class="card glossary-term" data-term="contact floor"><div class="term">Contact Floor</div><p>Mid/Low — limited paths.</p></div>
-    <div class="card glossary-term" data-term="obp first"><div class="term">OBP First</div><p>Low/High — walks, unders on K arms.</p></div>
-    <div class="card glossary-term" data-term="glove line"><div class="term">Glove Line</div><p>Low/Mid — weak damage.</p></div>
-    <div class="card glossary-term" data-term="cold profile"><div class="term">Cold Profile</div><p>Low/Low — under lean.</p></div>
-  </div>
-
-  <div class="layer-label">Searchable Glossary (A—Z)</div>
-  <div class="section">
-    <ul class="alpha-list" id="alphaGlossary"></ul>
-  <script>
-document.addEventListener('DOMContentLoaded', function() {
-  var readHead = document.getElementById('glossaryReadingHead');
-  if (readHead && window.MLBMAAssets && MLBMAAssets.caSectionHeadHtml) {
-    readHead.innerHTML = MLBMAAssets.caSectionHeadHtml('target', 'Workflow', '5-Step Reading Order', 'How to scan the model before placing a bet.');
-  }
-  if (window.MLBMA_UI && MLBMA_UI.hideLoadingOverlay) MLBMA_UI.hideLoadingOverlay();
-  else if (window.MLBMA_UI) MLBMA_UI.finishLoading();
-  if (window.location.hash) {
-    var el = document.getElementById(window.location.hash.replace(/^#/, ''));
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-});
-</script>
-  <script src="chase_datastatus.js?v=20261226audit7"></script>
-<script src="chase_nav.js?v=20261226audit7&amp;rev=mobile-matchups-5"></script>
-<script>
-/* Glossary navigability (visual audit B5). Progressive enhancement: without
-   this the page is still the complete reference, just long.
-
-   The page has two section shapes, and both need collapsing to matter:
-     1. .gloss-section-block  ->  [head mount div][div.gloss-section]
-     2. .layer-label          ->  followed by .section / .metric-grid /
-                                  .archetype-grid / .alpha-list
-   Targeting only shape 2 left 21,504px on screen, so both are handled. */
-(function () {
-  var MOBILE = '(max-width: 767px)';
-  var pairs = [];
-  var input = document.getElementById('glossarySearch');
-
-  function isPhone() { return window.matchMedia(MOBILE).matches; }
-
-  function register(head, body, label) {
-    if (!head || !body) return;
-    head.classList.add('gloss-toggle');
-    head.setAttribute('role', 'button');
-    head.setAttribute('tabindex', '0');
-    head.setAttribute('aria-expanded', 'false');
-    body.classList.add('gloss-collapsible');
-    if (label) head.setAttribute('aria-label', label);
-    pairs.push({ head: head, body: body });
-
-    function toggle() {
-      if (!isPhone()) return;
-      var open = head.getAttribute('aria-expanded') === 'true';
-      head.setAttribute('aria-expanded', open ? 'false' : 'true');
-      body.classList.toggle('is-open', !open);
-    }
-    head.addEventListener('click', toggle);
-    head.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
-    });
-  }
-
-  document.querySelectorAll('.gloss-section-block').forEach(function (block) {
-    var head = block.firstElementChild;
-    var body = block.querySelector('.gloss-section');
-    if (head && body && head !== body) register(head, body, (head.textContent || '').trim().slice(0, 60));
-  });
-
-  document.querySelectorAll('.layer-label').forEach(function (label) {
-    var body = label.nextElementSibling;
-    if (!body || body.classList.contains('layer-label')) return;
-    register(label, body, (label.textContent || '').trim().slice(0, 60));
-  });
-
-  var conventions = document.getElementById('glossaryConventions');
-  if (conventions) conventions.classList.add('gloss-conventions-block');
-
-  function setAll(open) {
-    pairs.forEach(function (pair) {
-      pair.head.setAttribute('aria-expanded', open ? 'true' : 'false');
-      pair.body.classList.toggle('is-open', open);
-    });
-  }
-
-  // The collapse only exists under 767px; above it every section is open and
-  // aria-expanded must say so.
-  function syncToViewport() { setAll(!isPhone() || Boolean(input && input.value.trim())); }
-  syncToViewport();
-  window.matchMedia(MOBILE).addEventListener('change', syncToViewport);
-
-  // Search the guide, formulas and definitions together.
-  var count = document.createElement('p');
-  count.className = 'glossary-result-count';
-  count.setAttribute('role', 'status');
-  count.hidden = true;
-  if (input && input.parentNode) input.parentNode.insertBefore(count, input.nextSibling);
-
-  function showMatches() {
-    var q = input.value.toLowerCase().trim();
-    setAll(Boolean(q) || !isPhone());
-    var shown = 0;
-    pairs.forEach(function (pair) {
-      var body = pair.body;
-      var terms = body.querySelectorAll('.glossary-term, .gloss-convention, .formula');
-      if (body.matches('.glossary-term') || !terms.length) terms = [body];
-      var hits = 0;
-      terms.forEach(function (term) {
-        var text = (term.getAttribute('data-term') || '') + ' ' + term.textContent;
-        var match = !q || text.toLowerCase().includes(q);
-        term.classList.toggle('gloss-no-match', !match);
-        if (match) hits++;
-      });
-      pair.head.classList.toggle('gloss-no-match', !hits);
-      body.classList.toggle('gloss-no-match', !hits);
-      shown += hits;
-    });
-    count.hidden = !q;
-    count.textContent = shown ? shown + (shown === 1 ? ' result' : ' results') : 'No results. Try another term.';
-  }
-  if (input) input.addEventListener('input', function () {
-    showMatches();
-    if (isPhone() && window.scrollY > 0) input.scrollIntoView({block:'start'});
-  });
-  function revealTerm() {
-    var target = document.getElementById(location.hash.slice(1));
-    if (!target) return;
-    pairs.forEach(function (pair) {
-      if (!pair.body.contains(target)) return;
-      pair.body.classList.add('is-open');
-      pair.head.setAttribute('aria-expanded', 'true');
-      target.scrollIntoView({block:'center'});
-    });
-  }
-  window.addEventListener('hashchange', revealTerm);
-  window.addEventListener('DOMContentLoaded', revealTerm);
-})();
-</script>
+  </main>
+  <footer class="ca-shell-footer">Chase Analytics · NFL, CFB, NBA And CBB Matchup Research</footer>
+  <script src="/dashboard/design_layer_version.js?v=20261226home2"></script>
+  <script src="/dashboard/mlbma_assets.js?v=20261226home2"></script>
+  <script src="/dashboard/chase_nav.js?v=20261226home2"></script>
+  <script src="/dashboard/glossary.js?v=20261226home2"></script>
 </body>
 </html>

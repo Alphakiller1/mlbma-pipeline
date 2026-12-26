@@ -1444,9 +1444,14 @@
     return lineupLabel(game.away_lineup_state).label + ' ' + lineupLabel(game.home_lineup_state).label;
   }
 
+  // The home page carries four sports, so each shows its next six games and
+  // links to the full slate.
+  var EMBEDDED_LIMIT = 6;
+
   function toolbarHtml(host, sport, count) {
     var desk = host.__desk || {};
-    var countText = count + (count === 1 ? ' game' : ' games');
+    var countText = (desk.embedded && count > EMBEDDED_LIMIT ? EMBEDDED_LIMIT + ' of ' : '') +
+      count + (count === 1 ? ' game' : ' games');
     if (desk.embedded) {
       return '<div class="ca-embedded-slate-head"><span aria-live="polite">' + countText + '</span>' +
         '<a href="/' + sport + '/"><span>View full ' + sport.toUpperCase() + ' slate</span>' +
@@ -1535,7 +1540,7 @@
     var shown = filterGames(host, displayedGames(desk));
     if (desk.results) shown.sort(function (a, b) { return String(b.kickoff_utc || '').localeCompare(String(a.kickoff_utc || '')); });
     var totalShown = shown.length;
-    if (desk.embedded && desk.sport === 'cbb') shown = shown.slice(0,6);
+    if (desk.embedded) shown = global.ChasePublicSlate.sortGames(shown).slice(0, EMBEDDED_LIMIT);
     host.setAttribute('data-state', shown.length ? 'ready' : 'empty');
     var toolbar = toolbarHtml(host, desk.sport, totalShown);
     // The date and filter controls belong on the title row, not in a band of

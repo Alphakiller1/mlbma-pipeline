@@ -1075,6 +1075,11 @@
     var weekly = sport === 'nfl' || sport === 'cfb';
     var title = weekly ? 'This Week’s Slate' : "Today's Slate";
     if (sport === 'cfb' && Number(board.week) >= 17) title = 'Bowls & Playoff';
+    if (sport === 'cbb' && board.slate_day &&
+        board.slate_day !== new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' })) {
+      title = new Date(board.slate_day + 'T12:00:00Z').toLocaleDateString('en-US',
+        { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
+    }
     var body = weekly ? groupedGrid(sport, games, groups)
       : '<div class="mc-grid' + (sport === 'cbb' ? ' mc-grid--cbb' : '') + '">' + games.map(function (g) {
           return gameCard(sport, g, groups);
@@ -1109,7 +1114,15 @@
         if (sport === 'cbb' && payload.board) {
           var day = qs().get('date') || new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
           if (!qs().get('game')) {
-            payload.board.games = (payload.board.games || []).filter(function (g) { return g.slate_date === day; });
+            var published = payload.board.games || [];
+            // With no date asked for and nothing today (the Christmas break, an
+            // off day), open on the next published day with games.
+            if (!qs().get('date') && !published.some(function (g) { return g.slate_date === day; })) {
+              day = published.map(function (g) { return g.slate_date; })
+                .filter(function (d) { return d > day; }).sort()[0] || day;
+            }
+            payload.board.games = published.filter(function (g) { return g.slate_date === day; });
+            payload.board.slate_day = day;
           }
           if (global.ChaseNav && ChaseNav.applyDataStatus) ChaseNav.applyDataStatus({sport:'cbb',publishedAt:payload.board.generated_at_utc,dataCutoff:payload.board.data_through_utc,source:'Chase CBB score model'});
         }

@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CBB and NFL matchup analysis with schedules, team context, availability, starters, venues, and conditions.">
   <title>Chase Analytics — CBB And NFL Matchup Analysis</title>
-  <link rel="stylesheet" href="/dashboard/assets/fonts/chase-fonts.css?v=20261226audit7">
-  <link rel="stylesheet" href="/design/chase-tokens-v1.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-semantic.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v=20261226audit7&amp;rev=mobile-matchups-5">
-  <link rel="stylesheet" href="/dashboard/chase_nav.css?v=20261226audit7">
-  <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v=20261226audit7&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204">
+  <link rel="stylesheet" href="/dashboard/assets/fonts/chase-fonts.css?v=20261226home2">
+  <link rel="stylesheet" href="/design/chase-tokens-v1.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-semantic.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-primitives.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-components.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-patterns.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-shell.css?v=20261226home2&amp;rev=mobile-matchups-5">
+  <link rel="stylesheet" href="/dashboard/chase_nav.css?v=20261226home2">
+  <link rel="stylesheet" href="/dashboard/styles/chase-public.css?v=20261226home2&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204">
   <link rel="icon" type="image/png" href="/dashboard/assets/chase-icon-filled.png">
 </head>
 <body data-mode="entry" data-sport="cbb" data-ca-product="research">
@@ -100,33 +100,45 @@
       </div>
     </header>
     <div class="ca-opening-desk__slates" id="matchupDesk">
-      <section class="ca-opening-sport" aria-labelledby="openingCbbTitle">
-        <header class="ca-opening-sport__head"><div><p class="ca-public-page__eyebrow">Today</p><h2 id="openingCbbTitle">CBB Matchups</h2></div></header>
-        <div id="openingCbbSlate" class="ca-async" data-state="loading">Loading CBB Matchups…</div>
-      </section>
       <section class="ca-opening-sport" aria-labelledby="openingNflTitle">
         <header class="ca-opening-sport__head"><div><p class="ca-public-page__eyebrow">This Week</p><h2 id="openingNflTitle">NFL Matchups</h2></div></header>
         <div id="openingNflSlate" class="ca-async" data-state="loading">Loading NFL Matchups…</div>
       </section>
+      <section class="ca-opening-sport" aria-labelledby="openingCfbTitle">
+        <header class="ca-opening-sport__head"><div><p class="ca-public-page__eyebrow">Upcoming</p><h2 id="openingCfbTitle">CFB Matchups</h2></div></header>
+        <div id="openingCfbSlate" class="ca-async" data-state="loading">Loading CFB Matchups…</div>
+      </section>
+      <section class="ca-opening-sport" aria-labelledby="openingNbaTitle">
+        <header class="ca-opening-sport__head"><div><p class="ca-public-page__eyebrow">Today</p><h2 id="openingNbaTitle">NBA Matchups</h2></div></header>
+        <div id="openingNbaSlate" class="ca-async" data-state="loading">Loading NBA Matchups…</div>
+      </section>
+      <section class="ca-opening-sport" aria-labelledby="openingCbbTitle">
+        <header class="ca-opening-sport__head"><div><p class="ca-public-page__eyebrow">Today</p><h2 id="openingCbbTitle">CBB Matchups</h2></div></header>
+        <div id="openingCbbSlate" class="ca-async" data-state="loading">Loading CBB Matchups…</div>
+      </section>
     </div>
   </main>
-  <footer class="ca-shell-footer">Chase Analytics · CBB And NFL Matchup Research</footer>
-  <script src="/dashboard/design_layer_version.js?v=20261226audit7"></script>
-  <script src="/dashboard/mlbma_assets.js?v=20261226audit7"></script>
-  <script src="/dashboard/chase_datastatus.js?v=20261226audit7"></script>
-  <script src="/dashboard/chase_asyncstate.js?v=20261226audit7"></script>
-  <script src="/dashboard/sports/public_sport_registry.js?v=20261226audit7"></script>
-  <script src="/dashboard/sports/chase_public_slate.js?v=20261226audit7&amp;wx=weather-tempo-20261204"></script>
-  <script src="/dashboard/sports/cbb.js?v=20261226audit7&amp;wx=weather-tempo-20261204"></script>
-  <script src="/dashboard/sports/nfl.js?v=20261226audit7"></script>
-  <script src="/dashboard/chase_icons.js?v=20261226audit7"></script>
-  <script src="/dashboard/player_availability_shared.js?v=20261226audit7&amp;rev=nfl-player-20261122"></script>
-  <script src="/dashboard/matchup_card.js?v=20261226audit7&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204"></script>
-  <script src="/dashboard/chase_nav.js?v=20261226audit7&amp;rev=mobile-matchups-5"></script>
+  <footer class="ca-shell-footer">Chase Analytics · NFL, CFB, NBA And CBB Matchup Research</footer>
+  <script src="/dashboard/design_layer_version.js?v=20261226home2"></script>
+  <script src="/dashboard/mlbma_assets.js?v=20261226home2"></script>
+  <script src="/dashboard/chase_datastatus.js?v=20261226home2"></script>
+  <script src="/dashboard/chase_asyncstate.js?v=20261226home2"></script>
+  <script src="/dashboard/sports/public_sport_registry.js?v=20261226home2"></script>
+  <script src="/dashboard/sports/chase_public_slate.js?v=20261226home2&amp;wx=weather-tempo-20261204"></script>
+  <script src="/dashboard/sports/cbb.js?v=20261226home2&amp;wx=weather-tempo-20261204"></script>
+  <script src="/dashboard/sports/nfl.js?v=20261226home2"></script>
+  <script src="/dashboard/sports/cfb_cards.js?v=20261226home2"></script>
+  <script src="/dashboard/sports/nba.js?v=20261226home2"></script>
+  <script src="/dashboard/chase_icons.js?v=20261226home2"></script>
+  <script src="/dashboard/player_availability_shared.js?v=20261226home2&amp;rev=nfl-player-20261122"></script>
+  <script src="/dashboard/matchup_card.js?v=20261226home2&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204"></script>
+  <script src="/dashboard/chase_nav.js?v=20261226home2&amp;rev=mobile-matchups-5"></script>
   <script>
     if (window.ChaseMatchupCard) {
-      ChaseMatchupCard.mount({ sport: 'cbb', adapter: window.ChaseSportCBB, host: document.getElementById('openingCbbSlate'), embedded: true });
       ChaseMatchupCard.mount({ sport: 'nfl', adapter: window.ChaseSportNFL, host: document.getElementById('openingNflSlate'), embedded: true });
+      ChaseMatchupCard.mount({ sport: 'cfb', adapter: window.ChaseSportCFBCards, host: document.getElementById('openingCfbSlate'), embedded: true });
+      ChaseMatchupCard.mount({ sport: 'nba', adapter: window.ChaseSportNBA, host: document.getElementById('openingNbaSlate'), embedded: true });
+      ChaseMatchupCard.mount({ sport: 'cbb', adapter: window.ChaseSportCBB, host: document.getElementById('openingCbbSlate'), embedded: true });
     }
   </script>
 </body>
