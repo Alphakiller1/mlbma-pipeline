@@ -436,11 +436,10 @@
     }
     return order.map(function (slot) {
       var rows = bySlot[slot];
-      // A standalone window holds one game, so its card takes the full width
-      // rather than sitting in a third of a row with two empty thirds beside it.
-      var cls = rows.length === 1 ? 'mc-grid mc-grid--single' : 'mc-grid';
+      // Every window uses the same columns, so a card is the same size whether
+      // its window holds one game or nine and the rails line up down the page.
       return '<section class="mc-slot"><h3 class="mc-slot__title">' + esc(slot) + '</h3>' +
-        '<div class="' + cls + '">' +
+        '<div class="mc-grid">' +
         rows.map(function (g) { return gameCard(sport, g, props); }).join('') + '</div></section>';
     }).join('');
   }
@@ -581,7 +580,7 @@
           (modelOver == null ? '' : '<small>Model O ' + esc(pctText(modelOver)) +
             ' / U ' + esc(pctText(modelUnder)) + '</small>' +
             (push > 0.005 ? '<small>Push ' + esc(pctText(push)) + '</small>' : ''))
-        : '<span>—</span>') + '</td></tr>';
+        : '<span>No line</span>') + '</td></tr>';
   }
 
   /* ---- Player prop projections (CFB, NFL, NBA) --------------------------
@@ -1112,7 +1111,7 @@
           if (!qs().get('game')) {
             payload.board.games = (payload.board.games || []).filter(function (g) { return g.slate_date === day; });
           }
-          if (global.ChaseNav && ChaseNav.applyDataStatus) ChaseNav.applyDataStatus({sport:'cbb',state:'ok',publishedAt:payload.board.generated_at_utc,dataCutoff:payload.board.data_through_utc,source:'Chase CBB score model'});
+          if (global.ChaseNav && ChaseNav.applyDataStatus) ChaseNav.applyDataStatus({sport:'cbb',publishedAt:payload.board.generated_at_utc,dataCutoff:payload.board.data_through_utc,source:'Chase CBB score model'});
         }
         renderBoard(sport, payload);
       });

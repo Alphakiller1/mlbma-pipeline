@@ -174,12 +174,14 @@
 
   function teamLogoLeague(sport) {
     var s = String(sport || 'mlb').toLowerCase();
-    if (s === 'nfl') return 'nfl';
+    // NBA codes fell through to the baseball folder: the Wizards drew the
+    // Nationals' crest and Portland, with no baseball club, drew nothing.
+    if (s === 'nfl' || s === 'nba') return s;
     return 'mlb';
   }
 
   function teamLogoSlug(team, sport) {
-    if (teamLogoLeague(sport) === 'nfl') return String(team || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (teamLogoLeague(sport) !== 'mlb') return String(team || '').toLowerCase().replace(/[^a-z0-9]/g, '');
     return getEspnAbbr(team);
   }
 

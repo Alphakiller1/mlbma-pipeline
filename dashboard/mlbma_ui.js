@@ -180,7 +180,7 @@
     ft.className = 'mlbma-footer';
     ft.id = 'mlbmaFooter';
     ft.innerHTML =
-      '<div>Chase Analytics &middot; MLBMA Pipeline v2.0</div>' +
+      '<div>Chase Analytics</div>' +
       '<div class="mlbma-footer-center">Data refreshes daily after 9am ET pipeline run</div>' +
       '<div class="mlbma-footer-right">Updated: <span id="mlbmaFooterUpdated">?</span></div>';
     document.body.appendChild(ft);
