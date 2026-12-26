@@ -124,7 +124,16 @@
     'nba-tape': 'gauge', 'nba-aging': 'trend', 'nba-shot-maps': 'target', 'nba-onfloor': 'users',
     'special-teams': 'football', situational: 'target', penalties: 'target', 'cfb-penalties': 'target', 'cfb-receivers': 'users', 'cfb-defenders': 'users',
     'cbb-resume': 'gauge', 'cbb-regression': 'trend', 'cbb-schedule': 'plane', 'cbb-x-factor': 'calendar',
-    'nba-lineups': 'lineup', 'nba-splits': 'trend'
+    'nba-lineups': 'lineup', 'nba-splits': 'trend',
+    power: 'gauge', dvoa: 'gauge', predictability: 'trend',
+    'cfb-power': 'gauge', 'cfb-dvoa': 'gauge', 'cfb-predictability': 'trend', 'cfb-pass-map': 'target',
+    'cfb-run-direction': 'football', 'cfb-formation': 'lineup',
+    'nba-power': 'gauge', 'nba-predictability': 'trend', 'nba-coverage': 'target', 'nba-databallr': 'target',
+    'cbb-power': 'gauge', 'cbb-pace': 'trend', 'cbb-tempo-shift': 'trend', 'cbb-efficiency': 'trend', 'cbb-sos': 'plane',
+    'cbb-predictability': 'trend', 'cbb-halves': 'clock', 'cbb-shot-chart': 'target', 'cbb-player-shots': 'users',
+    'cbb-transition': 'zap', 'cbb-situations': 'target', 'cbb-restarts': 'clock', 'cbb-second-chances': 'target',
+    'cbb-shot-types': 'target', 'cbb-personnel': 'users', 'cbb-tagged-schemes': 'lineup',
+    'cbb-availability': 'whistle', 'cbb-rotation': 'users', 'cbb-size': 'users', 'cbb-game-log': 'calendar'
   };
 
   function ico(name, cls, px) {
@@ -1740,7 +1749,7 @@
     }
     return '<div class="ca-detail-fact" data-weather-fact><span>Conditions</span><strong class="ca-wx-fact">' +
       (key ? wxGlyph(key, 'ca-wx-glyph ca-wx-glyph--sm') : '') +
-      '<span>' + esc(label) + note + '</span></strong></div>';
+      '<span class="ca-wx-copy"><span class="ca-wx-reading">' + esc(label) + '</span>' + note + '</span></strong></div>';
   }
 
   function ballparkBody(game, venueRecord) {
@@ -3827,7 +3836,7 @@ function seasonToggle(game) {
     ];
     return '<aside class="ca-analysis-scope" aria-label="Analysis scope"><div>' +
       '<span class="ca-analysis-scope__eyebrow">Evidence Window</span>' +
-      '<strong>Choose The Seasons In View</strong></div>' +
+      '<strong>Seasons In View</strong></div>' +
       '<div class="ca-season-toggle" role="group" aria-label="Statistics shown" ' +
       'data-current-season="' + now + '">' +
       options.map(function (opt, i) {
@@ -3985,7 +3994,9 @@ function seasonToggle(game) {
     var n = Number(rate);
     if (rate == null || !isFinite(n)) return '<td class="num">&mdash;</td>';
     var pct = n * 100;
-    return '<td class="num"><span class="ca-usage ' + usageTone(pct) + '">' +
+    // A share is style, not a grade: one neutral colour (violet stays on links
+    // and navigation), with the league place in the pill.
+    return '<td class="num"><span class="ca-usage ca-usage--share">' +
       usageSquares(pct) + '<b>' + pct.toFixed(1) + '%</b></span>' + nflFreqMark(rank, invert) + '</td>';
   }
 
@@ -4876,8 +4887,7 @@ function seasonToggle(game) {
       seasonLine([stats], (currentSeasonNo || '') + ' Season') +
       (currentOnly ? nflBackSplits(currentOnly, spec, oppCurrent)
         : pending((currentSeasonNo ? currentSeasonNo + ' splits' : 'Current-season splits') + ' are not published for this player yet.'));
-    return head + '<p>Rate tiles and look splits use this club\'s snaps. Season counting lines include all clubs.</p>' +
-      nflSeasonViews(combinedView, currentView) + '</section>';
+    return head + nflSeasonViews(combinedView, currentView) + '</section>';
   }
 
   /* ---- club split tables ---- */
@@ -4967,7 +4977,7 @@ function seasonToggle(game) {
   function nflSplitTable(heads, rows, first, numeric) {
     return '<div class="ca-lineup-scroll"><table class="ca-lineup-table ca-split-table ca-nfl-split"><thead><tr><th>' +
       esc(first || 'Unit') + '</th>' +
-      heads.map(function (h) { return '<th'+(numeric===false?'':' class="num"')+'>' + esc(deskCase(h)) + '</th>'; }).join('') +
+      heads.map(function (h) { return '<th'+(numeric===false||h==='Opponent'?'':' class="num"')+'>' + esc(deskCase(h)) + '</th>'; }).join('') +
       '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
   }
 
@@ -5951,29 +5961,46 @@ function seasonToggle(game) {
     var top = Math.max(7, Math.max.apply(null, games.map(function (g) {
       return Math.max(Math.abs(g.points - g.opp_points), Math.abs(g.adj_points - g.opp_adj_points));
     })));
-    // Room above and below the bars for each bar's own figure.
-    var H = 132, mid = H / 2, reach = mid - 22, step = 84, W = games.length * step;
-    function bar(x, margin, cls, digits) {
-      var h = Math.max(2, Math.abs(margin) / top * reach);
-      var y = margin >= 0 ? mid - h : mid;
-      var label = (margin > 0 ? '+' : '') + margin.toFixed(digits);
-      var ty = margin >= 0 ? y - 5 : y + h + 14;
-      return '<rect class="' + cls + (margin >= 0 ? ' is-up' : ' is-down') + '" x="' + x +
-        '" y="' + y.toFixed(1) + '" width="22" height="' + h.toFixed(1) + '" rx="3"/>' +
-        '<text class="ca-log-figure" x="' + (x + 11) + '" y="' + ty.toFixed(1) + '">' + label + '</text>';
+    // Drawn near the width of its half-page panel, so a full season keeps the
+    // type at its own size: 84 units a game shrank a 13-game strip to 8px.
+    // The two figures stack past the longer bar instead of sitting side by side.
+    var H = 176, mid = H / 2, reach = mid - 36;
+    var step = Math.max(44, Math.min(84, Math.floor(640 / games.length))), W = games.length * step;
+    var wide = Math.min(20, Math.floor(step * 0.3));
+    function height(margin) { return Math.max(2, Math.abs(margin) / top * reach); }
+    function bar(x, margin, cls) {
+      var h = height(margin), y = margin >= 0 ? mid - h : mid;
+      return '<rect class="' + cls + (margin >= 0 ? ' is-up' : ' is-down') + '" x="' + x.toFixed(1) +
+        '" y="' + y.toFixed(1) + '" width="' + wide + '" height="' + h.toFixed(1) + '" rx="3"/>';
+    }
+    function figure(cx, margin, digits, clear, cls) {
+      var y = margin >= 0 ? mid - clear - 5 : mid + clear + 14;
+      return '<text class="ca-log-figure' + cls + '" x="' + cx.toFixed(1) + '" y="' + y.toFixed(1) + '">' +
+        (margin > 0 ? '+' : '') + margin.toFixed(digits) + '</text>';
+    }
+    // A long abbreviation is narrowed to its own game's width, so neighbours
+    // never touch.
+    function opponent(cx, label) {
+      var squeeze = label.length * 9 > step - 4 ? ' textLength="' + (step - 5) + '" lengthAdjust="spacingAndGlyphs"' : '';
+      return '<text x="' + cx + '" y="' + (H + 32) + '"' + squeeze + '>' + esc(label) + '</text>';
     }
     var body = games.map(function (g, i) {
-      var x = i * step + 14;
+      var cx = i * step + step / 2, x = cx - wide - 2;
       var actual = g.points - g.opp_points, adjusted = g.adj_points - g.opp_adj_points;
       return '<g><title>' + (g.__label ? esc(g.__label) : 'Week ' + g.week) + ' ' + (g.home ? 'vs ' : '@ ') + g.opp + ': final ' +
         (actual > 0 ? '+' : '') + actual + ', noise-adjusted ' + (adjusted > 0 ? '+' : '') +
         adjusted.toFixed(1) + '</title>' +
-        bar(x, actual, 'ca-log-bar', 0) + bar(x + 28, adjusted, 'ca-log-bar ca-log-bar--adj', 1) +
-        '<text x="' + (x + 25) + '" y="' + (H + 16) + '">' + (g.__label ? esc(g.__label) + ' ' + esc(g.opp) :
-        'W' + g.week + ' ' + (g.home ? 'vs' : '@') + ' ' + esc(g.opp)) + '</text></g>';
+        bar(x, actual, 'ca-log-bar') + bar(cx + 2, adjusted, 'ca-log-bar ca-log-bar--adj') +
+        (function () {
+          var same = (actual >= 0) === (adjusted >= 0), far = Math.max(height(actual), height(adjusted));
+          return figure(cx, actual, 0, same ? far + 15 : height(actual), '') +
+            figure(cx, adjusted, 1, same ? far : height(adjusted), ' ca-log-figure--adj');
+        })() +
+        '<text x="' + cx + '" y="' + (H + 16) + '">' + (g.__label ? esc(g.__label) : 'W' + g.week) + '</text>' +
+        opponent(cx, (g.home ? '' : '@') + String(g.opp || '').slice(0, 5).toUpperCase()) + '</g>';
     }).join('');
-    return '<figure class="ca-log-strip"><div class="ca-log-plot"><svg viewBox="0 0 ' + W + ' ' + (H + 22) + '" width="' + W +
-      '" height="' + (H + 22) + '" role="img" aria-label="Final and noise-adjusted margin by game">' +
+    return '<figure class="ca-log-strip"><div class="ca-log-plot"><svg viewBox="0 0 ' + W + ' ' + (H + 38) + '" width="' + W +
+      '" height="' + (H + 38) + '" role="img" aria-label="Final and noise-adjusted margin by game">' +
       '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '"/>' + body + '</svg></div>' +
       '<figcaption><span class="ca-log-key"></span>Final Margin' +
       '<span class="ca-log-key ca-log-key--adj"></span>Noise-Adjusted Margin</figcaption></figure>';
@@ -6302,13 +6329,23 @@ function seasonToggle(game) {
     });
   }
 
+  var DESK_NEAR_MISS = 48;
+  function deskSpill(table) {
+    var scroll = table.parentElement;
+    return scroll && scroll.classList.contains('ca-lineup-scroll') ? scroll.scrollWidth - scroll.clientWidth : 0;
+  }
+
   function deskEvenGroup(tables) {
     tables.forEach(function (t) {
-      t.classList.remove('is-stacked');
+      t.classList.remove('is-stacked', 'is-tight');
       Array.prototype.forEach.call(t.rows, function (r) { r.style.height = ''; });
     });
     var stack = tables.some(deskTableNeedsStack);
     tables.forEach(function (t) { t.classList.toggle('is-stacked', stack); });
+    // A table a few points too wide is not worth a scrollbar: the whole pair
+    // gives up a little cell padding before either half asks to be scrolled.
+    var spill = Math.max.apply(null, tables.map(deskSpill));
+    if (spill > 1 && spill <= DESK_NEAR_MISS) tables.forEach(function (t) { t.classList.add('is-tight'); });
     if (tables.length < 2) return;
     deskEvenHeights(tables.map(function (t) { return t.tHead && t.tHead.rows[0]; }).filter(Boolean));
     // Row for row only where both tables list the same things in the same
@@ -6323,17 +6360,20 @@ function seasonToggle(game) {
     });
   }
 
-  function deskTableScroll(table, wrapper, overflows) {
+  function deskTableScroll(table, wrapper, overflows, reserve) {
     var hint = wrapper.previousElementSibling;
     if (!hint || !hint.classList.contains('ca-table-scroll-note')) {
-      if (!overflows) return;
+      if (!overflows && !reserve) return;
       hint = document.createElement('p');
       hint.className = 'ca-table-scroll-note';
       hint.textContent = 'Scroll for more columns';
       hint.setAttribute('aria-hidden', 'true');
       wrapper.before(hint);
     }
-    hint.hidden = !overflows;
+    // When only one half of a pair scrolls, the other keeps the hint's line
+    // empty so both tables still start level.
+    hint.hidden = !overflows && !reserve;
+    hint.classList.toggle('is-reserved', !overflows && !!reserve);
     wrapper.toggleAttribute('data-table-scroll', overflows);
     if (!overflows) {
       wrapper.removeAttribute('tabindex');
@@ -6348,6 +6388,28 @@ function seasonToggle(game) {
     wrapper.setAttribute('aria-label', (heading ? heading.textContent.trim() + ' · ' : '') + 'Scrollable table');
   }
 
+  /* Two clubs' panels hold the same blocks in the same order. Where both are on
+     screen, each block takes the taller one's height, so a longer list in one
+     half no longer drops every table under it out of line with its twin. */
+  function deskEvenBlocks(stack) {
+    var wide = global.matchMedia && global.matchMedia('(min-width: 1380px)').matches;
+    stack.querySelectorAll('.ca-detail-duo').forEach(function (duo) {
+      if (!duo.offsetParent || duo.children.length !== 2) return;
+      var sides = Array.prototype.map.call(duo.children, function (panel) {
+        return Array.prototype.filter.call(panel.children, function (block) {
+          block.style.minHeight = '';
+          return block.offsetHeight > 0;
+        });
+      });
+      if (!wide || sides[0].length !== sides[1].length || duo.children[0].offsetTop !== duo.children[1].offsetTop) return;
+      if (sides[0].some(function (block, i) { return block.tagName !== sides[1][i].tagName; })) return;
+      sides[0].slice(0, -1).forEach(function (block, i) {
+        var a = block.offsetHeight, b = sides[1][i].offsetHeight;
+        if (Math.abs(a - b) > 1) (a < b ? block : sides[1][i]).style.minHeight = Math.max(a, b) + 'px';
+      });
+    });
+  }
+
   function deskEvenTables(host) {
     var stack = host.querySelector('.ca-detail-stack');
     if (!stack) return;
@@ -6360,15 +6422,21 @@ function seasonToggle(game) {
     try {
       var groups = deskTableGroups(stack);
       groups.forEach(deskEvenGroup);
-      groups.flat().map(function (table) {
-        var scroll = table.parentElement;
-        return [table, scroll, scroll.scrollWidth > scroll.clientWidth + 1];
-      }).forEach(function (entry) {
-        if (entry[1].classList.contains('ca-lineup-scroll')) deskTableScroll(entry[0], entry[1], entry[2]);
+      groups.map(function (tables) {
+        var entries = tables.map(function (table) {
+          var scroll = table.parentElement;
+          return [table, scroll, scroll.scrollWidth > scroll.clientWidth + 1];
+        });
+        return [entries, entries.some(function (entry) { return entry[2]; })];
+      }).forEach(function (group) {
+        group[0].forEach(function (entry) {
+          if (entry[1].classList.contains('ca-lineup-scroll')) deskTableScroll(entry[0], entry[1], entry[2], group[1]);
+        });
       });
     } finally {
       if (club && club !== 'both') stack.setAttribute('data-club', club);
     }
+    deskEvenBlocks(stack);
   }
 
   function wireNflDesk(host) {
@@ -7019,9 +7087,12 @@ function seasonToggle(game) {
   }
 
   function cfbLedgerTable(left, right, groups, id) {
+    // Both sides are always placed in one pool, so it is named once, over the
+    // bars, instead of adding a line under each club.
+    var pool = left[2] && left[2] === right[2] ? left[2] : '';
     function head(column, cls) {
       return '<th scope="col" class="num' + cls + '"><span class="ca-ledger-school">' + esc(column[0]) + '</span>' +
-        esc(column[1]) + (column[2] ? '<span class="ca-ledger-basis">' + esc(column[2]) + '</span>' : '') + '</th>';
+        esc(column[1]) + (column[2] && !pool ? '<span class="ca-ledger-basis">' + esc(column[2]) + '</span>' : '') + '</th>';
     }
     return '<div class="ca-lineup-scroll"><table class="ca-lineup-table ca-cfb-ledger-table"' +
       (id ? ' id="' + esc(id) + '"' : '') + '>' +
@@ -7029,7 +7100,7 @@ function seasonToggle(game) {
       '<col class="ca-ledger-col-bars"><col class="ca-ledger-col-val"></colgroup>' +
       '<thead><tr><th scope="col">Stat</th>' + head(left, '') +
       '<th class="ca-ledger-bars" title="Bar length: each side\u2019s percentile place in its pool; ' +
-      'longer is a higher place">%ile</th>' +
+      'longer is a higher place">%ile' + (pool ? '<span class="ca-ledger-basis">' + esc(pool) + '</span>' : '') + '</th>' +
       head(right, ' ca-ledger-right') + '</tr></thead><tbody>' +
       groups.map(function (g) {
         if (!g.rows.length) return '';
@@ -9532,7 +9603,7 @@ function seasonToggle(game) {
     } else if (game.nba_fixture_only) {
       status = 'ESPN fixture · Team statistics and injury report pending';
     }
-    return '<div class="ca-analysis-scope ca-cbb-controls ca-nba-controls"><strong>Team and player stat season</strong>' +
+    return '<div class="ca-analysis-scope ca-cbb-controls ca-nba-controls"><strong class="ca-cbb-control-title">Season In View</strong>' +
       (buttons ? '<div class="ca-cbb-options" role="group" aria-label="NBA evidence season">' + buttons + '</div>' : '') +
       '<p class="ca-cbb-note ca-cbb-status">' + esc(status) + '</p></div>';
   }
@@ -9973,7 +10044,7 @@ function seasonToggle(game) {
     return cards;
   }
   function cbbControls(game) {
-    return '<div class="ca-analysis-scope ca-cbb-controls" aria-label="CBB evidence controls"><div><span class="ca-lineup-context">Evidence window</span><strong class="ca-cbb-control-title">Choose the season in view</strong></div>'+cbbOptions('season',[['2027','2026–27'],['2026','2025–26']],String(cbbYear(game)))+
+    return '<div class="ca-analysis-scope ca-cbb-controls" aria-label="CBB evidence controls"><div><strong class="ca-cbb-control-title">Season In View</strong></div>'+cbbOptions('season',[['2027','2026–27'],['2026','2025–26']],String(cbbYear(game)))+
       global.ChaseCbbCharts.metricLegend()+cbbThroughLine(game)+'</div>';
   }
   function cbbChartControls(game) {
@@ -11394,7 +11465,7 @@ function seasonToggle(game) {
       var svg = plot.querySelector('svg');
       var games = svg.querySelectorAll('g').length;
       // Fit whole games to the viewport without shrinking the margin labels.
-      var visible = Math.max(1, Math.floor(plot.clientWidth / 82));
+      var visible = Math.max(1, Math.floor(plot.clientWidth / 54));
       plot.style.setProperty('--plot-width', games / visible * 100 + '%');
       if (games > visible) {
         plot.scrollLeft = plot.scrollWidth;
@@ -11762,7 +11833,7 @@ function seasonToggle(game) {
     host.__phoneDesk = PHONE_DESKS[sport];
     if (activeDesk && global.matchMedia) host.__phoneMedia = host.__phoneMedia || global.matchMedia('(max-width: 719px)');
     host.__caRadar = { sport: sport, game: game };
-    var html = '<a class="ca-detail-back" href="/' + sport + '/"><span aria-hidden="true">←</span> ' + sport.toUpperCase() + ' Matchups</a>' +
+    var html = '<a class="ca-detail-back" href="/' + sport + '/"><span aria-hidden="true">←</span>' + sport.toUpperCase() + ' Matchups</a>' +
       '<article class="ca-detail-hero" id="overview"><header class="ca-detail-hero__meta">' +
       '<p class="ca-detail-eyebrow">' + sport.toUpperCase() + ' · Matchup Analysis</p>' +
       '</header>' +

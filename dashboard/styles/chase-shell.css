@@ -1040,3 +1040,42 @@ body:has(.ca-context-bar) .chase-header .chase-timestamp { display: none; }
   padding: 0 var(--space-4);
 }
 .ca-auth .ca-btn.ca-auth__signout { margin-top: var(--space-1); }
+
+/* ---------------------------------------------------------------------------
+ * VISUAL AUDIT, 2026-12-26: THE HEADER HOLDS STILL
+ *
+ * The tab row was centred between the brand and the status pill, so the pill
+ * filling in (and the account button arriving) slid every tab sideways, and on
+ * a dated board the pill's second sentence pushed the search field over "CBB".
+ * The row now starts from the left, the pill reserves its own width, and the
+ * slate date - already the page's own heading - only appears when it is old.
+ * ------------------------------------------------------------------------ */
+@media (min-width: 1101px) {
+  .chase-nav-links { justify-content: flex-start; }
+  .chase-status { flex: 0 0 auto; justify-content: flex-end; }
+  .chase-nav-search { margin-inline: var(--space-3); }
+}
+@media (min-width: 1280px) {
+  .chase-status { min-width: 158px; }
+  .chase-account { min-width: 92px; }
+}
+.chase-sport-tabs { flex: 0 0 auto; }
+.chase-header .ca-datastatus[data-state="ok"] .ca-datastatus-slate { display: none; }
+.chase-header .ca-datastatus-age + .ca-datastatus-slate { margin-left: var(--space-2); }
+/* One freshness dot, and it goes amber with the data it describes. */
+.chase-header .ca-datastatus-dot { display: none; }
+.chase-pipeline-dot.stale { background: var(--status-stale); }
+
+/* The footer starts on the same line as the page above it, and stays below the
+   fold while a board loads, so it no longer jumps down the page as cards
+   arrive. */
+.ca-shell-main { min-height: calc(100vh - var(--shell-header-h)); }
+@media (min-width: 1280px) {
+  .ca-shell-footer { padding-inline: var(--shell-gutter); }
+}
+
+/* The one header, at the one height and without the older button glow, on the
+   reference page too: its base sheet resets the field and lights the link. */
+.chase-nav-search input { min-height: 44px; padding-block: var(--space-2); }
+.chase-header .chase-nav-link.chase-nav-model,
+.chase-header .chase-nav-link.chase-nav-model:hover { box-shadow: none; }

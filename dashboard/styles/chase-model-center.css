@@ -1037,3 +1037,18 @@ body:has(.mc-props-dialog[open]) { overflow: hidden; }
     .mc-props-dialog__body { overflow: visible; }
   }
 }
+
+/* ---------------------------------------------------------------------------
+ * VISUAL AUDIT, 2026-12-26: ONE CARD SIZE
+ *
+ * auto-fit let a window's cards stretch to fill its row, so Thursday's one
+ * game drew a 1,384px card and the same card was four different widths down
+ * one page. auto-fill keeps the columns, and every rail lines up.
+ * ------------------------------------------------------------------------ */
+@media (min-width: 721px) {
+  .mc-grid:not(.mc-props__grid) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+}
+/* The header link is text on every page; the older sheet's button glow showed
+   through on Model Center only. */
+.chase-header .chase-nav-model,
+.chase-header .chase-nav-model:hover { box-shadow: none; }

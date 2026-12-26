@@ -52,10 +52,10 @@ def nav_block(indent: str) -> str:
         )
     lines.append(pad + '</nav>')
     lines.append(pad + '<label class="chase-nav-search">')
-    lines.append(pad + '  <span class="sr-only">Search teams, players or ballparks</span>')
+    lines.append(pad + '  <span class="sr-only">Search teams, players or matchups</span>')
     lines.append(pad + '  ' + SEARCH_ICON)
     lines.append(pad + '  <input type="search" id="chaseNavSearch" autocomplete="off"')
-    lines.append(pad + '    placeholder="Search teams, players, ballparks...">')
+    lines.append(pad + '    placeholder="Search teams, players, matchups...">')
     lines.append(pad + '</label>')
     lines.append(
         pad + '<a href="/dashboard/glossary" class="chase-nav-link" data-nav="glossary">Glossary</a>'

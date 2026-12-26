@@ -166,6 +166,18 @@
       : game.conditions || 'Conditions Not Published';
   }
 
+  /* The collapsed card's one line of weather: where the reading applies, the
+     temperature and the sky. The full reading (wind, gusts, rain chance, roof)
+     printed over the kickoff time on a third-width card, so it now rides in
+     the title and in the expanded card. */
+  function conditionsShort(game) {
+    if (indoors(game)) return 'Indoors';
+    var bits = [game.weather_temp != null && game.weather_temp !== '' ? game.weather_temp + '°F' : '',
+      game.weather_cond].filter(Boolean);
+    if (!bits.length) return conditions(game);
+    return (/retractable/i.test(game.roof || '') ? 'Outside ' : '') + bits.join(' · ');
+  }
+
   function venue(game) {
     return [game.venue, game.venue_city].filter(Boolean).join(' · ') || 'Venue Not Published';
   }
@@ -250,7 +262,8 @@
     // club line keeps its W-L record.
     if (sport === 'nba' || sport === 'cbb') {
       var nbaName = teamName(sport, game[side], game[side + '_name']);
-      var nbaColor = game[side + '_color'];
+      var nbaColor = game[side + '_color'] || (sport === 'nba' && global.MLBMAAssets && MLBMAAssets.teamColor
+        ? MLBMAAssets.teamColor(game[side], 'nba') : null);
       var nbaLogo = game[side + '_logo'];
       var nbaRecord = game[side + '_record'];
       return '<div class="ca-matchup-card__club ca-matchup-card__club--' + side + '"' +
@@ -258,6 +271,7 @@
         (nbaLogo
           ? '<img class="ca-matchup-logo" src="' + esc(nbaLogo) + '" width="44" height="44" alt="' + esc(nbaName) +
             ' logo" loading="lazy" decoding="async">'
+          : sport === 'nba' && game[side] ? logoHtml('nba', game[side], nbaName, 44, 'ca-matchup-logo')
           : '<span class="ca-team-logo-placeholder" aria-hidden="true">' + ico('landmark', 'ca-phone-only', 20) + '</span>') +
         '<div class="ca-matchup-card__club-copy">' +
         '<span class="ca-matchup-card__name">' + esc(nbaName) + '</span>' +
@@ -318,8 +332,8 @@
   /* A fact reads as symbol, then label, then value. The symbol is what makes a
      row of three cells scannable at a glance instead of three grey captions
      that all look alike. */
-  function miniFact(label, value, tone, glyph, suffix, club) {
-    return '<div class="ca-matchup-card__fact"><span>' +
+  function miniFact(label, value, tone, glyph, suffix, club, title) {
+    return '<div class="ca-matchup-card__fact"' + (title ? ' title="' + esc(title) + '"' : '') + '><span>' +
       (glyph ? ico(glyph, 'ca-matchup-card__ico') : '') +
       (club ? '<span class="ca-preview-prefix">' + esc(club) + ' </span>' : '') + esc(label) + '</span><strong class="' +
       esc(tone || '') + '">' + esc(value === 0 ? '0' : value || 'Not published') + (suffix || '') + '</strong></div>';
@@ -601,9 +615,8 @@
     if (!lead) {
       return '<div class="ca-matchup-card__arm">' +
         '<span class="ca-matchup-card__shot ca-matchup-card__shot--empty" aria-hidden="true"></span>' +
-        '<div class="ca-matchup-card__arm-copy"><span class="ca-matchup-card__arm-name">' +
-        esc(teamName('nba', game[side], game[side + '_name'])) +
-        '</span><span class="ca-matchup-card__arm-meta is-absent">Player Lines Not Published</span></div></div>';
+        '<div class="ca-matchup-card__arm-copy"><span class="ca-matchup-card__arm-name">Leading Scorer</span>' +
+        '<span class="ca-matchup-card__arm-meta is-absent">Not Published Yet</span></div></div>';
     }
     var meta = [lead.position, availability.status(game, side, lead),
       lead.rpg != null ? Number(lead.rpg).toFixed(1) + ' RPG' : null,
@@ -712,11 +725,15 @@
     }
 
     if (sport === 'nba') {
-      var rest = (game.away || '') + ' ' + (game.away_rest_short || '--') + ' · ' +
-        (game.home || '') + ' ' + (game.home_rest_short || '--');
+      var pending = 'Rest Pending';
+      var rest = [game.away_rest_short, game.home_rest_short].every(function (r) { return !r || r === pending; })
+        ? 'Pending'
+        : (game.away || '') + ' ' + (game.away_rest_short || 'Pending') + ' · ' +
+          (game.home || '') + ' ' + (game.home_rest_short || 'Pending');
       return '<div class="ca-matchup-card__summary">' +
-        miniFact('Rest', rest, '', 'calendar') +
-        miniFact('Availability', statusLine, '', 'whistle') +
+        miniFact('Rest', rest, rest === 'Pending' ? 'is-pending' : '', 'calendar') +
+        miniFact('Availability', /report pending/i.test(statusLine) ? 'Pending' : statusLine,
+          /report pending/i.test(statusLine) ? 'is-pending' : '', 'whistle') +
         lineCell(game) +
         '</div>';
     }
@@ -729,18 +746,22 @@
           (game.home_record || 'Not Published')
         : 'Not Published';
       return '<div class="ca-matchup-card__summary">' +
-        miniFact('Records', records, '', 'users') +
+        miniFact('Records', records, '', 'users', '', '', records) +
         lineCell(game) +
         miniFact('Site', game.neutral ? 'Neutral site' : (game.stadium || game.venue || 'Not Published'),
           '', 'plane') +
         '</div>';
     }
+    // The cell holds the distance and the two heaviest designations whole;
+    // the origin city and the full count are in its title and the panel below.
+    var travel = sport === 'mlb' ? bullpenSummary(game) : (game.away_travel || restSummary(game));
+    var brief = sport === 'mlb' ? statusLine : String(statusLine).split(' · ').slice(0, 2).join(' · ');
     return '<div class="ca-matchup-card__summary">' +
       miniFact(sport === 'mlb' ? 'Bullpen, L3' : 'Travel',
-        sport === 'mlb' ? bullpenSummary(game) : (game.away_travel || restSummary(game)),
-        '', sport === 'mlb' ? 'users' : 'plane') +
-      miniFact(sport === 'mlb' ? 'Lineup Status' : 'Availability', statusLine,
-        '', sport === 'mlb' ? 'lineup' : 'whistle') +
+        sport === 'mlb' ? travel : String(travel).replace(/ from .*$/, ''),
+        '', sport === 'mlb' ? 'users' : 'plane', '', '', travel) +
+      miniFact(sport === 'mlb' ? 'Lineup Status' : 'Availability', brief,
+        '', sport === 'mlb' ? 'lineup' : 'whistle', '', '', statusLine) +
       (sport === 'nfl' ? lineCell(game) : miniFact('Broadcast', game.broadcast || 'Not Published', '', 'tv')) +
       '</div>';
   }
@@ -831,11 +852,11 @@
       // line is the wrong place to make a reader work out what they are seeing.
       ico('landmark', 'ca-matchup-card__ico ca-matchup-card__ico--venue', 15) +
       '<span class="ca-matchup-card__venue-name">' +
-      esc((sport === 'cfb' && game.event_name) || game.venue || 'Venue Not Published') + '</span>' +
-      (game.venue_city ? '<span class="ca-matchup-card__venue-city">' + esc(game.venue_city) + '</span>' : '') +
+      esc((sport === 'cfb' && game.event_name || '').replace(/^College Football Playoff\b/, 'CFP') || game.venue || 'Venue Not Published') + '</span>' +
+      (game.venue_city ? '<span class="ca-matchup-card__venue-city"><span>' + esc(game.venue_city) + '</span></span>' : '') +
       (roof ? '<span class="ca-matchup-card__venue-tag">' +
         (/dome|indoor|closed|retract/i.test(String(roof)) ? ico('roof', 'ca-matchup-card__ico', 13) : '') +
-        esc(roof) + '</span>' : '') +
+        esc(String(roof).replace(/\s*·\s*status unconfirmed/i, '')) + '</span>' : '') +
       '<span class="ca-status-chip ' + state.tone + '">' + state.label + '</span></div>' +
       '<header class="ca-matchup-card__head"><span class="ca-matchup-card__kick">' +
       ico('clock', 'ca-matchup-card__ico') +
@@ -843,7 +864,9 @@
         '<span class="ca-phone-only ca-phone-result ' + state.tone + '">' + state.label + '</span>' : kickoff(game)) + '</span>' +
       (state.label === 'Scheduled' || (/^(Live|Final)$/.test(state.label) && game.away_score != null && game.home_score != null)
         ? '' : '<span class="ca-phone-only ca-status-chip ' + state.tone + '">' + state.label + '</span>') +
-      (hasWx ? '<span class="ca-matchup-card__wx"' + (indoors(game) ? ' data-indoor' : '') + '>' + wxIco(game.weather_cond || wxText) + esc(wxText) + '</span>' : '') +
+      (hasWx ? '<span class="ca-matchup-card__wx"' + (indoors(game) ? ' data-indoor' : '') + '>' + wxIco(game.weather_cond || wxText) +
+        '<span class="ca-wx-full">' + esc(wxText) + '</span><span class="ca-wx-short" title="' + esc(wxText) + '" aria-hidden="true">' +
+        esc(conditionsShort(game)) + '</span></span>' : '') +
       '</header>' +
       '<div class="ca-matchup-card__teams">' + teamBlock(sport, game, 'away') +
       '<span class="ca-matchup-card__versus" aria-hidden="true">At</span>' + teamBlock(sport, game, 'home') + '</div>' +
@@ -1535,9 +1558,9 @@
       ? ['No matching ' + desk.sport.toUpperCase() + ' games', 'Try a different search or clear the field.']
       : desk.results ? (desk.completedLoading ? ['Loading completed games', ''] :
       ['No completed games', 'Final scores will appear here when games finish.'])
-      : allEnded ? ['Every game on this slate has finished', DATE_DESKS[desk.sport]
-        ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
-      : noneScheduled ? ['No ' + desk.sport.toUpperCase() + ' games scheduled', DATE_DESKS[desk.sport]
+      : allEnded ? ['Every game on this slate has finished', DATE_DESKS[desk.sport] &&
+        !desk.embedded ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
+      : noneScheduled ? ['No ' + desk.sport.toUpperCase() + ' games scheduled', DATE_DESKS[desk.sport] && !desk.embedded
         ? 'Use the next-day arrow for the games ahead.' : 'The next slate appears here when it is published.']
       : ['No matching games', 'Adjust the date, filters, or search.'];
     var emptyKind = allEnded ? 'ended' : noneScheduled ? 'none' : '';
@@ -1553,6 +1576,10 @@
       host.innerHTML = toolbar + body;
     }
     host.setAttribute('data-state', shown.length ? 'ready' : 'empty');
+    // On the home page a sport with nothing scheduled drops below the ones
+    // with games, so the first screen is always a matchup.
+    var opening = desk.embedded && host.closest('.ca-opening-sport');
+    if (opening) opening.classList.toggle('is-idle', !shown.length);
   }
 
   function renderPreservingState(host) {

@@ -6240,7 +6240,7 @@ body[data-sport="nfl"] .ca-detail-nav {
 .ca-film-volume{color:var(--series-6)}
 @media(max-width:560px){
   .ca-cfb-panel .ca-nba-evidence-table th,.ca-cfb-panel .ca-nba-evidence-table td{padding-inline:4px;min-width:0;font-size:12px}
-  .ca-cfb-panel .ca-nba-evidence-table th{font-size:10px}
+  .ca-cfb-panel .ca-nba-evidence-table th{font-size:var(--type-floor)}
   .ca-cbb-count__games,.ca-cbb-count__status{display:block}
   .ca-cbb-count__games::before,.ca-cbb-count__status::before{content:none}
 }
@@ -7758,3 +7758,118 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
     padding-inline-start: .75rem;
   }
 }
+
+/* ---------------------------------------------------------------------------
+ * VISUAL AUDIT, 2026-12-26: THE SLATE CARD
+ *
+ * The kickoff time and the weather shared one nowrap line that neither could
+ * give up, so an outdoor game printed its forecast over its own start time.
+ * The time keeps its width; the weather is one short reading that ends at an
+ * ellipsis if it must. Summary cells are sized to what each one says.
+ * ------------------------------------------------------------------------ */
+.ca-wx-short { display: none; }
+@media (min-width: 721px) {
+  .ca-matchup-card__head .ca-matchup-card__kick { flex: 0 0 auto; }
+  .ca-matchup-card__head .ca-matchup-card__wx { flex: 0 1 auto; margin-left: auto; overflow: hidden; }
+  .ca-matchup-card__wx > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .ca-matchup-card:not(.is-expanded) .ca-wx-short { display: block; }
+  .ca-matchup-card:not(.is-expanded) .ca-wx-full {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+  .ca-matchup-card__wx { position: relative; }
+
+  .ca-matchup-card__venue-name { flex: 0 1 auto; }
+  /* One line: a city that has no room drops off whole rather than shrinking to
+     "A...", and the building's own name keeps the space. */
+  .ca-matchup-card__venue-city { display: flex; flex: 0 1000000 auto; flex-wrap: wrap; height: 1.3em; text-overflow: clip; }
+  .ca-matchup-card__venue-city::before { content: ""; width: 0; height: 1.3em; }
+  .ca-matchup-card__venue-city > span { flex: 0 0 auto; }
+  .ca-matchup-card__venue-tag { flex: 0 0 auto; }
+
+  .ca-matchup-card__summary { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr) minmax(0, 1.15fr); }
+  .ca-matchup-card[data-sport="cfb"] .ca-matchup-card__summary {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.15fr) minmax(0, 0.95fr);
+  }
+  .ca-matchup-card[data-sport="nba"] .ca-matchup-card__summary,
+  .ca-matchup-card[data-sport="cbb"] .ca-matchup-card__summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  /* Names take one line or two; the row holds room for two so the
+     quarterbacks below sit level across the board. */
+  .ca-slate-grid .ca-matchup-card:not(.is-expanded) .ca-matchup-card__club { min-height: 62px; }
+}
+/* On the home page the sports with games come first. */
+.ca-opening-desk__slates { display: flex; flex-direction: column; }
+.ca-opening-sport.is-idle { order: 1; }
+.ca-opening-sport.is-idle .ca-empty-state { min-height: 0; padding-block: var(--space-5); }
+
+/* --- Matchup header ------------------------------------------------------ */
+@media (min-width: 720px) {
+  /* The eyebrow is hidden on the desks, which left an empty ruled strip. */
+  .ca-detail-hero__meta:not(:has(> :not(.ca-detail-eyebrow))) { display: none; }
+}
+.ca-detail-back { gap: var(--space-2); }
+.ca-detail-fact .ca-wx-fact { display: flex; }
+.ca-detail-fact .ca-wx-fact .ca-wx-copy,
+.ca-detail-fact .ca-wx-fact .ca-wx-reading {
+  display: block;
+  color: inherit;
+  font-size: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.ca-detail-fact .ca-wx-fact .ca-fact-note {
+  display: block;
+  margin: 2px 0 0;
+  color: var(--text-meta);
+  font-size: var(--type-meta);
+  font-weight: 500;
+}
+
+/* --- Desk panels --------------------------------------------------------- */
+/* A club-against-club ledger with nothing beside it: wide enough to read as
+   the section's own table, not half of a missing pair. */
+@media (min-width: 1000px) {
+  .ca-cfb-h2h { width: min(100%, 1040px); }
+}
+/* Panels stacked in one section keep a gap between them (Regression Watch). */
+.ca-detail-section__body > .ca-form-panel + .ca-detail-duo { margin-top: var(--space-4); }
+
+.ca-lineup-table.is-tight th,
+.ca-lineup-table.is-tight td { padding-inline: 3px; letter-spacing: 0; }
+.ca-table-scroll-note.is-reserved { visibility: hidden; }
+
+.ca-log-strip svg { width: 100%; max-width: 820px; margin-inline: auto; }
+.ca-log-strip text.ca-log-figure { fill: var(--text-primary); }
+.ca-log-strip text.ca-log-figure--adj { fill: var(--text-meta); font-weight: 600; }
+/* The order depends on which sports have games, so both slates paint together
+   rather than one jumping past the other. */
+.ca-opening-desk__slates:has(.ca-async[data-state="loading"]) > .ca-opening-sport { visibility: hidden; }
+/* A rate over its league place, the same in every tile of the row. */
+.ca-stat__value > .ca-rank { display: block; width: max-content; margin: 4px 0 0; }
+.ca-usage--share { min-width: 0; color: var(--series-6); }
+.ca-lineup-table.is-tight th { font-size: var(--type-floor); }
+/* Doubled class: the label column's width is set per table, at up to three
+   classes, and the label is where the spare room is. */
+.ca-lineup-table.is-tight.is-tight.is-tight thead th:first-child,
+.ca-lineup-table.is-tight.is-tight.is-tight tbody td:first-child:not([colspan]) { width: 17%; min-width: 0; }
+.ca-lineup-table td small { font-size: max(var(--type-floor), 0.83em); }
+/* Each college log is a page-wide table, like the other three sports: at half
+   width its scores ran into one another. */
+#cfb-game-log .ca-detail-duo { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1000px) {
+  :is(#predictability, #nba-predictability, #cbb-predictability) .ca-form-panel { width: min(100%, 1040px); margin-inline: auto; }
+}
+.ca-nba-court .ca-court-badge__small { font-size: 15px; }
+.ca-tempo-shift__tick { font-size: 12px; }
+
+/* Chart type is drawn in the chart's own units, so a smaller drawing needs a
+   larger number to print at the 12px floor. */
+@media (max-width: 560px) { .ca-tempo-shift__tick { font-size: 15px; } }
+.ca-cbb-court .ca-court-badge__small { font-size: 20px; }
+.ca-cfb-panel .ca-lineup-table.is-tight tbody td:first-child:not([colspan]),
+#cfb-quarterbacks .ca-lineup-table tbody td:first-child { white-space: normal; overflow: visible; }
+.ca-lineup-table.is-tight :is(th, td):first-child { padding-left: var(--space-3); }
+#cbb-rotation .ca-cbb-rotation-table thead th { white-space: nowrap; }
