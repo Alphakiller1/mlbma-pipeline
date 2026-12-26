@@ -3,8 +3,8 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-26",
- "generated_at_utc": "2026-12-26T05:55:38+00:00",
- "data_through_utc": "2026-12-26T01:00Z",
+ "generated_at_utc": "2026-12-26T07:52:00+00:00",
+ "data_through_utc": "2026-12-26T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
   "stats_nba_as_of": "2026-12-17T21:03:39+00:00",
@@ -1200,7 +1200,7 @@
         "label": "Corner Three Share Of Shots",
         "value": 0.1099,
         "better": "neutral",
-        "rank": 2,
+        "rank": 3,
         "of": 30,
         "format": "pct"
        },
@@ -1208,7 +1208,7 @@
         "label": "Corner Three FG%",
         "value": 0.3582,
         "better": "high",
-        "rank": 19,
+        "rank": 18,
         "of": 30,
         "format": "pct"
        },
@@ -1379,7 +1379,7 @@
        "label": "Rim Finishes Effective FG%",
        "value": 0.6167,
        "better": "high",
-       "rank": 19,
+       "rank": 18,
        "of": 30,
        "format": "pct"
       }
@@ -1398,7 +1398,7 @@
        "label": "Cuts Effective FG%",
        "value": 0.7817,
        "better": "high",
-       "rank": 9,
+       "rank": 10,
        "of": 30,
        "format": "pct"
       }
@@ -2297,7 +2297,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0133,
+      "value": -0.0132,
       "better": "low",
       "rank": 5,
       "of": 30,
@@ -2305,7 +2305,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0146,
+      "value": -0.0145,
       "better": "high",
       "rank": 23,
       "of": 30,
@@ -4365,7 +4365,7 @@
       "label": "Offensive rebound rate",
       "value": 0.233,
       "better": "high",
-      "rank": 27,
+      "rank": 28,
       "of": 30,
       "format": "pct"
      },
@@ -5294,7 +5294,7 @@
         "label": "At The Rim FG%",
         "value": 0.7019,
         "better": "high",
-        "rank": 2,
+        "rank": 1,
         "of": 30,
         "format": "pct"
        },
@@ -5414,7 +5414,7 @@
         "label": "Paint (Non-RA) Share Of Shots Allowed",
         "value": 0.1913,
         "better": "neutral",
-        "rank": 14,
+        "rank": 15,
         "of": 30,
         "format": "pct"
        },
@@ -6544,7 +6544,7 @@
       "tag": "Gets Back Instead Of Crashing",
       "label": "Offensive rebound rate",
       "value": 0.233,
-      "rank": 27,
+      "rank": 28,
       "of": 30
      }
     ],
@@ -6626,7 +6626,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0085,
+      "value": 0.0086,
       "better": "low",
       "rank": 23,
       "of": 30,
@@ -6634,7 +6634,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.006,
+      "value": -0.0059,
       "better": "high",
       "rank": 21,
       "of": 30,
@@ -6642,7 +6642,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0194,
+      "value": 0.0195,
       "better": "low",
       "rank": 26,
       "of": 30,
@@ -6660,7 +6660,7 @@
       "label": "Wins Above Point-Differential Wins",
       "value": 1.1923,
       "better": "high",
-      "rank": 6,
+      "rank": 7,
       "of": 30,
       "format": "signed"
      },
@@ -9842,7 +9842,7 @@
         "label": "Corner Three FG%",
         "value": 0.3565,
         "better": "high",
-        "rank": 21,
+        "rank": 20,
         "of": 30,
         "format": "pct"
        },
@@ -9878,7 +9878,7 @@
         "label": "At The Rim Share Of Shots Allowed",
         "value": 0.2774,
         "better": "neutral",
-        "rank": 18,
+        "rank": 17,
         "of": 30,
         "format": "pct"
        },
@@ -11132,7 +11132,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0291,
+      "value": 0.0292,
       "better": "low",
       "rank": 30,
       "of": 30,
@@ -11140,7 +11140,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.013,
+      "value": -0.0128,
       "better": "high",
       "rank": 22,
       "of": 30,
@@ -11148,7 +11148,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0088,
+      "value": -0.0087,
       "better": "low",
       "rank": 10,
       "of": 30,
@@ -13005,13 +13005,13 @@
      "value": 0.75
     },
     {
-     "player_id": "3032979",
-     "player_name": "Dennis Schroder",
+     "player_id": "2583632",
+     "player_name": "Royce O'Neale",
      "value": 0.71
     },
     {
-     "player_id": "2583632",
-     "player_name": "Royce O'Neale",
+     "player_id": "3032979",
+     "player_name": "Dennis Schroder",
      "value": 0.71
     },
     {
@@ -14164,7 +14164,7 @@
         "label": "Corner Three FG%",
         "value": 0.3561,
         "better": "high",
-        "rank": 22,
+        "rank": 21,
         "of": 30,
         "format": "pct"
        },
@@ -14284,7 +14284,7 @@
         "label": "Above-The-Break Three Share Of Shots Allowed",
         "value": 0.344,
         "better": "neutral",
-        "rank": 14,
+        "rank": 13,
         "of": 30,
         "format": "pct"
        },
@@ -14335,7 +14335,7 @@
        "label": "Rim Finishes Effective FG%",
        "value": 0.6154,
        "better": "high",
-       "rank": 20,
+       "rank": 19,
        "of": 30,
        "format": "pct"
       }
@@ -14430,7 +14430,7 @@
        "label": "Pull-Ups Effective FG%",
        "value": 0.4554,
        "better": "high",
-       "rank": 21,
+       "rank": 22,
        "of": 30,
        "format": "pct"
       }
@@ -15483,7 +15483,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0196,
+      "value": -0.0194,
       "better": "low",
       "rank": 3,
       "of": 30,
@@ -15491,7 +15491,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0216,
+      "value": -0.0214,
       "better": "high",
       "rank": 30,
       "of": 30,
@@ -15499,7 +15499,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0018,
+      "value": -0.0017,
       "better": "low",
       "rank": 15,
       "of": 30,
@@ -15517,7 +15517,7 @@
       "label": "Wins Above Point-Differential Wins",
       "value": 1.0124,
       "better": "high",
-      "rank": 8,
+      "rank": 9,
       "of": 30,
       "format": "signed"
      },
@@ -17717,7 +17717,7 @@
       "label": "Points per 100 possessions",
       "value": 111.8408,
       "better": "high",
-      "rank": 14,
+      "rank": 13,
       "of": 30,
       "format": "num"
      },
@@ -17837,7 +17837,7 @@
       "label": "Three-point rate allowed",
       "value": 0.3582,
       "better": "low",
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "format": "pct"
      },
@@ -20032,15 +20032,15 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0022,
+      "value": 0.0024,
       "better": "low",
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "format": "pct"
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.001,
+      "value": -0.0008,
       "better": "high",
       "rank": 16,
       "of": 30,
@@ -22042,7 +22042,7 @@
       "label": "Effective field-goal rate",
       "value": 0.5407,
       "better": "high",
-      "rank": 15,
+      "rank": 14,
       "of": 30,
       "format": "pct"
      },
@@ -22122,7 +22122,7 @@
       "label": "Three-point rate made",
       "value": 0.3543,
       "better": "high",
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "format": "pct"
      },
@@ -23066,7 +23066,7 @@
         "label": "Corner Three FG%",
         "value": 0.3583,
         "better": "high",
-        "rank": 18,
+        "rank": 17,
         "of": 30,
         "format": "pct"
        },
@@ -23313,7 +23313,7 @@
        "label": "Floaters Effective FG%",
        "value": 0.4763,
        "better": "high",
-       "rank": 8,
+       "rank": 9,
        "of": 30,
        "format": "pct"
       }
@@ -24367,7 +24367,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0016,
+      "value": 0.0017,
       "better": "low",
       "rank": 16,
       "of": 30,
@@ -24375,15 +24375,15 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0017,
+      "value": -0.0015,
       "better": "high",
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "format": "pct"
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0188,
+      "value": 0.0189,
       "better": "low",
       "rank": 25,
       "of": 30,
@@ -26670,7 +26670,7 @@
       "label": "Offensive rebound rate allowed",
       "value": 0.2839,
       "better": "low",
-      "rank": 22,
+      "rank": 20,
       "of": 30,
       "format": "pct"
      },
@@ -27761,7 +27761,7 @@
         "label": "Corner Three FG% Allowed",
         "value": 0.3378,
         "better": "low",
-        "rank": 5,
+        "rank": 6,
         "of": 30,
         "format": "pct"
        },
@@ -28922,7 +28922,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.008,
+      "value": -0.0079,
       "better": "low",
       "rank": 10,
       "of": 30,
@@ -28930,7 +28930,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0206,
+      "value": -0.0205,
       "better": "high",
       "rank": 29,
       "of": 30,
@@ -28938,7 +28938,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0033,
+      "value": 0.0034,
       "better": "low",
       "rank": 18,
       "of": 30,
@@ -31060,7 +31060,7 @@
       "label": "Three-point rate allowed",
       "value": 0.3587,
       "better": "low",
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "format": "pct"
      },
@@ -32148,7 +32148,7 @@
        "label": "Drives Effective FG%",
        "value": 0.5388,
        "better": "high",
-       "rank": 30,
+       "rank": 29,
        "of": 30,
        "format": "pct"
       }
@@ -32281,7 +32281,7 @@
        "label": "Step-Backs Effective FG%",
        "value": 0.4752,
        "better": "high",
-       "rank": 21,
+       "rank": 20,
        "of": 30,
        "format": "pct"
       }
@@ -33274,15 +33274,15 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0027,
+      "value": 0.0029,
       "better": "low",
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "format": "pct"
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0128,
+      "value": 0.0129,
       "better": "high",
       "rank": 6,
       "of": 30,
@@ -33290,7 +33290,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0066,
+      "value": 0.0067,
       "better": "low",
       "rank": 21,
       "of": 30,
@@ -35610,7 +35610,7 @@
       "label": "Two-point rate allowed",
       "value": 0.5581,
       "better": "low",
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "format": "pct"
      },
@@ -36595,7 +36595,7 @@
         "label": "Paint (Non-RA) FG% Allowed",
         "value": 0.425,
         "better": "low",
-        "rank": 13,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
@@ -36650,7 +36650,7 @@
         "label": "Above-The-Break Three Share Of Shots Allowed",
         "value": 0.3449,
         "better": "neutral",
-        "rank": 13,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
@@ -36701,7 +36701,7 @@
        "label": "Rim Finishes Effective FG%",
        "value": 0.6214,
        "better": "high",
-       "rank": 18,
+       "rank": 17,
        "of": 30,
        "format": "pct"
       }
@@ -36739,7 +36739,7 @@
        "label": "Putbacks Effective FG%",
        "value": 0.5693,
        "better": "high",
-       "rank": 16,
+       "rank": 17,
        "of": 30,
        "format": "pct"
       }
@@ -37771,7 +37771,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0218,
+      "value": 0.0219,
       "better": "low",
       "rank": 28,
       "of": 30,
@@ -37779,7 +37779,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.018,
+      "value": -0.0179,
       "better": "high",
       "rank": 27,
       "of": 30,
@@ -39937,7 +39937,7 @@
       "label": "Opponent share of shots from three",
       "value": 0.4362,
       "better": "neutral",
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "format": "pct"
      },
@@ -40925,7 +40925,7 @@
         "label": "At The Rim Share Of Shots Allowed",
         "value": 0.2445,
         "better": "neutral",
-        "rank": 27,
+        "rank": 26,
         "of": 30,
         "format": "pct"
        },
@@ -40954,7 +40954,7 @@
         "label": "Paint (Non-RA) FG% Allowed",
         "value": 0.4163,
         "better": "low",
-        "rank": 11,
+        "rank": 10,
         "of": 30,
         "format": "pct"
        },
@@ -41017,7 +41017,7 @@
         "label": "Above-The-Break Three FG% Allowed",
         "value": 0.3636,
         "better": "low",
-        "rank": 22,
+        "rank": 23,
         "of": 30,
         "format": "pct"
        },
@@ -41052,7 +41052,7 @@
        "label": "Rim Finishes Share Of Shots",
        "value": 0.0225,
        "better": "neutral",
-       "rank": 24,
+       "rank": 25,
        "of": 30,
        "format": "pct"
       },
@@ -41060,7 +41060,7 @@
        "label": "Rim Finishes Effective FG%",
        "value": 0.6226,
        "better": "high",
-       "rank": 17,
+       "rank": 16,
        "of": 30,
        "format": "pct"
       }
@@ -41900,7 +41900,7 @@
       "tag": "Walls Off The Rim",
       "label": "At The Rim Share Of Shots Allowed",
       "value": 0.2445,
-      "rank": 27,
+      "rank": 26,
       "of": 30
      }
     ],
@@ -41986,7 +41986,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.016,
+      "value": 0.0161,
       "better": "low",
       "rank": 25,
       "of": 30,
@@ -41994,7 +41994,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0111,
+      "value": 0.0112,
       "better": "high",
       "rank": 8,
       "of": 30,
@@ -42002,7 +42002,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0108,
+      "value": -0.0107,
       "better": "low",
       "rank": 9,
       "of": 30,
@@ -45260,7 +45260,7 @@
         "label": "Corner Three FG%",
         "value": 0.3651,
         "better": "high",
-        "rank": 13,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
@@ -45296,7 +45296,7 @@
         "label": "At The Rim Share Of Shots Allowed",
         "value": 0.2764,
         "better": "neutral",
-        "rank": 19,
+        "rank": 18,
         "of": 30,
         "format": "pct"
        },
@@ -45325,7 +45325,7 @@
         "label": "Paint (Non-RA) FG% Allowed",
         "value": 0.4206,
         "better": "low",
-        "rank": 12,
+        "rank": 11,
         "of": 30,
         "format": "pct"
        },
@@ -46519,7 +46519,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0106,
+      "value": -0.0104,
       "better": "low",
       "rank": 8,
       "of": 30,
@@ -46527,7 +46527,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0127,
+      "value": 0.0128,
       "better": "high",
       "rank": 7,
       "of": 30,
@@ -46535,7 +46535,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0117,
+      "value": 0.0118,
       "better": "low",
       "rank": 23,
       "of": 30,
@@ -48619,7 +48619,7 @@
       "label": "Effective field-goal rate allowed",
       "value": 0.5434,
       "better": "low",
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "format": "pct"
      },
@@ -49635,7 +49635,7 @@
         "label": "Corner Three FG%",
         "value": 0.3568,
         "better": "high",
-        "rank": 20,
+        "rank": 19,
         "of": 30,
         "format": "pct"
        },
@@ -49939,7 +49939,7 @@
        "label": "Other Jumpers Effective FG%",
        "value": 0.5205,
        "better": "high",
-       "rank": 18,
+       "rank": 17,
        "of": 30,
        "format": "pct"
       }
@@ -49958,7 +49958,7 @@
        "label": "Transition Effective FG%",
        "value": 0.5554,
        "better": "high",
-       "rank": 26,
+       "rank": 27,
        "of": 30,
        "format": "pct"
       }
@@ -50931,7 +50931,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0013,
+      "value": -0.0012,
       "better": "low",
       "rank": 13,
       "of": 30,
@@ -50939,7 +50939,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0014,
+      "value": 0.0015,
       "better": "high",
       "rank": 15,
       "of": 30,
@@ -54072,7 +54072,7 @@
         "label": "At The Rim Share Of Shots",
         "value": 0.2462,
         "better": "neutral",
-        "rank": 26,
+        "rank": 25,
         "of": 30,
         "format": "pct"
        },
@@ -54114,7 +54114,7 @@
         "label": "Mid-Range Share Of Shots",
         "value": 0.1395,
         "better": "neutral",
-        "rank": 2,
+        "rank": 1,
         "of": 30,
         "format": "pct"
        },
@@ -54447,7 +54447,7 @@
        "label": "Other Jumpers Effective FG%",
        "value": 0.5207,
        "better": "high",
-       "rank": 17,
+       "rank": 16,
        "of": 30,
        "format": "pct"
       }
@@ -54466,7 +54466,7 @@
        "label": "Transition Effective FG%",
        "value": 0.5698,
        "better": "high",
-       "rank": 23,
+       "rank": 22,
        "of": 30,
        "format": "pct"
       }
@@ -55306,19 +55306,11 @@
     },
     "style": [
      {
-      "key": "rim_share",
-      "tag": "Rarely Reaches The Rim",
-      "label": "At The Rim Share Of Shots",
-      "value": 0.2462,
-      "rank": 26,
-      "of": 30
-     },
-     {
       "key": "mid_share",
       "tag": "Mid-Range Heavy",
       "label": "Mid-Range Share Of Shots",
       "value": 0.1395,
-      "rank": 2,
+      "rank": 1,
       "of": 30
      },
      {
@@ -55412,7 +55404,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0177,
+      "value": 0.0179,
       "better": "low",
       "rank": 27,
       "of": 30,
@@ -55420,7 +55412,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0049,
+      "value": 0.0051,
       "better": "high",
       "rank": 11,
       "of": 30,
@@ -57495,7 +57487,7 @@
       "label": "Opponent share of shots from three",
       "value": 0.4416,
       "better": "neutral",
-      "rank": 9,
+      "rank": 8,
       "of": 30,
       "format": "pct"
      },
@@ -57535,7 +57527,7 @@
       "label": "Free-throw rate made",
       "value": 0.7952,
       "better": "high",
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "format": "pct"
      },
@@ -58405,7 +58397,7 @@
         "label": "Paint (Non-RA) FG%",
         "value": 0.4588,
         "better": "high",
-        "rank": 6,
+        "rank": 7,
         "of": 30,
         "format": "pct"
        },
@@ -58447,7 +58439,7 @@
         "label": "Corner Three FG%",
         "value": 0.3641,
         "better": "high",
-        "rank": 14,
+        "rank": 13,
         "of": 30,
         "format": "pct"
        },
@@ -58483,7 +58475,7 @@
         "label": "At The Rim Share Of Shots Allowed",
         "value": 0.2795,
         "better": "neutral",
-        "rank": 17,
+        "rank": 16,
         "of": 30,
         "format": "pct"
        },
@@ -58504,7 +58496,7 @@
         "label": "Paint (Non-RA) Share Of Shots Allowed",
         "value": 0.1911,
         "better": "neutral",
-        "rank": 15,
+        "rank": 16,
         "of": 30,
         "format": "pct"
        },
@@ -58686,7 +58678,7 @@
        "label": "Floaters Share Of Shots",
        "value": 0.0963,
        "better": "neutral",
-       "rank": 12,
+       "rank": 13,
        "of": 30,
        "format": "pct"
       },
@@ -59500,7 +59492,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0052,
+      "value": -0.005,
       "better": "low",
       "rank": 11,
       "of": 30,
@@ -59508,7 +59500,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": -0.0169,
+      "value": -0.0167,
       "better": "high",
       "rank": 26,
       "of": 30,
@@ -59516,7 +59508,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0111,
+      "value": -0.011,
       "better": "low",
       "rank": 8,
       "of": 30,
@@ -61808,7 +61800,7 @@
       "label": "Offensive rebound rate",
       "value": 0.3017,
       "better": "high",
-      "rank": 5,
+      "rank": 6,
       "of": 30,
       "format": "pct"
      },
@@ -62792,7 +62784,7 @@
         "label": "Corner Three Share Of Shots",
         "value": 0.0966,
         "better": "neutral",
-        "rank": 8,
+        "rank": 9,
         "of": 30,
         "format": "pct"
        },
@@ -62800,7 +62792,7 @@
         "label": "Corner Three FG%",
         "value": 0.3667,
         "better": "high",
-        "rank": 11,
+        "rank": 10,
         "of": 30,
         "format": "pct"
        },
@@ -62899,7 +62891,7 @@
         "label": "Corner Three Share Of Shots Allowed",
         "value": 0.0916,
         "better": "neutral",
-        "rank": 11,
+        "rank": 12,
         "of": 30,
         "format": "pct"
        },
@@ -63077,7 +63069,7 @@
        "label": "Step-Backs Share Of Shots",
        "value": 0.0501,
        "better": "neutral",
-       "rank": 17,
+       "rank": 16,
        "of": 30,
        "format": "pct"
       },
@@ -63123,7 +63115,7 @@
        "label": "Transition Effective FG%",
        "value": 0.5606,
        "better": "high",
-       "rank": 25,
+       "rank": 26,
        "of": 30,
        "format": "pct"
       }
@@ -63954,14 +63946,6 @@
       "value": 0.041,
       "rank": 29,
       "of": 30
-     },
-     {
-      "key": "oreb",
-      "tag": "Crashes The Offensive Glass",
-      "label": "Offensive rebound rate",
-      "value": 0.3017,
-      "rank": 5,
-      "of": 30
      }
     ],
     "defense_scheme": {
@@ -64054,7 +64038,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": -0.0173,
+      "value": -0.0171,
       "better": "low",
       "rank": 4,
       "of": 30,
@@ -64062,7 +64046,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.018,
+      "value": 0.0181,
       "better": "high",
       "rank": 4,
       "of": 30,
@@ -64070,7 +64054,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": 0.0004,
+      "value": 0.0005,
       "better": "low",
       "rank": 17,
       "of": 30,
@@ -66143,7 +66127,7 @@
       "label": "Offensive rebound rate",
       "value": 0.2329,
       "better": "high",
-      "rank": 28,
+      "rank": 29,
       "of": 30,
       "format": "pct"
      },
@@ -66151,7 +66135,7 @@
       "label": "Offensive rebound rate allowed",
       "value": 0.2841,
       "better": "low",
-      "rank": 23,
+      "rank": 21,
       "of": 30,
       "format": "pct"
      },
@@ -67221,7 +67205,7 @@
         "label": "Mid-Range FG% Allowed",
         "value": 0.4148,
         "better": "low",
-        "rank": 19,
+        "rank": 18,
         "of": 30,
         "format": "pct"
        },
@@ -67420,7 +67404,7 @@
        "label": "Step-Backs Effective FG%",
        "value": 0.4818,
        "better": "high",
-       "rank": 18,
+       "rank": 17,
        "of": 30,
        "format": "pct"
       }
@@ -68317,7 +68301,7 @@
       "tag": "Gets Back Instead Of Crashing",
       "label": "Offensive rebound rate",
       "value": 0.2329,
-      "rank": 28,
+      "rank": 29,
       "of": 30
      }
     ],
@@ -68382,7 +68366,7 @@
     "regression": {
      "opp_three_luck": {
       "label": "Opponent 3P% Minus League",
-      "value": 0.0079,
+      "value": 0.0081,
       "better": "low",
       "rank": 22,
       "of": 30,
@@ -68390,7 +68374,7 @@
      },
      "own_three_vs_league": {
       "label": "Own 3P% Minus League",
-      "value": 0.0151,
+      "value": 0.0153,
       "better": "high",
       "rank": 5,
       "of": 30,
@@ -68398,7 +68382,7 @@
      },
      "opp_ft_luck": {
       "label": "Opponent FT% Minus League",
-      "value": -0.0333,
+      "value": -0.0332,
       "better": "low",
       "rank": 1,
       "of": 30,
@@ -68780,34 +68764,34 @@
         "fg_off": 0.6667,
         "diff": 0.0333,
         "attempts_on": 350,
-        "attempts_off": 360
+        "attempts_off": 369
        },
        {
         "zone": "paint",
         "label": "Paint",
         "fg_on": 0.4299,
-        "fg_off": 0.3984,
-        "diff": 0.0314,
+        "fg_off": 0.4216,
+        "diff": 0.0083,
         "attempts_on": 221,
-        "attempts_off": 256
+        "attempts_off": 287
        },
        {
         "zone": "mid",
         "label": "Mid-Range",
         "fg_on": 0.4722,
-        "fg_off": 0.3468,
-        "diff": 0.1254,
+        "fg_off": 0.3462,
+        "diff": 0.1261,
         "attempts_on": 108,
-        "attempts_off": 124
+        "attempts_off": 130
        },
        {
         "zone": "three",
         "label": "Three-Pointers",
         "fg_on": 0.3502,
-        "fg_off": 0.3671,
-        "diff": -0.0169,
+        "fg_off": 0.3622,
+        "diff": -0.012,
         "attempts_on": 514,
-        "attempts_off": 583
+        "attempts_off": 624
        }
       ]
      },
@@ -70460,7 +70444,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_45AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -70593,5 +70577,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-26T07:00:47+00:00"
+ "published_at_utc": "2026-12-26T12:51:43+00:00"
 }
