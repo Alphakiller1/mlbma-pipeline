@@ -22,7 +22,7 @@ PAGES = [
     ("pitcher_profile.html", "#profileContent"),
     ("batter_profile.html", "#profileContent"),
     ("bullpen_report.html", "#profilePageHeader, .profile-shell"),
-    ("glossary.html", ".glossary-page, .container"),
+    ("glossary.html", ".ca-gloss .gloss-metric-card"),
 ]
 
 TIMEOUT_MS = 90000

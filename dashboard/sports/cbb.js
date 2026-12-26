@@ -77,6 +77,12 @@
       if (slate.sport !== 'cbb' || !Array.isArray(slate.games)) throw new Error('The CBB slate is malformed.');
       var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
       var selected = date || today;
+      // Nothing today (the Christmas break, an off day): open on the next day
+      // with games. A date the reader chose is always kept.
+      if (!date && !slate.games.some(function (g) { return g.slate_date === today; })) {
+        selected = slate.games.map(function (g) { return g.slate_date; })
+          .filter(function (d) { return d > today; }).sort()[0] || today;
+      }
       if (requested) {
         var target = slate.games.find(function (g) { return String(g.id) === requested; });
         if (target) selected = target.slate_date;

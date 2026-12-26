@@ -7844,8 +7844,8 @@ body[data-sport="nfl"] #game-log .ca-lineup-scroll[data-table-scroll] .ca-split-
 .ca-log-strip svg { width: 100%; max-width: 820px; margin-inline: auto; }
 .ca-log-strip text.ca-log-figure { fill: var(--text-primary); }
 .ca-log-strip text.ca-log-figure--adj { fill: var(--text-meta); font-weight: 600; }
-/* The order depends on which sports have games, so both slates paint together
-   rather than one jumping past the other. */
+/* The order depends on which sports have games, so the slates paint together
+   rather than one jumping past another. */
 .ca-opening-desk__slates:has(.ca-async[data-state="loading"]) > .ca-opening-sport { visibility: hidden; }
 /* A rate over its league place, the same in every tile of the row. */
 .ca-stat__value > .ca-rank { display: block; width: max-content; margin: 4px 0 0; }

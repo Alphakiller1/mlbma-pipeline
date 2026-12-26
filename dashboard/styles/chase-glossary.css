@@ -1,0 +1,78 @@
+/* Glossary page: static terms in the public shell. */
+.ca-gloss [hidden] { display: none !important; }
+
+/* The page holds no feed, so it has no publish time to show. */
+body:has(.ca-gloss) :is(.chase-timestamp, .chase-mobile-status) { display: none; }
+
+.ca-gloss-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3) var(--space-5);
+}
+.ca-gloss-search { flex: 0 1 360px; }
+.ca-gloss-search input {
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  font: inherit;
+}
+.ca-gloss-search input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.ca-gloss-sports { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.ca-gloss-count { color: var(--text-meta); font-size: var(--type-meta); }
+
+.ca-gloss-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+.ca-gloss-toc { position: sticky; top: calc(var(--shell-header-h) + var(--space-4)); display: grid; }
+.ca-gloss-toc a {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--text-secondary);
+  font-size: var(--type-data);
+  text-decoration: none;
+}
+.ca-gloss-toc a:hover,
+.ca-gloss-toc a:focus-visible { color: var(--text-accent); }
+
+.ca-gloss-section + .ca-gloss-section { margin-top: var(--space-7); }
+.ca-gloss-section__head { margin-bottom: var(--space-3); }
+.ca-gloss-section__head h2 { margin: 0; color: var(--text-primary); font-family: var(--font-display); font-size: var(--type-20); }
+.ca-gloss-section__head p { margin: 2px 0 0; color: var(--text-meta); font-size: var(--type-data); }
+.ca-gloss-section h2,
+.gloss-metric-card { scroll-margin-top: calc(var(--shell-header-h) + var(--space-5)); }
+
+.ca-gloss-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); margin: 0; }
+.gloss-metric-card {
+  padding: var(--space-4);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+}
+.gloss-metric-card:target { border-color: var(--border-accent); }
+.gloss-metric-card dt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  color: var(--text-primary);
+  font-size: var(--type-note);
+  font-weight: 700;
+}
+.gloss-metric-card dd { margin: var(--space-2) 0 0; color: var(--text-secondary); font-size: var(--type-note); line-height: 1.5; }
+.ca-gloss-meta { display: inline-flex; align-items: baseline; gap: var(--space-2); color: var(--text-meta); font-size: var(--type-floor); font-weight: 600; }
+.ca-gloss-sport { color: var(--text-primary); }
+
+@media (max-width: 899px) {
+  .ca-gloss-layout { grid-template-columns: minmax(0, 1fr); }
+  .ca-gloss-toc { display: none; }
+}
+@media (max-width: 719px) {
+  .ca-gloss-search { flex-basis: 100%; }
+  .ca-gloss-grid { grid-template-columns: minmax(0, 1fr); }
+}

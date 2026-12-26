@@ -274,7 +274,11 @@ class SportRouteBuilderTests(unittest.TestCase):
         self.assertIn('data-mode="entry"', home)
         self.assertIn('id="matchupDesk"', home)
         self.assertIn('id="openingCbbSlate"', home)
-        self.assertIn('id="openingNflSlate"', home)
+        for sport in ("Nfl", "Cfb", "Nba", "Cbb"):
+            self.assertIn(f'id="opening{sport}Slate"', home)
+        # sports/cfb.js reads the model's projection board, which home never loads.
+        for adapter in ("nfl", "cfb_cards", "nba", "cbb"):
+            self.assertIn(f"sports/{adapter}.js", home)
         self.assertNotIn("location.replace('dashboard/", home)
         self.assertNotIn("http-equiv=\"refresh\"", home)
 
@@ -292,11 +296,35 @@ class SportRouteBuilderTests(unittest.TestCase):
         self.assertIn("matchupStatedContext", view)
         self.assertIn("ChaseScopeBar.render", view)
 
-    def test_glossary_formulas_and_ramp(self):
+    def test_glossary_covers_the_live_sports_as_static_text(self):
+        """The terms are in the HTML itself, so nothing moves while it loads,
+        and the retired baseball metrics are gone from it."""
+        page = (ROOT / "dashboard" / "glossary.html").read_text(encoding="utf-8")
         js = (ROOT / "dashboard" / "glossary.js").read_text(encoding="utf-8")
-        self.assertIn("OSI = 0.43·RCV + 0.37·ABQ + 0.20·OBR", js)
-        self.assertIn("PitchScore = 0.40·K% + 0.35·inv(BB%) + 0.25·inv(HR/9)", js)
-        self.assertIn("gradeRampHtml", js)
+        ids = re.findall(r'class="gloss-metric-card" id="([^"]+)" data-sports="([^"]+)"', page)
+        self.assertGreater(len(ids), 80)
+        self.assertEqual(len(ids), len({i for i, _ in ids}))
+        for sport in ("nfl", "cfb", "nba", "cbb"):
+            self.assertGreater(sum(sport in s.split() for _, s in ids), 30, sport)
+            self.assertIn(f'data-gloss-sport="{sport}"', page)
+        for term in ("power-ranking", "noise-adjusted", "x-factor", "epa", "ppa", "efg", "xefg", "quadrants"):
+            self.assertIn(f'id="{term}"', page)
+        for retired in ("PitchScore", "ABQ", "bullpen", "wRC+", "WNBA"):
+            self.assertNotIn(retired, page + js)
+        for anchor in re.findall(r'<a href="#([^"]+)"', page):
+            self.assertIn(f'id="{anchor}"', page)
+        self.assertNotIn("innerHTML", js)
+
+    def test_boundary_crawl_honors_only_declared_public_paths(self):
+        try:
+            from scripts import public_boundary_crawl as crawl
+        except ModuleNotFoundError as error:  # the browser is only in the deploy gate
+            if error.name != "playwright":
+                raise
+            self.skipTest("playwright is not installed")
+        self.assertFalse(crawl.is_private("metrics", "$.games[].away_profile.coach.philosophy.metrics"))
+        self.assertTrue(crawl.is_private("metrics", "$.games[].metrics"))
+        self.assertTrue(crawl.is_private("metrics", "$.games[].away_profile.coach.metrics"))
         engine = (ROOT / "outputs" / "content_engine.py").read_text(encoding="utf-8")
         self.assertIn('"glossary_term"', engine)
         self.assertIn('"page": "glossary.html"', engine)

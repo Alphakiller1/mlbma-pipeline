@@ -54,6 +54,15 @@ PRIVATE_KEYS = {k for name in PRIVATE_CLASSES for k in SPEC.get(name, [])}
 # the classifier instead (scripts/validate_public_fields.py).
 PATH_SENSITIVE = {"rank", "note", "teams", "evidence", "constants", "value", "count"}
 PAYLOAD_BANNED = sorted(PRIVATE_KEYS - PATH_SENSITIVE)
+# Exact places the classification declares public although the bare key is not
+# (a coach's `.philosophy.metrics`, read since the home page loads the NBA slate).
+PUBLIC_PATHS = [re.compile(re.escape(suffix).replace(r"\*", r"[^.\[\]]+") + "$")
+                for suffix, name in SPEC["path_overrides"]["suffixes"].items()
+                if name not in PRIVATE_CLASSES]
+
+
+def is_private(key: str, where: str) -> bool:
+    return key in PAYLOAD_BANNED and not any(p.search(where) for p in PUBLIC_PATHS)
 
 # Phrases that would give a factual page a betting voice.
 PROHIBITED_TEXT = re.compile(
@@ -134,7 +143,7 @@ def main(argv: list[str]) -> int:
                 except Exception:
                     return
                 for key, where in payload_keys(body):
-                    if key in PAYLOAD_BANNED:
+                    if is_private(key, where):
                         leaks.append(f"{key} at {where} from {response.url.split('?')[0]}")
 
             def on_request(request, calls=entitled_calls):

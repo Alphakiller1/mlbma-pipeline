@@ -18,7 +18,6 @@ PRODUCTION_PAGES = [
     "pitcher_profile.html",
     "batter_profile.html",
     "bullpen_report.html",
-    "glossary.html",
     "index.html",
 ]
 
