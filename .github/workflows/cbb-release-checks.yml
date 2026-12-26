@@ -16,6 +16,7 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt playwright
       - run: python -m playwright install --with-deps chromium
+      - run: python scripts/build_cfb_game_payloads.py
       - run: python scripts/check_tokens.py
       - run: python scripts/validate_public_fields.py
       # The Functions import packages (package.json, unpdf): install them before the build.
