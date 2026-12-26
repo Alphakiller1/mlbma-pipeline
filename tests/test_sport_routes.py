@@ -316,8 +316,12 @@ class SportRouteBuilderTests(unittest.TestCase):
         self.assertNotIn("innerHTML", js)
 
     def test_boundary_crawl_honors_only_declared_public_paths(self):
-        import importlib
-        crawl = importlib.import_module("scripts.public_boundary_crawl")
+        try:
+            from scripts import public_boundary_crawl as crawl
+        except ModuleNotFoundError as error:  # the browser is only in the deploy gate
+            if error.name != "playwright":
+                raise
+            self.skipTest("playwright is not installed")
         self.assertFalse(crawl.is_private("metrics", "$.games[].away_profile.coach.philosophy.metrics"))
         self.assertTrue(crawl.is_private("metrics", "$.games[].metrics"))
         self.assertTrue(crawl.is_private("metrics", "$.games[].away_profile.coach.metrics"))
