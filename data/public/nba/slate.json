@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-26",
- "generated_at_utc": "2026-12-26T07:52:00+00:00",
+ "generated_at_utc": "2026-12-26T13:04:52+00:00",
  "data_through_utc": "2026-12-26T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910187",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/26 - 1:00 PM EST",
+   "game_state": "live",
+   "status_detail": "9:17 - 2nd",
    "kickoff_utc": "2026-12-26T18:00Z",
    "away": "POR",
    "home": "WSH",
@@ -136,8 +136,8 @@
    "home_record": "11-20",
    "away_split_record": "10-7",
    "home_split_record": "6-9",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 29,
+   "home_score": 40,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / KUNP 16 / BlazerVision / MNMT",
@@ -13005,13 +13005,13 @@
      "value": 0.75
     },
     {
-     "player_id": "2583632",
-     "player_name": "Royce O'Neale",
+     "player_id": "3032979",
+     "player_name": "Dennis Schroder",
      "value": 0.71
     },
     {
-     "player_id": "3032979",
-     "player_name": "Dennis Schroder",
+     "player_id": "2583632",
+     "player_name": "Royce O'Neale",
      "value": 0.71
     },
     {
@@ -70444,7 +70444,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -70577,5 +70577,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-26T12:51:43+00:00"
+ "published_at_utc": "2026-12-26T18:47:10+00:00"
 }
