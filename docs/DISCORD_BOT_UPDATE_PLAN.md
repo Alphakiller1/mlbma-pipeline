@@ -7,7 +7,7 @@ How Discord is wired today, what auto-posts, and the channel/role plan for launc
 ## Current integration status
 | Piece | Status | Notes |
 |---|---|---|
-| Discord server | ✅ | Owned by **chase@battlebetz**. Public invite `discord.gg/Fb3fHrqK`. |
+| Discord server | ✅ | Owned by **chase@battlebetz**. Public invite `chase-analytics.com/discord`. |
 | Patreon → Discord | ✅ | Patreon's native integration auto-assigns the paid role by tier. |
 | Daily auto-post | ✅ (manual today) | `outputs/push_discord.py` posts the signals embed via webhook. |
 | OAuth "Connect Discord" | ✅ | `functions/api/discord/connect|callback.js` links Discord → Supabase profile. Optional now. |

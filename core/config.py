@@ -44,7 +44,7 @@ SHEET_ID = "1D28pC1lqMbsCcTBP67WhJPzYHn2UdtveMEv6RsUSczk"
 # Single source of truth for outbound links on the Python side. The frontend mirror is
 # dashboard/chase_links.js. Keep the two in sync.
 CHASE_ANALYTICS_DOMAIN = "https://chase-analytics.com"
-DISCORD_INVITE_URL = "https://discord.gg/Fb3fHrqK"
+DISCORD_INVITE_URL = f"{CHASE_ANALYTICS_DOMAIN}/discord"
 PATREON_URL = "https://www.patreon.com/ChaseAnalytics"
 
 # Supabase — dedicated dashboard read-cache project (separate from the betting-brain

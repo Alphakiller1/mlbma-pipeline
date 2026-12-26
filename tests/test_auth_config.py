@@ -5,7 +5,7 @@ import re
 import unittest
 from pathlib import Path
 
-from core.config import SUPABASE_DASHBOARD
+from core.config import CHASE_ANALYTICS_DOMAIN, DISCORD_INVITE_URL, SUPABASE_DASHBOARD
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -19,6 +19,20 @@ class AuthConfigTest(unittest.TestCase):
         key = re.search(r"publishable_key:\s*'([^']+)'", block.group(1)).group(1)
         self.assertEqual(url, SUPABASE_DASHBOARD["url"])
         self.assertEqual(key, SUPABASE_DASHBOARD["publishable_key"])
+
+    def test_discord_invite_uses_a_single_replaceable_destination(self):
+        self.assertEqual(DISCORD_INVITE_URL, CHASE_ANALYTICS_DOMAIN + "/discord")
+        for name in ("chase_links.js", "mlbma_auth_ui.js"):
+            js = (ROOT / "dashboard" / name).read_text(encoding="utf-8")
+            self.assertIn(DISCORD_INVITE_URL, js)
+            self.assertNotIn("discord.gg/", js)
+        rules = (ROOT / "_redirects").read_text(encoding="utf-8").splitlines()
+        invites = [r.split() for r in rules if r.startswith("/discord")]
+        self.assertCountEqual([r[0] for r in invites], ["/discord", "/discord/"])
+        for _, destination, status in invites:
+            self.assertEqual(status, "302")
+            self.assertRegex(destination, r"^https://discord\.gg/[A-Za-z0-9_-]+$")
+            self.assertEqual(destination, invites[0][1])
 
     def test_account_menu_loads_auth_on_demand(self):
         nav = (ROOT / "dashboard" / "chase_nav.js").read_text(encoding="utf-8")
