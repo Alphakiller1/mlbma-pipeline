@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-26",
- "generated_at_utc": "2026-12-26T13:04:52+00:00",
+ "generated_at_utc": "2026-12-26T18:53:29+00:00",
  "data_through_utc": "2026-12-26T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910187",
    "sport": "nba",
    "season": 2027,
-   "game_state": "live",
-   "status_detail": "9:17 - 2nd",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-26T18:00Z",
    "away": "POR",
    "home": "WSH",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
    "away_color": "#e03a3e",
    "home_color": "#e31837",
-   "away_record": "17-13",
-   "home_record": "11-20",
+   "away_record": "17-14",
+   "home_record": "12-20",
    "away_split_record": "10-7",
    "home_split_record": "6-9",
-   "away_score": 29,
-   "home_score": 40,
+   "away_score": 113,
+   "home_score": 123,
    "venue": "Capital One Arena",
    "venue_city": "Washington, DC",
    "broadcast": "NBA League Pass / KUNP 16 / BlazerVision / MNMT",
@@ -858,6 +858,25 @@
      "moved": false
     },
     {
+     "player_id": "4277843",
+     "player_name": "Gary Trent Jr.",
+     "position": "G",
+     "games": 14,
+     "starts": 1,
+     "mpg": 14.4,
+     "ppg": 7.4,
+     "rpg": 0.8,
+     "apg": 0.6,
+     "spg": 0.8,
+     "bpg": 0.0,
+     "tpg": 0.4,
+     "three_pm": 1.6,
+     "ts_pct": 0.536,
+     "three_pct": 0.386,
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+     "moved": true
+    },
+    {
      "player_id": "4066399",
      "player_name": "Micah Potter",
      "position": "C",
@@ -874,25 +893,6 @@
      "ts_pct": 0.517,
      "three_pct": 0.3,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png",
-     "moved": false
-    },
-    {
-     "player_id": "4592435",
-     "player_name": "Branden Carlson",
-     "position": "C",
-     "games": 19,
-     "starts": 0,
-     "mpg": 8.1,
-     "ppg": 2.1,
-     "rpg": 2.0,
-     "apg": 0.4,
-     "spg": 0.0,
-     "bpg": 0.4,
-     "tpg": 0.5,
-     "three_pm": 0.2,
-     "ts_pct": 0.47,
-     "three_pct": 0.15,
-     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png",
      "moved": false
     }
    ],
@@ -1031,6 +1031,25 @@
      "moved": false
     },
     {
+     "player_id": "4277843",
+     "player_name": "Gary Trent Jr.",
+     "position": "G",
+     "games": 65,
+     "starts": 21,
+     "mpg": 21.2,
+     "ppg": 8.1,
+     "rpg": 1.0,
+     "apg": 1.2,
+     "spg": 0.5,
+     "bpg": 0.0,
+     "tpg": 0.6,
+     "three_pm": 1.9,
+     "ts_pct": 0.533,
+     "three_pct": 0.36,
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+     "moved": true
+    },
+    {
      "player_id": "4066211",
      "player_name": "Robert Williams III",
      "position": "C",
@@ -1104,25 +1123,6 @@
      "ts_pct": 0.521,
      "three_pct": 0.235,
      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
-     "moved": true
-    },
-    {
-     "player_id": "4592435",
-     "player_name": "Branden Carlson",
-     "position": "C",
-     "games": 42,
-     "starts": 4,
-     "mpg": 11.7,
-     "ppg": 5.8,
-     "rpg": 3.0,
-     "apg": 0.7,
-     "spg": 0.2,
-     "bpg": 0.6,
-     "tpg": 0.4,
-     "three_pm": 0.7,
-     "ts_pct": 0.613,
-     "three_pct": 0.36,
-     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png",
      "moved": true
     }
    ],
@@ -2126,23 +2126,23 @@
     "size": {
      "height": {
       "label": "Rotation Height (in, minutes-weighted)",
-      "value": 78.4761,
+      "value": 78.3675,
       "better": "neutral",
-      "rank": 20,
+      "rank": 22,
       "of": 30,
       "format": "num"
      },
      "weight": {
       "label": "Rotation Weight (lb, minutes-weighted)",
-      "value": 222.3815,
+      "value": 221.575,
       "better": "neutral",
-      "rank": 9,
+      "rank": 12,
       "of": 30,
       "format": "num"
      },
      "age": {
       "label": "Rotation Age (minutes-weighted)",
-      "value": 26.7874,
+      "value": 26.7968,
       "better": "neutral",
       "rank": 12,
       "of": 30,
@@ -4206,6 +4206,11 @@
      "player_id": "5081727",
      "player_name": "Sidy Cissoko",
      "value": 0.86
+    },
+    {
+     "player_id": "4277843",
+     "player_name": "Gary Trent Jr.",
+     "value": 0.66
     },
     {
      "player_id": "4066211",
@@ -6859,7 +6864,7 @@
       "player_name": "Kyshawn George",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 33.8,
       "ppg": 17.6,
       "height_in": 80.0,
@@ -7204,7 +7209,7 @@
       "player_name": "Anthony Davis",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 34.6,
       "ppg": 24.3,
       "height_in": 82.0,
@@ -8508,6 +8513,34 @@
    ],
    "home_injuries": [
     {
+     "player_id": "6583",
+     "player_name": "Anthony Davis",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Mid back soreness",
+     "detail": "Back Soreness",
+     "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
+     "date": "2026-12-26T17:07Z",
+     "return_date": "2026-12-27",
+     "value": 3.05,
+     "value_recent": 2.95,
+     "missed": 1
+    },
+    {
+     "player_id": "5174563",
+     "player_name": "Kyshawn George",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Groin Soreness",
+     "detail": "Right Groin Soreness",
+     "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
+     "date": "2026-12-26T17:07Z",
+     "return_date": "2026-12-27",
+     "value": 1.76,
+     "value_recent": 1.76,
+     "missed": 0
+    },
+    {
      "player_id": "4606840",
      "player_name": "Jamir Watkins",
      "status": "Out",
@@ -8548,34 +8581,6 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 27
-    },
-    {
-     "player_id": "6583",
-     "player_name": "Anthony Davis",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Mid back soreness",
-     "detail": "Back Soreness",
-     "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
-     "date": "2026-12-25T21:54Z",
-     "return_date": "2026-12-26",
-     "value": 3.05,
-     "value_recent": 2.95,
-     "missed": 1
-    },
-    {
-     "player_id": "5174563",
-     "player_name": "Kyshawn George",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Groin Soreness",
-     "detail": "Right Groin Soreness",
-     "comment": "George (groin) is questionable for Saturday's game against Portland.",
-     "date": "2026-12-25T21:52Z",
-     "return_date": "2026-12-26",
-     "value": 1.76,
-     "value_recent": 1.76,
-     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -8755,8 +8760,8 @@
    "id": "401910188",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/26 - 3:30 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-26T20:30Z",
    "away": "CHA",
    "home": "ATL",
@@ -8766,12 +8771,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
    "away_color": "#008ca8",
    "home_color": "#c8102e",
-   "away_record": "11-18",
-   "home_record": "18-11",
+   "away_record": "12-18",
+   "home_record": "18-12",
    "away_split_record": "3-9",
    "home_split_record": "8-6",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 111,
+   "home_score": 107,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "NBA League Pass",
@@ -10770,7 +10775,7 @@
       "label": "Rotation Weight (lb, minutes-weighted)",
       "value": 222.0404,
       "better": "neutral",
-      "rank": 11,
+      "rank": 10,
       "of": 30,
       "format": "num"
      },
@@ -13005,13 +13010,13 @@
      "value": 0.75
     },
     {
-     "player_id": "3032979",
-     "player_name": "Dennis Schroder",
+     "player_id": "2583632",
+     "player_name": "Royce O'Neale",
      "value": 0.71
     },
     {
-     "player_id": "2583632",
-     "player_name": "Royce O'Neale",
+     "player_id": "3032979",
+     "player_name": "Dennis Schroder",
      "value": 0.71
     },
     {
@@ -17499,7 +17504,7 @@
     {
      "player_id": "4684443",
      "player_name": "Rafael Castro",
-     "status": "Questionable",
+     "status": "Out",
      "source": "official",
      "reason": "G League - Two-Way",
      "detail": null,
@@ -17686,8 +17691,8 @@
    "id": "401910189",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/26 - 5:00 PM EST",
+   "game_state": "live",
+   "status_detail": "7:31 - 3rd",
    "kickoff_utc": "2026-12-26T22:00Z",
    "away": "IND",
    "home": "UTAH",
@@ -17701,8 +17706,8 @@
    "home_record": "8-23",
    "away_split_record": "7-9",
    "home_split_record": "3-12",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 76,
+   "home_score": 61,
    "venue": "Delta Center",
    "venue_city": "Salt Lake City, UT",
    "broadcast": "NBA League Pass / DAZN IND / KJZZ-TV / Jazz+",
@@ -26567,8 +26572,8 @@
    "id": "401910190",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/26 - 6:00 PM EST",
+   "game_state": "live",
+   "status_detail": "30.3 - 1st",
    "kickoff_utc": "2026-12-26T23:00Z",
    "away": "NO",
    "home": "BKN",
@@ -26582,8 +26587,8 @@
    "home_record": "11-19",
    "away_split_record": "4-9",
    "home_split_record": "4-11",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 25,
+   "home_score": 24,
    "venue": "Barclays Center",
    "venue_city": "Brooklyn, NY",
    "broadcast": "NBA League Pass / GCSEN / Pelicans.com / DAZN (YES)",
@@ -30475,7 +30480,7 @@
       "player_name": "Karlo Matkovic",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png",
-      "status": "Out",
+      "status": null,
       "mpg": 16.0,
       "ppg": 5.6,
       "height_in": 83.0,
@@ -30900,34 +30905,6 @@
      "value": 0.15,
      "value_recent": 0.0,
      "missed": 17
-    },
-    {
-     "player_id": "4683634",
-     "player_name": "Bennedict Mathurin",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Plantar Fasciitis",
-     "detail": "Left Foot Plantar Fasciitis",
-     "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-     "date": "2026-12-25T22:45Z",
-     "return_date": "2026-12-26",
-     "value": 0.44,
-     "value_recent": 0.0,
-     "missed": 10
-    },
-    {
-     "player_id": "4997538",
-     "player_name": "Karlo Matkovic",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Left Achilles Tendinitis",
-     "detail": "Left Achilles Soreness",
-     "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-     "date": "2026-12-25T22:48Z",
-     "return_date": "2026-12-26",
-     "value": 0.43,
-     "value_recent": 0.0,
-     "missed": 10
     }
    ],
    "home_form": {
@@ -43932,7 +43909,7 @@
      "player_name": "Goga Bitadze",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Ruptured pectoral tendon",
+     "reason": "Injury/Illness - Left Ruptured pectoral",
      "detail": "Left Pectoral Ruptured",
      "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
      "date": "2026-12-20T20:01Z",
@@ -43970,6 +43947,20 @@
      "missed": null
     },
     {
+     "player_id": "5239561",
+     "player_name": "Jase Richardson",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Concussion Protocol",
+     "detail": "Concussion",
+     "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+     "date": "2026-12-26T16:51Z",
+     "return_date": "2026-12-27",
+     "value": 0.26,
+     "value_recent": 0.21,
+     "missed": 1
+    },
+    {
      "player_id": "5107251",
      "player_name": "Izaiyah Nelson",
      "status": "Out",
@@ -43980,20 +43971,6 @@
      "date": "2026-12-11T04:48Z",
      "return_date": "2027-01-01",
      "value": null
-    },
-    {
-     "player_id": "5239561",
-     "player_name": "Jase Richardson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Concussion Protocol",
-     "detail": "Concussion",
-     "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
-     "date": "2026-12-25T22:06Z",
-     "return_date": "2026-12-26",
-     "value": 0.26,
-     "value_recent": 0.21,
-     "missed": 1
     }
    ],
    "away_x_factor": {
@@ -46180,7 +46157,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 78.4243,
       "better": "neutral",
-      "rank": 21,
+      "rank": 20,
       "of": 30,
       "format": "num"
      },
@@ -48489,6 +48466,11 @@
      "value": 0.55
     },
     {
+     "player_id": "4397449",
+     "player_name": "Elijah Harkless",
+     "value": 0.48
+    },
+    {
      "player_id": "2990962",
      "player_name": "Taurean Prince",
      "value": 0.23
@@ -48527,6 +48509,20 @@
      "value": 1.12,
      "value_recent": 0.0,
      "missed": 4
+    },
+    {
+     "player_id": "4397449",
+     "player_name": "Elijah Harkless",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.48,
+     "value_recent": 0.34,
+     "missed": 0
     },
     {
      "player_id": "2990962",
@@ -52314,7 +52310,7 @@
       "player_name": "Patrick Williams",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 20.1,
       "ppg": 6.6,
       "height_in": 79.0,
@@ -52837,42 +52833,42 @@
      "missed": 3
     },
     {
+     "player_id": "4431687",
+     "player_name": "Patrick Williams",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+     "detail": "Right Hamstring Soreness",
+     "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+     "date": "2026-12-26T17:46Z",
+     "return_date": "2026-12-29",
+     "value": 0.74,
+     "value_recent": 0.76,
+     "missed": 1
+    },
+    {
      "player_id": "5095151",
      "player_name": "Caleb Wilson",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Right Metacarpal Fracture",
      "detail": "Right Hand",
-     "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
-     "date": "2026-12-25T23:49Z",
+     "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
+     "date": "2026-12-26T17:38Z",
      "return_date": "2026-12-26",
      "value": 1.59,
      "value_recent": 0.0,
      "missed": 20
     },
     {
-     "player_id": "4431687",
-     "player_name": "Patrick Williams",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
-     "detail": "Right Hamstring Soreness",
-     "comment": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
-     "date": "2026-12-25T23:18Z",
-     "return_date": "2026-12-26",
-     "value": 0.74,
-     "value_recent": 0.76,
-     "missed": 1
-    },
-    {
      "player_id": "5242496",
      "player_name": "Noa Essengue",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Left Hip Contusion",
      "detail": "Left Hip Bruise",
-     "comment": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
-     "date": "2026-12-25T23:06Z",
+     "comment": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.",
+     "date": "2026-12-26T17:50Z",
      "return_date": "2026-12-26",
      "value": 0.61,
      "value_recent": 0.61,
@@ -61488,42 +61484,42 @@
      "missed": 9
     },
     {
-     "player_id": "4278594",
-     "player_name": "Naji Marshall",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Shoulder Stinger",
-     "detail": "Right Shoulder Stinger",
-     "comment": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
-     "date": "2026-12-25T23:31Z",
-     "return_date": "2026-12-26",
-     "value": 0.84,
-     "value_recent": 0.77,
-     "missed": 1
-    },
-    {
      "player_id": "5106040",
      "player_name": "Tobi Lawal",
-     "status": "Questionable",
+     "status": "Doubtful",
      "source": "official",
      "reason": "Injury/Illness - Right Ankle Impingement",
-     "detail": "Right Ankle",
-     "comment": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
-     "date": "2026-12-25T23:42Z",
+     "detail": "Right Ankle Pinched Nerve",
+     "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
+     "date": "2026-12-26T17:53Z",
      "return_date": "2026-12-26",
      "value": 0.15,
      "value_recent": 0.0,
      "missed": 15
     },
     {
+     "player_id": "4278594",
+     "player_name": "Naji Marshall",
+     "status": "Probable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Shoulder Stinger",
+     "detail": "Right Shoulder Stinger",
+     "comment": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
+     "date": "2026-12-26T17:44Z",
+     "return_date": "2026-12-26",
+     "value": 0.84,
+     "value_recent": 0.77,
+     "missed": 1
+    },
+    {
      "player_id": "5148538",
      "player_name": "Tarik Biberovic",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Right Heel Bursitis",
      "detail": "Right Heel Inflammation",
-     "comment": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
-     "date": "2026-12-25T23:35Z",
+     "comment": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.",
+     "date": "2026-12-26T17:57Z",
      "return_date": "2026-12-26",
      "value": null
     }
@@ -70444,7 +70440,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -70577,5 +70573,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-26T18:47:10+00:00"
+ "published_at_utc": "2026-12-26T23:35:22+00:00"
 }
