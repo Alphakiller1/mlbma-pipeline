@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-27T18:10:08Z",
-  "data_through_utc": "2026-12-27T18:10:08Z",
+  "generated_at_utc": "2026-12-27T20:36:25Z",
+  "data_through_utc": "2026-12-27T20:36:25Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -36212,6 +36212,20 @@
             "value": null
           },
           {
+            "player": "Isaiah Lucero",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-10",
+            "updated": "2026-12-10",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 3,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Jahlil McClain",
             "position": "WR",
             "status": "Out",
@@ -36253,6 +36267,18 @@
             "value": null,
             "missed": 1,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Jonavon Darrington",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-06",
+            "updated": "2026-12-06",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           },
           {
             "player": "Logan Goodspeed",
@@ -223659,6 +223685,18 @@
             "value": null
           },
           {
+            "player": "Brandt Rice",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-21",
+            "updated": "2026-12-21",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "David Leonard",
             "position": "S",
             "status": "Out",
@@ -229062,6 +229100,18 @@
       ],
       "home_injuries": {
         "players": [
+          {
+            "player": "Riley Rushing",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-19",
+            "updated": "2026-12-19",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
           {
             "player": "Anthony Brown-Stephens",
             "position": "WR",
@@ -260523,6 +260573,20 @@
       ],
       "away_injuries": {
         "players": [
+          {
+            "player": "TJ McGill",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 0,
+            "value_basis": "unpriced"
+          },
           {
             "player": "Kylan Billiot",
             "position": "WR",
@@ -309187,9 +309251,21 @@
             "value": null,
             "missed": 11,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Cole Bowers",
+            "position": "K",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-18",
+            "updated": "2026-12-18",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           }
         ],
-        "sources": "Covers, RotoWire"
+        "sources": "Covers, RotoWire, CFBD transfer portal"
       },
       "home_run_game": {
         "rates": {
@@ -362266,6 +362342,21 @@
             "value": null,
             "missed": 8,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Messiah Hampton",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": 0.02,
+            "missed": 1,
+            "value_basis": "priced",
+            "value_recent": 0.01
           },
           {
             "player": "Dillon Gresham",
@@ -420834,6 +420925,18 @@
             "value_recent": 0.0
           },
           {
+            "player": "Robert Stafford III",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "K.D. Arnold",
             "position": "OT",
             "status": "Out",
@@ -427343,6 +427446,34 @@
             "missed": 8,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Desman Stephens II",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-27",
+            "updated": "2026-12-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 0,
+            "value_basis": "unpriced"
+          },
+          {
+            "player": "Jadyn Walker",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 0,
+            "value_basis": "negligible"
           },
           {
             "player": "Braeden Jones",
@@ -498852,6 +498983,32 @@
       "away_injuries": {
         "players": [
           {
+            "player": "Xavier Allen",
+            "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Bryce Dorsey",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 1,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Dylan Smith",
             "position": "S",
             "status": "Out",
@@ -498873,6 +499030,18 @@
             "departed": true,
             "entered": "2026-12-23",
             "updated": "2026-12-23",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Marshall Smith Jr.",
+            "position": "TE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-19",
+            "updated": "2026-12-19",
             "destination": null,
             "source": "CFBD transfer portal",
             "value": null
@@ -498904,6 +499073,18 @@
             "value": null,
             "missed": 0,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Nick Burden",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-17",
+            "updated": "2026-12-17",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           },
           {
             "player": "Jonathan Harding",
@@ -498950,6 +499131,18 @@
             "value_recent": 0.07
           },
           {
+            "player": "Desmond Cox",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-11",
+            "updated": "2026-12-11",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Philippe LaForge",
             "position": "K",
             "status": "Out",
@@ -498962,6 +499155,18 @@
             "value": null,
             "missed": 0,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Bryce Vaughn",
+            "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-04",
+            "updated": "2026-12-04",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           },
           {
             "player": "Brady Kluse",
@@ -502289,7 +502494,9 @@
             "format": "int",
             "rank": 158,
             "of": 637
-          }
+          },
+          "status": "Out",
+          "injury": "Transfer Portal"
         }
       ],
       "home_receivers": [
@@ -504510,6 +504717,21 @@
             "detail": "Benedix is nursing with an undisclosed injury, and he has been shut down for the remainder of the season.",
             "source": "Covers",
             "value": null
+          },
+          {
+            "player": "Rayshun Hurt",
+            "position": "RB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-25",
+            "updated": "2026-12-25",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": 0.35,
+            "missed": 0,
+            "value_basis": "priced",
+            "value_recent": 0.35
           },
           {
             "player": "Jeremiah Smith",
@@ -529092,6 +529314,20 @@
             "missed": 10,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Michael Turner Jr.",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-26",
+            "updated": "2026-12-26",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 7,
+            "value_basis": "negligible"
           },
           {
             "player": "Ja'Mard Jones Jr.",
