@@ -9,7 +9,7 @@
  */
 window.CHASE_LINKS = {
   DOMAIN: 'https://chase-analytics.com',
-  DISCORD_INVITE: 'https://discord.gg/Fb3fHrqK',
+  DISCORD_INVITE: 'https://chase-analytics.com/discord',
   PATREON: 'https://www.patreon.com/ChaseAnalytics',
   // Signup/login currently live in the on-page account panel (the [data-mlbma-auth-panel]
   // section on the landing page), so these point at that anchor for now.

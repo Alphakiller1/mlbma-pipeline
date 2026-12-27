@@ -45,7 +45,7 @@ launch-prep pass. Legend: ✅ ready · 🟡 needs attention · 🔴 blocker · �
 ## 6. Patreon / Discord integration — ✅
 - **Patreon** created + connected to Discord; paid tier maps to a Discord role (auto-grant on
   pledge, auto-remove on cancel). Verify the role hierarchy (Patreon bot above the paid role).
-- **Discord:** public invite (`discord.gg/Fb3fHrqK`) on the site; OAuth "Connect Discord" links
+- **Discord:** public invite (`chase-analytics.com/discord`) on the site; OAuth "Connect Discord" links
   a user's Discord to their Supabase profile (optional now that Patreon handles roles).
 - 🟡 Two-account setup: server owned by **chase@battlebetz**, dev app under **chase4sichi** —
   fine, just remember which is which (see DISCORD_BOT_UPDATE_PLAN.md).

@@ -59,7 +59,10 @@ After ANY env change → **Retry deployment** (env only applies to a fresh build
 - Frontend: **`dashboard/chase_links.js`** (`window.CHASE_LINKS`).
 - Python: **`core/config.py`** (`CHASE_ANALYTICS_DOMAIN`, `DISCORD_INVITE_URL`, `PATREON_URL`).
 - Patreon: `https://www.patreon.com/ChaseAnalytics`
-- Discord invite: `https://discord.gg/Fb3fHrqK`
+- Discord invite: `https://chase-analytics.com/discord`
+  - Use this address for every profile and public link. For a replacement, update both
+    302 destinations in the root `_redirects` file. Preview the link from a nonmember
+    session and confirm Chase Analytics Live and #community-chat before sharing.
 - Discord OAuth redirect (must match env): `https://chase-analytics.com/api/discord/callback`
 
 ## Billing links — Stripe

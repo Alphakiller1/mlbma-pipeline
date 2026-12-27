@@ -5,6 +5,10 @@
 # extension normalization — they are not defined here. Explicit product redirects
 # going forward belong in THIS file as 301s.
 
+# Stable public Discord link. Keep temporary redirects so a new code can replace this one.
+/discord   https://discord.gg/rE4p8ttxBt  302
+/discord/  https://discord.gg/rE4p8ttxBt  302
+
 # Legacy OEM filename at the domain root (old bookmarks / nav).
 /chase_analytics_mlb_oem_v7.html  /  301
 /chase_analytics_mlb_oem_v7       /  301

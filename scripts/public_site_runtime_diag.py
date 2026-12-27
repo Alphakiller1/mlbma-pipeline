@@ -818,21 +818,32 @@ def run(base_url: str, timeout_ms: int, channel: str = "") -> list[Result]:
         check("NFL every graded number shows its rank pill", unpilled == 0, f"{unpilled} without a pill")
         nfl_labels = page.evaluate(LABEL_AUDIT)
         check("NFL labels follow the desk label standard", not nfl_labels, str(nfl_labels))
-        # Empty cells and ungraded thin rows are regressions. A status line is
-        # valid only when it explicitly tells the reader that a source has not
-        # published that evidence yet.
-        gaps = page.evaluate("""() => {
+        # A starter can have fewer than the 100 dropbacks needed for the
+        # combined QB ranking (see nflRankMerged). A low-sample warning on
+        # those unranked tiles is required evidence, not a missing row grade.
+        gaps = page.evaluate(r"""() => {
           const vis = [...document.querySelectorAll('.ca-detail-stack td')].filter(td => td.offsetParent);
+          const unsupported = [...document.querySelectorAll('.ca-detail-stack .ca-thin-tag')]
+            .filter(e => e.offsetParent).filter(tag => {
+              const qb = tag.closest('#quarterbacks .ca-starter-panel');
+              const tile = tag.closest('.ca-stat');
+              const value = tile?.querySelector('.ca-stat__value');
+              const sample = qb?.innerText.match(/splits\s*·\s*([\d,]+)\s+dropbacks/i);
+              const volume = sample && Number(sample[1].replaceAll(',', ''));
+              return !(volume > 0 && volume < 100 && value && /\d/.test(value.innerText)
+                && tag.title === 'Too few dropbacks to rank against the league'
+                && !value.matches('[class*="c-"]') && !value.querySelector('.ca-rank'));
+            });
           return {
             dashes: vis.filter(td => td.innerText.trim() === '—').length,
             notes: [...document.querySelectorAll('.ca-detail-stack .ca-detail-source-note')]
               .filter(n => n.offsetParent).map(n => n.innerText.trim()).slice(0, 3),
-            thin: [...document.querySelectorAll('.ca-detail-stack .ca-thin-tag')].filter(e => e.offsetParent).length
+            thin: unsupported.length
           }; }""")
         check("NFL desk has no empty (dash) cells", gaps["dashes"] == 0, f"{gaps['dashes']} dash cells")
         check("NFL status lines only describe unpublished evidence",
               all("not published" in note.lower() for note in gaps["notes"]), str(gaps["notes"]))
-        check("NFL desk grades every row (no Low n tags)", gaps["thin"] == 0, f"{gaps['thin']} Low n tags")
+        check("NFL desk has no unsupported Low n tags", gaps["thin"] == 0, f"{gaps['thin']} unsupported Low n tags")
         grading = page.evaluate(NFL_GRADING_AUDIT)
         check("NFL every number is graded, marked, tagged thin or a count",
               grading["checked"] > 200 and grading["ungraded"] == 0,

@@ -17,7 +17,7 @@
   // literals so the panel still works where that file isn't loaded.
   var _LINKS = global.CHASE_LINKS || {};
   var PATREON_URL = _LINKS.PATREON || 'https://www.patreon.com/ChaseAnalytics';
-  var DISCORD_INVITE_URL = _LINKS.DISCORD_INVITE || 'https://discord.gg/Fb3fHrqK';
+  var DISCORD_INVITE_URL = _LINKS.DISCORD_INVITE || 'https://chase-analytics.com/discord';
 
   var COPY = {
     signin: {
