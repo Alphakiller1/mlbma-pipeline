@@ -95,3 +95,7 @@ After ANY env change → **Retry deployment** (env only applies to a fresh build
 curl -s -o NUL -w "%{http_code}" https://chase-analytics.com/            # 200
 curl -s https://chase-analytics.com/api/me                                # {"error":"missing_token"...}
 ```
+
+## Instagram entry point
+
+The home page shows a Join our Discord button when utm_source is ig or instagram, or the browser sends an Instagram referrer. The button uses the managed /discord route. Verify with /?utm_source=ig&utm_medium=social&utm_content=link_in_bio and check that the ordinary home page stays unchanged. A direct Instagram profile invite is a separate mobile-app setting.

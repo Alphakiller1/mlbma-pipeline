@@ -134,6 +134,20 @@
   <script src="/dashboard/matchup_card.js?v=20261226discord1&amp;rev=mobile-matchups-5&amp;wx=weather-tempo-20261204"></script>
   <script src="/dashboard/chase_nav.js?v=20261226discord1&amp;rev=mobile-matchups-5"></script>
   <script>
+    // Keep the shared community route available to Instagram bio visitors.
+    (function () {
+      var source = new URLSearchParams(location.search).get('utm_source') || '';
+      var fromInstagram = /^https:\/\/(?:[a-z0-9-]+\.)*instagram\.com\//i.test(document.referrer);
+      if (!/^(ig|instagram)$/i.test(source) && !fromInstagram) return;
+      var link = document.createElement('a');
+      link.className = 'ca-btn ca-btn--primary';
+      link.href = '/discord';
+      link.textContent = 'Join our Discord';
+      link.style.marginTop = 'var(--space-3)';
+      link.style.minHeight = 'max(44px, var(--touch-min))';
+      link.style.marginBottom = 'var(--space-2)';
+      document.getElementById('matchupDesk').before(link);
+    })();
     if (window.ChaseMatchupCard) {
       ChaseMatchupCard.mount({ sport: 'nfl', adapter: window.ChaseSportNFL, host: document.getElementById('openingNflSlate'), embedded: true });
       ChaseMatchupCard.mount({ sport: 'cfb', adapter: window.ChaseSportCFBCards, host: document.getElementById('openingCfbSlate'), embedded: true });
