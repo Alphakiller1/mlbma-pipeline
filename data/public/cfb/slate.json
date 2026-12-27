@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-26T23:50:35Z",
-  "data_through_utc": "2026-12-26T23:50:35Z",
+  "generated_at_utc": "2026-12-27T01:41:02Z",
+  "data_through_utc": "2026-12-27T01:41:02Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -1077,23 +1077,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -5.9,
-          "rank": 94,
+          "value": -6.3,
+          "rank": 96,
           "of": 138
         },
         "offense": {
-          "value": 24.4,
-          "rank": 86,
+          "value": 24.1,
+          "rank": 88,
           "of": 138
         },
         "defense": {
-          "value": 29.6,
-          "rank": 99,
+          "value": 30.0,
+          "rank": 100,
           "of": 138
         },
         "special_teams": {
-          "value": -0.6,
-          "rank": 96,
+          "value": -0.4,
+          "rank": 90,
           "of": 138
         }
       },
@@ -1107,18 +1107,18 @@
           "of": 138
         },
         "offense": {
-          "value": 30.1,
-          "rank": 39,
+          "value": 30.2,
+          "rank": 40,
           "of": 138
         },
         "defense": {
-          "value": 25.0,
+          "value": 25.1,
           "rank": 57,
           "of": 138
         },
         "special_teams": {
-          "value": -1.0,
-          "rank": 106,
+          "value": -1.1,
+          "rank": 111,
           "of": 138
         }
       },
@@ -5976,7 +5976,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.7583,
+            "value": -3.8333,
             "better": "high",
             "format": "num",
             "rank": 96,
@@ -5985,16 +5985,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.8333,
+            "value": 24.7833,
             "better": "high",
             "format": "num",
-            "rank": 90,
+            "rank": 91,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.2667,
+            "value": 28.2833,
             "better": "low",
             "format": "num",
             "rank": 108,
@@ -11766,25 +11766,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -5.4917,
+            "value": -5.7083,
             "better": "high",
             "format": "num",
-            "rank": 115,
+            "rank": 116,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 25.875,
+            "value": 25.75,
             "better": "high",
             "format": "num",
-            "rank": 84,
+            "rank": 85,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 31.225,
+            "value": 31.4083,
             "better": "low",
             "format": "num",
             "rank": 138,
@@ -13486,23 +13486,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -5.7,
-          "rank": 93,
+          "value": -6.2,
+          "rank": 95,
           "of": 138
         },
         "offense": {
-          "value": 19.2,
-          "rank": 110,
+          "value": 19.7,
+          "rank": 104,
           "of": 138
         },
         "defense": {
-          "value": 25.2,
-          "rank": 58,
+          "value": 26.6,
+          "rank": 74,
           "of": 138
         },
         "special_teams": {
-          "value": 0.2,
-          "rank": 62,
+          "value": 0.7,
+          "rank": 50,
           "of": 138
         }
       },
@@ -13511,23 +13511,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.0,
-          "rank": 59,
+          "value": 3.4,
+          "rank": 56,
           "of": 138
         },
         "offense": {
-          "value": 34.8,
-          "rank": 20,
+          "value": 35.3,
+          "rank": 18,
           "of": 138
         },
         "defense": {
-          "value": 31.4,
+          "value": 31.5,
           "rank": 107,
           "of": 138
         },
         "special_teams": {
-          "value": -0.4,
-          "rank": 90,
+          "value": -0.3,
+          "rank": 86,
           "of": 138
         }
       },
@@ -18330,16 +18330,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -5.975,
+            "value": -5.9333,
             "better": "high",
             "format": "num",
-            "rank": 120,
+            "rank": 119,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.95,
+            "value": 22.0083,
             "better": "high",
             "format": "num",
             "rank": 122,
@@ -18348,10 +18348,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.3,
+            "value": 27.2833,
             "better": "low",
             "format": "num",
-            "rank": 87,
+            "rank": 88,
             "of": 138,
             "games": 12
           },
@@ -23725,28 +23725,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -1.4769,
+            "value": -1.9308,
             "better": "high",
             "format": "num",
-            "rank": 81,
+            "rank": 84,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.5462,
+            "value": 26.4,
             "better": "high",
             "format": "num",
-            "rank": 77,
+            "rank": 80,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.9538,
+            "value": 28.3077,
             "better": "low",
             "format": "num",
-            "rank": 98,
+            "rank": 109,
             "of": 138,
             "games": 13
           },
@@ -25442,23 +25442,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -9.0,
-          "rank": 103,
+          "value": -11.1,
+          "rank": 111,
           "of": 138
         },
         "offense": {
-          "value": 26.4,
-          "rank": 71,
+          "value": 24.8,
+          "rank": 82,
           "of": 138
         },
         "defense": {
-          "value": 34.9,
-          "rank": 126,
+          "value": 35.5,
+          "rank": 128,
           "of": 138
         },
         "special_teams": {
-          "value": -0.5,
-          "rank": 93,
+          "value": -0.4,
+          "rank": 91,
           "of": 138
         }
       },
@@ -25467,23 +25467,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 0.9,
-          "rank": 69,
-          "of": 138
-        },
-        "offense": {
-          "value": 28.1,
+          "value": 2.9,
           "rank": 59,
           "of": 138
         },
+        "offense": {
+          "value": 29.0,
+          "rank": 47,
+          "of": 138
+        },
         "defense": {
-          "value": 27.2,
-          "rank": 80,
+          "value": 25.9,
+          "rank": 68,
           "of": 138
         },
         "special_teams": {
-          "value": 0.1,
-          "rank": 66,
+          "value": -0.2,
+          "rank": 78,
           "of": 138
         }
       },
@@ -30214,7 +30214,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -6.375,
+            "value": -6.275,
             "better": "high",
             "format": "num",
             "rank": 123,
@@ -30223,7 +30223,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.3083,
+            "value": 23.375,
             "better": "high",
             "format": "num",
             "rank": 109,
@@ -30232,10 +30232,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.1333,
+            "value": 29.05,
             "better": "low",
             "format": "num",
-            "rank": 123,
+            "rank": 120,
             "of": 138,
             "games": 12
           },
@@ -35513,28 +35513,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.9231,
+            "value": -4.2462,
             "better": "high",
             "format": "num",
-            "rank": 99,
+            "rank": 101,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.1692,
+            "value": 25.9538,
             "better": "high",
             "format": "num",
-            "rank": 82,
+            "rank": 83,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.6,
+            "value": 29.6846,
             "better": "low",
             "format": "num",
-            "rank": 130,
+            "rank": 129,
             "of": 138,
             "games": 13
           },
@@ -37358,18 +37358,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -0.4,
-          "rank": 73,
+          "value": 1.4,
+          "rank": 67,
           "of": 138
         },
         "offense": {
-          "value": 30.0,
-          "rank": 40,
+          "value": 30.8,
+          "rank": 35,
           "of": 138
         },
         "defense": {
-          "value": 29.5,
-          "rank": 95,
+          "value": 28.5,
+          "rank": 92,
           "of": 138
         },
         "special_teams": {
@@ -37383,23 +37383,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.5,
-          "rank": 54,
+          "value": 0.9,
+          "rank": 70,
           "of": 138
         },
         "offense": {
-          "value": 33.3,
-          "rank": 26,
+          "value": 31.7,
+          "rank": 31,
           "of": 138
         },
         "defense": {
-          "value": 30.8,
-          "rank": 106,
+          "value": 31.7,
+          "rank": 108,
           "of": 138
         },
         "special_teams": {
           "value": 0.9,
-          "rank": 39,
+          "rank": 41,
           "of": 138
         }
       },
@@ -41948,28 +41948,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.7333,
+            "value": -3.9333,
             "better": "high",
             "format": "num",
-            "rank": 95,
+            "rank": 98,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.65,
+            "value": 24.5333,
             "better": "high",
             "format": "num",
-            "rank": 96,
+            "rank": 97,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.0917,
+            "value": 28.1417,
             "better": "low",
             "format": "num",
-            "rank": 102,
+            "rank": 104,
             "of": 138,
             "games": 12
           },
@@ -47283,7 +47283,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.1833,
+            "value": -3.025,
             "better": "high",
             "format": "num",
             "rank": 90,
@@ -47292,19 +47292,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 25.9,
+            "value": 26.0,
             "better": "high",
             "format": "num",
-            "rank": 83,
+            "rank": 82,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.7667,
+            "value": 28.7583,
             "better": "low",
             "format": "num",
-            "rank": 117,
+            "rank": 116,
             "of": 138,
             "games": 12
           },
@@ -49081,23 +49081,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -2.2,
-          "rank": 79,
+          "value": -2.5,
+          "rank": 80,
           "of": 138
         },
         "offense": {
-          "value": 31.5,
-          "rank": 32,
+          "value": 31.8,
+          "rank": 30,
           "of": 138
         },
         "defense": {
-          "value": 33.7,
+          "value": 33.9,
           "rank": 117,
           "of": 138
         },
         "special_teams": {
-          "value": -0.1,
-          "rank": 72,
+          "value": -0.4,
+          "rank": 89,
           "of": 138
         }
       },
@@ -49106,23 +49106,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 23.8,
-          "rank": 6,
+          "value": 23.4,
+          "rank": 8,
           "of": 138
         },
         "offense": {
-          "value": 36.7,
-          "rank": 17,
+          "value": 37.0,
+          "rank": 16,
           "of": 138
         },
         "defense": {
-          "value": 14.4,
-          "rank": 11,
+          "value": 15.2,
+          "rank": 13,
           "of": 138
         },
         "special_teams": {
           "value": 1.5,
-          "rank": 6,
+          "rank": 5,
           "of": 138
         }
       },
@@ -53540,7 +53540,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.3083,
+            "value": 8.3583,
             "better": "high",
             "format": "num",
             "rank": 16,
@@ -53549,7 +53549,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 32.0917,
+            "value": 32.1833,
             "better": "high",
             "format": "num",
             "rank": 3,
@@ -53558,10 +53558,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.1417,
+            "value": 24.2,
             "better": "low",
             "format": "num",
-            "rank": 45,
+            "rank": 46,
             "of": 138,
             "games": 12
           },
@@ -58646,28 +58646,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.6917,
+            "value": 8.5667,
             "better": "high",
             "format": "num",
-            "rank": 13,
+            "rank": 14,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8667,
+            "value": 28.8167,
             "better": "high",
             "format": "num",
-            "rank": 36,
+            "rank": 38,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.8917,
+            "value": 20.925,
             "better": "low",
             "format": "num",
-            "rank": 23,
+            "rank": 22,
             "of": 138,
             "games": 12
           },
@@ -60394,23 +60394,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 22.9,
+          "value": 21.4,
           "rank": 10,
           "of": 138
         },
         "offense": {
-          "value": 33.9,
-          "rank": 25,
+          "value": 33.6,
+          "rank": 26,
           "of": 138
         },
         "defense": {
-          "value": 10.4,
-          "rank": 2,
+          "value": 11.7,
+          "rank": 5,
           "of": 138
         },
         "special_teams": {
-          "value": -0.6,
-          "rank": 94,
+          "value": -0.5,
+          "rank": 92,
           "of": 138
         }
       },
@@ -60419,23 +60419,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 20.5,
-          "rank": 12,
+          "value": 20.6,
+          "rank": 11,
           "of": 138
         },
         "offense": {
-          "value": 34.4,
-          "rank": 22,
+          "value": 34.8,
+          "rank": 21,
           "of": 138
         },
         "defense": {
-          "value": 15.3,
-          "rank": 14,
+          "value": 15.7,
+          "rank": 15,
           "of": 138
         },
         "special_teams": {
-          "value": 1.4,
-          "rank": 11,
+          "value": 1.5,
+          "rank": 7,
           "of": 138
         }
       },
@@ -65281,16 +65281,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.1769,
+            "value": 6.2077,
             "better": "high",
             "format": "num",
-            "rank": 39,
+            "rank": 40,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.4462,
+            "value": 28.5308,
             "better": "high",
             "format": "num",
             "rank": 47,
@@ -65299,7 +65299,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 22.4846,
+            "value": 22.5154,
             "better": "low",
             "format": "num",
             "rank": 33,
@@ -70377,16 +70377,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.2083,
+            "value": 7.1917,
             "better": "high",
             "format": "num",
-            "rank": 29,
+            "rank": 30,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.0333,
+            "value": 31.0833,
             "better": "high",
             "format": "num",
             "rank": 10,
@@ -70395,10 +70395,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 23.9667,
+            "value": 24.0,
             "better": "low",
             "format": "num",
-            "rank": 43,
+            "rank": 44,
             "of": 138,
             "games": 12
           },
@@ -70424,7 +70424,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 36.0,
+            "value": 36.1,
             "better": "high",
             "format": "num",
             "rank": 1,
@@ -72217,23 +72217,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 20.3,
-          "rank": 13,
+          "value": 19.1,
+          "rank": 15,
           "of": 138
         },
         "offense": {
-          "value": 30.8,
-          "rank": 36,
+          "value": 30.3,
+          "rank": 38,
           "of": 138
         },
         "defense": {
-          "value": 11.2,
-          "rank": 5,
+          "value": 11.6,
+          "rank": 4,
           "of": 138
         },
         "special_teams": {
-          "value": 0.8,
-          "rank": 42,
+          "value": 0.3,
+          "rank": 57,
           "of": 138
         }
       },
@@ -72242,23 +72242,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 23.7,
-          "rank": 8,
+          "value": 22.8,
+          "rank": 9,
           "of": 138
         },
         "offense": {
-          "value": 33.0,
-          "rank": 27,
+          "value": 32.4,
+          "rank": 28,
           "of": 138
         },
         "defense": {
-          "value": 10.9,
+          "value": 11.1,
           "rank": 3,
           "of": 138
         },
         "special_teams": {
-          "value": 1.6,
-          "rank": 3,
+          "value": 1.5,
+          "rank": 6,
           "of": 138
         }
       },
@@ -77199,7 +77199,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 5.2,
+            "value": 5.15,
             "better": "high",
             "format": "num",
             "rank": 47,
@@ -77208,7 +77208,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.7,
+            "value": 26.6667,
             "better": "high",
             "format": "num",
             "rank": 75,
@@ -77217,7 +77217,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 21.7083,
+            "value": 21.7,
             "better": "low",
             "format": "num",
             "rank": 27,
@@ -77246,7 +77246,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 25.4,
+            "value": 25.5,
             "better": "high",
             "format": "num",
             "rank": 2,
@@ -77255,7 +77255,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 39.0,
+            "value": 39.1,
             "better": "high",
             "format": "num",
             "rank": 6,
@@ -77264,7 +77264,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 15.1,
+            "value": 15.0,
             "better": "low",
             "format": "num",
             "rank": 7,
@@ -82340,16 +82340,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.575,
+            "value": 7.4917,
             "better": "high",
             "format": "num",
-            "rank": 23,
+            "rank": 24,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.975,
+            "value": 27.9917,
             "better": "high",
             "format": "num",
             "rank": 56,
@@ -82358,10 +82358,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.8333,
+            "value": 20.9417,
             "better": "low",
             "format": "num",
-            "rank": 22,
+            "rank": 23,
             "of": 138,
             "games": 12
           },
@@ -84117,23 +84117,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 14.7,
-          "rank": 22,
+          "value": 11.3,
+          "rank": 28,
           "of": 138
         },
         "offense": {
-          "value": 39.0,
-          "rank": 6,
+          "value": 37.2,
+          "rank": 15,
           "of": 138
         },
         "defense": {
-          "value": 25.6,
-          "rank": 64,
+          "value": 26.8,
+          "rank": 76,
           "of": 138
         },
         "special_teams": {
-          "value": 1.4,
-          "rank": 12,
+          "value": 0.9,
+          "rank": 39,
           "of": 138
         }
       },
@@ -84142,23 +84142,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 23.0,
-          "rank": 9,
+          "value": 24.4,
+          "rank": 5,
           "of": 138
         },
         "offense": {
-          "value": 32.8,
-          "rank": 28,
+          "value": 33.8,
+          "rank": 25,
           "of": 138
         },
         "defense": {
-          "value": 11.1,
-          "rank": 4,
+          "value": 10.8,
+          "rank": 2,
           "of": 138
         },
         "special_teams": {
           "value": 1.3,
-          "rank": 17,
+          "rank": 16,
           "of": 138
         }
       },
@@ -88984,28 +88984,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 0.7154,
+            "value": 1.0615,
             "better": "high",
             "format": "num",
-            "rank": 73,
+            "rank": 71,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.3615,
+            "value": 28.5538,
             "better": "high",
             "format": "num",
-            "rank": 48,
+            "rank": 45,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.7385,
+            "value": 27.5385,
             "better": "low",
             "format": "num",
-            "rank": 95,
+            "rank": 92,
             "of": 138,
             "games": 13
           },
@@ -94154,7 +94154,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 12.7429,
+            "value": 12.4643,
             "better": "high",
             "format": "num",
             "rank": 3,
@@ -94163,16 +94163,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.9929,
+            "value": 31.8286,
             "better": "high",
             "format": "num",
-            "rank": 4,
+            "rank": 5,
             "of": 138,
             "games": 14
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.6786,
+            "value": 19.7571,
             "better": "low",
             "format": "num",
             "rank": 7,
@@ -94201,7 +94201,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 25.4,
+            "value": 25.5,
             "better": "high",
             "format": "num",
             "rank": 2,
@@ -94219,7 +94219,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 16.4,
+            "value": 16.3,
             "better": "low",
             "format": "num",
             "rank": 11,
@@ -95951,23 +95951,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 21.1,
-          "rank": 11,
+          "value": 20.5,
+          "rank": 12,
           "of": 138
         },
         "offense": {
           "value": 38.8,
-          "rank": 9,
+          "rank": 8,
           "of": 138
         },
         "defense": {
-          "value": 19.4,
-          "rank": 28,
+          "value": 19.9,
+          "rank": 32,
           "of": 138
         },
         "special_teams": {
           "value": 1.6,
-          "rank": 4,
+          "rank": 3,
           "of": 138
         }
       },
@@ -95976,23 +95976,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 24.7,
-          "rank": 5,
+          "value": 23.6,
+          "rank": 7,
           "of": 138
         },
         "offense": {
-          "value": 42.2,
+          "value": 41.8,
           "rank": 2,
           "of": 138
         },
         "defense": {
-          "value": 18.4,
-          "rank": 24,
+          "value": 19.2,
+          "rank": 26,
           "of": 138
         },
         "special_teams": {
-          "value": 0.9,
-          "rank": 35,
+          "value": 1.0,
+          "rank": 31,
           "of": 138
         }
       },
@@ -101016,7 +101016,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.0077,
+            "value": 6.0538,
             "better": "high",
             "format": "num",
             "rank": 41,
@@ -101025,7 +101025,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.5077,
+            "value": 31.5462,
             "better": "high",
             "format": "num",
             "rank": 7,
@@ -101034,7 +101034,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.5769,
+            "value": 25.5615,
             "better": "low",
             "format": "num",
             "rank": 60,
@@ -106229,19 +106229,19 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.5077,
+            "value": 6.5154,
             "better": "high",
             "format": "num",
-            "rank": 36,
+            "rank": 35,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8769,
+            "value": 28.9077,
             "better": "high",
             "format": "num",
-            "rank": 35,
+            "rank": 34,
             "of": 138,
             "games": 13
           },
@@ -106276,7 +106276,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 23.8,
+            "value": 24.1,
             "better": "high",
             "format": "num",
             "rank": 5,
@@ -106285,7 +106285,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 41.4,
+            "value": 41.5,
             "better": "high",
             "format": "num",
             "rank": 3,
@@ -106294,7 +106294,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 17.5,
+            "value": 17.3,
             "better": "low",
             "format": "num",
             "rank": 14,
@@ -108124,7 +108124,7 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": -4.8,
-          "rank": 90,
+          "rank": 89,
           "of": 138
         },
         "offense": {
@@ -108134,12 +108134,12 @@
         },
         "defense": {
           "value": 25.6,
-          "rank": 64,
+          "rank": 65,
           "of": 138
         },
         "special_teams": {
           "value": -0.1,
-          "rank": 73,
+          "rank": 71,
           "of": 138
         }
       },
@@ -108148,18 +108148,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -9.4,
-          "rank": 106,
+          "value": -9.3,
+          "rank": 105,
           "of": 138
         },
         "offense": {
           "value": 24.6,
-          "rank": 83,
+          "rank": 84,
           "of": 138
         },
         "defense": {
           "value": 35.0,
-          "rank": 127,
+          "rank": 126,
           "of": 138
         },
         "special_teams": {
@@ -112968,16 +112968,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -8.0,
+            "value": -8.2083,
             "better": "high",
             "format": "num",
-            "rank": 130,
+            "rank": 131,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.05,
+            "value": 22.8917,
             "better": "high",
             "format": "num",
             "rank": 113,
@@ -112986,7 +112986,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 30.9167,
+            "value": 30.9833,
             "better": "low",
             "format": "num",
             "rank": 137,
@@ -118645,25 +118645,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -5.8583,
+            "value": -5.8667,
             "better": "high",
             "format": "num",
-            "rank": 119,
+            "rank": 118,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 22.8083,
+            "value": 22.7917,
             "better": "high",
             "format": "num",
-            "rank": 116,
+            "rank": 114,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.375,
+            "value": 28.3833,
             "better": "low",
             "format": "num",
             "rank": 110,
@@ -120341,17 +120341,17 @@
         },
         "offense": {
           "value": 25.2,
-          "rank": 81,
+          "rank": 80,
           "of": 138
         },
         "defense": {
-          "value": 24.0,
-          "rank": 51,
+          "value": 23.9,
+          "rank": 50,
           "of": 138
         },
         "special_teams": {
           "value": 1.4,
-          "rank": 14,
+          "rank": 13,
           "of": 138
         }
       },
@@ -120360,17 +120360,17 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 7.5,
-          "rank": 43,
+          "value": 7.8,
+          "rank": 42,
           "of": 138
         },
         "offense": {
-          "value": 37.8,
-          "rank": 12,
+          "value": 37.9,
+          "rank": 11,
           "of": 138
         },
         "defense": {
-          "value": 28.6,
+          "value": 28.5,
           "rank": 92,
           "of": 138
         },
@@ -125178,7 +125178,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -7.525,
+            "value": -7.8083,
             "better": "high",
             "format": "num",
             "rank": 128,
@@ -125187,19 +125187,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.2417,
+            "value": 21.15,
             "better": "high",
             "format": "num",
-            "rank": 130,
+            "rank": 131,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.9083,
+            "value": 28.1,
             "better": "low",
             "format": "num",
-            "rank": 96,
+            "rank": 102,
             "of": 138,
             "games": 12
           },
@@ -130274,16 +130274,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 0.625,
+            "value": 0.7333,
             "better": "high",
             "format": "num",
-            "rank": 74,
+            "rank": 73,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.625,
+            "value": 27.7083,
             "better": "high",
             "format": "num",
             "rank": 60,
@@ -130292,7 +130292,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.0083,
+            "value": 26.9333,
             "better": "low",
             "format": "num",
             "rank": 80,
@@ -132139,7 +132139,7 @@
         },
         "defense": {
           "value": 33.9,
-          "rank": 119,
+          "rank": 117,
           "of": 138
         },
         "special_teams": {
@@ -132153,18 +132153,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -1.8,
-          "rank": 77,
+          "value": -1.7,
+          "rank": 78,
           "of": 138
         },
         "offense": {
           "value": 24.6,
-          "rank": 83,
+          "rank": 84,
           "of": 138
         },
         "defense": {
-          "value": 25.6,
-          "rank": 64,
+          "value": 25.5,
+          "rank": 62,
           "of": 138
         },
         "special_teams": {
@@ -136941,16 +136941,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.675,
+            "value": -4.6833,
             "better": "high",
             "format": "num",
-            "rank": 106,
+            "rank": 105,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.7583,
+            "value": 23.725,
             "better": "high",
             "format": "num",
             "rank": 106,
@@ -136959,7 +136959,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.475,
+            "value": 28.4667,
             "better": "low",
             "format": "num",
             "rank": 112,
@@ -142831,25 +142831,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -8.2583,
+            "value": -8.1583,
             "better": "high",
             "format": "num",
-            "rank": 131,
+            "rank": 130,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.4167,
+            "value": 21.5667,
             "better": "high",
             "format": "num",
-            "rank": 129,
+            "rank": 127,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.2167,
+            "value": 29.2417,
             "better": "low",
             "format": "num",
             "rank": 124,
@@ -144711,7 +144711,7 @@
         },
         "special_teams": {
           "value": -0.3,
-          "rank": 85,
+          "rank": 84,
           "of": 138
         }
       },
@@ -144726,7 +144726,7 @@
         },
         "offense": {
           "value": 31.6,
-          "rank": 31,
+          "rank": 32,
           "of": 138
         },
         "defense": {
@@ -150019,16 +150019,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -8.8077,
+            "value": -8.8692,
             "better": "high",
             "format": "num",
-            "rank": 135,
+            "rank": 136,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 19.7846,
+            "value": 19.8846,
             "better": "high",
             "format": "num",
             "rank": 133,
@@ -150037,10 +150037,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.7154,
+            "value": 28.9077,
             "better": "low",
             "format": "num",
-            "rank": 116,
+            "rank": 117,
             "of": 138,
             "games": 13
           },
@@ -155537,25 +155537,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -2.0154,
+            "value": -2.0231,
             "better": "high",
             "format": "num",
-            "rank": 86,
+            "rank": 85,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.6615,
+            "value": 24.6462,
             "better": "high",
             "format": "num",
-            "rank": 95,
+            "rank": 93,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.5538,
+            "value": 26.5308,
             "better": "low",
             "format": "num",
             "rank": 75,
@@ -157372,23 +157372,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -0.3,
-          "rank": 72,
+          "value": -0.1,
+          "rank": 73,
           "of": 138
         },
         "offense": {
           "value": 24.9,
-          "rank": 82,
+          "rank": 81,
           "of": 138
         },
         "defense": {
-          "value": 25.3,
-          "rank": 59,
+          "value": 25.2,
+          "rank": 58,
           "of": 138
         },
         "special_teams": {
           "value": 0.2,
-          "rank": 61,
+          "rank": 62,
           "of": 138
         }
       },
@@ -157397,13 +157397,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 10.1,
+          "value": 10.2,
           "rank": 34,
           "of": 138
         },
         "offense": {
           "value": 29.0,
-          "rank": 48,
+          "rank": 47,
           "of": 138
         },
         "defense": {
@@ -157413,7 +157413,7 @@
         },
         "special_teams": {
           "value": 0.3,
-          "rank": 57,
+          "rank": 58,
           "of": 138
         }
       },
@@ -162209,7 +162209,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.375,
+            "value": 7.4417,
             "better": "high",
             "format": "num",
             "rank": 26,
@@ -162218,16 +162218,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.6333,
+            "value": 29.7167,
             "better": "high",
             "format": "num",
-            "rank": 24,
+            "rank": 21,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 22.7583,
+            "value": 22.775,
             "better": "low",
             "format": "num",
             "rank": 36,
@@ -167953,7 +167953,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 5.6417,
+            "value": 5.4667,
             "better": "high",
             "format": "num",
             "rank": 46,
@@ -167962,7 +167962,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.7167,
+            "value": 26.675,
             "better": "high",
             "format": "num",
             "rank": 74,
@@ -167971,7 +167971,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 21.15,
+            "value": 21.2583,
             "better": "low",
             "format": "num",
             "rank": 25,
@@ -169641,23 +169641,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 6.2,
+          "value": 6.1,
           "rank": 47,
           "of": 138
         },
         "offense": {
           "value": 32.3,
-          "rank": 30,
+          "rank": 29,
           "of": 138
         },
         "defense": {
           "value": 25.8,
-          "rank": 69,
+          "rank": 67,
           "of": 138
         },
         "special_teams": {
           "value": -0.3,
-          "rank": 84,
+          "rank": 83,
           "of": 138
         }
       },
@@ -169666,23 +169666,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 5.5,
+          "value": 5.6,
           "rank": 48,
           "of": 138
         },
         "offense": {
           "value": 28.4,
-          "rank": 54,
+          "rank": 56,
           "of": 138
         },
         "defense": {
-          "value": 23.9,
+          "value": 23.8,
           "rank": 49,
           "of": 138
         },
         "special_teams": {
           "value": 1.0,
-          "rank": 32,
+          "rank": 34,
           "of": 138
         }
       },
@@ -174460,7 +174460,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -8.3167,
+            "value": -8.5417,
             "better": "high",
             "format": "num",
             "rank": 132,
@@ -174469,16 +174469,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 22.95,
+            "value": 22.7833,
             "better": "high",
             "format": "num",
-            "rank": 114,
+            "rank": 115,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 30.825,
+            "value": 30.8833,
             "better": "low",
             "format": "num",
             "rank": 136,
@@ -180118,25 +180118,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.6846,
+            "value": -4.7077,
             "better": "high",
             "format": "num",
-            "rank": 107,
+            "rank": 106,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.2077,
+            "value": 24.1923,
             "better": "high",
             "format": "num",
-            "rank": 101,
+            "rank": 99,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.4,
+            "value": 28.4154,
             "better": "low",
             "format": "num",
             "rank": 111,
@@ -181896,18 +181896,18 @@
           "of": 138
         },
         "offense": {
-          "value": 30.7,
+          "value": 30.6,
           "rank": 37,
           "of": 138
         },
         "defense": {
-          "value": 27.3,
-          "rank": 82,
+          "value": 27.4,
+          "rank": 83,
           "of": 138
         },
         "special_teams": {
           "value": -0.2,
-          "rank": 80,
+          "rank": 77,
           "of": 138
         }
       },
@@ -181916,23 +181916,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.4,
-          "rank": 56,
+          "value": 3.5,
+          "rank": 55,
           "of": 138
         },
         "offense": {
-          "value": 28.8,
-          "rank": 49,
+          "value": 28.9,
+          "rank": 50,
           "of": 138
         },
         "defense": {
-          "value": 26.0,
-          "rank": 71,
+          "value": 25.9,
+          "rank": 68,
           "of": 138
         },
         "special_teams": {
           "value": 0.6,
-          "rank": 50,
+          "rank": 51,
           "of": 138
         }
       },
@@ -186447,7 +186447,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 0.0462,
+            "value": -0.0846,
             "better": "high",
             "format": "num",
             "rank": 77,
@@ -186456,19 +186456,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8538,
+            "value": 28.8615,
             "better": "high",
             "format": "num",
-            "rank": 37,
+            "rank": 36,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.8769,
+            "value": 28.9846,
             "better": "low",
             "format": "num",
-            "rank": 118,
+            "rank": 119,
             "of": 138,
             "games": 13
           },
@@ -192146,28 +192146,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.5167,
+            "value": -4.2833,
             "better": "high",
             "format": "num",
-            "rank": 103,
+            "rank": 102,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.125,
+            "value": 23.225,
             "better": "high",
             "format": "num",
-            "rank": 112,
+            "rank": 111,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.575,
+            "value": 27.5167,
             "better": "low",
             "format": "num",
-            "rank": 90,
+            "rank": 91,
             "of": 138,
             "games": 12
           },
@@ -193940,13 +193940,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -7.1,
-          "rank": 97,
+          "value": -7.0,
+          "rank": 98,
           "of": 138
         },
         "offense": {
-          "value": 25.8,
-          "rank": 78,
+          "value": 25.9,
+          "rank": 77,
           "of": 138
         },
         "defense": {
@@ -193956,7 +193956,7 @@
         },
         "special_teams": {
           "value": -1.0,
-          "rank": 107,
+          "rank": 106,
           "of": 138
         }
       },
@@ -193965,23 +193965,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 7.4,
+          "value": 7.6,
           "rank": 44,
           "of": 138
         },
         "offense": {
-          "value": 34.7,
+          "value": 34.8,
           "rank": 21,
           "of": 138
         },
         "defense": {
-          "value": 27.0,
+          "value": 26.9,
           "rank": 77,
           "of": 138
         },
         "special_teams": {
           "value": -0.3,
-          "rank": 83,
+          "rank": 82,
           "of": 138
         }
       },
@@ -198463,16 +198463,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.2583,
+            "value": 6.225,
             "better": "high",
             "format": "num",
-            "rank": 37,
+            "rank": 39,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 30.475,
+            "value": 30.4667,
             "better": "high",
             "format": "num",
             "rank": 15,
@@ -198481,10 +198481,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.1667,
+            "value": 24.1917,
             "better": "low",
             "format": "num",
-            "rank": 47,
+            "rank": 45,
             "of": 138,
             "games": 12
           },
@@ -204050,16 +204050,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -1.55,
+            "value": -1.4583,
             "better": "high",
             "format": "num",
-            "rank": 83,
+            "rank": 81,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.6583,
+            "value": 27.7167,
             "better": "high",
             "format": "num",
             "rank": 59,
@@ -204068,10 +204068,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.0917,
+            "value": 28.95,
             "better": "low",
             "format": "num",
-            "rank": 122,
+            "rank": 118,
             "of": 138,
             "games": 12
           },
@@ -205786,23 +205786,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 18.6,
+          "value": 18.7,
           "rank": 16,
           "of": 138
         },
         "offense": {
           "value": 35.0,
-          "rank": 18,
+          "rank": 19,
           "of": 138
         },
         "defense": {
-          "value": 17.2,
+          "value": 17.1,
           "rank": 20,
           "of": 138
         },
         "special_teams": {
           "value": 0.9,
-          "rank": 36,
+          "rank": 37,
           "of": 138
         }
       },
@@ -205811,18 +205811,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 14.5,
-          "rank": 23,
+          "value": 14.7,
+          "rank": 22,
           "of": 138
         },
         "offense": {
-          "value": 28.2,
-          "rank": 57,
+          "value": 28.3,
+          "rank": 58,
           "of": 138
         },
         "defense": {
           "value": 13.8,
-          "rank": 8,
+          "rank": 9,
           "of": 138
         },
         "special_teams": {
@@ -210736,7 +210736,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -7.8538,
+            "value": -7.8615,
             "better": "high",
             "format": "num",
             "rank": 129,
@@ -210745,16 +210745,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 22.5,
+            "value": 22.4769,
             "better": "high",
             "format": "num",
-            "rank": 117,
+            "rank": 118,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.9846,
+            "value": 30.0,
             "better": "low",
             "format": "num",
             "rank": 132,
@@ -216208,7 +216208,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.0462,
+            "value": -2.9846,
             "better": "high",
             "format": "num",
             "rank": 89,
@@ -216217,7 +216217,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.4538,
+            "value": 21.5,
             "better": "high",
             "format": "num",
             "rank": 128,
@@ -216226,7 +216226,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.5923,
+            "value": 24.5385,
             "better": "low",
             "format": "num",
             "rank": 50,
@@ -218035,17 +218035,17 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -4.1,
+          "value": -4.0,
           "rank": 87,
           "of": 138
         },
         "offense": {
           "value": 19.5,
-          "rank": 105,
+          "rank": 106,
           "of": 138
         },
         "defense": {
-          "value": 24.9,
+          "value": 24.8,
           "rank": 56,
           "of": 138
         },
@@ -218060,18 +218060,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -9.1,
-          "rank": 105,
+          "value": -9.2,
+          "rank": 104,
           "of": 138
         },
         "offense": {
           "value": 19.6,
-          "rank": 104,
+          "rank": 105,
           "of": 138
         },
         "defense": {
-          "value": 29.5,
-          "rank": 95,
+          "value": 29.6,
+          "rank": 98,
           "of": 138
         },
         "special_teams": {
@@ -223003,7 +223003,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -7.425,
+            "value": -7.225,
             "better": "high",
             "format": "num",
             "rank": 127,
@@ -223012,19 +223012,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.575,
+            "value": 21.6917,
             "better": "high",
             "format": "num",
-            "rank": 126,
+            "rank": 125,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.6583,
+            "value": 28.5417,
             "better": "low",
             "format": "num",
-            "rank": 115,
+            "rank": 113,
             "of": 138,
             "games": 12
           },
@@ -228383,7 +228383,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.3,
+            "value": -3.3308,
             "better": "high",
             "format": "num",
             "rank": 91,
@@ -228392,19 +228392,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.5308,
+            "value": 26.4692,
             "better": "high",
             "format": "num",
-            "rank": 78,
+            "rank": 77,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.6923,
+            "value": 29.7462,
             "better": "low",
             "format": "num",
-            "rank": 131,
+            "rank": 130,
             "of": 138,
             "games": 13
           },
@@ -230195,23 +230195,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -5.5,
+          "value": -5.4,
           "rank": 92,
           "of": 138
         },
         "offense": {
-          "value": 21.6,
+          "value": 21.7,
           "rank": 100,
           "of": 138
         },
         "defense": {
-          "value": 28.6,
+          "value": 28.5,
           "rank": 92,
           "of": 138
         },
         "special_teams": {
           "value": 1.4,
-          "rank": 16,
+          "rank": 15,
           "of": 138
         }
       },
@@ -230220,23 +230220,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 0.6,
-          "rank": 70,
+          "value": 0.7,
+          "rank": 71,
           "of": 138
         },
         "offense": {
-          "value": 26.0,
-          "rank": 76,
+          "value": 26.1,
+          "rank": 75,
           "of": 138
         },
         "defense": {
-          "value": 26.5,
-          "rank": 74,
+          "value": 26.4,
+          "rank": 73,
           "of": 138
         },
         "special_teams": {
           "value": 1.0,
-          "rank": 34,
+          "rank": 36,
           "of": 138
         }
       },
@@ -235140,25 +235140,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 2.4923,
+            "value": 2.2154,
             "better": "high",
             "format": "num",
-            "rank": 61,
+            "rank": 62,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.9692,
+            "value": 28.8154,
             "better": "high",
             "format": "num",
-            "rank": 34,
+            "rank": 39,
             "of": 138,
             "games": 13
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.3231,
+            "value": 26.3538,
             "better": "low",
             "format": "num",
             "rank": 73,
@@ -240654,16 +240654,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.9154,
+            "value": -4.8231,
             "better": "high",
             "format": "num",
-            "rank": 111,
+            "rank": 108,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 22.5,
+            "value": 22.5692,
             "better": "high",
             "format": "num",
             "rank": 117,
@@ -240672,7 +240672,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.3,
+            "value": 27.2769,
             "better": "low",
             "format": "num",
             "rank": 87,
@@ -242362,17 +242362,17 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 8.8,
+          "value": 8.9,
           "rank": 38,
           "of": 138
         },
         "offense": {
-          "value": 28.3,
-          "rank": 55,
+          "value": 28.4,
+          "rank": 56,
           "of": 138
         },
         "defense": {
-          "value": 20.4,
+          "value": 20.3,
           "rank": 33,
           "of": 138
         },
@@ -242388,7 +242388,7 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": 10.5,
-          "rank": 31,
+          "rank": 30,
           "of": 138
         },
         "offense": {
@@ -242398,12 +242398,12 @@
         },
         "defense": {
           "value": 20.4,
-          "rank": 33,
+          "rank": 34,
           "of": 138
         },
         "special_teams": {
           "value": -0.5,
-          "rank": 91,
+          "rank": 93,
           "of": 138
         }
       },
@@ -247298,7 +247298,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.5417,
+            "value": 1.5917,
             "better": "high",
             "format": "num",
             "rank": 68,
@@ -247310,16 +247310,16 @@
             "value": 28.65,
             "better": "high",
             "format": "num",
-            "rank": 43,
+            "rank": 44,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.8,
+            "value": 26.775,
             "better": "low",
             "format": "num",
-            "rank": 79,
+            "rank": 78,
             "of": 138,
             "games": 12
           },
@@ -253192,7 +253192,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 5.6667,
+            "value": 5.475,
             "better": "high",
             "format": "num",
             "rank": 45,
@@ -253201,7 +253201,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.2333,
+            "value": 27.1917,
             "better": "high",
             "format": "num",
             "rank": 69,
@@ -253210,7 +253210,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 21.925,
+            "value": 22.0333,
             "better": "low",
             "format": "num",
             "rank": 28,
@@ -254938,8 +254938,8 @@
           "of": 138
         },
         "special_teams": {
-          "value": 0.9,
-          "rank": 37,
+          "value": 1.0,
+          "rank": 33,
           "of": 138
         }
       },
@@ -254948,18 +254948,18 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.6,
+          "value": 3.7,
           "rank": 53,
           "of": 138
         },
         "offense": {
-          "value": 24.6,
+          "value": 24.7,
           "rank": 83,
           "of": 138
         },
         "defense": {
-          "value": 21.8,
-          "rank": 44,
+          "value": 21.7,
+          "rank": 43,
           "of": 138
         },
         "special_teams": {
@@ -259829,28 +259829,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.8417,
+            "value": -4.7083,
             "better": "high",
             "format": "num",
-            "rank": 109,
+            "rank": 107,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.6167,
+            "value": 23.675,
             "better": "high",
             "format": "num",
-            "rank": 108,
+            "rank": 107,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.15,
+            "value": 28.05,
             "better": "low",
             "format": "num",
-            "rank": 104,
+            "rank": 99,
             "of": 138,
             "games": 12
           },
@@ -265053,7 +265053,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.3417,
+            "value": 1.2917,
             "better": "high",
             "format": "num",
             "rank": 70,
@@ -265062,19 +265062,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.9,
+            "value": 27.8833,
             "better": "high",
             "format": "num",
-            "rank": 57,
+            "rank": 58,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.1,
+            "value": 26.1417,
             "better": "low",
             "format": "num",
-            "rank": 69,
+            "rank": 70,
             "of": 138,
             "games": 12
           },
@@ -266856,7 +266856,7 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.7,
+          "value": 3.8,
           "rank": 52,
           "of": 138
         },
@@ -266881,13 +266881,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 3.5,
+          "value": 3.6,
           "rank": 54,
           "of": 138
         },
         "offense": {
           "value": 28.7,
-          "rank": 51,
+          "rank": 53,
           "of": 138
         },
         "defense": {
@@ -272034,7 +272034,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.7083,
+            "value": 7.6167,
             "better": "high",
             "format": "num",
             "rank": 22,
@@ -272043,7 +272043,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.3083,
+            "value": 28.2917,
             "better": "high",
             "format": "num",
             "rank": 50,
@@ -272052,10 +272052,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.7417,
+            "value": 20.7583,
             "better": "low",
             "format": "num",
-            "rank": 20,
+            "rank": 21,
             "of": 138,
             "games": 12
           },
@@ -277547,16 +277547,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.075,
+            "value": 7.2,
             "better": "high",
             "format": "num",
-            "rank": 31,
+            "rank": 29,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.2583,
+            "value": 29.325,
             "better": "high",
             "format": "num",
             "rank": 28,
@@ -277565,7 +277565,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 22.425,
+            "value": 22.3583,
             "better": "low",
             "format": "num",
             "rank": 32,
@@ -278221,15 +278221,15 @@
       "home_color": "#6a0032",
       "away_record": "7-5",
       "home_record": "6-6",
-      "away_score": "14",
-      "home_score": "17",
+      "away_score": "41",
+      "home_score": "24",
       "event_name": "68 Ventures Bowl",
       "venue": "Hancock Whitney Stadium",
       "venue_city": "Mobile, AL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 53,
-      "weather_cond": "Mostly cloudy",
+      "weather_temp": 50,
+      "weather_cond": "Partly cloudy",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -279276,8 +279276,8 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -9.8,
-          "rank": 107,
+          "value": -9.9,
+          "rank": 106,
           "of": 138
         },
         "offense": {
@@ -279286,7 +279286,7 @@
           "of": 138
         },
         "defense": {
-          "value": 32.5,
+          "value": 32.6,
           "rank": 112,
           "of": 138
         },
@@ -279306,7 +279306,7 @@
           "of": 138
         },
         "offense": {
-          "value": 16.9,
+          "value": 17.0,
           "rank": 123,
           "of": 138
         },
@@ -279317,7 +279317,7 @@
         },
         "special_teams": {
           "value": -1.5,
-          "rank": 123,
+          "rank": 122,
           "of": 138
         }
       },
@@ -284118,25 +284118,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -5.7636,
+            "value": -5.9636,
             "better": "high",
             "format": "num",
-            "rank": 118,
+            "rank": 120,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 23.9091,
+            "value": 23.7545,
             "better": "high",
             "format": "num",
-            "rank": 104,
+            "rank": 105,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.2545,
+            "value": 29.3091,
             "better": "low",
             "format": "num",
             "rank": 126,
@@ -284174,7 +284174,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 16.9,
+            "value": 17.0,
             "better": "high",
             "format": "num",
             "rank": 42,
@@ -289525,16 +289525,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -5.5727,
+            "value": -5.6636,
             "better": "high",
             "format": "num",
-            "rank": 116,
+            "rank": 115,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 21.7273,
+            "value": 21.7636,
             "better": "high",
             "format": "num",
             "rank": 124,
@@ -289543,10 +289543,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.2545,
+            "value": 27.4182,
             "better": "low",
             "format": "num",
-            "rank": 85,
+            "rank": 89,
             "of": 138,
             "games": 11
           },
@@ -289572,7 +289572,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": -9.8,
+            "value": -9.9,
             "better": "high",
             "format": "num",
             "rank": 41,
@@ -289590,7 +289590,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 32.5,
+            "value": 32.6,
             "better": "low",
             "format": "num",
             "rank": 42,
@@ -290294,7 +290294,7 @@
       "id": "MINN@UCF",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "live",
       "kickoff_utc": "2026-12-27T00:30Z",
       "away": "MINN",
       "home": "UCF",
@@ -290308,15 +290308,15 @@
       "home_color": "#000000",
       "away_record": "6-6",
       "home_record": "6-6",
-      "away_score": "0",
-      "home_score": "0",
+      "away_score": "3",
+      "home_score": "7",
       "event_name": "Cactus Bowl",
       "venue": "Mountain America Stadium",
       "venue_city": "Tempe, AZ",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 67,
-      "weather_cond": "Mostly sunny",
+      "weather_temp": 62,
+      "weather_cond": "Clear",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -291363,8 +291363,8 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -3.0,
-          "rank": 84,
+          "value": -3.1,
+          "rank": 83,
           "of": 138
         },
         "offense": {
@@ -291379,7 +291379,7 @@
         },
         "special_teams": {
           "value": 1.4,
-          "rank": 15,
+          "rank": 14,
           "of": 138
         }
       },
@@ -291388,23 +291388,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 0.5,
-          "rank": 71,
+          "value": 0.6,
+          "rank": 72,
           "of": 138
         },
         "offense": {
-          "value": 27.4,
-          "rank": 65,
+          "value": 27.5,
+          "rank": 64,
           "of": 138
         },
         "defense": {
-          "value": 27.2,
-          "rank": 80,
+          "value": 27.1,
+          "rank": 81,
           "of": 138
         },
         "special_teams": {
           "value": 0.3,
-          "rank": 58,
+          "rank": 59,
           "of": 138
         }
       },
@@ -295751,7 +295751,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.8909,
+            "value": 6.6636,
             "better": "high",
             "format": "num",
             "rank": 33,
@@ -295760,19 +295760,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.7909,
+            "value": 26.7455,
             "better": "high",
             "format": "num",
-            "rank": 73,
+            "rank": 72,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.9273,
+            "value": 20.0818,
             "better": "low",
             "format": "num",
-            "rank": 9,
+            "rank": 10,
             "of": 138,
             "games": 11
           },
@@ -295798,7 +295798,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 0.5,
+            "value": 0.6,
             "better": "high",
             "format": "num",
             "rank": 34,
@@ -295807,7 +295807,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 27.4,
+            "value": 27.5,
             "better": "high",
             "format": "num",
             "rank": 32,
@@ -295816,7 +295816,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 27.2,
+            "value": 27.1,
             "better": "low",
             "format": "num",
             "rank": 36,
@@ -301377,16 +301377,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 4.8364,
+            "value": 4.9727,
             "better": "high",
             "format": "num",
-            "rank": 49,
+            "rank": 48,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.3091,
+            "value": 29.3818,
             "better": "high",
             "format": "num",
             "rank": 27,
@@ -301395,7 +301395,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.6455,
+            "value": 24.5909,
             "better": "low",
             "format": "num",
             "rank": 51,
@@ -301424,7 +301424,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": -3.0,
+            "value": -3.1,
             "better": "high",
             "format": "num",
             "rank": 39,
@@ -303202,23 +303202,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -1.8,
-          "rank": 77,
+          "value": -0.3,
+          "rank": 74,
           "of": 138
         },
         "offense": {
-          "value": 28.3,
-          "rank": 55,
+          "value": 28.8,
+          "rank": 51,
           "of": 138
         },
         "defense": {
-          "value": 30.4,
+          "value": 30.3,
           "rank": 104,
           "of": 138
         },
         "special_teams": {
-          "value": 0.4,
-          "rank": 56,
+          "value": 1.2,
+          "rank": 22,
           "of": 138
         }
       },
@@ -303228,22 +303228,22 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": -0.4,
-          "rank": 73,
+          "rank": 75,
           "of": 138
         },
         "offense": {
           "value": 26.3,
-          "rank": 73,
+          "rank": 74,
           "of": 138
         },
         "defense": {
           "value": 27.0,
-          "rank": 77,
+          "rank": 80,
           "of": 138
         },
         "special_teams": {
           "value": 0.4,
-          "rank": 55,
+          "rank": 56,
           "of": 138
         }
       },
@@ -307953,28 +307953,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -1.9636,
+            "value": -2.3636,
             "better": "high",
             "format": "num",
-            "rank": 85,
+            "rank": 86,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.8818,
+            "value": 26.7,
             "better": "high",
             "format": "num",
-            "rank": 72,
+            "rank": 73,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.9364,
+            "value": 29.1,
             "better": "low",
             "format": "num",
-            "rank": 120,
+            "rank": 123,
             "of": 138,
             "games": 11
           },
@@ -308003,7 +308003,7 @@
             "value": -0.4,
             "better": "high",
             "format": "num",
-            "rank": 35,
+            "rank": 36,
             "of": 42,
             "games": 1
           },
@@ -308012,7 +308012,7 @@
             "value": 26.3,
             "better": "high",
             "format": "num",
-            "rank": 34,
+            "rank": 35,
             "of": 42,
             "games": 1
           },
@@ -308021,7 +308021,7 @@
             "value": 27.0,
             "better": "low",
             "format": "num",
-            "rank": 34,
+            "rank": 35,
             "of": 42,
             "games": 1
           },
@@ -313056,7 +313056,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -1.4909,
+            "value": -1.5455,
             "better": "high",
             "format": "num",
             "rank": 82,
@@ -313068,16 +313068,16 @@
             "value": 24.7909,
             "better": "high",
             "format": "num",
-            "rank": 91,
+            "rank": 90,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.9273,
+            "value": 25.9636,
             "better": "low",
             "format": "num",
-            "rank": 66,
+            "rank": 67,
             "of": 138,
             "games": 11
           },
@@ -313103,25 +313103,25 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": -1.8,
+            "value": -0.3,
             "better": "high",
             "format": "num",
-            "rank": 38,
+            "rank": 35,
             "of": 42,
             "games": 1
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 28.3,
+            "value": 28.8,
             "better": "high",
             "format": "num",
-            "rank": 28,
+            "rank": 26,
             "of": 42,
             "games": 1
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 30.4,
+            "value": 30.3,
             "better": "low",
             "format": "num",
             "rank": 41,
@@ -314929,7 +314929,7 @@
         },
         "offense": {
           "value": 28.1,
-          "rank": 59,
+          "rank": 61,
           "of": 138
         },
         "defense": {
@@ -314939,7 +314939,7 @@
         },
         "special_teams": {
           "value": -0.5,
-          "rank": 92,
+          "rank": 94,
           "of": 138
         }
       },
@@ -314948,23 +314948,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 17.8,
+          "value": 18.0,
           "rank": 17,
           "of": 138
         },
         "offense": {
-          "value": 37.9,
-          "rank": 11,
+          "value": 38.0,
+          "rank": 10,
           "of": 138
         },
         "defense": {
-          "value": 21.1,
-          "rank": 41,
+          "value": 21.0,
+          "rank": 38,
           "of": 138
         },
         "special_teams": {
           "value": 1.0,
-          "rank": 31,
+          "rank": 32,
           "of": 138
         }
       },
@@ -319566,16 +319566,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 2.4818,
+            "value": 2.4364,
             "better": "high",
             "format": "num",
-            "rank": 62,
+            "rank": 61,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.3455,
+            "value": 27.3273,
             "better": "high",
             "format": "num",
             "rank": 67,
@@ -319584,10 +319584,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.0091,
+            "value": 25.0636,
             "better": "low",
             "format": "num",
-            "rank": 55,
+            "rank": 56,
             "of": 138,
             "games": 11
           },
@@ -319613,7 +319613,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 17.8,
+            "value": 18.0,
             "better": "high",
             "format": "num",
             "rank": 11,
@@ -319622,7 +319622,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 37.9,
+            "value": 38.0,
             "better": "high",
             "format": "num",
             "rank": 8,
@@ -319631,10 +319631,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 21.1,
+            "value": 21.0,
             "better": "low",
             "format": "num",
-            "rank": 25,
+            "rank": 24,
             "of": 42,
             "games": 1
           },
@@ -324921,16 +324921,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.8455,
+            "value": 1.9091,
             "better": "high",
             "format": "num",
-            "rank": 66,
+            "rank": 65,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.4545,
+            "value": 28.5455,
             "better": "high",
             "format": "num",
             "rank": 46,
@@ -324939,10 +324939,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.6455,
+            "value": 26.6636,
             "better": "low",
             "format": "num",
-            "rank": 76,
+            "rank": 77,
             "of": 138,
             "games": 11
           },
@@ -326847,7 +326847,7 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -4.7,
+          "value": -4.8,
           "rank": 89,
           "of": 138
         },
@@ -326858,12 +326858,12 @@
         },
         "defense": {
           "value": 23.9,
-          "rank": 49,
+          "rank": 50,
           "of": 138
         },
         "special_teams": {
           "value": 0.6,
-          "rank": 52,
+          "rank": 53,
           "of": 138
         }
       },
@@ -326877,8 +326877,8 @@
           "of": 138
         },
         "offense": {
-          "value": 29.1,
-          "rank": 45,
+          "value": 29.0,
+          "rank": 47,
           "of": 138
         },
         "defense": {
@@ -326888,7 +326888,7 @@
         },
         "special_teams": {
           "value": 1.2,
-          "rank": 22,
+          "rank": 21,
           "of": 138
         }
       },
@@ -331674,28 +331674,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.9909,
+            "value": -4.1909,
             "better": "high",
             "format": "num",
-            "rank": 100,
+            "rank": 99,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.6636,
+            "value": 24.5636,
             "better": "high",
             "format": "num",
-            "rank": 94,
+            "rank": 96,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 28.9273,
+            "value": 29.0909,
             "better": "low",
             "format": "num",
-            "rank": 119,
+            "rank": 122,
             "of": 138,
             "games": 11
           },
@@ -331730,10 +331730,10 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 29.1,
+            "value": 29.0,
             "better": "high",
             "format": "num",
-            "rank": 24,
+            "rank": 25,
             "of": 42,
             "games": 1
           },
@@ -337186,16 +337186,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.1909,
+            "value": 8.0727,
             "better": "high",
             "format": "num",
-            "rank": 18,
+            "rank": 20,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.9818,
+            "value": 26.9545,
             "better": "high",
             "format": "num",
             "rank": 71,
@@ -337204,7 +337204,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.5182,
+            "value": 19.5909,
             "better": "low",
             "format": "num",
             "rank": 3,
@@ -337233,7 +337233,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": -4.7,
+            "value": -4.8,
             "better": "high",
             "format": "num",
             "rank": 40,
@@ -339001,17 +339001,17 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 14.1,
-          "rank": 24,
+          "value": 14.3,
+          "rank": 23,
           "of": 138
         },
         "offense": {
-          "value": 40.2,
+          "value": 40.3,
           "rank": 5,
           "of": 138
         },
         "defense": {
-          "value": 27.0,
+          "value": 26.9,
           "rank": 77,
           "of": 138
         },
@@ -339036,7 +339036,7 @@
           "of": 138
         },
         "defense": {
-          "value": 17.9,
+          "value": 17.8,
           "rank": 22,
           "of": 138
         },
@@ -343339,7 +343339,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 4.9,
+            "value": 4.9727,
             "better": "high",
             "format": "num",
             "rank": 48,
@@ -343348,19 +343348,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 30.6182,
+            "value": 30.6636,
             "better": "high",
             "format": "num",
-            "rank": 14,
+            "rank": 13,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.9636,
+            "value": 25.9273,
             "better": "low",
             "format": "num",
-            "rank": 68,
+            "rank": 66,
             "of": 138,
             "games": 11
           },
@@ -343404,7 +343404,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 17.9,
+            "value": 17.8,
             "better": "low",
             "format": "num",
             "rank": 15,
@@ -348992,28 +348992,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 3.8545,
+            "value": 3.7636,
             "better": "high",
             "format": "num",
-            "rank": 52,
+            "rank": 53,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.4818,
+            "value": 28.4364,
             "better": "high",
             "format": "num",
-            "rank": 45,
+            "rank": 48,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.1455,
+            "value": 24.2182,
             "better": "low",
             "format": "num",
-            "rank": 46,
+            "rank": 47,
             "of": 138,
             "games": 11
           },
@@ -349039,7 +349039,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 14.1,
+            "value": 14.3,
             "better": "high",
             "format": "num",
             "rank": 16,
@@ -349048,7 +349048,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 40.2,
+            "value": 40.3,
             "better": "high",
             "format": "num",
             "rank": 5,
@@ -349057,7 +349057,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 27.0,
+            "value": 26.9,
             "better": "low",
             "format": "num",
             "rank": 34,
@@ -350826,23 +350826,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 13.2,
-          "rank": 27,
+          "value": 13.4,
+          "rank": 26,
           "of": 138
         },
         "offense": {
-          "value": 37.4,
-          "rank": 13,
+          "value": 37.5,
+          "rank": 12,
           "of": 138
         },
         "defense": {
-          "value": 25.6,
-          "rank": 64,
+          "value": 25.4,
+          "rank": 61,
           "of": 138
         },
         "special_teams": {
           "value": 1.4,
-          "rank": 13,
+          "rank": 12,
           "of": 138
         }
       },
@@ -350851,17 +350851,17 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 19.3,
-          "rank": 15,
+          "value": 19.4,
+          "rank": 14,
           "of": 138
         },
         "offense": {
           "value": 35.0,
-          "rank": 18,
+          "rank": 19,
           "of": 138
         },
         "defense": {
-          "value": 16.5,
+          "value": 16.4,
           "rank": 18,
           "of": 138
         },
@@ -355607,16 +355607,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.9909,
+            "value": 7.0455,
             "better": "high",
             "format": "num",
-            "rank": 32,
+            "rank": 31,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 32.6455,
+            "value": 32.7273,
             "better": "high",
             "format": "num",
             "rank": 1,
@@ -355625,10 +355625,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.7909,
+            "value": 25.7727,
             "better": "low",
             "format": "num",
-            "rank": 65,
+            "rank": 64,
             "of": 138,
             "games": 11
           },
@@ -355654,10 +355654,10 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 19.3,
+            "value": 19.4,
             "better": "high",
             "format": "num",
-            "rank": 10,
+            "rank": 9,
             "of": 42,
             "games": 1
           },
@@ -355672,7 +355672,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 16.5,
+            "value": 16.4,
             "better": "low",
             "format": "num",
             "rank": 12,
@@ -361081,7 +361081,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 11.1,
+            "value": 10.8273,
             "better": "high",
             "format": "num",
             "rank": 5,
@@ -361090,7 +361090,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 30.9182,
+            "value": 30.7818,
             "better": "high",
             "format": "num",
             "rank": 12,
@@ -361099,7 +361099,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.0636,
+            "value": 20.1545,
             "better": "low",
             "format": "num",
             "rank": 11,
@@ -361128,7 +361128,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 13.2,
+            "value": 13.4,
             "better": "high",
             "format": "num",
             "rank": 18,
@@ -361137,7 +361137,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 37.4,
+            "value": 37.5,
             "better": "high",
             "format": "num",
             "rank": 9,
@@ -361146,7 +361146,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 25.6,
+            "value": 25.4,
             "better": "low",
             "format": "num",
             "rank": 32,
@@ -362844,23 +362844,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 17.2,
+          "value": 17.3,
           "rank": 20,
           "of": 138
         },
         "offense": {
-          "value": 38.9,
-          "rank": 8,
+          "value": 39.0,
+          "rank": 7,
           "of": 138
         },
         "defense": {
-          "value": 20.7,
+          "value": 20.6,
           "rank": 35,
           "of": 138
         },
         "special_teams": {
           "value": -1.1,
-          "rank": 111,
+          "rank": 110,
           "of": 138
         }
       },
@@ -362869,13 +362869,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 10.6,
+          "value": 10.5,
           "rank": 30,
           "of": 138
         },
         "offense": {
-          "value": 28.8,
-          "rank": 49,
+          "value": 28.7,
+          "rank": 53,
           "of": 138
         },
         "defense": {
@@ -362885,7 +362885,7 @@
         },
         "special_teams": {
           "value": 1.2,
-          "rank": 21,
+          "rank": 20,
           "of": 138
         }
       },
@@ -367455,25 +367455,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 3.5273,
+            "value": 3.5818,
             "better": "high",
             "format": "num",
-            "rank": 56,
+            "rank": 55,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.1182,
+            "value": 29.1364,
             "better": "high",
             "format": "num",
-            "rank": 32,
+            "rank": 31,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.5364,
+            "value": 25.5,
             "better": "low",
             "format": "num",
             "rank": 59,
@@ -367502,7 +367502,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 10.6,
+            "value": 10.5,
             "better": "high",
             "format": "num",
             "rank": 21,
@@ -367511,10 +367511,10 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 28.8,
+            "value": 28.7,
             "better": "high",
             "format": "num",
-            "rank": 26,
+            "rank": 27,
             "of": 42,
             "games": 1
           },
@@ -372727,7 +372727,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 10.6818,
+            "value": 10.5727,
             "better": "high",
             "format": "num",
             "rank": 6,
@@ -372736,16 +372736,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 30.2727,
+            "value": 30.2455,
             "better": "high",
             "format": "num",
-            "rank": 16,
+            "rank": 17,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.1727,
+            "value": 20.2455,
             "better": "low",
             "format": "num",
             "rank": 15,
@@ -372774,7 +372774,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 17.2,
+            "value": 17.3,
             "better": "high",
             "format": "num",
             "rank": 14,
@@ -372783,7 +372783,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 38.9,
+            "value": 39.0,
             "better": "high",
             "format": "num",
             "rank": 7,
@@ -372792,7 +372792,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 20.7,
+            "value": 20.6,
             "better": "low",
             "format": "num",
             "rank": 22,
@@ -374518,13 +374518,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 11.1,
+          "value": 11.2,
           "rank": 29,
           "of": 138
         },
         "offense": {
-          "value": 29.6,
-          "rank": 44,
+          "value": 29.7,
+          "rank": 43,
           "of": 138
         },
         "defense": {
@@ -374534,7 +374534,7 @@
         },
         "special_teams": {
           "value": -0.3,
-          "rank": 82,
+          "rank": 80,
           "of": 138
         }
       },
@@ -374543,13 +374543,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 6.8,
+          "value": 6.7,
           "rank": 45,
           "of": 138
         },
         "offense": {
           "value": 30.0,
-          "rank": 40,
+          "rank": 41,
           "of": 138
         },
         "defense": {
@@ -374559,7 +374559,7 @@
         },
         "special_teams": {
           "value": -0.2,
-          "rank": 79,
+          "rank": 76,
           "of": 138
         }
       },
@@ -378998,16 +378998,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 0.225,
+            "value": 0.175,
             "better": "high",
             "format": "num",
-            "rank": 76,
+            "rank": 75,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 25.0333,
+            "value": 25.0917,
             "better": "high",
             "format": "num",
             "rank": 89,
@@ -379016,10 +379016,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.1167,
+            "value": 25.25,
             "better": "low",
             "format": "num",
-            "rank": 57,
+            "rank": 58,
             "of": 138,
             "games": 12
           },
@@ -379045,7 +379045,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 6.8,
+            "value": 6.7,
             "better": "high",
             "format": "num",
             "rank": 30,
@@ -384114,25 +384114,25 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 10.5091,
+            "value": 10.2,
             "better": "high",
             "format": "num",
-            "rank": 7,
+            "rank": 9,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.7182,
+            "value": 29.5364,
             "better": "high",
             "format": "num",
-            "rank": 21,
+            "rank": 25,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.8,
+            "value": 19.9273,
             "better": "low",
             "format": "num",
             "rank": 8,
@@ -384161,7 +384161,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 11.1,
+            "value": 11.2,
             "better": "high",
             "format": "num",
             "rank": 20,
@@ -384170,10 +384170,10 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 29.6,
+            "value": 29.7,
             "better": "high",
             "format": "num",
-            "rank": 23,
+            "rank": 22,
             "of": 42,
             "games": 1
           },
@@ -385836,23 +385836,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 24.7,
-          "rank": 5,
+          "value": 23.6,
+          "rank": 7,
           "of": 138
         },
         "offense": {
-          "value": 42.2,
+          "value": 41.8,
           "rank": 2,
           "of": 138
         },
         "defense": {
-          "value": 18.4,
-          "rank": 24,
+          "value": 19.2,
+          "rank": 26,
           "of": 138
         },
         "special_teams": {
-          "value": 0.9,
-          "rank": 35,
+          "value": 1.0,
+          "rank": 31,
           "of": 138
         }
       },
@@ -385861,23 +385861,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 23.8,
+          "value": 24.1,
           "rank": 6,
           "of": 138
         },
         "offense": {
-          "value": 41.4,
+          "value": 41.5,
           "rank": 3,
           "of": 138
         },
         "defense": {
-          "value": 17.5,
+          "value": 17.3,
           "rank": 21,
           "of": 138
         },
         "special_teams": {
           "value": -0.1,
-          "rank": 70,
+          "rank": 69,
           "of": 138
         }
       },
@@ -390444,19 +390444,19 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.5077,
+            "value": 6.5154,
             "better": "high",
             "format": "num",
-            "rank": 36,
+            "rank": 35,
             "of": 138,
             "games": 13
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8769,
+            "value": 28.9077,
             "better": "high",
             "format": "num",
-            "rank": 35,
+            "rank": 34,
             "of": 138,
             "games": 13
           },
@@ -390491,7 +390491,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 23.8,
+            "value": 24.1,
             "better": "high",
             "format": "num",
             "rank": 5,
@@ -390500,7 +390500,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 41.4,
+            "value": 41.5,
             "better": "high",
             "format": "num",
             "rank": 3,
@@ -390509,7 +390509,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 17.5,
+            "value": 17.3,
             "better": "low",
             "format": "num",
             "rank": 14,
@@ -396076,7 +396076,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 4.4333,
+            "value": 4.475,
             "better": "high",
             "format": "num",
             "rank": 50,
@@ -396085,16 +396085,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.875,
+            "value": 29.9667,
             "better": "high",
             "format": "num",
-            "rank": 20,
+            "rank": 19,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.6,
+            "value": 25.6167,
             "better": "low",
             "format": "num",
             "rank": 61,
@@ -396123,16 +396123,16 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 24.7,
+            "value": 23.6,
             "better": "high",
             "format": "num",
-            "rank": 4,
+            "rank": 6,
             "of": 42,
             "games": 1
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 42.2,
+            "value": 41.8,
             "better": "high",
             "format": "num",
             "rank": 2,
@@ -396141,10 +396141,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 18.4,
+            "value": 19.2,
             "better": "low",
             "format": "num",
-            "rank": 17,
+            "rank": 18,
             "of": 42,
             "games": 1
           },
@@ -397907,7 +397907,7 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": 12.9,
-          "rank": 28,
+          "rank": 27,
           "of": 138
         },
         "offense": {
@@ -402690,7 +402690,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 11.4091,
+            "value": 11.2909,
             "better": "high",
             "format": "num",
             "rank": 4,
@@ -402699,19 +402699,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 30.7,
+            "value": 30.6182,
             "better": "high",
             "format": "num",
-            "rank": 13,
+            "rank": 14,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.1455,
+            "value": 20.1818,
             "better": "low",
             "format": "num",
-            "rank": 13,
+            "rank": 14,
             "of": 138,
             "games": 11
           },
@@ -407878,16 +407878,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 5.7364,
+            "value": 5.5273,
             "better": "high",
             "format": "num",
-            "rank": 43,
+            "rank": 44,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.4091,
+            "value": 27.3545,
             "better": "high",
             "format": "num",
             "rank": 66,
@@ -407896,7 +407896,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 21.9455,
+            "value": 22.0818,
             "better": "low",
             "format": "num",
             "rank": 29,
@@ -409655,23 +409655,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 7.7,
+          "value": 7.8,
           "rank": 42,
           "of": 138
         },
         "offense": {
           "value": 32.5,
-          "rank": 29,
+          "rank": 27,
           "of": 138
         },
         "defense": {
-          "value": 24.6,
+          "value": 24.5,
           "rank": 52,
           "of": 138
         },
         "special_teams": {
-          "value": -0.2,
-          "rank": 78,
+          "value": -0.3,
+          "rank": 81,
           "of": 138
         }
       },
@@ -409685,7 +409685,7 @@
           "of": 138
         },
         "offense": {
-          "value": 29.1,
+          "value": 29.2,
           "rank": 45,
           "of": 138
         },
@@ -409696,7 +409696,7 @@
         },
         "special_teams": {
           "value": 0.4,
-          "rank": 53,
+          "rank": 54,
           "of": 138
         }
       },
@@ -414072,7 +414072,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 2.1364,
+            "value": 2.1909,
             "better": "high",
             "format": "num",
             "rank": 63,
@@ -414081,7 +414081,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.9818,
+            "value": 28.0182,
             "better": "high",
             "format": "num",
             "rank": 55,
@@ -414090,10 +414090,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 25.6545,
+            "value": 25.6182,
             "better": "low",
             "format": "num",
-            "rank": 63,
+            "rank": 62,
             "of": 138,
             "games": 11
           },
@@ -414128,7 +414128,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 29.1,
+            "value": 29.2,
             "better": "high",
             "format": "num",
             "rank": 24,
@@ -419646,7 +419646,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 2.9077,
+            "value": 2.8231,
             "better": "high",
             "format": "num",
             "rank": 58,
@@ -419664,7 +419664,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 22.6385,
+            "value": 22.7231,
             "better": "low",
             "format": "num",
             "rank": 35,
@@ -419693,7 +419693,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 7.7,
+            "value": 7.8,
             "better": "high",
             "format": "num",
             "rank": 29,
@@ -419711,7 +419711,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 24.6,
+            "value": 24.5,
             "better": "low",
             "format": "num",
             "rank": 31,
@@ -421522,12 +421522,12 @@
         },
         "defense": {
           "value": 19.7,
-          "rank": 31,
+          "rank": 30,
           "of": 138
         },
         "special_teams": {
           "value": 0.0,
-          "rank": 69,
+          "rank": 68,
           "of": 138
         }
       },
@@ -421536,23 +421536,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 17.6,
-          "rank": 19,
+          "value": 17.7,
+          "rank": 18,
           "of": 138
         },
         "offense": {
           "value": 36.9,
-          "rank": 16,
+          "rank": 17,
           "of": 138
         },
         "defense": {
-          "value": 20.7,
+          "value": 20.6,
           "rank": 35,
           "of": 138
         },
         "special_teams": {
           "value": 1.5,
-          "rank": 7,
+          "rank": 8,
           "of": 138
         }
       },
@@ -426120,7 +426120,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.125,
+            "value": 8.2083,
             "better": "high",
             "format": "num",
             "rank": 19,
@@ -426129,19 +426129,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.7917,
+            "value": 28.8833,
             "better": "high",
             "format": "num",
-            "rank": 40,
+            "rank": 35,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.7583,
+            "value": 20.7417,
             "better": "low",
             "format": "num",
-            "rank": 21,
+            "rank": 20,
             "of": 138,
             "games": 12
           },
@@ -426167,10 +426167,10 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 17.6,
+            "value": 17.7,
             "better": "high",
             "format": "num",
-            "rank": 13,
+            "rank": 12,
             "of": 42,
             "games": 1
           },
@@ -426185,7 +426185,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 20.7,
+            "value": 20.6,
             "better": "low",
             "format": "num",
             "rank": 22,
@@ -431517,28 +431517,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 10.1455,
+            "value": 10.2636,
             "better": "high",
             "format": "num",
-            "rank": 9,
+            "rank": 8,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.6,
+            "value": 29.6727,
             "better": "high",
             "format": "num",
-            "rank": 25,
+            "rank": 23,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.9818,
+            "value": 19.9455,
             "better": "low",
             "format": "num",
-            "rank": 10,
+            "rank": 9,
             "of": 138,
             "games": 11
           },
@@ -431576,7 +431576,7 @@
             "value": 37.4,
             "better": "high",
             "format": "num",
-            "rank": 9,
+            "rank": 10,
             "of": 42,
             "games": 1
           },
@@ -433399,23 +433399,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 8.7,
-          "rank": 40,
+          "value": 8.9,
+          "rank": 38,
           "of": 138
         },
         "offense": {
-          "value": 27.6,
-          "rank": 63,
+          "value": 27.7,
+          "rank": 62,
           "of": 138
         },
         "defense": {
-          "value": 19.1,
-          "rank": 25,
+          "value": 19.0,
+          "rank": 24,
           "of": 138
         },
         "special_teams": {
           "value": 0.2,
-          "rank": 60,
+          "rank": 61,
           "of": 138
         }
       },
@@ -433425,7 +433425,7 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": 10.3,
-          "rank": 32,
+          "rank": 33,
           "of": 138
         },
         "offense": {
@@ -433440,7 +433440,7 @@
         },
         "special_teams": {
           "value": -0.6,
-          "rank": 95,
+          "rank": 96,
           "of": 138
         }
       },
@@ -438186,16 +438186,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.2273,
+            "value": 6.2727,
             "better": "high",
             "format": "num",
-            "rank": 38,
+            "rank": 37,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 29.6364,
+            "value": 29.6909,
             "better": "high",
             "format": "num",
             "rank": 22,
@@ -438204,7 +438204,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 23.6818,
+            "value": 23.6909,
             "better": "low",
             "format": "num",
             "rank": 41,
@@ -438236,7 +438236,7 @@
             "value": 10.3,
             "better": "high",
             "format": "num",
-            "rank": 22,
+            "rank": 23,
             "of": 42,
             "games": 1
           },
@@ -438245,7 +438245,7 @@
             "value": 30.3,
             "better": "high",
             "format": "num",
-            "rank": 19,
+            "rank": 18,
             "of": 42,
             "games": 1
           },
@@ -443432,16 +443432,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.1,
+            "value": 8.2364,
             "better": "high",
             "format": "num",
-            "rank": 20,
+            "rank": 18,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.1364,
+            "value": 28.2273,
             "better": "high",
             "format": "num",
             "rank": 51,
@@ -443450,7 +443450,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 20.6273,
+            "value": 20.5727,
             "better": "low",
             "format": "num",
             "rank": 19,
@@ -443479,16 +443479,16 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 8.7,
+            "value": 8.9,
             "better": "high",
             "format": "num",
-            "rank": 27,
+            "rank": 26,
             "of": 42,
             "games": 1
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 27.6,
+            "value": 27.7,
             "better": "high",
             "format": "num",
             "rank": 31,
@@ -443497,10 +443497,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 19.1,
+            "value": 19.0,
             "better": "low",
             "format": "num",
-            "rank": 18,
+            "rank": 17,
             "of": 42,
             "games": 1
           },
@@ -445189,23 +445189,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 20.3,
-          "rank": 13,
+          "value": 19.1,
+          "rank": 15,
           "of": 138
         },
         "offense": {
-          "value": 30.8,
-          "rank": 36,
+          "value": 30.3,
+          "rank": 38,
           "of": 138
         },
         "defense": {
-          "value": 11.2,
-          "rank": 5,
+          "value": 11.6,
+          "rank": 4,
           "of": 138
         },
         "special_teams": {
-          "value": 0.8,
-          "rank": 42,
+          "value": 0.3,
+          "rank": 57,
           "of": 138
         }
       },
@@ -445214,23 +445214,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 25.4,
+          "value": 25.5,
           "rank": 2,
           "of": 138
         },
         "offense": {
-          "value": 39.0,
+          "value": 39.1,
           "rank": 6,
           "of": 138
         },
         "defense": {
-          "value": 15.1,
-          "rank": 13,
+          "value": 15.0,
+          "rank": 12,
           "of": 138
         },
         "special_teams": {
           "value": 1.5,
-          "rank": 5,
+          "rank": 4,
           "of": 138
         }
       },
@@ -450170,7 +450170,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 5.2,
+            "value": 5.15,
             "better": "high",
             "format": "num",
             "rank": 47,
@@ -450179,7 +450179,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 26.7,
+            "value": 26.6667,
             "better": "high",
             "format": "num",
             "rank": 75,
@@ -450188,7 +450188,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 21.7083,
+            "value": 21.7,
             "better": "low",
             "format": "num",
             "rank": 27,
@@ -450217,7 +450217,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 25.4,
+            "value": 25.5,
             "better": "high",
             "format": "num",
             "rank": 2,
@@ -450226,7 +450226,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 39.0,
+            "value": 39.1,
             "better": "high",
             "format": "num",
             "rank": 6,
@@ -450235,7 +450235,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 15.1,
+            "value": 15.0,
             "better": "low",
             "format": "num",
             "rank": 7,
@@ -455371,16 +455371,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.0167,
+            "value": 0.85,
             "better": "high",
             "format": "num",
-            "rank": 71,
+            "rank": 72,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 27.2833,
+            "value": 27.2583,
             "better": "high",
             "format": "num",
             "rank": 68,
@@ -455389,10 +455389,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.1583,
+            "value": 26.3083,
             "better": "low",
             "format": "num",
-            "rank": 71,
+            "rank": 72,
             "of": 138,
             "games": 12
           },
@@ -455418,16 +455418,16 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 20.3,
+            "value": 19.1,
             "better": "high",
             "format": "num",
-            "rank": 8,
+            "rank": 10,
             "of": 42,
             "games": 1
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 30.8,
+            "value": 30.3,
             "better": "high",
             "format": "num",
             "rank": 18,
@@ -455436,7 +455436,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 11.2,
+            "value": 11.6,
             "better": "low",
             "format": "num",
             "rank": 3,
@@ -457166,23 +457166,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 20.5,
-          "rank": 12,
+          "value": 20.6,
+          "rank": 11,
           "of": 138
         },
         "offense": {
-          "value": 34.4,
-          "rank": 22,
+          "value": 34.8,
+          "rank": 21,
           "of": 138
         },
         "defense": {
-          "value": 15.3,
-          "rank": 14,
+          "value": 15.7,
+          "rank": 15,
           "of": 138
         },
         "special_teams": {
-          "value": 1.4,
-          "rank": 11,
+          "value": 1.5,
+          "rank": 7,
           "of": 138
         }
       },
@@ -457191,7 +457191,7 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 36.0,
+          "value": 36.1,
           "rank": 1,
           "of": 138
         },
@@ -457207,7 +457207,7 @@
         },
         "special_teams": {
           "value": 0.8,
-          "rank": 41,
+          "rank": 42,
           "of": 138
         }
       },
@@ -461752,16 +461752,16 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 7.2083,
+            "value": 7.1917,
             "better": "high",
             "format": "num",
-            "rank": 29,
+            "rank": 30,
             "of": 138,
             "games": 12
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.0333,
+            "value": 31.0833,
             "better": "high",
             "format": "num",
             "rank": 10,
@@ -461770,10 +461770,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 23.9667,
+            "value": 24.0,
             "better": "low",
             "format": "num",
-            "rank": 43,
+            "rank": 44,
             "of": 138,
             "games": 12
           },
@@ -461799,7 +461799,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 36.0,
+            "value": 36.1,
             "better": "high",
             "format": "num",
             "rank": 1,
@@ -467370,7 +467370,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 6.575,
+            "value": 6.6417,
             "better": "high",
             "format": "num",
             "rank": 34,
@@ -467379,7 +467379,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.0167,
+            "value": 28.1,
             "better": "high",
             "format": "num",
             "rank": 54,
@@ -467388,7 +467388,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 22.175,
+            "value": 22.2,
             "better": "low",
             "format": "num",
             "rank": 30,
@@ -467417,7 +467417,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 20.5,
+            "value": 20.6,
             "better": "high",
             "format": "num",
             "rank": 7,
@@ -467426,7 +467426,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 34.4,
+            "value": 34.8,
             "better": "high",
             "format": "num",
             "rank": 14,
@@ -467435,10 +467435,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 15.3,
+            "value": 15.7,
             "better": "low",
             "format": "num",
-            "rank": 8,
+            "rank": 9,
             "of": 42,
             "games": 1
           },
@@ -469330,23 +469330,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 23.0,
-          "rank": 9,
+          "value": 24.4,
+          "rank": 5,
           "of": 138
         },
         "offense": {
-          "value": 32.8,
-          "rank": 28,
+          "value": 33.8,
+          "rank": 25,
           "of": 138
         },
         "defense": {
-          "value": 11.1,
-          "rank": 4,
+          "value": 10.8,
+          "rank": 2,
           "of": 138
         },
         "special_teams": {
           "value": 1.3,
-          "rank": 17,
+          "rank": 16,
           "of": 138
         }
       },
@@ -469355,7 +469355,7 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 25.4,
+          "value": 25.5,
           "rank": 2,
           "of": 138
         },
@@ -469365,13 +469365,13 @@
           "of": 138
         },
         "defense": {
-          "value": 16.4,
+          "value": 16.3,
           "rank": 17,
           "of": 138
         },
         "special_teams": {
           "value": 1.4,
-          "rank": 10,
+          "rank": 11,
           "of": 138
         }
       },
@@ -473914,7 +473914,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 12.7429,
+            "value": 12.4643,
             "better": "high",
             "format": "num",
             "rank": 3,
@@ -473923,16 +473923,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.9929,
+            "value": 31.8286,
             "better": "high",
             "format": "num",
-            "rank": 4,
+            "rank": 5,
             "of": 138,
             "games": 14
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.6786,
+            "value": 19.7571,
             "better": "low",
             "format": "num",
             "rank": 7,
@@ -473961,7 +473961,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 25.4,
+            "value": 25.5,
             "better": "high",
             "format": "num",
             "rank": 2,
@@ -473979,7 +473979,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 16.4,
+            "value": 16.3,
             "better": "low",
             "format": "num",
             "rank": 11,
@@ -479528,7 +479528,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 1.8167,
+            "value": 1.6667,
             "better": "high",
             "format": "num",
             "rank": 67,
@@ -479537,19 +479537,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8,
+            "value": 28.7583,
             "better": "high",
             "format": "num",
-            "rank": 38,
+            "rank": 42,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.7833,
+            "value": 26.8917,
             "better": "low",
             "format": "num",
-            "rank": 78,
+            "rank": 79,
             "of": 138,
             "games": 12
           },
@@ -479575,16 +479575,16 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 23.0,
+            "value": 24.4,
             "better": "high",
             "format": "num",
-            "rank": 6,
+            "rank": 4,
             "of": 42,
             "games": 1
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 32.8,
+            "value": 33.8,
             "better": "high",
             "format": "num",
             "rank": 16,
@@ -479593,7 +479593,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 11.1,
+            "value": 10.8,
             "better": "low",
             "format": "num",
             "rank": 2,
@@ -481442,12 +481442,12 @@
         },
         "offense": {
           "value": 24.3,
-          "rank": 87,
+          "rank": 86,
           "of": 138
         },
         "defense": {
-          "value": 15.4,
-          "rank": 15,
+          "value": 15.3,
+          "rank": 14,
           "of": 138
         },
         "special_teams": {
@@ -481461,13 +481461,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 13.9,
-          "rank": 26,
+          "value": 14.0,
+          "rank": 25,
           "of": 138
         },
         "offense": {
-          "value": 26.3,
-          "rank": 73,
+          "value": 26.4,
+          "rank": 71,
           "of": 138
         },
         "defense": {
@@ -481477,7 +481477,7 @@
         },
         "special_teams": {
           "value": 1.2,
-          "rank": 20,
+          "rank": 19,
           "of": 138
         }
       },
@@ -485868,7 +485868,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 8.825,
+            "value": 8.9667,
             "better": "high",
             "format": "num",
             "rank": 12,
@@ -485877,7 +485877,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.0917,
+            "value": 28.1833,
             "better": "high",
             "format": "num",
             "rank": 52,
@@ -485886,10 +485886,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.675,
+            "value": 19.6333,
             "better": "low",
             "format": "num",
-            "rank": 6,
+            "rank": 5,
             "of": 138,
             "games": 12
           },
@@ -485915,7 +485915,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 13.9,
+            "value": 14.0,
             "better": "high",
             "format": "num",
             "rank": 17,
@@ -485924,7 +485924,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 26.3,
+            "value": 26.4,
             "better": "high",
             "format": "num",
             "rank": 34,
@@ -491323,10 +491323,10 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 3.8545,
+            "value": 3.7636,
             "better": "high",
             "format": "num",
-            "rank": 52,
+            "rank": 53,
             "of": 138,
             "games": 11
           },
@@ -491341,7 +491341,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 23.2909,
+            "value": 23.3091,
             "better": "low",
             "format": "num",
             "rank": 39,
@@ -491388,10 +491388,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 15.4,
+            "value": 15.3,
             "better": "low",
             "format": "num",
-            "rank": 9,
+            "rank": 8,
             "of": 42,
             "games": 1
           },
@@ -493101,13 +493101,13 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 8.8,
-          "rank": 38,
+          "value": 8.7,
+          "rank": 40,
           "of": 138
         },
         "offense": {
           "value": 37.3,
-          "rank": 15,
+          "rank": 14,
           "of": 138
         },
         "defense": {
@@ -493117,7 +493117,7 @@
         },
         "special_teams": {
           "value": -0.2,
-          "rank": 77,
+          "rank": 75,
           "of": 138
         }
       },
@@ -493132,12 +493132,12 @@
         },
         "offense": {
           "value": 28.2,
-          "rank": 57,
+          "rank": 59,
           "of": 138
         },
         "defense": {
           "value": 25.9,
-          "rank": 70,
+          "rank": 68,
           "of": 138
         },
         "special_teams": {
@@ -497677,28 +497677,28 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -4.6545,
+            "value": -5.0,
             "better": "high",
             "format": "num",
-            "rank": 105,
+            "rank": 111,
             "of": 138,
             "games": 11
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.3364,
+            "value": 24.1727,
             "better": "high",
             "format": "num",
-            "rank": 99,
+            "rank": 100,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.5909,
+            "value": 29.7818,
             "better": "low",
             "format": "num",
-            "rank": 129,
+            "rank": 131,
             "of": 138,
             "games": 11
           },
@@ -503246,7 +503246,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -3.3167,
+            "value": -3.4,
             "better": "high",
             "format": "num",
             "rank": 92,
@@ -503255,16 +503255,16 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 24.7583,
+            "value": 24.6667,
             "better": "high",
             "format": "num",
-            "rank": 93,
+            "rank": 92,
             "of": 138,
             "games": 12
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 27.1417,
+            "value": 27.1833,
             "better": "low",
             "format": "num",
             "rank": 84,
@@ -503293,10 +503293,10 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 8.8,
+            "value": 8.7,
             "better": "high",
             "format": "num",
-            "rank": 26,
+            "rank": 27,
             "of": 42,
             "games": 1
           },
@@ -505332,12 +505332,12 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": -1.6,
-          "rank": 76,
+          "rank": 77,
           "of": 138
         },
         "offense": {
           "value": 25.6,
-          "rank": 79,
+          "rank": 78,
           "of": 138
         },
         "defense": {
@@ -505347,7 +505347,7 @@
         },
         "special_teams": {
           "value": 0.1,
-          "rank": 67,
+          "rank": 66,
           "of": 138
         }
       },
@@ -505356,12 +505356,12 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": 10.3,
+          "value": 10.4,
           "rank": 32,
           "of": 138
         },
         "offense": {
-          "value": 26.5,
+          "value": 26.6,
           "rank": 70,
           "of": 138
         },
@@ -505372,7 +505372,7 @@
         },
         "special_teams": {
           "value": 0.4,
-          "rank": 54,
+          "rank": 55,
           "of": 138
         }
       },
@@ -510063,7 +510063,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -10.2818,
+            "value": -10.4273,
             "better": "high",
             "format": "num",
             "rank": 137,
@@ -510072,7 +510072,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 19.7364,
+            "value": 19.6182,
             "better": "high",
             "format": "num",
             "rank": 134,
@@ -510081,7 +510081,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 29.2364,
+            "value": 29.2636,
             "better": "low",
             "format": "num",
             "rank": 125,
@@ -510110,7 +510110,7 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": 10.3,
+            "value": 10.4,
             "better": "high",
             "format": "num",
             "rank": 22,
@@ -510119,7 +510119,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (remaining)",
-            "value": 26.5,
+            "value": 26.6,
             "better": "high",
             "format": "num",
             "rank": 33,
@@ -515669,7 +515669,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": -6.4417,
+            "value": -6.3417,
             "better": "high",
             "format": "num",
             "rank": 124,
@@ -515678,7 +515678,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 20.0,
+            "value": 20.05,
             "better": "high",
             "format": "num",
             "rank": 132,
@@ -515687,7 +515687,7 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 26.4333,
+            "value": 26.3833,
             "better": "low",
             "format": "num",
             "rank": 74,
@@ -515719,7 +515719,7 @@
             "value": -1.6,
             "better": "high",
             "format": "num",
-            "rank": 37,
+            "rank": 38,
             "of": 42,
             "games": 1
           },
@@ -517490,23 +517490,23 @@
         "season": 2026,
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
-          "value": -1.0,
-          "rank": 75,
+          "value": -0.9,
+          "rank": 76,
           "of": 138
         },
         "offense": {
           "value": 28.6,
-          "rank": 53,
+          "rank": 55,
           "of": 138
         },
         "defense": {
-          "value": 29.5,
-          "rank": 95,
+          "value": 29.4,
+          "rank": 96,
           "of": 138
         },
         "special_teams": {
           "value": -0.1,
-          "rank": 71,
+          "rank": 70,
           "of": 138
         }
       },
@@ -517516,7 +517516,7 @@
         "method": "Opponent-adjusted CFB efficiency; not FTN DVOA",
         "overall": {
           "value": 20.0,
-          "rank": 14,
+          "rank": 13,
           "of": 138
         },
         "offense": {
@@ -517530,8 +517530,8 @@
           "of": 138
         },
         "special_teams": {
-          "value": -1.5,
-          "rank": 121,
+          "value": -1.6,
+          "rank": 126,
           "of": 138
         }
       },
@@ -522283,7 +522283,7 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 31.2636,
+            "value": 31.3364,
             "better": "high",
             "format": "num",
             "rank": 9,
@@ -522292,10 +522292,10 @@
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 24.2,
+            "value": 24.2182,
             "better": "low",
             "format": "num",
-            "rank": 48,
+            "rank": 47,
             "of": 138,
             "games": 11
           },
@@ -522324,7 +522324,7 @@
             "value": 20.0,
             "better": "high",
             "format": "num",
-            "rank": 9,
+            "rank": 8,
             "of": 42,
             "games": 1
           },
@@ -527867,7 +527867,7 @@
         "played": {
           "sp": {
             "label": "Opponents' average SP+ (played)",
-            "value": 9.9636,
+            "value": 9.9545,
             "better": "high",
             "format": "num",
             "rank": 10,
@@ -527876,19 +527876,19 @@
           },
           "sp_off": {
             "label": "Opponents' average SP+ offense (played)",
-            "value": 28.8,
+            "value": 28.8545,
             "better": "high",
             "format": "num",
-            "rank": 38,
+            "rank": 37,
             "of": 138,
             "games": 11
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (played)",
-            "value": 19.6545,
+            "value": 19.7,
             "better": "low",
             "format": "num",
-            "rank": 5,
+            "rank": 6,
             "of": 138,
             "games": 11
           },
@@ -527914,10 +527914,10 @@
         "remaining": {
           "sp": {
             "label": "Opponents' average SP+ (remaining)",
-            "value": -1.0,
+            "value": -0.9,
             "better": "high",
             "format": "num",
-            "rank": 36,
+            "rank": 37,
             "of": 42,
             "games": 1
           },
@@ -527926,13 +527926,13 @@
             "value": 28.6,
             "better": "high",
             "format": "num",
-            "rank": 27,
+            "rank": 28,
             "of": 42,
             "games": 1
           },
           "sp_def": {
             "label": "Opponents' average SP+ defense (remaining)",
-            "value": 29.5,
+            "value": 29.4,
             "better": "low",
             "format": "num",
             "rank": 40,
