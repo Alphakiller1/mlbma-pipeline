@@ -3,8 +3,8 @@
   "sport": "cfb",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-28T06:54:40Z",
-  "data_through_utc": "2026-12-28T06:54:40Z",
+  "generated_at_utc": "2026-12-28T19:13:11Z",
+  "data_through_utc": "2026-12-28T19:13:11Z",
   "games": [
     {
       "id": "KENN@TLSA",
@@ -335,7 +335,7 @@
             "value": 5.6769,
             "better": "high",
             "format": "num",
-            "rank": 78,
+            "rank": 79,
             "of": 138
           },
           "def_yards_per_play": {
@@ -455,7 +455,7 @@
             "value": 0.2306,
             "better": "low",
             "format": "pct",
-            "rank": 82,
+            "rank": 81,
             "of": 138
           },
           "off_pass_first_rate": {
@@ -991,7 +991,7 @@
             "value": 0.2955,
             "better": "low",
             "format": "pct",
-            "rank": 37,
+            "rank": 38,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -6600,8 +6600,24 @@
         ]
       ],
       "away_injuries": {
-        "players": [],
-        "sources": "Covers, RotoWire"
+        "players": [
+          {
+            "player": "Skyler Williams",
+            "position": "QB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-02",
+            "updated": "2026-12-02",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": 0.23,
+            "missed": 2,
+            "value_basis": "priced",
+            "value_recent": 0.03
+          }
+        ],
+        "sources": "Covers, RotoWire, CFBD transfer portal"
       },
       "home_run_game": {
         "rates": {
@@ -12808,7 +12824,7 @@
             "value": 0.0793,
             "better": "low",
             "format": "pct",
-            "rank": 103,
+            "rank": 104,
             "of": 138
           },
           "def_sack_rate": {
@@ -36529,7 +36545,7 @@
             "label": "Sacks per game",
             "value": 2.0,
             "better": "high",
-            "rank": 75,
+            "rank": 74,
             "of": 138,
             "format": "num"
           },
@@ -36730,7 +36746,7 @@
             "value": 12.3846,
             "better": "high",
             "format": "num",
-            "rank": 87,
+            "rank": 86,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -48453,7 +48469,7 @@
             "value": 12.3077,
             "better": "high",
             "format": "num",
-            "rank": 88,
+            "rank": 87,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -49021,7 +49037,7 @@
             "value": 0.3162,
             "better": "low",
             "format": "pct",
-            "rank": 74,
+            "rank": 75,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -59965,7 +59981,7 @@
             "label": "First downs per game",
             "value": 20.3077,
             "better": "high",
-            "rank": 64,
+            "rank": 63,
             "of": 138,
             "format": "num"
           },
@@ -83985,7 +84001,7 @@
             "value": 0.0812,
             "better": "low",
             "format": "pct",
-            "rank": 109,
+            "rank": 110,
             "of": 138
           },
           "def_sack_rate": {
@@ -89603,6 +89619,30 @@
             "value": null
           },
           {
+            "player": "Dominik Calhoun",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-17",
+            "updated": "2026-12-17",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Ryan Brekke",
+            "position": "TE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-16",
+            "updated": "2026-12-16",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Kaden Anderson",
             "position": "TE",
             "status": "Out",
@@ -89634,6 +89674,18 @@
             "departed": true,
             "entered": "2026-12-04",
             "updated": "2026-12-04",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Samuel Brooks",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-11-29",
+            "updated": "2026-11-29",
             "destination": null,
             "source": "CFBD transfer portal",
             "value": null
@@ -95315,7 +95367,7 @@
             "value": 14.1429,
             "better": "low",
             "format": "num",
-            "rank": 82,
+            "rank": 83,
             "of": 138
           },
           "def_sack_yards_pg": {
@@ -95347,7 +95399,7 @@
             "value": 0.2473,
             "better": "high",
             "format": "pct",
-            "rank": 44,
+            "rank": 45,
             "of": 138
           },
           "def_rush_first_rate": {
@@ -101625,6 +101677,18 @@
             "missed": 9,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Connor Carty",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-15",
+            "updated": "2026-12-15",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           },
           {
             "player": "Will Hammond",
@@ -119691,7 +119755,7 @@
             "value": 0.0744,
             "better": "high",
             "format": "pct",
-            "rank": 45,
+            "rank": 44,
             "of": 138
           },
           "off_sack_yards_pg": {
@@ -125965,6 +126029,18 @@
             "value": null,
             "missed": 1,
             "value_basis": "negligible"
+          },
+          {
+            "player": "Tre Johnson",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-11-27",
+            "updated": "2026-11-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           }
         ],
         "sources": "Covers, RotoWire, CFBD transfer portal"
@@ -131299,7 +131375,7 @@
             "label": "Sacks per game",
             "value": 2.0,
             "better": "high",
-            "rank": 75,
+            "rank": 74,
             "of": 138,
             "format": "num"
           },
@@ -137613,9 +137689,23 @@
             "missed": 12,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Brandon Gorham",
+            "position": "EDGE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-19",
+            "updated": "2026-12-19",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 1,
+            "value_basis": "negligible"
           }
         ],
-        "sources": "Covers, RotoWire"
+        "sources": "Covers, RotoWire, CFBD transfer portal"
       },
       "home_run_game": {
         "rates": {
@@ -143531,6 +143621,20 @@
             "detail": "Reynolds has been sidelined due to an undisclosed injury, and has been shut down for the remainder of the season.",
             "source": "Covers",
             "value": null
+          },
+          {
+            "player": "Christian McKinney",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-17",
+            "updated": "2026-12-17",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 11,
+            "value_basis": "negligible"
           },
           {
             "player": "OJ Alexander",
@@ -156792,7 +156896,7 @@
             "value": 0.3163,
             "better": "low",
             "format": "pct",
-            "rank": 75,
+            "rank": 76,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -156903,7 +157007,7 @@
             "label": "Yards allowed per game",
             "value": 345.308,
             "better": "low",
-            "rank": 42,
+            "rank": 41,
             "of": 138,
             "format": "num"
           },
@@ -157264,7 +157368,7 @@
             "value": 12.1538,
             "better": "high",
             "format": "num",
-            "rank": 89,
+            "rank": 88,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -162931,6 +163035,20 @@
             "destination": null,
             "source": "CFBD transfer portal",
             "value": null
+          },
+          {
+            "player": "Ben Alefaio-Lilii",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-11",
+            "updated": "2026-12-11",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 2,
+            "value_basis": "negligible"
           },
           {
             "player": "Wade Helton",
@@ -168652,7 +168770,7 @@
             "label": "Yards allowed per game",
             "value": 345.385,
             "better": "low",
-            "rank": 43,
+            "rank": 42,
             "of": 138,
             "format": "num"
           },
@@ -169133,7 +169251,7 @@
             "value": 0.0601,
             "better": "high",
             "format": "pct",
-            "rank": 40,
+            "rank": 39,
             "of": 138
           }
         },
@@ -192852,6 +192970,30 @@
       "home_injuries": {
         "players": [
           {
+            "player": "Calan Peters",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-21",
+            "updated": "2026-12-21",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Ryder Skanson",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-17",
+            "updated": "2026-12-17",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Calix Lemp",
             "position": "WR",
             "status": "Out",
@@ -204957,7 +205099,7 @@
             "label": "Sacks per game",
             "value": 2.0714,
             "better": "high",
-            "rank": 74,
+            "rank": 73,
             "of": 138,
             "format": "num"
           },
@@ -205654,7 +205796,7 @@
             "value": 0.0805,
             "better": "low",
             "format": "pct",
-            "rank": 105,
+            "rank": 106,
             "of": 138
           },
           "def_sack_rate": {
@@ -217718,7 +217860,7 @@
             "label": "Sacks taken per game",
             "value": 2.6923,
             "better": "low",
-            "rank": 114,
+            "rank": 115,
             "of": 138,
             "format": "num"
           },
@@ -217903,7 +218045,7 @@
             "value": 0.0808,
             "better": "low",
             "format": "pct",
-            "rank": 106,
+            "rank": 107,
             "of": 138
           },
           "def_sack_rate": {
@@ -223723,8 +223865,34 @@
             "value_basis": "unpriced"
           },
           {
+            "player": "Brooklyn Cheek",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-14",
+            "updated": "2026-12-14",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 6,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Braylon Jenkins",
             "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-11",
+            "updated": "2026-12-11",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Tariq Miller",
+            "position": "IOL",
             "status": "Out",
             "injury": "Transfer Portal",
             "departed": true,
@@ -230087,7 +230255,7 @@
             "value": 0.0794,
             "better": "low",
             "format": "pct",
-            "rank": 104,
+            "rank": 105,
             "of": 138
           },
           "def_sack_rate": {
@@ -241293,6 +241461,20 @@
       ],
       "home_injuries": {
         "players": [
+          {
+            "player": "Kenji Scanlan",
+            "position": "EDGE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-18",
+            "updated": "2026-12-18",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 2,
+            "value_basis": "negligible"
+          },
           {
             "player": "Lucas Conti",
             "position": "DL",
@@ -254785,7 +254967,7 @@
             "value": 0.3008,
             "better": "high",
             "format": "pct",
-            "rank": 76,
+            "rank": 75,
             "of": 138
           },
           "def_first_down_rate": {
@@ -254897,7 +255079,7 @@
             "value": 0.3086,
             "better": "high",
             "format": "pct",
-            "rank": 94,
+            "rank": 93,
             "of": 138
           },
           "def_pass_first_rate": {
@@ -254905,7 +255087,7 @@
             "value": 0.2961,
             "better": "low",
             "format": "pct",
-            "rank": 38,
+            "rank": 39,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -267040,7 +267222,7 @@
             "label": "Rushing yards allowed per game",
             "value": 153.385,
             "better": "low",
-            "rank": 79,
+            "rank": 78,
             "of": 138,
             "format": "num"
           },
@@ -272767,6 +272949,18 @@
             "value_basis": "negligible"
           },
           {
+            "player": "Logan Farrell",
+            "position": "TE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-17",
+            "updated": "2026-12-17",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Christian Martin",
             "position": "OT",
             "status": "Out",
@@ -278280,6 +278474,18 @@
             "value_recent": 0.0
           },
           {
+            "player": "Viliami Moala",
+            "position": "DL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-07",
+            "updated": "2026-12-07",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Jakob Weatherspoon",
             "position": "CB",
             "status": "Out",
@@ -278393,9 +278599,9 @@
           },
           "off_first_downs": {
             "label": "First downs per game",
-            "value": 20.3846,
+            "value": 20.3077,
             "better": "high",
-            "rank": 59,
+            "rank": 63,
             "of": 138,
             "format": "num"
           },
@@ -278641,10 +278847,10 @@
           },
           "off_first_down_rate": {
             "label": "First downs per offensive play",
-            "value": 0.3011,
+            "value": 0.3,
             "better": "high",
             "format": "pct",
-            "rank": 75,
+            "rank": 76,
             "of": 138
           },
           "def_first_down_rate": {
@@ -278753,10 +278959,10 @@
           },
           "off_pass_first_rate": {
             "label": "Passing first downs per attempt",
-            "value": 0.3093,
+            "value": 0.3067,
             "better": "high",
             "format": "pct",
-            "rank": 93,
+            "rank": 94,
             "of": 138
           },
           "def_pass_first_rate": {
@@ -278921,9 +279127,9 @@
           },
           "def_first_downs": {
             "label": "First downs allowed per game",
-            "value": 18.6154,
+            "value": 18.5385,
             "better": "low",
-            "rank": 49,
+            "rank": 45,
             "of": 138,
             "format": "num"
           },
@@ -279169,10 +279375,10 @@
           },
           "def_first_down_rate": {
             "label": "First downs allowed per defensive play",
-            "value": 0.3163,
+            "value": 0.315,
             "better": "low",
             "format": "pct",
-            "rank": 116,
+            "rank": 114,
             "of": 138
           },
           "off_plays_pg": {
@@ -279281,10 +279487,10 @@
           },
           "def_pass_first_rate": {
             "label": "Passing first downs allowed per attempt",
-            "value": 0.2978,
+            "value": 0.2947,
             "better": "low",
             "format": "pct",
-            "rank": 41,
+            "rank": 37,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -290386,6 +290592,42 @@
             "value_recent": 0.0
           },
           {
+            "player": "Joshua Atiemo",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-21",
+            "updated": "2026-12-21",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Landon Harper",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-18",
+            "updated": "2026-12-18",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Dasan Smith",
+            "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-15",
+            "updated": "2026-12-15",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Nasir Williams",
             "position": "WR",
             "status": "Out",
@@ -290416,6 +290658,18 @@
             "value_recent": 0.04
           },
           {
+            "player": "Daniel Gomez",
+            "position": "QB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-09",
+            "updated": "2026-12-09",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Dontae Robinson",
             "position": "WR",
             "status": "Out",
@@ -290423,6 +290677,30 @@
             "departed": true,
             "entered": "2026-12-09",
             "updated": "2026-12-09",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Josiah Booker",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-02",
+            "updated": "2026-12-02",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Jacob Timmer",
+            "position": "OT",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-11-29",
+            "updated": "2026-11-29",
             "destination": null,
             "source": "CFBD transfer portal",
             "value": null
@@ -290487,9 +290765,9 @@
           },
           "def_ypg": {
             "label": "Yards allowed per game",
-            "value": 344.846,
+            "value": 345.769,
             "better": "low",
-            "rank": 41,
+            "rank": 43,
             "of": 138,
             "format": "num"
           },
@@ -290647,9 +290925,9 @@
           },
           "def_sacks": {
             "label": "Sacks per game",
-            "value": 2.0769,
+            "value": 2.0,
             "better": "high",
-            "rank": 72,
+            "rank": 74,
             "of": 138,
             "format": "num"
           },
@@ -290663,9 +290941,9 @@
           },
           "def_ypc": {
             "label": "Yards per rush allowed",
-            "value": 4.266,
+            "value": 4.291,
             "better": "low",
-            "rank": 82,
+            "rank": 84,
             "of": 138,
             "format": "num"
           },
@@ -290679,9 +290957,9 @@
           },
           "def_rush_ypg": {
             "label": "Rushing yards allowed per game",
-            "value": 153.231,
+            "value": 154.154,
             "better": "low",
-            "rank": 78,
+            "rank": 80,
             "of": 138,
             "format": "num"
           },
@@ -290767,10 +291045,10 @@
           },
           "def_yards_per_play": {
             "label": "Yards allowed per defensive play",
-            "value": 5.6532,
+            "value": 5.6683,
             "better": "low",
             "format": "num",
-            "rank": 85,
+            "rank": 87,
             "of": 138
           },
           "off_first_down_rate": {
@@ -290815,10 +291093,10 @@
           },
           "def_pass_rate": {
             "label": "Opponent dropback share",
-            "value": 0.4451,
+            "value": 0.4439,
             "better": "neutral",
             "format": "pct",
-            "rank": 115,
+            "rank": 116,
             "of": 138
           },
           "off_sack_rate": {
@@ -290831,10 +291109,10 @@
           },
           "def_sack_rate": {
             "label": "Sacks generated per opponent dropback",
-            "value": 0.0765,
+            "value": 0.0739,
             "better": "high",
             "format": "pct",
-            "rank": 40,
+            "rank": 45,
             "of": 138
           },
           "off_sack_yards_pg": {
@@ -290847,10 +291125,10 @@
           },
           "def_sack_yards_pg": {
             "label": "Opponent sack yards lost per game",
-            "value": 12.4615,
+            "value": 11.8462,
             "better": "high",
             "format": "num",
-            "rank": 85,
+            "rank": 91,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -290879,10 +291157,10 @@
           },
           "def_rush_first_rate": {
             "label": "Rushing first downs allowed per attempt",
-            "value": 0.2291,
+            "value": 0.2313,
             "better": "low",
             "format": "pct",
-            "rank": 78,
+            "rank": 82,
             "of": 138
           },
           "off_pass_first_rate": {
@@ -290895,10 +291173,10 @@
           },
           "def_pass_first_rate": {
             "label": "Passing first downs allowed per attempt",
-            "value": 0.319,
+            "value": 0.316,
             "better": "low",
             "format": "pct",
-            "rank": 81,
+            "rank": 74,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -290959,7 +291237,7 @@
           },
           "def_dropbacks_pg": {
             "label": "Opponent dropbacks per game",
-            "value": 27.1538,
+            "value": 27.0769,
             "better": "neutral",
             "format": "num",
             "rank": 126,
@@ -290967,10 +291245,10 @@
           },
           "def_disruption_rate": {
             "label": "Sacks plus takeaways per defensive play",
-            "value": 0.0605,
+            "value": 0.0593,
             "better": "high",
             "format": "pct",
-            "rank": 38,
+            "rank": 41,
             "of": 138
           }
         },
@@ -290999,9 +291277,9 @@
           },
           "off_ypg": {
             "label": "Yards per game",
-            "value": 361.1,
+            "value": 362.0,
             "better": "high",
-            "rank": 88,
+            "rank": 87,
             "of": 138,
             "format": "num"
           },
@@ -291159,9 +291437,9 @@
           },
           "off_sacks": {
             "label": "Sacks taken per game",
-            "value": 2.6923,
+            "value": 2.6154,
             "better": "low",
-            "rank": 114,
+            "rank": 110,
             "of": 138,
             "format": "num"
           },
@@ -291191,9 +291469,9 @@
           },
           "off_rush_ypg": {
             "label": "Rushing yards per game",
-            "value": 139.6,
+            "value": 140.5,
             "better": "high",
-            "rank": 91,
+            "rank": 90,
             "of": 138,
             "format": "num"
           },
@@ -291279,10 +291557,10 @@
           },
           "off_yards_per_play": {
             "label": "Yards per offensive play",
-            "value": 5.6691,
+            "value": 5.6836,
             "better": "high",
             "format": "num",
-            "rank": 81,
+            "rank": 78,
             "of": 138
           },
           "def_yards_per_play": {
@@ -291327,10 +291605,10 @@
           },
           "off_pass_rate": {
             "label": "Dropback share",
-            "value": 0.5205,
+            "value": 0.5193,
             "better": "neutral",
             "format": "pct",
-            "rank": 43,
+            "rank": 44,
             "of": 138
           },
           "def_pass_rate": {
@@ -291343,10 +291621,10 @@
           },
           "off_sack_rate": {
             "label": "Sacks allowed per dropback",
-            "value": 0.0812,
+            "value": 0.0791,
             "better": "low",
             "format": "pct",
-            "rank": 110,
+            "rank": 103,
             "of": 138
           },
           "def_sack_rate": {
@@ -291359,10 +291637,10 @@
           },
           "off_sack_yards_pg": {
             "label": "Sack yards lost per game",
-            "value": 14.6923,
+            "value": 14.0769,
             "better": "low",
             "format": "num",
-            "rank": 88,
+            "rank": 82,
             "of": 138
           },
           "def_sack_yards_pg": {
@@ -291391,10 +291669,10 @@
           },
           "off_rush_first_rate": {
             "label": "Rushing first downs per attempt",
-            "value": 0.2454,
+            "value": 0.2477,
             "better": "high",
             "format": "pct",
-            "rank": 48,
+            "rank": 44,
             "of": 138
           },
           "def_rush_first_rate": {
@@ -291407,7 +291685,7 @@
           },
           "off_pass_first_rate": {
             "label": "Passing first downs per attempt",
-            "value": 0.2778,
+            "value": 0.2753,
             "better": "high",
             "format": "pct",
             "rank": 123,
@@ -291418,7 +291696,7 @@
             "value": 0.3166,
             "better": "low",
             "format": "pct",
-            "rank": 76,
+            "rank": 77,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -291471,7 +291749,7 @@
           },
           "off_dropbacks_pg": {
             "label": "Dropbacks per game",
-            "value": 33.1538,
+            "value": 33.0769,
             "better": "neutral",
             "format": "num",
             "rank": 59,
@@ -291487,10 +291765,10 @@
           },
           "def_disruption_rate": {
             "label": "Sacks plus takeaways per defensive play",
-            "value": 0.0489,
+            "value": 0.0478,
             "better": "high",
             "format": "pct",
-            "rank": 86,
+            "rank": 89,
             "of": 138
           }
         },
@@ -302675,6 +302953,20 @@
             "value_recent": 0.0
           },
           {
+            "player": "Phil Picciotti",
+            "position": "LB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-07",
+            "updated": "2026-12-07",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 11,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Antione Jackson",
             "position": "CB",
             "status": "Out",
@@ -302698,7 +302990,7 @@
       "id": "ARMY@VT",
       "sport": "cfb",
       "season": 2026,
-      "game_state": "scheduled",
+      "game_state": "live",
       "kickoff_utc": "2026-12-28T19:00Z",
       "away": "ARMY",
       "home": "VT",
@@ -302712,7 +303004,7 @@
       "home_color": "#861f41",
       "away_record": "7-5",
       "home_record": "6-6",
-      "away_score": "0",
+      "away_score": "7",
       "home_score": "0",
       "event_name": "Freedom Mortgage Military Bowl",
       "venue": "Navy-Marine Corps Memorial Stadium",
@@ -302720,7 +303012,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 45,
-      "weather_cond": "Cloudy",
+      "weather_cond": "Rain",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -303609,7 +303901,7 @@
             "value": 0.0809,
             "better": "low",
             "format": "pct",
-            "rank": 107,
+            "rank": 108,
             "of": 138
           },
           "def_sack_rate": {
@@ -312157,9 +312449,7 @@
             "format": "int",
             "rank": 506,
             "of": 637
-          },
-          "status": "Questionable",
-          "injury": "Undisclosed"
+          }
         },
         {
           "player_id": "5159010",
@@ -314366,17 +314656,15 @@
             "value": null
           },
           {
-            "player": "Marcellous Hawkins",
-            "position": "RB",
+            "player": "Luke Stuewe",
+            "position": "WR",
             "status": "Questionable",
             "injury": "Undisclosed",
-            "return": "Dec 28th",
             "updated": "Dec 28 2:00 PM",
-            "source": "RotoWire",
-            "value": 0.24,
-            "missed": 2,
-            "value_basis": "priced",
-            "value_recent": 0.03
+            "detail": "Stuewe is dealing with an undisclosed injury, and there is no timetable for his return.",
+            "source": "RotoWire + Covers",
+            "return": "Dec 28th",
+            "value": null
           },
           {
             "player": "Logan Howland",
@@ -314489,7 +314777,7 @@
       "venue_city": "San Diego, CA",
       "roof": "Outdoor",
       "broadcast": "CW",
-      "weather_temp": 72,
+      "weather_temp": 73,
       "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
@@ -314562,7 +314850,7 @@
             "label": "First downs per game",
             "value": 20.3333,
             "better": "high",
-            "rank": 61,
+            "rank": 60,
             "of": 138,
             "format": "num"
           },
@@ -314867,7 +315155,7 @@
             "value": 0.0761,
             "better": "high",
             "format": "pct",
-            "rank": 41,
+            "rank": 40,
             "of": 138
           },
           "off_sack_yards_pg": {
@@ -320901,6 +321189,20 @@
             "value_basis": "negligible"
           },
           {
+            "player": "Landan Callahan",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-23",
+            "updated": "2026-12-23",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 0,
+            "value_basis": "negligible"
+          },
+          {
             "player": "David Anderson",
             "position": "DL",
             "status": "Out",
@@ -326413,7 +326715,7 @@
       "venue_city": "Birmingham, AL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 53,
+      "weather_temp": 51,
       "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
@@ -332988,6 +333290,18 @@
       "away_injuries": {
         "players": [
           {
+            "player": "Dylon Worthen",
+            "position": "EDGE",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-28",
+            "updated": "2026-12-28",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Everett Scott",
             "position": "K",
             "status": "Out",
@@ -338567,7 +338881,7 @@
       "venue_city": "Orlando, FL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 59,
+      "weather_temp": 60,
       "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
@@ -338929,7 +339243,7 @@
             "value": 0.4447,
             "better": "neutral",
             "format": "pct",
-            "rank": 116,
+            "rank": 115,
             "of": 138
           },
           "off_sack_rate": {
@@ -338961,7 +339275,7 @@
             "value": 11.9167,
             "better": "high",
             "format": "num",
-            "rank": 91,
+            "rank": 90,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -339168,7 +339482,7 @@
             "label": "First downs allowed per game",
             "value": 18.5833,
             "better": "low",
-            "rank": 46,
+            "rank": 47,
             "of": 138,
             "format": "num"
           },
@@ -339513,7 +339827,7 @@
             "value": 0.2302,
             "better": "low",
             "format": "pct",
-            "rank": 80,
+            "rank": 79,
             "of": 138
           },
           "off_pass_first_rate": {
@@ -350393,7 +350707,7 @@
       "surface": "Indoor",
       "broadcast": "ESPN",
       "weather_temp": 48,
-      "weather_cond": "Partly cloudy",
+      "weather_cond": "Mostly clear",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -350985,7 +351299,7 @@
             "label": "First downs per game",
             "value": 20.3333,
             "better": "high",
-            "rank": 61,
+            "rank": 60,
             "of": 138,
             "format": "num"
           },
@@ -351290,7 +351604,7 @@
             "value": 0.0752,
             "better": "high",
             "format": "pct",
-            "rank": 43,
+            "rank": 42,
             "of": 138
           },
           "off_sack_yards_pg": {
@@ -356844,6 +357158,20 @@
             "value_recent": 0.0
           },
           {
+            "player": "Tyson Turner",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-23",
+            "updated": "2026-12-23",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 4,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Rhett Gray",
             "position": "OT",
             "status": "Out",
@@ -356872,6 +357200,18 @@
           {
             "player": "Kenzy West",
             "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-01",
+            "updated": "2026-12-01",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Jacory Thurman",
+            "position": "TE",
             "status": "Out",
             "injury": "Transfer Portal",
             "departed": true,
@@ -362425,7 +362765,7 @@
       "venue_city": "Jacksonville, FL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 48,
+      "weather_temp": 49,
       "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
@@ -363251,7 +363591,7 @@
             "value": 5.6768,
             "better": "high",
             "format": "num",
-            "rank": 79,
+            "rank": 80,
             "of": 138
           },
           "def_yards_per_play": {
@@ -374100,7 +374440,7 @@
       "roof": "Outdoor",
       "broadcast": "ESPN",
       "weather_temp": 50,
-      "weather_cond": "Intermittent clouds",
+      "weather_cond": "Partly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -374812,7 +375152,7 @@
             "label": "Sacks per game",
             "value": 2.0,
             "better": "high",
-            "rank": 75,
+            "rank": 74,
             "of": 138,
             "format": "num"
           },
@@ -375013,7 +375353,7 @@
             "value": 12.0833,
             "better": "high",
             "format": "num",
-            "rank": 90,
+            "rank": 89,
             "of": 138
           },
           "off_rush_attempts_pg": {
@@ -380318,6 +380658,18 @@
             "value": null
           },
           {
+            "player": "Caleb Brewer",
+            "position": "DL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-15",
+            "updated": "2026-12-15",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Ben Whitver",
             "position": "WR",
             "status": "Out",
@@ -385417,7 +385769,7 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "TNT",
-      "weather_temp": 66,
+      "weather_temp": 67,
       "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
@@ -397462,7 +397814,7 @@
       "venue_city": "Tampa, FL",
       "roof": "Outdoor",
       "broadcast": "ESPN",
-      "weather_temp": 63,
+      "weather_temp": 62,
       "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
@@ -409148,6 +409500,18 @@
             "value_recent": 0.0
           },
           {
+            "player": "Blye Hill",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-24",
+            "updated": "2026-12-24",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "TJ Lateef",
             "position": "QB",
             "status": "Out",
@@ -409236,7 +409600,7 @@
       "venue_city": "El Paso, TX",
       "roof": "Outdoor",
       "broadcast": "CBS",
-      "weather_temp": 60,
+      "weather_temp": 61,
       "weather_cond": "Hazy sunshine",
       "neutral": true,
       "away_form": {
@@ -421104,7 +421468,7 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "ESPN",
-      "weather_temp": 58,
+      "weather_temp": 59,
       "weather_cond": "Hazy sunshine",
       "neutral": true,
       "away_form": {
@@ -421185,7 +421549,7 @@
             "label": "First downs allowed per game",
             "value": 18.5833,
             "better": "low",
-            "rank": 46,
+            "rank": 47,
             "of": 138,
             "format": "num"
           },
@@ -421297,7 +421661,7 @@
             "label": "Sacks per game",
             "value": 2.0,
             "better": "high",
-            "rank": 75,
+            "rank": 74,
             "of": 138,
             "format": "num"
           },
@@ -421321,7 +421685,7 @@
             "label": "Rushing yards per game",
             "value": 139.7,
             "better": "high",
-            "rank": 90,
+            "rank": 91,
             "of": 138,
             "format": "num"
           },
@@ -421418,7 +421782,7 @@
             "value": 5.6599,
             "better": "low",
             "format": "num",
-            "rank": 86,
+            "rank": 85,
             "of": 138
           },
           "off_first_down_rate": {
@@ -421849,7 +422213,7 @@
             "label": "Rushing yards allowed per game",
             "value": 153.583,
             "better": "low",
-            "rank": 80,
+            "rank": 79,
             "of": 138,
             "format": "num"
           },
@@ -422138,7 +422502,7 @@
             "value": 0.0595,
             "better": "high",
             "format": "pct",
-            "rank": 41,
+            "rank": 40,
             "of": 138
           }
         },
@@ -433020,7 +433384,7 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "ESPN",
-      "weather_temp": 68,
+      "weather_temp": 69,
       "weather_cond": "Mostly clear",
       "neutral": true,
       "away_form": {
@@ -433966,7 +434330,7 @@
             "value": 0.23,
             "better": "low",
             "format": "pct",
-            "rank": 79,
+            "rank": 78,
             "of": 138
           },
           "off_pass_first_rate": {
@@ -437343,7 +437707,9 @@
             "format": "int",
             "rank": 40,
             "of": 637
-          }
+          },
+          "status": "Out",
+          "injury": "Transfer Portal"
         },
         {
           "player_id": "5079555",
@@ -439482,6 +439848,35 @@
             "detail": "Redding has been out of commission due to knee injury, and he has been shut down for the remainder of the season.",
             "source": "Covers",
             "value": null
+          },
+          {
+            "player": "Caden Knighten",
+            "position": "RB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-27",
+            "updated": "2026-12-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": 0.6,
+            "missed": 0,
+            "value_basis": "priced",
+            "value_recent": 0.6
+          },
+          {
+            "player": "Devon Jordan",
+            "position": "CB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-27",
+            "updated": "2026-12-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 0,
+            "value_basis": "negligible"
           },
           {
             "player": "DJ Lagway",
@@ -444810,8 +445205,8 @@
       "roof": "Indoor",
       "surface": "Indoor",
       "broadcast": "TNT",
-      "weather_temp": 61,
-      "weather_cond": "Partly sunny",
+      "weather_temp": 66,
+      "weather_cond": "Mostly sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -451492,8 +451887,23 @@
         ]
       ],
       "away_injuries": {
-        "players": [],
-        "sources": "Covers, RotoWire"
+        "players": [
+          {
+            "player": "Emmanuel Olagbaju",
+            "position": "DL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-23",
+            "updated": "2026-12-23",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 12,
+            "value_basis": "negligible"
+          }
+        ],
+        "sources": "Covers, RotoWire, CFBD transfer portal"
       },
       "home_run_game": {
         "rates": {
@@ -456788,7 +457198,7 @@
       "surface": "Indoor",
       "broadcast": "ABC, ESPN",
       "weather_temp": 56,
-      "weather_cond": "Mostly cloudy",
+      "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -456860,7 +457270,7 @@
             "label": "First downs per game",
             "value": 20.3077,
             "better": "high",
-            "rank": 64,
+            "rank": 63,
             "of": 138,
             "format": "num"
           },
@@ -469321,7 +469731,7 @@
             "value": 0.0812,
             "better": "low",
             "format": "pct",
-            "rank": 109,
+            "rank": 110,
             "of": 138
           },
           "def_sack_rate": {
@@ -481057,8 +481467,8 @@
       "venue_city": "Orlando, FL",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 64,
-      "weather_cond": "Mostly sunny",
+      "weather_temp": 63,
+      "weather_cond": "Sunny",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -481899,7 +482309,7 @@
             "value": 0.3,
             "better": "high",
             "format": "pct",
-            "rank": 77,
+            "rank": 76,
             "of": 138
           },
           "def_first_down_rate": {
@@ -487211,6 +487621,18 @@
             "value_basis": "negligible"
           },
           {
+            "player": "Jahsiear Rogers",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-16",
+            "updated": "2026-12-16",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Tory Blaylock",
             "position": "RB",
             "status": "Out",
@@ -487267,6 +487689,18 @@
           {
             "player": "Darius Afalava",
             "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-01",
+            "updated": "2026-12-01",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Jacob Henry",
+            "position": "DL",
             "status": "Out",
             "injury": "Transfer Portal",
             "departed": true,
@@ -492723,7 +493157,7 @@
       "roof": "Outdoor",
       "broadcast": "ABC",
       "weather_temp": 68,
-      "weather_cond": "Intermittent clouds",
+      "weather_cond": "Cloudy",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -501574,67 +502008,6 @@
       },
       "home_qbs": [
         {
-          "player_id": "5184630",
-          "player_name": "Jackson Bradley",
-          "position": "QB",
-          "ranked": false,
-          "line": {
-            "attempts": 5,
-            "completions": 2,
-            "interceptions": 1,
-            "completion_pct": {
-              "label": "Completion %",
-              "value": 0.4,
-              "better": "high",
-              "format": "pct",
-              "rank": 233,
-              "of": 233
-            },
-            "yards_per_attempt": {
-              "label": "Yards per attempt",
-              "value": 0.6,
-              "better": "high",
-              "format": "num",
-              "rank": 233,
-              "of": 233
-            },
-            "td_rate": {
-              "label": "TD rate",
-              "value": 0.0,
-              "better": "high",
-              "format": "pct",
-              "rank": 233,
-              "of": 233
-            },
-            "int_rate": {
-              "label": "INT rate",
-              "value": 0.2,
-              "better": "low",
-              "format": "pct",
-              "rank": 233,
-              "of": 233
-            },
-            "yards": {
-              "label": "Passing yards",
-              "value": 3.0,
-              "better": "high",
-              "format": "int",
-              "rank": 233,
-              "of": 233
-            },
-            "touchdowns": {
-              "label": "Passing TDs",
-              "value": 0.0,
-              "better": "high",
-              "format": "int",
-              "rank": 233,
-              "of": 233
-            }
-          },
-          "epa_splits": {},
-          "depth_rank": 1
-        },
-        {
           "player_id": "5224217",
           "player_name": "Marcus Calwise Jr.",
           "position": "WR",
@@ -501850,6 +502223,67 @@
               }
             }
           },
+          "depth_rank": 1
+        },
+        {
+          "player_id": "5222150",
+          "player_name": "Josh Brantley",
+          "position": "TE",
+          "ranked": false,
+          "line": {
+            "attempts": 1,
+            "completions": 1,
+            "interceptions": 0,
+            "completion_pct": {
+              "label": "Completion %",
+              "value": 1.0,
+              "better": "high",
+              "format": "pct",
+              "rank": 1,
+              "of": 233
+            },
+            "yards_per_attempt": {
+              "label": "Yards per attempt",
+              "value": 16.0,
+              "better": "high",
+              "format": "num",
+              "rank": 1,
+              "of": 233
+            },
+            "td_rate": {
+              "label": "TD rate",
+              "value": 1.0,
+              "better": "high",
+              "format": "pct",
+              "rank": 1,
+              "of": 233
+            },
+            "int_rate": {
+              "label": "INT rate",
+              "value": 0.0,
+              "better": "low",
+              "format": "pct",
+              "rank": 1,
+              "of": 233
+            },
+            "yards": {
+              "label": "Passing yards",
+              "value": 16.0,
+              "better": "high",
+              "format": "int",
+              "rank": 233,
+              "of": 233
+            },
+            "touchdowns": {
+              "label": "Passing TDs",
+              "value": 1.0,
+              "better": "high",
+              "format": "int",
+              "rank": 223,
+              "of": 233
+            }
+          },
+          "epa_splits": {},
           "depth_rank": 2
         },
         {
@@ -504719,6 +505153,21 @@
             "value": null
           },
           {
+            "player": "Jackson Bradley",
+            "position": "QB",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-27",
+            "updated": "2026-12-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": 0.31,
+            "missed": 3,
+            "value_basis": "priced",
+            "value_recent": 0.0
+          },
+          {
             "player": "Rayshun Hurt",
             "position": "RB",
             "status": "Out",
@@ -504945,6 +505394,18 @@
             "value_recent": 0.14
           },
           {
+            "player": "Johnnie Thiel IV",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-11",
+            "updated": "2026-12-11",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
             "player": "Harrison Williams",
             "position": "RB",
             "status": "Out",
@@ -505016,7 +505477,7 @@
         "method": "Staff-derived scheme expectation; actual man/zone snap rates unavailable"
       },
       "away_starter": "Air Noland",
-      "home_starter": "Jackson Bradley"
+      "home_starter": "Marcus Calwise Jr."
     },
     {
       "id": "OHIO@NDSU",
@@ -505043,8 +505504,8 @@
       "venue_city": "Tucson, AZ",
       "roof": "Outdoor",
       "broadcast": "CW",
-      "weather_temp": 57,
-      "weather_cond": "Intermittent clouds",
+      "weather_temp": 59,
+      "weather_cond": "Rain",
       "neutral": true,
       "away_form": {
         "rates": {
@@ -505485,7 +505946,7 @@
             "value": 0.317,
             "better": "low",
             "format": "pct",
-            "rank": 77,
+            "rank": 78,
             "of": 138
           },
           "off_yards_per_completion": {
@@ -505557,7 +506018,7 @@
             "value": 0.0482,
             "better": "high",
             "format": "pct",
-            "rank": 89,
+            "rank": 88,
             "of": 138
           }
         },
@@ -517129,6 +517590,32 @@
       "home_injuries": {
         "players": [
           {
+            "player": "SJ Green",
+            "position": "WR",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-27",
+            "updated": "2026-12-27",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
+          },
+          {
+            "player": "Mikhale Ford",
+            "position": "S",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-23",
+            "updated": "2026-12-23",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null,
+            "missed": 1,
+            "value_basis": "negligible"
+          },
+          {
             "player": "Matthew Stenbroten",
             "position": "EDGE",
             "status": "Out",
@@ -517202,7 +517689,7 @@
       "venue_city": "Memphis, TN",
       "roof": "Outdoor",
       "broadcast": "ABC",
-      "weather_temp": 55,
+      "weather_temp": 57,
       "weather_cond": "Intermittent clouds",
       "neutral": true,
       "away_form": {
@@ -517283,7 +517770,7 @@
             "label": "First downs allowed per game",
             "value": 18.5833,
             "better": "low",
-            "rank": 46,
+            "rank": 47,
             "of": 138,
             "format": "num"
           },
@@ -517628,7 +518115,7 @@
             "value": 0.2302,
             "better": "low",
             "format": "pct",
-            "rank": 81,
+            "rank": 80,
             "of": 138
           },
           "off_pass_first_rate": {
@@ -529314,6 +529801,18 @@
             "missed": 10,
             "value_basis": "priced",
             "value_recent": 0.0
+          },
+          {
+            "player": "Ryan Miret",
+            "position": "IOL",
+            "status": "Out",
+            "injury": "Transfer Portal",
+            "departed": true,
+            "entered": "2026-12-28",
+            "updated": "2026-12-28",
+            "destination": null,
+            "source": "CFBD transfer portal",
+            "value": null
           },
           {
             "player": "Michael Turner Jr.",
