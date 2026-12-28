@@ -2,7 +2,7 @@
  "schema": "chase-public-nba-predictability/1",
  "sport": "nba",
  "season": 2027,
- "games": 466,
+ "games": 467,
  "teams": {
   "BOS": {
    "offense": {
@@ -82,13 +82,13 @@
   },
   "OKC": {
    "offense": {
-    "predictability": 86,
-    "place": 5,
+    "predictability": 79,
+    "place": 7,
     "of": 30,
-    "off_curve": 0.1278,
-    "volatility": 0.985,
-    "game_spread": 11.352,
-    "games": 31
+    "off_curve": 0.1284,
+    "volatility": 0.987,
+    "game_spread": 11.3723,
+    "games": 32
    },
    "curve": {
     "metric": "Points per 100 possessions",
@@ -101,8 +101,8 @@
   },
   "SA": {
    "offense": {
-    "predictability": 62,
-    "place": 12,
+    "predictability": 59,
+    "place": 13,
     "of": 30,
     "off_curve": 0.1297,
     "volatility": 0.99,
@@ -139,8 +139,8 @@
   },
   "MIA": {
    "offense": {
-    "predictability": 83,
-    "place": 6,
+    "predictability": 86,
+    "place": 5,
     "of": 30,
     "off_curve": 0.1283,
     "volatility": 0.986,
@@ -253,8 +253,8 @@
   },
   "WSH": {
    "offense": {
-    "predictability": 79,
-    "place": 7,
+    "predictability": 83,
+    "place": 6,
     "of": 30,
     "off_curve": 0.1283,
     "volatility": 0.986,
@@ -443,13 +443,13 @@
   },
   "HOU": {
    "offense": {
-    "predictability": 59,
-    "place": 13,
+    "predictability": 62,
+    "place": 12,
     "of": 30,
-    "off_curve": 0.1303,
-    "volatility": 0.992,
-    "game_spread": 11.4281,
-    "games": 30
+    "off_curve": 0.1297,
+    "volatility": 0.99,
+    "game_spread": 11.4089,
+    "games": 31
    },
    "curve": {
     "metric": "Points per 100 possessions",
@@ -575,5 +575,5 @@
    }
   }
  },
- "generated_at_utc": "2026-12-27T06:19:18+00:00"
+ "generated_at_utc": "2026-12-28T00:42:24+00:00"
 }
