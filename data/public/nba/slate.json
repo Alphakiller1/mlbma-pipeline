@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-28",
- "generated_at_utc": "2026-12-28T06:35:49+00:00",
+ "generated_at_utc": "2026-12-28T08:53:41+00:00",
  "data_through_utc": "2026-12-28T02:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -8770,7 +8770,179 @@
      "value_recent": 1.19,
      "missed": 2
     }
-   ]
+   ],
+   "away_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": 0.56,
+    "home_game": false,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 1114,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 2.0,
+      "scored": true,
+      "points": 0.56
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 1.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": 0.26,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": -0.23,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 1,
+     "of": 8
+    }
+   },
+   "home_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": 0.56,
+    "home_game": true,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 2.0,
+      "scored": true,
+      "points": 0.56
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 0.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": 0.26,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": -0.23,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 1,
+     "of": 8
+    }
+   }
   },
   {
    "id": "401910208",
@@ -17372,7 +17544,179 @@
      "value_recent": 0.0,
      "missed": 6
     }
-   ]
+   ],
+   "away_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": -2.34,
+    "home_game": false,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 549,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 1.0,
+      "scored": true,
+      "points": -2.34
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 0.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": -1.09,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": 0.98,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 5,
+     "of": 8
+    }
+   },
+   "home_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": 0.56,
+    "home_game": true,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 3.0,
+      "scored": true,
+      "points": 0.56
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 0.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": 0.26,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": -0.23,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 1,
+     "of": 8
+    }
+   }
   },
   {
    "id": "401910209",
@@ -21722,13 +22066,13 @@
      "value": 0.75
     },
     {
-     "player_id": "3213",
-     "player_name": "Al Horford",
+     "player_id": "3134903",
+     "player_name": "Gary Payton II",
      "value": 0.6
     },
     {
-     "player_id": "3134903",
-     "player_name": "Gary Payton II",
+     "player_id": "3213",
+     "player_name": "Al Horford",
      "value": 0.6
     }
    ],
@@ -26122,7 +26466,179 @@
      "value_recent": 0.2,
      "missed": 7
     }
-   ]
+   ],
+   "away_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": -2.34,
+    "home_game": false,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 651,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 1.0,
+      "scored": true,
+      "points": -2.34
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 1.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": -1.09,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": 0.98,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 5,
+     "of": 8
+    }
+   },
+   "home_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": 0.56,
+    "home_game": true,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 2.0,
+      "scored": true,
+      "points": 0.56
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 0.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": 0.26,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": -0.23,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 1,
+     "of": 8
+    }
+   }
   },
   {
    "id": "401910210",
@@ -30374,13 +30890,13 @@
      "value": 1.97
     },
     {
-     "player_id": "3032976",
-     "player_name": "Rudy Gobert",
+     "player_id": "4431671",
+     "player_name": "Jaden McDaniels",
      "value": 1.75
     },
     {
-     "player_id": "4431671",
-     "player_name": "Jaden McDaniels",
+     "player_id": "3032976",
+     "player_name": "Rudy Gobert",
      "value": 1.75
     },
     {
@@ -34850,10 +35366,182 @@
      "value_recent": 0.0,
      "missed": 2
     }
-   ]
+   ],
+   "away_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": -2.34,
+    "home_game": false,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 698,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 1.0,
+      "scored": true,
+      "points": -2.34
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 1.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": -1.09,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": 0.98,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 5,
+     "of": 8
+    }
+   },
+   "home_x_factor": {
+    "schema": "nba-x-factor/1",
+    "score": -2.34,
+    "home_game": true,
+    "neutral": false,
+    "inputs": [
+     {
+      "key": "miles",
+      "label": "Travel",
+      "unit": "miles",
+      "value": 0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "lookahead",
+      "label": "Next Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "unit": "days",
+      "value": 1.0,
+      "scored": true,
+      "points": -2.34
+     },
+     {
+      "key": "tz",
+      "label": "Zones",
+      "unit": "zones",
+      "value": 0.0,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0095
+     },
+     {
+      "key": "letdown",
+      "label": "Previous Opponent",
+      "unit": "rating_gap",
+      "value": null,
+      "scored": false,
+      "points": null,
+      "held_out_r2_with_it": 0.0093
+     }
+    ],
+    "units": {
+     "offense": {
+      "points": -1.09,
+      "stands_alone": true,
+      "held_out_r2": 0.0017,
+      "shuffled_p": 0.0
+     },
+     "defense": {
+      "points": 0.98,
+      "stands_alone": true,
+      "held_out_r2": 0.0014,
+      "shuffled_p": 0.0
+     }
+    },
+    "basis": "empirical",
+    "fit": {
+     "held_out_r2": 0.0098,
+     "shuffled_p": 0.0,
+     "seasons": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "games": 5240,
+     "response_sd": 14.08
+    },
+    "method": "Walk-forward over 2022, 2023, 2024, 2025, 2026: teams rated on the weeks before each one, then the game's own result against that expectation regressed on rest days, great-circle miles, time zones crossed, and the rating gap from the previous and next opponent to this one. Margin is fitted on the home-minus-away difference; points scored and allowed are fitted per side. Each season is scored by weights fitted on the other seasons.",
+    "sequence_note": "Over these seasons the schedule spot that moves an NBA result is the back-to-back; travel, time zones and the opponents either side add nothing held out.",
+    "place": {
+     "rank": 5,
+     "of": 8
+    }
+   }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_01_30AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -34986,5 +35674,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-28T07:49:20+00:00"
+ "published_at_utc": "2026-12-28T16:22:49+00:00"
 }
