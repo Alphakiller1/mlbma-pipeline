@@ -50,6 +50,26 @@ class BowlAbsenceTests(unittest.TestCase):
         held = absences.load(board(), self.slate)
         self.assertEqual(absences.merge_into([], held, "Oklahoma State", "2027-01-15T00:30Z"), [])
 
+    def room(self, players, passers=()):
+        game = {"away": "LT", "home": "MEM", "away_starter": "Old Name", "away_qbs": [
+            {"player_id": str(i), "player_name": n, "position": p, "line": {"attempts": a}, **({"status": s} if s else {})}
+            for i, (n, p, a, s) in enumerate(players)],
+            "away_injuries": {"players": [{"player": n, "position": p, "status": s} for n, p, a, s in players if s]}}
+        publisher.apply_availability([game], {"LT": {"date": "2026-11-28T00:00Z", "passers": list(passers)}}, 2026)
+        return game.get("away_starter"), [q["player_name"] for q in game.get("away_qbs") or []]
+
+    def test_a_trick_play_passer_is_never_the_backup_or_the_starter(self):
+        self.assertEqual(self.room([("Real Starter", "QB", 435, "Out"), ("Real Backup", "QB", 16, None),
+                                    ("Wide Receiver", "WR", 1, None)]),
+                         ("Real Backup", ["Real Backup", "Real Starter"]))
+        self.assertEqual(self.room([("Real Starter", "QB", 300, "Out"), ("Wide Receiver", "WR", 4, None)]),
+                         (None, ["Real Starter"]))
+        self.assertEqual(self.room([("Wide Receiver", "WR", 4, None)]), (None, []))
+
+    def test_a_converted_player_who_does_the_job_stays(self):
+        self.assertEqual(self.room([("Two Way", "ATH", 40, None)])[0], "Two Way")
+        self.assertEqual(self.room([("Emergency Man", "WR", 14, None)], [["0", "Emergency Man", 14]])[0], "Emergency Man")
+
 
 if __name__ == "__main__":
     unittest.main()

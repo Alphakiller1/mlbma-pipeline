@@ -982,6 +982,23 @@ def _game_day(iso: str | None) -> datetime | None:
     return datetime(moment.year, moment.month, moment.day, tzinfo=timezone.utc)
 
 
+# Season attempts at which a player listed elsewhere has done the job himself.
+QB_JOB_ATTEMPTS = 20
+
+
+def is_quarterback(player: dict, lead) -> bool:
+    """A receiver who threw one trick pass is not in the quarterback room.
+
+    The room is built from everyone with an attempt, so once the real
+    quarterbacks were ruled out the next man up was whoever had thrown a pass:
+    on 2026-12-29 Louisiana Tech's starter was a receiver with four attempts.
+    """
+    if str(player.get("position") or "QB").upper() == "QB":
+        return True
+    started = lead[0] and lead[2] >= 10 and str(player.get("player_id")) == str(lead[0])
+    return bool(started) or ((player.get("line") or {}).get("attempts") or 0) >= QB_JOB_ATTEMPTS
+
+
 def apply_availability(games: list[dict], last_game: dict[str, dict], season: int) -> dict[str, int]:
     """Make the QB room, the ball carriers and the injury report agree.
 
@@ -1024,16 +1041,20 @@ def apply_availability(games: list[dict], last_game: dict[str, dict], season: in
 
             if game.get(side + "_rushers"):
                 game[side + "_rushers"] = [mark(r) for r in game[side + "_rushers"]]
-            qbs = [mark(q) for q in game.get(side + "_qbs") or []]
+            lead = (played.get("passers") or [[None, None, 0]])[0]
+            listed = game.get(side + "_qbs") or []
+            qbs = [mark(q) for q in listed if is_quarterback(q, lead)]
             # The man who threw most of the last game is in the room even when
             # the season lines do not list him (a CFBD outage carries last
             # week's room forward); ten attempts is a start, not a trick play.
-            lead = (played.get("passers") or [[None, None, 0]])[0]
             if (lead[0] and lead[2] >= 10 and qbs
                     and not any(str(q.get("player_id")) == str(lead[0]) for q in qbs)):
                 qbs.append(mark({"player_id": str(lead[0]), "player_name": lead[1],
                                  "position": "QB", "ranked": False, "line": {}}))
             if not qbs:
+                if listed:  # only trick-play passers: nobody to name
+                    game.pop(side + "_qbs")
+                    game.pop(side + "_starter", None)
                 continue
             qbs.sort(key=lambda q: -((q.get("line") or {}).get("attempts") or 0))
             out = [q for q in qbs if UNAVAILABLE.search(str(q.get("status") or ""))]
@@ -1059,6 +1080,8 @@ def apply_availability(games: list[dict], last_game: dict[str, dict], season: in
             game[side + "_qbs"] = room
             if starter is not None:
                 game[side + "_starter"] = starter.get("player_name")
+            else:  # every quarterback who has played is out: name nobody
+                game.pop(side + "_starter", None)
     return counts
 
 
