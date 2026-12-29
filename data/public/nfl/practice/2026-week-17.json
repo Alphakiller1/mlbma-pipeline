@@ -3,14 +3,14 @@
   "sport": "nfl",
   "season": 2026,
   "week": 17,
-  "generated_at_utc": "2026-12-29T21:30:23.593409+00:00",
+  "generated_at_utc": "2026-12-29T21:54:47.631873+00:00",
   "teams": {
     "BAL": {
       "chidobeawuzie": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -20,7 +20,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -28,19 +28,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "ethanburke": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -50,7 +50,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -58,19 +58,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "calaiscampbell": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -80,7 +80,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -88,19 +88,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 0,
-        "full": 0,
+        "participated": 1,
+        "full": 1,
         "limited": 0,
         "dnp": 1,
-        "reported": 1,
-        "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "reported": 2,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-29"
       },
       "kylehamilton": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -110,7 +110,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -121,46 +121,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
-      },
-      "jaylinnhawkins": {
-        "season": 2026,
-        "week": 17,
-        "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
-        "history": [
-          {
-            "day": "Mon",
-            "date": "2026-12-28",
-            "status": "DNP"
-          },
-          {
-            "day": "Tue",
-            "date": "2026-12-29",
-            "status": "Pending"
-          },
-          {
-            "day": "Wed",
-            "date": "2026-12-30",
-            "status": "Pending"
-          }
-        ],
-        "participated": 0,
-        "full": 0,
-        "limited": 0,
-        "dnp": 1,
-        "reported": 1,
-        "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "marlonhumphrey": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -170,7 +140,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -181,16 +151,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "olaivavegaioane": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -200,7 +170,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -208,19 +178,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "keondrejackson": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -230,7 +200,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -238,19 +208,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 0,
+        "participated": 2,
+        "full": 1,
         "limited": 1,
         "dnp": 0,
-        "reported": 1,
-        "last_practice": "Limited",
-        "last_practice_date": "2026-12-28"
+        "reported": 2,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-29"
       },
       "bilhalkone": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -260,7 +230,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -268,19 +238,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "keyonmartin": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -290,7 +260,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -298,19 +268,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "kaimonrucker": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -320,7 +290,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -328,19 +298,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 0,
+        "participated": 2,
+        "full": 1,
         "limited": 1,
         "dnp": 0,
-        "reported": 1,
-        "last_practice": "Limited",
-        "last_practice_date": "2026-12-28"
+        "reported": 2,
+        "last_practice": "Full",
+        "last_practice_date": "2026-12-29"
       },
       "johnsimpson": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -350,7 +320,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -358,19 +328,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "ronniestanley": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -380,7 +350,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -391,16 +361,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "natewiggins": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -410,7 +380,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -418,13 +388,13 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       }
     },
     "CIN": {
@@ -432,7 +402,7 @@
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -442,7 +412,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -453,16 +423,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "swayzebozeman": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -472,7 +442,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -483,16 +453,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "chasebrown": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -502,7 +472,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -510,19 +480,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "joeburrow": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -532,7 +502,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -540,19 +510,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "joegilesharris": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -562,7 +532,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -570,19 +540,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "daxtonhill": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -592,7 +562,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -603,16 +573,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "cedricjohnson": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -622,7 +592,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -633,16 +603,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "samajeperine": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -652,7 +622,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Limited"
           },
           {
             "day": "Wed",
@@ -660,19 +630,19 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
+        "participated": 2,
         "full": 0,
-        "limited": 1,
+        "limited": 2,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Limited",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "daltonrisner": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -682,7 +652,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -693,16 +663,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "shemarstewart": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -712,7 +682,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "DNP"
           },
           {
             "day": "Wed",
@@ -723,16 +693,16 @@
         "participated": 0,
         "full": 0,
         "limited": 0,
-        "dnp": 1,
-        "reported": 1,
+        "dnp": 2,
+        "reported": 2,
         "last_practice": "DNP",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       },
       "colbieyoung": {
         "season": 2026,
         "week": 17,
         "source_url": "https://www.bengals.com/team/injury-report/week/REG-17",
-        "checked_at_utc": "2026-12-29T21:30:22.259965+00:00",
+        "checked_at_utc": "2026-12-29T21:54:46.367904+00:00",
         "history": [
           {
             "day": "Mon",
@@ -742,7 +712,7 @@
           {
             "day": "Tue",
             "date": "2026-12-29",
-            "status": "Pending"
+            "status": "Full"
           },
           {
             "day": "Wed",
@@ -750,21 +720,21 @@
             "status": "Pending"
           }
         ],
-        "participated": 1,
-        "full": 1,
+        "participated": 2,
+        "full": 2,
         "limited": 0,
         "dnp": 0,
-        "reported": 1,
+        "reported": 2,
         "last_practice": "Full",
-        "last_practice_date": "2026-12-28"
+        "last_practice_date": "2026-12-29"
       }
     }
   },
   "warnings": [
     "JAX practice report: No official club practice tables found",
     "WSH practice report: No official club practice tables found",
-    "LAC practice report: No official club practice tables found",
-    "KC practice report: No official club practice tables found",
+    "LAC practice report: Club report does not match this fixture",
+    "KC practice report: Club report does not match this fixture",
     "ATL practice report: No official club practice tables found",
     "NO practice report: No official club practice tables found",
     "CLE practice report: No official club practice tables found",
