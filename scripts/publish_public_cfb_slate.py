@@ -24,6 +24,7 @@ try:  # run as a script (scripts/ on the path) or imported as scripts.*
     import cfb_penalties
     import cfb_run_lanes
     import cfb_strength
+    import cfb_bowl_absences
     import cfb_portal
     import cfb_trip
     import cfb_injuries
@@ -31,7 +32,7 @@ try:  # run as a script (scripts/ on the path) or imported as scripts.*
     import cfb_power
 except ImportError:  # pragma: no cover - package import in tests
     from scripts import (cfb_charting, cfb_depth, cfb_injuries, cfb_injury_value, cfb_pace, cfb_penalties,
-                         cfb_portal, cfb_power, cfb_run_lanes, cfb_strength,
+                         cfb_bowl_absences, cfb_portal, cfb_power, cfb_run_lanes, cfb_strength,
                          cfb_trip)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1159,12 +1160,19 @@ def public_game(raw: dict, stats: dict, events: dict, pools: dict,
         # the portal is most of what is knowable: merged per game, because only
         # the departures before this kickoff describe it.
         left = cfb_portal.before(departures, _game_day(row.get("kickoff_utc")))
-        if injuries or left:
+        absences = depth.get("bowl_absences") or {}
+        school = away_school if side == "away" else home_school
+        # Bowl opt-outs, from the model's board (scripts/cfb_bowl_absences.py).
+        sitting = cfb_bowl_absences.merge_into([], absences, school, row.get("kickoff_utc"))
+        if injuries or left or sitting:
             # Each listed player's value to the spread (cfb_injury_value.py).
             players = [dict(entry) for entry in injuries.get(key, [])]
+            if sitting:
+                players = cfb_bowl_absences.merge_into(players, absences, school, row.get("kickoff_utc"))
             added = cfb_portal.merge_into({key: players}, {key: left}) if left else 0
             cfb_injury_value.attach(players, (depth.get("usage") or {}).get(abbr) or {})
-            sources = "Covers, RotoWire" + (f", {cfb_portal.SOURCE}" if added else "")
+            sources = "Covers, RotoWire" + (f", {cfb_portal.SOURCE}" if added else "") \
+                + (f", {cfb_bowl_absences.SOURCE}" if sitting else "")
             row[side + "_injuries"] = {"players": players, "sources": sources}
         if not row.get(side + "_record"):
             row[side + "_record"] = _record((log or {}).get("games"))
@@ -1435,6 +1443,9 @@ def main() -> int:
                       for raw in games_in for side in ("away", "home")}
     schemes = load_scheme_profiles(season, week, needed_schools)
     depth = load_depth(season, week + 1 if week >= 17 else week, games_in, adjusted)
+    depth["bowl_absences"] = cfb_bowl_absences.load(board_games, OUT) if week >= 17 else {}
+    print(f"  bowl absences: {sum(map(len, depth['bowl_absences'].values()))} players "
+          f"across {len(depth['bowl_absences'])} teams")
     games = [public_game(raw, stats, events, pools, adjusted, schemes, season, depth)
              for raw in games_in]
     carried = carry_forward_depth(games, season)
