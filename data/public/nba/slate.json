@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-28",
- "generated_at_utc": "2026-12-28T08:53:41+00:00",
+ "generated_at_utc": "2026-12-28T19:03:02+00:00",
  "data_through_utc": "2026-12-28T02:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910207",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/28 - 7:30 PM EST",
+   "game_state": "live",
+   "status_detail": "Halftime",
    "kickoff_utc": "2026-12-29T00:30Z",
    "away": "NO",
    "home": "TOR",
@@ -136,8 +136,8 @@
    "home_record": "12-19",
    "away_split_record": "4-10",
    "home_split_record": "7-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 52,
+   "home_score": 55,
    "venue": "Scotiabank Arena",
    "venue_city": "Toronto, ON",
    "broadcast": "NBA League Pass / GCSEN / Pelicans.com",
@@ -8694,6 +8694,11 @@
      "value": 0.45
     },
     {
+     "player_id": "4432586",
+     "player_name": "Nate Bittle",
+     "value": 0.38
+    },
+    {
      "player_id": "4431684",
      "player_name": "Trayce Jackson-Davis",
      "value": 0.37
@@ -8769,6 +8774,20 @@
      "value": 1.03,
      "value_recent": 1.19,
      "missed": 2
+    },
+    {
+     "player_id": "4432586",
+     "player_name": "Nate Bittle",
+     "status": "Probable",
+     "source": "official",
+     "reason": "Injury/Illness - Right Shin / Tibia Inflammation",
+     "detail": "Right Lower Leg Inflammation",
+     "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
+     "date": "2026-12-28T17:03Z",
+     "return_date": "2026-12-28",
+     "value": 0.38,
+     "value_recent": 0.41,
+     "missed": 0
     }
    ],
    "away_x_factor": {
@@ -8948,8 +8967,8 @@
    "id": "401910208",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/28 - 8:00 PM EST",
+   "game_state": "live",
+   "status_detail": "11:44 - 2nd",
    "kickoff_utc": "2026-12-29T01:00Z",
    "away": "CLE",
    "home": "BOS",
@@ -8963,8 +8982,8 @@
    "home_record": "23-8",
    "away_split_record": "5-9",
    "home_split_record": "13-2",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 26,
+   "home_score": 31,
    "venue": "TD Garden",
    "venue_city": "Boston, MA",
    "broadcast": "NBC",
@@ -13175,9 +13194,19 @@
      "value": 0.53
     },
     {
+     "player_id": "4702134",
+     "player_name": "Norchad Omier",
+     "value": 0.48
+    },
+    {
      "player_id": "5023693",
      "player_name": "Tyrese Proctor",
      "value": 0.43
+    },
+    {
+     "player_id": "4702099",
+     "player_name": "Zack Austin",
+     "value": 0.18
     }
    ],
    "away_injuries": [
@@ -13185,8 +13214,8 @@
      "player_id": "5106268",
      "player_name": "Nae'Qwan Tomlin",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Low Back Stress Reaction",
      "detail": "Back",
      "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
      "date": "2026-12-14T22:05Z",
@@ -13199,8 +13228,8 @@
      "player_id": "4683747",
      "player_name": "Jaylon Tyson",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Injury/Illness - Right Ankle Injury Management",
      "detail": "Right Ankle",
      "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
      "date": "2026-12-23T17:26Z",
@@ -13208,6 +13237,48 @@
      "value": 0.75,
      "value_recent": 0.54,
      "missed": 5
+    },
+    {
+     "player_id": "4702134",
+     "player_name": "Norchad Omier",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.48,
+     "value_recent": 0.37,
+     "missed": 2
+    },
+    {
+     "player_id": "4702099",
+     "player_name": "Zack Austin",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.18,
+     "value_recent": 0.21,
+     "missed": 7
+    },
+    {
+     "player_id": "5106261",
+     "player_name": "Ernest Udeh Jr.",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.03,
+     "value_recent": 0.0,
+     "missed": 9
     }
    ],
    "home_form": {
@@ -22128,7 +22199,7 @@
      "detail": "Illness",
      "comment": "Porzingis announced on his social media that he's stepping away from basketball.",
      "date": "2026-11-06T21:26Z",
-     "return_date": "2027-01-02",
+     "return_date": "2027-01-06",
      "value": 2.0,
      "value_recent": 0.0,
      "missed": null
@@ -30403,7 +30474,7 @@
       "player_name": "Bones Hyland",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 18.0,
       "ppg": 12.9,
       "height_in": 74.0,
@@ -30890,13 +30961,13 @@
      "value": 1.97
     },
     {
-     "player_id": "4431671",
-     "player_name": "Jaden McDaniels",
+     "player_id": "3032976",
+     "player_name": "Rudy Gobert",
      "value": 1.75
     },
     {
-     "player_id": "3032976",
-     "player_name": "Rudy Gobert",
+     "player_id": "4431671",
+     "player_name": "Jaden McDaniels",
      "value": 1.75
     },
     {
@@ -30961,20 +31032,6 @@
      "missed": 29
     },
     {
-     "player_id": "4592492",
-     "player_name": "Bones Hyland",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Ankle Sprain",
-     "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-     "date": "2026-12-27T01:44Z",
-     "return_date": "2026-12-28",
-     "value": 1.53,
-     "value_recent": 1.46,
-     "missed": 2
-    },
-    {
      "player_id": "4432847",
      "player_name": "Terrence Shannon Jr.",
      "status": "Out",
@@ -30987,20 +31044,6 @@
      "value": 1.29,
      "value_recent": 1.21,
      "missed": 3
-    },
-    {
-     "player_id": "3934673",
-     "player_name": "Donte DiVincenzo",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Right Achilles",
-     "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-     "date": "2026-12-27T01:34Z",
-     "return_date": "2026-12-28",
-     "value": 1.08,
-     "value_recent": 0.0,
-     "missed": 1
     },
     {
      "player_id": "5279133",
@@ -31017,18 +31060,18 @@
      "missed": 6
     },
     {
-     "player_id": "4432247",
-     "player_name": "Jaylen Clark",
-     "status": "Out",
+     "player_id": "4592492",
+     "player_name": "Bones Hyland",
+     "status": "Day-To-Day",
      "source": "espn",
      "reason": null,
-     "detail": "Right Hamstring Strain",
-     "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-     "date": "2026-12-27T01:23Z",
+     "detail": "Right Ankle Sprain",
+     "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+     "date": "2026-12-28T15:23Z",
      "return_date": "2026-12-28",
-     "value": 0.56,
-     "value_recent": 0.5,
-     "missed": 1
+     "value": 1.53,
+     "value_recent": 1.46,
+     "missed": 2
     },
     {
      "player_id": "4433247",
@@ -31043,6 +31086,34 @@
      "value": 1.47,
      "value_recent": 1.46,
      "missed": 0
+    },
+    {
+     "player_id": "3934673",
+     "player_name": "Donte DiVincenzo",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Right Achilles",
+     "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+     "date": "2026-12-28T15:24Z",
+     "return_date": "2026-12-28",
+     "value": 1.08,
+     "value_recent": 0.0,
+     "missed": 1
+    },
+    {
+     "player_id": "4432247",
+     "player_name": "Jaylen Clark",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Right Hamstring Strain",
+     "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+     "date": "2026-12-28T15:23Z",
+     "return_date": "2026-12-28",
+     "value": 0.56,
+     "value_recent": 0.5,
+     "missed": 1
     }
    ],
    "home_form": {
@@ -34352,7 +34423,7 @@
       "player_name": "Rui Hachimura",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "mpg": 29.5,
       "ppg": 14.1,
       "height_in": 80.0,
@@ -35311,20 +35382,6 @@
    ],
    "home_injuries": [
     {
-     "player_id": "4066648",
-     "player_name": "Rui Hachimura",
-     "status": "Out",
-     "source": "espn",
-     "reason": null,
-     "detail": "Illness",
-     "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
-     "date": "2026-12-27T23:24Z",
-     "return_date": "2026-12-28",
-     "value": 1.38,
-     "value_recent": 1.32,
-     "missed": 2
-    },
-    {
      "player_id": "3978",
      "player_name": "DeMar DeRozan",
      "status": "Out",
@@ -35364,6 +35421,20 @@
      "return_date": "2026-12-28",
      "value": 0.52,
      "value_recent": 0.0,
+     "missed": 2
+    },
+    {
+     "player_id": "4066648",
+     "player_name": "Rui Hachimura",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Illness",
+     "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+     "date": "2026-12-28T15:22Z",
+     "return_date": "2026-12-28",
+     "value": 1.38,
+     "value_recent": 1.32,
      "missed": 2
     }
    ],
@@ -35541,7 +35612,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -35674,5 +35745,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-28T16:22:49+00:00"
+ "published_at_utc": "2026-12-29T01:46:23+00:00"
 }
