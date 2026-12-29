@@ -7384,7 +7384,9 @@ function seasonToggle(game) {
     var teams = cfbTeamCount(game);
     var head = '<section class="ca-form-panel ca-cfb-panel"><h3>' +
       esc(cfbName(sport, game, offSide) + ' Quarterbacks vs ' + defName + ' Defense') + '</h3>';
-    if (!qbs.length) return head + pending('Quarterback lines are not published yet.') + '</section>';
+    if (!qbs.length) return head + pending((game[offSide + '_qbs'] || []).length ?
+      'Every quarterback who has played this season is listed out. The starter is not confirmed.' :
+      'Quarterback lines are not published yet.') + '</section>';
     var lineRows = qbs.map(function (q) {
       var line = q.line || {};
       var volume = line.attempts != null ? line.completions + '/' + line.attempts + ' Comp/Att' : '';
@@ -7427,7 +7429,7 @@ function seasonToggle(game) {
         }).join('') + '</tr>';
     });
     return head + nflSplitTable(CFB_RUSHER_COLS.map(function (c) { return c[1]; }), rows, 'Player') +
-      cfbRunLanes(sport, game, side, list) + '</section>';
+      cfbRunLanes(sport, game, side, game[side + '_rushers']) + '</section>';
   }
 
   /* Ball carriers by run lane (scripts/cfb_run_lanes.py, 2026-11-19): who
@@ -7480,12 +7482,16 @@ function seasonToggle(game) {
         var lane = c.lanes[l[0]], who = full[c.key];
         var name = who ? who.player_name + (who.position ? ' ' + who.position : '')
           : String(c.name || '').replace(/\.(?=\S)/g, '. ');
+        // Season carries stay in the table; the tag says he is not playing.
+        var status = availability.status(game, side, who || { player_name: name });
         function rate(e) {
           if (!e || e.value == null) return cfbCell(null);
           return cfbCell(lane.qualified ? cfbPlayerRank(e, true, 'FBS ball carriers with 12+ carries this way')
             : Object.assign({}, e, { rank: null, of: null }));
         }
-        rows.push('<tr><td>' + esc(name) + '</td><td class="num">' + esc(String(lane.carries)) +
+        rows.push('<tr><td>' + esc(name) +
+          (status ? ' <span class="ca-lineup-player__position">' + esc(status) + '</span>' : '') +
+          '</td><td class="num">' + esc(String(lane.carries)) +
           (lane.qualified ? '' : '<small class="ca-thin-tag">Low n</small>') + '</td>' +
           '<td class="num" title="Share of ' + esc(cfbName(sport, game, side)) + ' runs this way">' +
           (lane.share == null ? 'Not Rated' : (100 * lane.share).toFixed(1) + '%') + '</td>' +
