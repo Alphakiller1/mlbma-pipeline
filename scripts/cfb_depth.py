@@ -757,6 +757,63 @@ def _box_usage(event_id: str) -> dict | None:
     return teams
 
 
+CORE = "https://sports.core.api.espn.com/v2/sports/football/leagues/college-football"
+LINEUP_MIN = 18  # both units are 22; a file with far fewer was not charted
+
+
+def _starters(event_id: str, team_id: str) -> dict[str, str] | None:
+    """{athlete id: "J. Dawson"} for the 22 who started a completed game, or
+    None when ESPN has no lineup for it. The one public record of an offensive
+    lineman playing; the file does not say who else dressed or played."""
+    name = f"starters_{event_id}_{team_id}.json"
+    hit = _cached(name)
+    if hit is not None:
+        return hit
+    try:
+        raw = _get(f"{CORE}/events/{event_id}/competitions/{event_id}/competitors/{team_id}/roster?limit=300")
+    except Exception:
+        return None
+    lineup = {str(e.get("playerId")): e.get("displayName") or "" for e in raw.get("entries") or []
+              if e.get("starter") and e.get("playerId")}
+    if len(lineup) < LINEUP_MIN:
+        return None
+    _store(name, lineup)
+    return lineup
+
+
+def _roster_names(team_id: str) -> dict[str, str]:
+    """{athlete id: full name} on the school's roster, {} when unavailable."""
+    try:
+        raw = _get(f"{ESPN}/teams/{team_id}/roster")
+    except Exception:
+        return {}
+    return {str(p.get("id")): p.get("fullName") or "" for unit in raw.get("athletes") or []
+            for p in unit.get("items") or []}
+
+
+def games_missed(games: list[tuple[bool, bool, bool]]) -> int | None:
+    """The school's games in a row, newest first, without him, or None when
+    the record cannot say. ``games`` is (started, had a line, lineup known)
+    per game, newest first.
+
+    A game without a start or a line is only an absence for a player who
+    normally has one: he must have started, or had a line in three games, and
+    been seen in three quarters of the games from his first to his last. A
+    reserve who made one tackle in September has not "missed" the rest."""
+    seen = [i for i, (start, line, _known) in enumerate(games) if start or line]
+    if not seen:
+        return None
+    if seen[0] == 0:
+        return 0
+    starts, lines = sum(g[0] for g in games), sum(g[1] for g in games)
+    if (not starts and lines < 3) or len(seen) < 0.75 * (seen[-1] - seen[0] + 1):
+        return None
+    since = games[:seen[0]]
+    if starts > lines:  # known by his starts: a game without a lineup says nothing
+        since = [g for g in since if g[2]]
+    return len(since)
+
+
 def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: int = 3) -> dict[str, dict]:
     """{board abbreviation: {athlete id: {"name", "shares", "recent", "missed", "ypa"}}}
     for every player in each published school's completed games this season
@@ -768,7 +825,9 @@ def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: 
     recent  the same over the school's last ``games`` games, appearances or
             not - the measure scripts/fit_cfb_injury_value.py priced, so a
             long absence fades from it the way it faded from the closing lines.
-    missed  the school's games in a row, newest first, without a line from him.
+    missed  the school's games in a row, newest first, without a start or a
+            line from him; None when the record cannot say (games_missed).
+    starts  his starts this season, the only record of a lineman's games.
     ypa     his yards per attempt over those appearances (20+ attempts).
     plays   his plays in the box score this season: pass attempts, carries,
             catches and tackles (no snap counts are published for college
@@ -790,6 +849,10 @@ def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: 
     events = sorted({e for v in pending.values() for e, _ in v})
     with ThreadPoolExecutor(max_workers=6) as pool:
         boxes = dict(zip(events, pool.map(_box_usage, events)))
+        sides = sorted({item for v in pending.values() for item in v})
+        lineups = dict(zip(sides, pool.map(lambda item: _starters(*item), sides)))
+        schools = sorted({tid for _, tid in sides})
+        names = dict(zip(schools, pool.map(_roster_names, schools)))
     out: dict[str, dict] = {}
     shared = ("att", "car", "rec", "tkl")
 
@@ -799,6 +862,8 @@ def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: 
     for board, items in pending.items():  # newest first
         seen: dict[str, dict] = {}
         played = [(event, (boxes.get(event) or {}).get(tid)) for event, tid in items]
+        starters = [lineups.get((event, tid)) for (event, tid), (_, mine) in zip(items, played) if mine]
+        full = names.get(items[0][1]) or {}
         played = [mine for _, mine in played if mine]
         window = dict.fromkeys(USAGE_STATS, 0.0)  # the school over its last `games` games
         for n, mine in enumerate(played):
@@ -806,12 +871,16 @@ def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: 
             if n < games:
                 for s in USAGE_STATS:
                     window[s] += totals[s]
-            for pid, p in mine.items():
-                acc = seen.setdefault(pid, {"name": p.get("name", ""), "games": 0, "missed": n,
+            for pid in [*mine, *(i for i in starters[n] or {} if i not in mine)]:
+                p = mine.get(pid)
+                acc = seen.setdefault(pid, {"name": (p or {}).get("name") or full.get(pid) or starters[n][pid],
+                                            "games": 0,
                                             "own": dict.fromkeys(USAGE_STATS, 0.0),
                                             "team": dict.fromkeys(USAGE_STATS, 0.0),
                                             "recent": dict.fromkeys(USAGE_STATS, 0.0),
                                             "plays": 0.0, "played": 0})
+                if p is None:  # started without a line: a lineman, most often
+                    continue
                 acc["plays"] += sum(p.get(s, 0.0) for s in ("att", "car", "rec", "tkl"))
                 acc["played"] += 1
                 if n < games:
@@ -824,7 +893,10 @@ def recent_usage(season: int, through_week: int, wanted: dict[str, str], games: 
                     acc["own"][s] += p.get(s, 0.0)
                     acc["team"][s] += totals[s]
         if seen:
-            out[board] = {pid: {"name": acc["name"], "missed": acc["missed"],
+            out[board] = {pid: {"name": acc["name"],
+                                "missed": games_missed([(pid in (lineup or {}), pid in mine, lineup is not None)
+                                                        for lineup, mine in zip(starters, played)]),
+                                "starts": sum(pid in (lineup or {}) for lineup in starters),
                                 "shares": share(acc["own"], acc["team"]),
                                 "recent": share(acc["recent"], window),
                                 "ypa": round(acc["own"]["pyds"] / acc["own"]["att"], 3)

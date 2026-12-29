@@ -7882,7 +7882,8 @@ function seasonToggle(game) {
      this season - pass attempts, carries, catches and tackles - with his
      place among his roster's players by the same count (the pill carries the
      colour; CFB values stay neutral) and his games with a line. Linemen are
-     not credited in a box score: no line reads "No line". */
+     not credited in a box score, so a player with more starts than plays reads
+     as his starts (ESPN lineups, 2026-12-29); neither reads "No line". */
   function injuryLoggedCell(pl, label, options) {
     if (options && options.nfl) {
       var snaps = pl.snaps;
@@ -7895,7 +7896,12 @@ function seasonToggle(game) {
     var l = pl.logged;
     if (!l) {
       return injuryMetricCell(label, 'No line',
-        'No box-score line this season under this name; linemen are not credited in a box score', true);
+        'No start and no box-score line this season under this name', true);
+    }
+    if (l.starts > l.count) {
+      return injuryMetricCell(label, esc(l.starts + (l.starts === 1 ? ' start' : ' starts')),
+        'Games started this season (ESPN lineups). A box score credits a lineman with no plays' +
+        (l.count ? ' · ' + l.count + (l.count === 1 ? ' play' : ' plays') + ' logged' : ''));
     }
     var place = l.place;
     var words = place ? place.rank + ordinal(place.rank) + ' of ' + place.of + ' on his roster by plays logged' : '';
@@ -7929,18 +7935,18 @@ function seasonToggle(game) {
      his points, Negligible when the box scores show he is a regular in no
      unit - so the closing lines this was fitted to never moved for him - or
      Not Priced for a defensive regular, whose tackle share was measured
-     against the closing line and did not help. Nothing measured at all stays
+     against the closing line and did not help, or a starting lineman. Nothing measured at all stays
      Not Rated. */
   var NEGLIGIBLE_TITLE = 'In the box scores and a regular in no unit: ' +
     'below 50% of the pass attempts, 25% of the carries, 15% of the receptions ' +
     'and 7% of the tackles, the shares this was fitted on';
-  var UNPRICED_TITLE = 'A defensive regular. Tackle share was measured against the closing line ' +
-    'and did not help, and free college box scores carry no snaps, so no price for him exists';
+  var UNPRICED_TITLE = 'A regular with no price. Only passes, carries and catches moved the closing lines ' +
+    'this was fitted to: tackle share was measured and did not help, and linemen are credited with no plays';
   function injuryValueCell(pl, label, options) {
     if (pl.value == null) {
       if (pl.value_basis === 'negligible') return injuryMetricCell(label, 'Negligible', NEGLIGIBLE_TITLE, true);
       if (pl.value_basis === 'unpriced') return injuryMetricCell(label, 'Not Priced', UNPRICED_TITLE, true);
-      return injuryMetricCell(label, 'Not Rated', 'His name is in no box score for this school this season', true);
+      return injuryMetricCell(label, 'Not Rated', 'His name is in no box score or starting lineup for this school this season', true);
     }
     var title = options.valueNote || 'Points of the spread his club gives up without him';
     if (pl.value_recent != null) {
@@ -7952,13 +7958,15 @@ function seasonToggle(game) {
     }
     return injuryMetricCell(label, esc(injuryPoints(Number(pl.value))) + '<small> pts</small>', title);
   }
-  /* Games in a row his club has played without a box-score line from him
-     (CFB). A long absence is in the line already: Expected Missing counts
+  /* Games in a row his club has played without a start or a box-score line
+     from him (CFB); a reserve's empty games prove nothing, so he has no
+     count (scripts/cfb_depth.py games_missed). A long absence is in the line already: Expected Missing counts
      such a player on the club's last three games (value_recent). */
   function injuryMissedCell(pl, label) {
-    if (pl.missed == null) return injuryMetricCell(label, 'No record', '', true);
+    if (pl.missed == null) return injuryMetricCell(label, 'No record',
+      pl.no_missed_title || '', true);
     return injuryMetricCell(label, esc(pl.missed), pl.snaps ? 'Consecutive club games without an offensive, defensive or special-teams snap' :
-      'Games in a row his club has played without a line from him');
+      'Games in a row his club has played without a start or a box-score line from him');
   }
   function injurySits(pl) {
     if (pl.plays != null) return 1 - pl.plays;
@@ -8080,17 +8088,17 @@ function seasonToggle(game) {
     if (sport === 'cfb') {
       valueNote = CFB_VALUE_NOTE;
       playsNote = 'no college history yet';
-      var values = cfbPlayerValues(game, side);
       var hasTable = (game[side + '_value_table'] || []).length > 0;
       players = players.map(function (pl) {
         var row = {}, rate = CFB_PLAY_RATES[pl.status];
         Object.keys(pl).forEach(function (k) { row[k] = pl[k]; });
         if (hasTable) {
-          row.logged = cfbLogged(game, side, values, pl.player);
+          row.logged = cfbLogged(game, side, pl.player);
+          row.no_missed_title = 'Not a regular this season: a game without a start or a line does not show he missed it';
           // The published table reads every player in the box scores; a report
           // the publisher could not value still gets his reading from it.
-          var seen = values[cfbPlayerKey(pl.player)];
-          if (seen && row.value == null && row.value_basis == null) row.value_basis = seen[5];
+          var seen = cfbPlayerRow(game, side, pl.player);
+          if (seen && row.value == null && row.value_basis == null) row.value_basis = seen[6];
         }
         if (rate) { row.plays = rate[0]; row.plays_n = rate[1]; row.plays_basis = pl.status + ' (NFL official report record)'; }
         // A roster status, not a game designation: he does not play.
@@ -8127,19 +8135,24 @@ function seasonToggle(game) {
     if (!parts.length) return '';
     return (parts[0].charAt(0) + parts[parts.length - 1]).toLowerCase().replace(/['-]/g, '');
   }
-  /* {key: [value, value_recent, missed, plays, played, basis]} from the
-     school's published value table; a key two players share is left out
-     rather than guessed. */
-  function cfbPlayerValues(game, side) {
-    var out = {}, seen = {};
-    (game[side + '_value_table'] || []).forEach(function (row) {
-      var k = cfbPlayerKey(row[0]);
-      if (!k) return;
-      if (seen[k]) { delete out[k]; return; }
-      seen[k] = true;
-      out[k] = row.slice(1);
-    });
-    return out;
+  // His whole name, as scripts/cfb_injury_value.py _full reads it.
+  function cfbFullName(name) {
+    return String(name || '').toLowerCase().replace(/-/g, '').replace(/[^a-z ]/g, '').split(/\s+/)
+      .filter(function (w) { return !/^(jr|sr|ii|iii|iv)$/.test(w); }).join('');
+  }
+  /* His row in the school's published value table: [name, value,
+     value_recent, missed, plays, played, basis, starts]. His full name first,
+     then his initial and surname (Dante and Dakorien Moore are teammates);
+     a name two players fit equally well is left out rather than guessed. */
+  function cfbPlayerRow(game, side, name) {
+    var table = game[side + '_value_table'] || [];
+    var keys = [cfbFullName, cfbPlayerKey];
+    for (var i = 0; i < keys.length; i++) {
+      var want = keys[i](name);
+      var hits = want ? table.filter(function (row) { return keys[i](row[0]) === want; }) : [];
+      if (hits.length) return hits.length === 1 ? hits[0] : null;
+    }
+    return null;
   }
 
   // A count's place among the roster's players with any plays logged (ties share).
@@ -8150,10 +8163,10 @@ function seasonToggle(game) {
     return { rank: 1 + pool.filter(function (v) { return v > count; }).length, of: pool.length };
   }
   // His plays logged, games and roster place, or null when the table does not name him.
-  function cfbLogged(game, side, values, name) {
-    var hit = values[cfbPlayerKey(name)];
-    if (!hit || hit[3] == null) return null;
-    return { count: hit[3], games: hit[4] || 0, place: cfbRosterPlace(game, side, hit[3]) };
+  function cfbLogged(game, side, name) {
+    var hit = cfbPlayerRow(game, side, name);
+    if (!hit || hit[4] == null) return null;
+    return { count: hit[4], games: hit[5] || 0, starts: hit[7] || 0, place: cfbRosterPlace(game, side, hit[4]) };
   }
 
   function watchCfbInjuries(host, sport, game, adapter) {
@@ -8189,12 +8202,11 @@ function seasonToggle(game) {
         // A conference report names more players than the saved Covers and
         // RotoWire list: each takes his value and games missed from the
         // school's value table, and the saved list's injury where it has one.
-        var values = cfbPlayerValues(game, side);
         next.players = next.players.map(function (pl) {
           var facts = designation(pl) || {};
-          var hit = values[cfbPlayerKey(pl.player)];
+          var hit = cfbPlayerRow(game, side, pl.player);
           var row = Object.assign({}, pl, hit
-            ? { value: hit[0], value_recent: hit[1], missed: hit[2] }
+            ? { value: hit[1], value_recent: hit[2], missed: hit[3] }
             : { value: facts.value, value_recent: facts.value_recent, missed: facts.missed });
           if (!row.injury && facts.injury) row.injury = facts.injury;
           return row;

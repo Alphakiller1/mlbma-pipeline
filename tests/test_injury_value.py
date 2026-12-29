@@ -95,13 +95,18 @@ class CfbValueTests(unittest.TestCase):
         def event(week):
             return {"id": f"e{week}", "status": {"type": {"completed": True}},
                     "competitions": [{"competitors": [{"team": {"abbreviation": "PITT", "id": "221"}}]}]}
-        self.saved = (cfb_depth._week_events, cfb_depth._box_usage)
+        self.saved = (cfb_depth._week_events, cfb_depth._box_usage, cfb_depth._starters, cfb_depth._roster_names)
+        # A lineman (id 4) starts every game but the last and never has a line.
+        cfb_depth._starters = lambda eid, tid: {("1" if int(eid[1:]) < 3 else "2"): "",
+                                                **({"4": "L. Tackle"} if eid != "e5" else {})}
+        cfb_depth._roster_names = lambda tid: {"4": "Lou Tackle"}
         cfb_depth._week_events = lambda season, week: [event(week)] if week in lines else []
         cfb_depth._box_usage = lambda eid: {"221": lines[int(eid[1:])]}
         self.usage = cfb_depth.recent_usage(2026, 6, {"PITT": "PITT"})["PITT"]
 
     def tearDown(self):
-        self.depth._week_events, self.depth._box_usage = self.saved
+        (self.depth._week_events, self.depth._box_usage, self.depth._starters,
+         self.depth._roster_names) = self.saved
 
     def test_usage_reads_his_role_and_how_long_he_has_been_out(self):
         ace, ben = self.usage["1"], self.usage["2"]
@@ -109,6 +114,34 @@ class CfbValueTests(unittest.TestCase):
         self.assertEqual(ace["shares"]["att"], 1.0)   # his own appearances
         self.assertEqual(ace["recent"]["att"], 0.0)   # the school's last three games
         self.assertEqual((ben["missed"], ben["shares"]["att"], ben["recent"]["att"]), (0, 1.0, 1.0))
+
+    def test_a_lineman_is_read_by_his_starts(self):
+        import cfb_injury_value
+        lou = self.usage["4"]
+        self.assertEqual((lou["name"], lou["starts"], lou["plays"], lou["played"], lou["missed"]),
+                         ("Lou Tackle", 4, 0, 0, 1))
+        entry = {"player": "Lou Tackle", "status": "Out"}
+        cfb_injury_value.attach([entry], self.usage)
+        self.assertEqual((entry["value"], entry["value_basis"], entry["missed"]), (None, "unpriced", 1))
+
+    def test_games_missed_needs_a_regular(self):
+        missed = self.depth.games_missed
+        S, L, N, U = (True, False, True), (False, True, True), (False, False, True), (False, False, False)
+        self.assertEqual(missed([L, N, N]), 0)
+        self.assertIsNone(missed([N] * 11 + [L]))          # one tackle in September
+        self.assertIsNone(missed([N, L, N, N, L, N, L]))   # a reserve's scattered lines
+        self.assertEqual(missed([N, N, L, L, L, L]), 2)
+        self.assertEqual(missed([N, N, S]), 2)             # hurt after a week 1 start
+        self.assertEqual(missed([N, U, S, S]), 1)          # no lineup says nothing of a lineman
+        self.assertIsNone(missed([N, N]))
+
+    def test_a_full_name_beats_a_shared_initial(self):
+        import cfb_injury_value
+        usage = {"1": {"name": "Dante Moore"}, "2": {"name": "Dakorien Moore"}, "3": {"name": "Elbert Hill IV"}}
+        find = lambda name: (cfb_injury_value.find(usage, name) or {}).get("name")
+        self.assertEqual(find("Dante Moore"), "Dante Moore")
+        self.assertIsNone(find("D. Moore"))
+        self.assertEqual(find("Rock Hill"), "Elbert Hill IV")
 
     def test_a_long_absence_keeps_his_value_but_not_his_recent_value(self):
         import cfb_injury_value
