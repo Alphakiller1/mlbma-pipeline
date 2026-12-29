@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-29",
- "generated_at_utc": "2026-12-29T13:07:47+00:00",
+ "generated_at_utc": "2026-12-29T21:14:40+00:00",
  "data_through_utc": "2026-12-29T03:30Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -2128,7 +2128,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 79.1672,
       "better": "neutral",
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "format": "num"
      },
@@ -4394,9 +4394,19 @@
      "value": 0.53
     },
     {
+     "player_id": "4066650",
+     "player_name": "Zach Collins",
+     "value": 0.47
+    },
+    {
      "player_id": "5105555",
      "player_name": "Tobe Awaka",
      "value": 0.37
+    },
+    {
+     "player_id": "4848625",
+     "player_name": "Dailyn Swain",
+     "value": 0.33
     }
    ],
    "away_injuries": [
@@ -4443,14 +4453,42 @@
      "missed": 1
     },
     {
+     "player_id": "4848625",
+     "player_name": "Dailyn Swain",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.33,
+     "value_recent": 0.5,
+     "missed": 1
+    },
+    {
+     "player_id": "4066650",
+     "player_name": "Zach Collins",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Illness",
+     "detail": "Illness",
+     "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+     "date": "2026-12-29T16:21Z",
+     "return_date": "2026-12-29",
+     "value": 0.47,
+     "value_recent": 0.44,
+     "missed": 0
+    },
+    {
      "player_id": "4278067",
      "player_name": "Nic Claxton",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Left Midfoot Sprain",
      "detail": "Foot",
-     "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
-     "date": "2026-12-28T20:13Z",
+     "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
+     "date": "2026-12-29T16:19Z",
      "return_date": "2026-12-29",
      "value": 1.19,
      "value_recent": 1.19,
@@ -8853,18 +8891,18 @@
      "value": null
     },
     {
-     "player_id": "2490149",
-     "player_name": "CJ McCollum",
-     "status": "Questionable",
+     "player_id": "4684443",
+     "player_name": "Rafael Castro",
+     "status": "Doubtful",
      "source": "official",
-     "reason": "Injury/Illness - Left Calf Strain",
-     "detail": "Left Calf Strain",
-     "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-     "date": "2026-12-28T22:17Z",
-     "return_date": "2026-12-29",
-     "value": 1.23,
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.15,
      "value_recent": 0.0,
-     "missed": 17
+     "missed": 0
     },
     {
      "player_id": "4280151",
@@ -8881,18 +8919,18 @@
      "missed": 1
     },
     {
-     "player_id": "4684443",
-     "player_name": "Rafael Castro",
-     "status": "Questionable",
+     "player_id": "2490149",
+     "player_name": "CJ McCollum",
+     "status": "Probable",
      "source": "official",
-     "reason": "G League - Two-Way",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
-     "value": 0.15,
+     "reason": "Injury/Illness - Left Calf Strain",
+     "detail": "Left Calf Strain",
+     "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+     "date": "2026-12-29T17:06Z",
+     "return_date": "2026-12-29",
+     "value": 1.23,
      "value_recent": 0.0,
-     "missed": 0
+     "missed": 17
     }
    ],
    "away_x_factor": {
@@ -13250,20 +13288,6 @@
      "date": "2026-12-11T04:48Z",
      "return_date": "2027-01-01",
      "value": null
-    },
-    {
-     "player_id": "5239561",
-     "player_name": "Jase Richardson",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Concussion Protocol",
-     "detail": "Concussion",
-     "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-     "date": "2026-12-28T19:19Z",
-     "return_date": "2026-12-29",
-     "value": 0.26,
-     "value_recent": 0.27,
-     "missed": 3
     }
    ],
    "home_form": {
@@ -15260,7 +15284,7 @@
       "label": "Rotation Weight (lb, minutes-weighted)",
       "value": 222.0413,
       "better": "neutral",
-      "rank": 10,
+      "rank": 11,
       "of": 30,
       "format": "num"
      },
@@ -17512,13 +17536,13 @@
      "value": 0.74
     },
     {
-     "player_id": "5211176",
-     "player_name": "Tidjane Salaun",
+     "player_id": "2583632",
+     "player_name": "Royce O'Neale",
      "value": 0.62
     },
     {
-     "player_id": "2583632",
-     "player_name": "Royce O'Neale",
+     "player_id": "5211176",
+     "player_name": "Tidjane Salaun",
      "value": 0.62
     },
     {
@@ -17545,9 +17569,9 @@
      "source": "official",
      "reason": "Injury/Illness - Left Groin Strain",
      "detail": "Left Groin Strain",
-     "comment": "White (groin) won't play Tuesday against the Magic.",
-     "date": "2026-12-28T22:18Z",
-     "return_date": "2026-12-31",
+     "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
+     "date": "2026-12-29T19:29Z",
+     "return_date": "2027-01-07",
      "value": 1.67,
      "value_recent": 1.64,
      "missed": 2
@@ -17559,9 +17583,9 @@
      "source": "official",
      "reason": "Injury/Illness - Left Hamstring Strain",
      "detail": "Left Hamstring Strain",
-     "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
-     "date": "2026-12-20T22:08Z",
-     "return_date": "2026-12-31",
+     "comment": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",
+     "date": "2026-12-29T19:33Z",
+     "return_date": "2027-01-07",
      "value": 0.19,
      "value_recent": 0.0,
      "missed": 22
@@ -19779,7 +19803,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 79.1036,
       "better": "neutral",
-      "rank": 11,
+      "rank": 10,
       "of": 30,
       "format": "num"
      },
@@ -22012,12 +22036,12 @@
     {
      "player_id": "4396907",
      "player_name": "Darius Garland",
-     "status": "Questionable",
+     "status": "Doubtful",
      "source": "official",
      "reason": "Injury/Illness - Left Ankle Sprain",
      "detail": "Left Ankle Sprain",
-     "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
-     "date": "2026-12-28T22:06Z",
+     "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
+     "date": "2026-12-29T17:43Z",
      "return_date": "2026-12-29",
      "value": 1.45,
      "value_recent": 1.4,
@@ -22026,12 +22050,12 @@
     {
      "player_id": "5075626",
      "player_name": "Baba Miller",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Right Foot Inflammation / Soreness",
      "detail": "Right Foot Soreness",
-     "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
-     "date": "2026-12-28T22:07Z",
+     "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
+     "date": "2026-12-29T17:51Z",
      "return_date": "2026-12-29",
      "value": 0.86,
      "value_recent": 1.04,
@@ -22040,12 +22064,12 @@
     {
      "player_id": "4432170",
      "player_name": "Isaiah Jackson",
-     "status": "Questionable",
+     "status": "Probable",
      "source": "official",
      "reason": "Injury/Illness - Illness",
      "detail": "Illness",
-     "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
-     "date": "2026-12-28T22:09Z",
+     "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
+     "date": "2026-12-29T17:47Z",
      "return_date": "2026-12-29",
      "value": 0.68,
      "value_recent": 0.59,
@@ -30899,13 +30923,13 @@
      "value": 0.45
     },
     {
-     "player_id": "4431772",
-     "player_name": "Myron Gardner",
+     "player_id": "3899664",
+     "player_name": "Simone Fontecchio",
      "value": 0.41
     },
     {
-     "player_id": "3899664",
-     "player_name": "Simone Fontecchio",
+     "player_id": "4431772",
+     "player_name": "Myron Gardner",
      "value": 0.41
     },
     {
@@ -39508,13 +39532,13 @@
      "value": 0.42
     },
     {
-     "player_id": "5107968",
-     "player_name": "Ja'Kobi Gillespie",
+     "player_id": "3134916",
+     "player_name": "Jordan McLaughlin",
      "value": 0.4
     },
     {
-     "player_id": "3134916",
-     "player_name": "Jordan McLaughlin",
+     "player_id": "5107968",
+     "player_name": "Ja'Kobi Gillespie",
      "value": 0.4
     }
    ],
@@ -43883,7 +43907,7 @@
      "detail": "Left Ankle Sprain",
      "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
      "date": "2026-12-28T23:28Z",
-     "return_date": "2027-01-03",
+     "return_date": "2027-01-05",
      "value": 0.21,
      "value_recent": 0.0,
      "missed": 8
@@ -43897,7 +43921,7 @@
      "detail": "Right Hamstring Strain",
      "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
      "date": "2026-12-21T19:11Z",
-     "return_date": "2027-01-02",
+     "return_date": "2027-01-05",
      "value": 0.1,
      "value_recent": 0.0,
      "missed": 15
@@ -46127,7 +46151,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 79.3005,
       "better": "neutral",
-      "rank": 6,
+      "rank": 5,
       "of": 30,
       "format": "num"
      },
@@ -46876,7 +46900,7 @@
       "player_name": "Ryan Rollins",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
-      "status": null,
+      "status": "Out",
       "mpg": 26.2,
       "ppg": 12.7,
       "height_in": 75.0,
@@ -48410,6 +48434,20 @@
     }
    ],
    "away_injuries": [
+    {
+     "player_id": "4591725",
+     "player_name": "Ryan Rollins",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Lumbar Spine Spasm",
+     "detail": "Back",
+     "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
+     "date": "2026-12-29T18:08Z",
+     "return_date": "2026-12-31",
+     "value": 1.38,
+     "value_recent": 1.38,
+     "missed": 0
+    },
     {
      "player_id": "4432848",
      "player_name": "Jaime Jaquez Jr.",
@@ -52689,13 +52727,13 @@
      "value": 1.09
     },
     {
-     "player_id": "2991350",
-     "player_name": "Alex Caruso",
+     "player_id": "5241364",
+     "player_name": "Bennett Stirtz",
      "value": 1.02
     },
     {
-     "player_id": "5241364",
-     "player_name": "Bennett Stirtz",
+     "player_id": "2991350",
+     "player_name": "Alex Caruso",
      "value": 1.02
     },
     {
@@ -61422,19 +61460,24 @@
      "value": 0.55
     },
     {
-     "player_id": "4706557",
-     "player_name": "Chris Youngblood",
+     "player_id": "4066399",
+     "player_name": "Micah Potter",
      "value": 0.36
     },
     {
-     "player_id": "4066399",
-     "player_name": "Micah Potter",
+     "player_id": "4706557",
+     "player_name": "Chris Youngblood",
      "value": 0.36
     },
     {
      "player_id": "4578893",
      "player_name": "Vit Krejci",
      "value": 0.34
+    },
+    {
+     "player_id": "4592435",
+     "player_name": "Branden Carlson",
+     "value": 0.22
     },
     {
      "player_id": "4593043",
@@ -61486,20 +61529,6 @@
      "missed": 25
     },
     {
-     "player_id": "6606",
-     "player_name": "Damian Lillard",
-     "status": "Questionable",
-     "source": "official",
-     "reason": "Injury/Illness - Right Calf Injury Management",
-     "detail": "Right Calf Soreness",
-     "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
-     "date": "2026-12-29T01:24Z",
-     "return_date": "2026-12-29",
-     "value": 1.72,
-     "value_recent": 0.0,
-     "missed": 14
-    },
-    {
      "player_id": "5105565",
      "player_name": "Donovan Clingan",
      "status": "Questionable",
@@ -61512,6 +61541,34 @@
      "value": 1.4,
      "value_recent": 1.4,
      "missed": 0
+    },
+    {
+     "player_id": "4703889",
+     "player_name": "Jayson Kent",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.59,
+     "value_recent": 0.59,
+     "missed": 0
+    },
+    {
+     "player_id": "4592435",
+     "player_name": "Branden Carlson",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "G League - On Assignment",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.22,
+     "value_recent": 0.21,
+     "missed": 3
     },
     {
      "player_id": "4593043",
@@ -63720,7 +63777,7 @@
       "label": "Rotation Weight (lb, minutes-weighted)",
       "value": 222.8335,
       "better": "neutral",
-      "rank": 8,
+      "rank": 9,
       "of": 30,
       "format": "num"
      },
@@ -65269,7 +65326,7 @@
       "player_name": "Jaylen Brown",
       "position": "G",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png",
-      "status": null,
+      "status": "Out",
       "mpg": 32.2,
       "ppg": 19.9,
       "height_in": 78.0,
@@ -66001,6 +66058,20 @@
     }
    ],
    "away_injuries": [
+    {
+     "player_id": "3917376",
+     "player_name": "Jaylen Brown",
+     "status": "Out",
+     "source": "official",
+     "reason": "Injury/Illness - Left Hamstring Injury Management",
+     "detail": "Hamstring",
+     "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+     "date": "2026-12-29T21:04Z",
+     "return_date": "2026-12-30",
+     "value": 1.51,
+     "value_recent": 1.25,
+     "missed": 0
+    },
     {
      "player_id": "4871141",
      "player_name": "Ariel Hukporti",
@@ -70253,7 +70324,7 @@
      "player_name": "Keegan Murray",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Left Ankle Injury",
+     "reason": "Injury/Illness - Left Ankle Injury Management",
      "detail": "Left Ankle",
      "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
      "date": "2026-12-24T01:01Z",
@@ -70268,7 +70339,7 @@
      "status": "Out",
      "source": "official",
      "reason": "Injury/Illness - Left Plantar Fasciitis",
-     "detail": "Left Ankle Soreness",
+     "detail": "Left Foot Soreness",
      "comment": "Black (ankle) won't play in Tuesday's game against the 76ers.",
      "date": "2026-12-29T00:58Z",
      "return_date": "2026-12-31",
@@ -72501,7 +72572,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 79.1747,
       "better": "neutral",
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "format": "num"
      },
@@ -73834,7 +73905,7 @@
       "player_name": "Tari Eason",
       "position": "F",
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
-      "status": null,
+      "status": "Day-To-Day",
       "mpg": 24.3,
       "ppg": 10.8,
       "height_in": 80.0,
@@ -74823,6 +74894,20 @@
      "value": 0.12,
      "value_recent": 0.0,
      "missed": 1
+    },
+    {
+     "player_id": "4433192",
+     "player_name": "Tari Eason",
+     "status": "Questionable",
+     "source": "official",
+     "reason": "Injury/Illness - Left IT Band Tightness",
+     "detail": "Thigh",
+     "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+     "date": "2026-12-29T20:34Z",
+     "return_date": "2026-12-29",
+     "value": 1.4,
+     "value_recent": 1.4,
+     "missed": 0
     }
    ],
    "home_form": {
@@ -76811,7 +76896,7 @@
       "label": "Rotation Height (in, minutes-weighted)",
       "value": 79.1658,
       "better": "neutral",
-      "rank": 9,
+      "rank": 8,
       "of": 30,
       "format": "num"
      },
@@ -79030,13 +79115,13 @@
      "value": 0.57
     },
     {
-     "player_id": "5105817",
-     "player_name": "Carson Cooper",
+     "player_id": "5060631",
+     "player_name": "Adou Thiero",
      "value": 0.35
     },
     {
-     "player_id": "5060631",
-     "player_name": "Adou Thiero",
+     "player_id": "5105817",
+     "player_name": "Carson Cooper",
      "value": 0.35
     },
     {
@@ -79259,7 +79344,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_08_00AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_00PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -79392,5 +79477,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-29T17:53:46+00:00"
+ "published_at_utc": "2026-12-29T23:27:21+00:00"
 }
