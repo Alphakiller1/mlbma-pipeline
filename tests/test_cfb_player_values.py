@@ -22,8 +22,8 @@ class TableTests(unittest.TestCase):
             "3": {"name": "", "shares": {"car": 1.0}, "recent": {}, "missed": 0},
         }
         rows = civ.table(usage, COEF)
-        self.assertEqual(rows, [["Ronnie Royal III", None, None, 0, 31, 10, civ.UNPRICED],
-                                ["Will Wilson", 9.0, 3.0, 2, 140, 8, civ.PRICED]])
+        self.assertEqual(rows, [["Ronnie Royal III", None, None, 0, 31, 10, civ.UNPRICED, 0],
+                                ["Will Wilson", 9.0, 3.0, 2, 140, 8, civ.PRICED, 0]])
 
     def test_every_listed_player_reads_as_one_of_three_things(self):
         """Owner 2026-11-28: rate everyone, and say Negligible when a player
@@ -81,9 +81,9 @@ vm.runInThisContext(src.slice(start, end));
 const names = JSON.parse(process.argv[2]);
 const game = { away_value_table: [['Will Wilson', 9, 3, 2, 140, 8], ['Will Walker', 1, 1, 0, 0, 1],
   ['Ronnie Royal III', null, null, 0, 31, 10], ['Max Riley', null, null, 3, 31, 6]] };
-const values = cfbPlayerValues(game, 'away');
+const values = { wwilson: cfbPlayerRow(game, 'away', 'W. Wilson'), rroyal: cfbPlayerRow(game, 'away', 'Ronnie Royal, III') };
 process.stdout.write(JSON.stringify({ keys: names.map(cfbPlayerKey), values: values,
-  logged: ['Will Wilson', 'Ronnie Royal, III', 'Max Riley', 'Will Walker', 'Nobody Here'].map(n => cfbLogged(game, 'away', values, n)) }));
+  logged: ['Will Wilson', 'Ronnie Royal, III', 'Max Riley', 'Will Walker', 'Nobody Here'].map(n => cfbLogged(game, 'away', n)) }));
 """
         done = subprocess.run([shutil.which("node"), "-e", script, str(ROOT), json.dumps(NAMES)],
                               capture_output=True, text=True, encoding="utf-8", timeout=60)
@@ -91,27 +91,27 @@ process.stdout.write(JSON.stringify({ keys: names.map(cfbPlayerKey), values: val
         out = json.loads(done.stdout)
         self.assertEqual(out["keys"], [cfb_injuries._key(n) for n in NAMES])
         # Will Wilson and Will Walker share "wwilson"? No: "wwilson" and "wwalker" - both kept.
-        self.assertEqual(out["values"]["wwilson"], [9, 3, 2, 140, 8])
-        self.assertEqual(out["values"]["rroyal"], [None, None, 0, 31, 10])
+        self.assertEqual(out["values"]["wwilson"], ["Will Wilson", 9, 3, 2, 140, 8])
+        self.assertEqual(out["values"]["rroyal"], ["Ronnie Royal III", None, None, 0, 31, 10])
         # Plays logged ranked among the roster's players with any; ties share a place.
         wilson, royal, riley, walker, nobody = out["logged"]
-        self.assertEqual(wilson, {"count": 140, "games": 8, "place": {"rank": 1, "of": 3}})
+        self.assertEqual(wilson, {"count": 140, "games": 8, "starts": 0, "place": {"rank": 1, "of": 3}})
         self.assertEqual((royal["place"], riley["place"]), ({"rank": 2, "of": 3}, {"rank": 2, "of": 3}))
-        self.assertEqual(walker, {"count": 0, "games": 1, "place": None})
+        self.assertEqual(walker, {"count": 0, "games": 1, "starts": 0, "place": None})
         self.assertIsNone(nobody)
 
-    def test_a_key_two_players_share_is_left_out(self):
+    def test_teammates_who_share_a_key_are_told_apart_by_full_name(self):
         script = r"""
 const fs = require('fs'), vm = require('vm');
 const src = fs.readFileSync(process.argv[1] + '/dashboard/public_game_detail.js', 'utf8');
 vm.runInThisContext(src.slice(src.indexOf('function cfbPlayerKey('), src.indexOf('function watchCfbInjuries(')));
 const game = { home_value_table: [['Jalen Smith', 2, 2, 0, 9, 2], ['Jordan Smith', 1, 1, 0, 4, 2], ['Max Riley', null, null, 3, 0, 0]] };
-process.stdout.write(JSON.stringify(cfbPlayerValues(game, 'home')));
+process.stdout.write(JSON.stringify(['Jalen Smith', 'Jordan Smith', 'J. Smith', 'M. Riley'].map(n => (cfbPlayerRow(game, 'home', n) || [null])[0])));
 """
         done = subprocess.run([shutil.which("node"), "-e", script, str(ROOT)],
                               capture_output=True, text=True, encoding="utf-8", timeout=60)
         self.assertEqual(done.returncode, 0, done.stderr[-1500:])
-        self.assertEqual(json.loads(done.stdout), {"mriley": [None, None, 3, 0, 0]})
+        self.assertEqual(json.loads(done.stdout), ["Jalen Smith", "Jordan Smith", None, "Max Riley"])
 
 
 if __name__ == "__main__":
