@@ -2,14 +2,14 @@
  "schema": "chase-public-nba-predictability/1",
  "sport": "nba",
  "season": 2027,
- "games": 490,
+ "games": 491,
  "teams": {
   "BOS": {
    "offense": {
     "predictability": 3,
     "place": 29,
     "of": 30,
-    "off_curve": 0.1493,
+    "off_curve": 0.1492,
     "volatility": 1.04,
     "game_spread": 11.9962,
     "games": 33
@@ -18,7 +18,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -28,7 +28,7 @@
     "predictability": 24,
     "place": 23,
     "of": 30,
-    "off_curve": 0.139,
+    "off_curve": 0.1389,
     "volatility": 1.014,
     "game_spread": 11.6925,
     "games": 32
@@ -37,15 +37,15 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "PHI": {
    "offense": {
-    "predictability": 69,
-    "place": 10,
+    "predictability": 72,
+    "place": 9,
     "of": 30,
     "off_curve": 0.1296,
     "volatility": 0.99,
@@ -56,7 +56,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -75,7 +75,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -94,7 +94,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -113,15 +113,15 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "MIN": {
    "offense": {
-    "predictability": 66,
-    "place": 11,
+    "predictability": 69,
+    "place": 10,
     "of": 30,
     "off_curve": 0.1296,
     "volatility": 0.99,
@@ -132,7 +132,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -151,7 +151,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -170,26 +170,26 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "LAL": {
    "offense": {
-    "predictability": 45,
-    "place": 17,
+    "predictability": 41,
+    "place": 18,
     "of": 30,
-    "off_curve": 0.1326,
-    "volatility": 0.997,
-    "game_spread": 11.5048,
-    "games": 32
+    "off_curve": 0.1329,
+    "volatility": 0.998,
+    "game_spread": 11.5145,
+    "games": 33
    },
    "curve": {
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -199,7 +199,7 @@
     "predictability": 48,
     "place": 16,
     "of": 30,
-    "off_curve": 0.1317,
+    "off_curve": 0.1316,
     "volatility": 0.995,
     "game_spread": 11.4757,
     "games": 32
@@ -208,7 +208,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -227,7 +227,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -246,7 +246,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -265,7 +265,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -275,7 +275,7 @@
     "predictability": 0,
     "place": 30,
     "of": 30,
-    "off_curve": 0.152,
+    "off_curve": 0.1519,
     "volatility": 1.047,
     "game_spread": 12.0757,
     "games": 32
@@ -284,7 +284,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -303,15 +303,15 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "CHI": {
    "offense": {
-    "predictability": 59,
-    "place": 13,
+    "predictability": 62,
+    "place": 12,
     "of": 30,
     "off_curve": 0.1298,
     "volatility": 0.99,
@@ -322,7 +322,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -332,7 +332,7 @@
     "predictability": 93,
     "place": 3,
     "of": 30,
-    "off_curve": 0.1247,
+    "off_curve": 0.1246,
     "volatility": 0.977,
     "game_spread": 11.2674,
     "games": 32
@@ -341,17 +341,17 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "UTAH": {
    "offense": {
-    "predictability": 72,
-    "place": 9,
+    "predictability": 76,
+    "place": 8,
     "of": 30,
-    "off_curve": 0.1295,
+    "off_curve": 0.1294,
     "volatility": 0.989,
     "game_spread": 11.4107,
     "games": 33
@@ -360,7 +360,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -370,7 +370,7 @@
     "predictability": 28,
     "place": 22,
     "of": 30,
-    "off_curve": 0.1371,
+    "off_curve": 0.137,
     "volatility": 1.009,
     "game_spread": 11.6364,
     "games": 35
@@ -379,7 +379,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -398,7 +398,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -408,7 +408,7 @@
     "predictability": 100,
     "place": 1,
     "of": 30,
-    "off_curve": 0.114,
+    "off_curve": 0.1139,
     "volatility": 0.949,
     "game_spread": 10.9453,
     "games": 34
@@ -417,15 +417,15 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "DAL": {
    "offense": {
-    "predictability": 62,
-    "place": 12,
+    "predictability": 66,
+    "place": 11,
     "of": 30,
     "off_curve": 0.1297,
     "volatility": 0.99,
@@ -436,34 +436,34 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "HOU": {
    "offense": {
-    "predictability": 76,
-    "place": 8,
+    "predictability": 59,
+    "place": 13,
     "of": 30,
-    "off_curve": 0.1294,
-    "volatility": 0.989,
-    "game_spread": 11.4089,
-    "games": 31
+    "off_curve": 0.1298,
+    "volatility": 0.99,
+    "game_spread": 11.422,
+    "games": 32
    },
    "curve": {
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   },
   "PHX": {
    "offense": {
-    "predictability": 41,
-    "place": 18,
+    "predictability": 45,
+    "place": 17,
     "of": 30,
     "off_curve": 0.1327,
     "volatility": 0.998,
@@ -474,7 +474,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -493,7 +493,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -512,7 +512,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -531,7 +531,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -550,7 +550,7 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
@@ -569,11 +569,11 @@
     "metric": "Points per 100 possessions",
     "event": "possession",
     "z": 1.5,
-    "league_spread": 11.5338,
+    "league_spread": 11.5345,
     "league_off_curve": 0.1336,
     "units": 30
    }
   }
  },
- "generated_at_utc": "2026-12-30T06:00:59+00:00"
+ "generated_at_utc": "2026-12-30T09:03:37+00:00"
 }
