@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2026-12-31",
- "generated_at_utc": "2026-12-31T09:54:06+00:00",
+ "generated_at_utc": "2026-12-31T17:56:14+00:00",
  "data_through_utc": "2026-12-31T03:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -121,8 +121,8 @@
    "id": "401910226",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/31 - 1:00 PM EST",
+   "game_state": "final",
+   "status_detail": "Final",
    "kickoff_utc": "2026-12-31T18:00Z",
    "away": "SA",
    "home": "CHA",
@@ -132,12 +132,12 @@
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
    "away_color": "#c4ced4",
    "home_color": "#008ca8",
-   "away_record": "29-6",
-   "home_record": "14-18",
+   "away_record": "30-6",
+   "home_record": "14-19",
    "away_split_record": "16-2",
    "home_split_record": "9-9",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 115,
+   "home_score": 93,
    "venue": "Spectrum Center",
    "venue_city": "Charlotte, NC",
    "broadcast": "NBA TV / DAZN SAS",
@@ -4368,6 +4368,11 @@
      "player_id": "5105809",
      "player_name": "Tarris Reed Jr.",
      "value": 0.39
+    },
+    {
+     "player_id": "4713010",
+     "player_name": "David Jones Garcia",
+     "value": 0.13
     }
    ],
    "away_injuries": [
@@ -4400,6 +4405,34 @@
      "missed": 11
     },
     {
+     "player_id": "4713010",
+     "player_name": "David Jones Garcia",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.13,
+     "value_recent": 0.17,
+     "missed": 1
+    },
+    {
+     "player_id": "5105337",
+     "player_name": "Maliq Brown",
+     "status": "Out",
+     "source": "official",
+     "reason": "G League - Two-Way",
+     "detail": "Left Lower Leg",
+     "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+     "date": "2026-12-22T16:11Z",
+     "return_date": "2026-12-31",
+     "value": 0.04,
+     "value_recent": 0.0,
+     "missed": 7
+    },
+    {
      "player_id": "5101845",
      "player_name": "Jayden Quaintance",
      "status": "Out",
@@ -4410,20 +4443,6 @@
      "date": "2026-12-30T23:28Z",
      "return_date": "2027-01-07",
      "value": null
-    },
-    {
-     "player_id": "5105337",
-     "player_name": "Maliq Brown",
-     "status": "Day-To-Day",
-     "source": "espn",
-     "reason": null,
-     "detail": "Left Lower Leg",
-     "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-     "date": "2026-12-22T16:11Z",
-     "return_date": "2026-12-31",
-     "value": 0.04,
-     "value_recent": 0.0,
-     "missed": 7
     }
    ],
    "home_form": {
@@ -8642,13 +8661,13 @@
      "value": 1.67
     },
     {
-     "player_id": "3135045",
-     "player_name": "Grayson Allen",
+     "player_id": "4433249",
+     "player_name": "Moussa Diabate",
      "value": 1.42
     },
     {
-     "player_id": "4433249",
-     "player_name": "Moussa Diabate",
+     "player_id": "3135045",
+     "player_name": "Grayson Allen",
      "value": 1.42
     },
     {
@@ -8716,6 +8735,20 @@
      "value": 1.67,
      "value_recent": 1.51,
      "missed": 3
+    },
+    {
+     "player_id": "4066218",
+     "player_name": "Grant Williams",
+     "status": "Out",
+     "source": "official",
+     "reason": "Personal Reasons",
+     "detail": "Personal",
+     "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+     "date": "2026-12-31T15:06Z",
+     "return_date": "2027-01-02",
+     "value": 0.8,
+     "value_recent": 0.8,
+     "missed": 0
     },
     {
      "player_id": "5061575",
@@ -8935,8 +8968,8 @@
    "id": "401910227",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/31 - 3:00 PM EST",
+   "game_state": "live",
+   "status_detail": "5:07 - 2nd",
    "kickoff_utc": "2026-12-31T20:00Z",
    "away": "MIL",
    "home": "ATL",
@@ -8950,8 +8983,8 @@
    "home_record": "19-13",
    "away_split_record": "1-16",
    "home_split_record": "9-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 37,
+   "home_score": 51,
    "venue": "State Farm Arena",
    "venue_city": "Atlanta, GA",
    "broadcast": "NBA League Pass / MyMi / Bucks App",
@@ -17924,8 +17957,8 @@
    "id": "401910228",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/31 - 3:00 PM EST",
+   "game_state": "live",
+   "status_detail": "5:25 - 2nd",
    "kickoff_utc": "2026-12-31T20:00Z",
    "away": "LAC",
    "home": "CLE",
@@ -17939,8 +17972,8 @@
    "home_record": "15-18",
    "away_split_record": "1-15",
    "home_split_record": "10-8",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 46,
+   "home_score": 50,
    "venue": "Rocket Arena",
    "venue_city": "Cleveland, OH",
    "broadcast": "NBA League Pass / ClipperVision / DAZN CLE",
@@ -22180,7 +22213,7 @@
      "player_name": "Keaton Wagler",
      "status": "Questionable",
      "source": "official",
-     "reason": "Injury/Illness - Left Shoulder Soreness",
+     "reason": "Injury/Illness - Left Shoulder",
      "detail": "Shoulder",
      "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
      "date": "2026-12-30T22:07Z",
@@ -26400,13 +26433,13 @@
      "value": 0.57
     },
     {
-     "player_id": "3934723",
-     "player_name": "Thomas Bryant",
+     "player_id": "2995706",
+     "player_name": "Mario Hezonja",
      "value": 0.53
     },
     {
-     "player_id": "2995706",
-     "player_name": "Mario Hezonja",
+     "player_id": "3934723",
+     "player_name": "Thomas Bryant",
      "value": 0.53
     },
     {
@@ -26674,8 +26707,8 @@
    "id": "401910229",
    "sport": "nba",
    "season": 2027,
-   "game_state": "scheduled",
-   "status_detail": "12/31 - 3:00 PM EST",
+   "game_state": "live",
+   "status_detail": "5:33 - 2nd",
    "kickoff_utc": "2026-12-31T20:00Z",
    "away": "ORL",
    "home": "IND",
@@ -26689,8 +26722,8 @@
    "home_record": "15-18",
    "away_split_record": "12-6",
    "home_split_record": "7-7",
-   "away_score": null,
-   "home_score": null,
+   "away_score": 51,
+   "home_score": 36,
    "venue": "Gainbridge Fieldhouse",
    "venue_city": "Indianapolis, IN",
    "broadcast": "NBA League Pass",
@@ -35147,10 +35180,10 @@
      "status": "Questionable",
      "source": "official",
      "reason": "Injury/Illness - Left Hamstring Injury Management",
-     "detail": null,
-     "comment": null,
-     "date": null,
-     "return_date": null,
+     "detail": "Left Hamstring",
+     "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+     "date": "2026-12-31T15:09Z",
+     "return_date": "2026-12-31",
      "value": 0.66,
      "value_recent": 0.66,
      "missed": 0
@@ -48470,13 +48503,13 @@
      "value": 0.69
     },
     {
-     "player_id": "5105626",
-     "player_name": "Tyler Bilodeau",
+     "player_id": "4702670",
+     "player_name": "Grant Nelson",
      "value": 0.56
     },
     {
-     "player_id": "4702670",
-     "player_name": "Grant Nelson",
+     "player_id": "5105626",
+     "player_name": "Tyler Bilodeau",
      "value": 0.56
     },
     {
@@ -52825,7 +52858,7 @@
      "player_name": "Ben Simmons",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+     "reason": "Injury/Illness - Right Achilles Tendon",
      "detail": "Right Achilles Surgery",
      "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
      "date": "2026-10-21T04:22Z",
@@ -57287,9 +57320,28 @@
      "player_id": "5113969",
      "player_name": "Cameron Carr",
      "value": 0.24
+    },
+    {
+     "player_id": "4702972",
+     "player_name": "Chris Manon",
+     "value": 0.11
     }
    ],
    "away_injuries": [
+    {
+     "player_id": "4702972",
+     "player_name": "Chris Manon",
+     "status": "Day-To-Day",
+     "source": "espn",
+     "reason": null,
+     "detail": "Left Knee",
+     "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+     "date": "2026-12-31T17:08Z",
+     "return_date": "2027-01-03",
+     "value": 0.11,
+     "value_recent": 0.0,
+     "missed": 27
+    },
     {
      "player_id": "5113969",
      "player_name": "Cameron Carr",
@@ -79369,7 +79421,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_45AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_12_45PM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -79502,5 +79554,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2026-12-31T12:09:24+00:00"
+ "published_at_utc": "2026-12-31T20:53:30+00:00"
 }
