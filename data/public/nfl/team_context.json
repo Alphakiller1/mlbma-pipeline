@@ -1,8 +1,8 @@
 {
   "schema": "chase-public-nfl-context/1",
   "sport": "nfl",
-  "generated_at_utc": "2026-12-31T18:05:53Z",
-  "data_through_utc": "2026-12-29T21:10:48+00:00",
+  "generated_at_utc": "2026-12-31T21:30:07Z",
+  "data_through_utc": "2026-12-31T18:55:49+00:00",
   "season": 2026,
   "week": 17,
   "note": "Ten observed rates per club with ranks recomputed from each rate against the 32-team pool. No power rating, projected win total or playoff probability is present.",
@@ -545,7 +545,7 @@
         "rates": {
           "off_epa": {
             "label": "Offensive EPA Per Play",
-            "value": 0.0152,
+            "value": 0.0153,
             "better": "high",
             "rank": 13,
             "of": 32
@@ -1192,7 +1192,7 @@
           },
           "def_epa": {
             "label": "EPA Allowed Per Play",
-            "value": -0.0607,
+            "value": -0.0608,
             "better": "low",
             "rank": 6,
             "of": 32
@@ -2953,7 +2953,7 @@
         },
         "def_epa": {
           "label": "EPA Allowed Per Play",
-          "value": 0.0638,
+          "value": 0.0637,
           "better": "low",
           "rank": 28,
           "of": 32
@@ -4483,7 +4483,7 @@
         },
         "def_epa": {
           "label": "EPA Allowed Per Play",
-          "value": 0.0414,
+          "value": 0.0415,
           "better": "low",
           "rank": 26,
           "of": 32
@@ -4636,7 +4636,7 @@
         },
         "def_epa": {
           "label": "EPA Allowed Per Play",
-          "value": 0.0953,
+          "value": 0.0952,
           "better": "low",
           "rank": 31,
           "of": 32
