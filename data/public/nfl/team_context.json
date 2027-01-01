@@ -1,8 +1,8 @@
 {
   "schema": "chase-public-nfl-context/1",
   "sport": "nfl",
-  "generated_at_utc": "2027-01-01T02:41:56Z",
-  "data_through_utc": "2026-12-31T21:52:03+00:00",
+  "generated_at_utc": "2027-01-01T06:44:13Z",
+  "data_through_utc": "2027-01-01T03:50:37+00:00",
   "season": 2026,
   "week": 17,
   "note": "Ten observed rates per club with ranks recomputed from each rate against the 32-team pool. No power rating, projected win total or playoff probability is present.",
@@ -4914,8 +4914,8 @@
       "through": "2026-12-27"
     },
     "BAL": {
-      "games": 15,
-      "through": "2026-12-27"
+      "games": 16,
+      "through": "2027-01-01"
     },
     "BUF": {
       "games": 15,
@@ -4930,8 +4930,8 @@
       "through": "2026-12-25"
     },
     "CIN": {
-      "games": 15,
-      "through": "2026-12-26"
+      "games": 16,
+      "through": "2027-01-01"
     },
     "CLE": {
       "games": 15,
@@ -5026,6 +5026,10 @@
       "through": "2026-12-27"
     },
     "TEN": {
+      "games": 15,
+      "through": "2026-12-27"
+    },
+    "WSH": {
       "games": 15,
       "through": "2026-12-27"
     }
