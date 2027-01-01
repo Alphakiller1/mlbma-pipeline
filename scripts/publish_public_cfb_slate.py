@@ -1416,6 +1416,8 @@ def carry_forward_depth(games: list[dict], season: int) -> int:
                     continue
                 block = last.get((abbr, key)) or (stored.get(abbr) or {}).get(key)
                 if block:
+                    if key == "_scheme_stats":
+                        block = cfb_depth.own_yard_line_starts(block)
                     game[side + key] = block
                     carried += 1
     return carried
