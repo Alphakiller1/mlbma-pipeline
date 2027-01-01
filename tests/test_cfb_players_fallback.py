@@ -58,7 +58,9 @@ class BoardFallbackTests(unittest.TestCase):
 const assert = require('node:assert/strict');
 global.window = global;
 require('./dashboard/sports/cfb.js');
-const season = new Date().getUTCFullYear();
+// A season runs into January and February: the year cfb.js reads, not the calendar's.
+const now = new Date();
+const season = now.getUTCFullYear() - (now.getUTCMonth() < 2 ? 1 : 0);
 const staleKick = season + '-11-21T20:30:00Z';
 const nextKick = season + '-11-28T20:30:00Z';
 const old = { season, week: 12, games: [
