@@ -336,6 +336,7 @@ RUN_GAME = (
     ("stuff_rate", "stuffRate", "Runs stuffed at or behind the line", "low", "high", "pct"),
     ("havoc_front_seven", "havoc.frontSeven", "Front-seven havoc rate", "low", "high", "pct"),
 )
+DRIVE_START_LABEL = "Average drive start, own yard line"
 SCHEME = (
     ("pass_rate", "passingPlays.rate", "Pass play share", "neutral", "neutral", "pct"),
     ("passing_down_rate", "passingDowns.rate", "Share of plays on passing downs", "low", "high", "pct"),
@@ -348,7 +349,7 @@ SCHEME = (
     ("havoc_total", "havoc.total", "Havoc rate", "low", "high", "pct"),
     ("havoc_db", "havoc.db", "DB havoc rate", "low", "high", "pct"),
     ("points_per_opportunity", "pointsPerOpportunity", "Points per scoring opportunity", "high", "low", "num2"),
-    ("field_position", "fieldPosition.averageStart", "Average starting field position", "neutral", "neutral", "num"),
+    ("field_position", "fieldPosition.averageStart", DRIVE_START_LABEL, "neutral", "neutral", "num"),
 )
 
 
@@ -356,6 +357,34 @@ def advanced_rows(season: int) -> list[dict]:
     """One CFBD call shared by the team tables and the QB defense splits."""
     rows = cfbd("/stats/season/advanced", year=season, excludeGarbageTime="true")
     return rows if isinstance(rows, list) else []
+
+
+def _advanced_value(block: dict, path: str):
+    """CFBD gives the average drive start as yards to the end zone (71.2); the
+    desk prints the own yard line (28.8), so more is a better start."""
+    value = _dig(block, path)
+    if value is not None and path == "fieldPosition.averageStart":
+        return round(100 - value, 4)
+    return value
+
+
+def own_yard_line_starts(block):
+    """A carried scheme block published before 2027-01-01 holds yards to the
+    end zone under the old label. Return it on the own yard line, its place
+    counted from the other end; any other block comes back unchanged."""
+    rates = block.get("rates") if isinstance(block, dict) else None
+    if not isinstance(rates, dict):
+        return block
+    fixed = {}
+    for key, label in (("off_field_position", DRIVE_START_LABEL),
+                       ("def_field_position", "Opponent " + DRIVE_START_LABEL.lower())):
+        entry = rates.get(key)
+        if not entry or entry.get("label") == label:
+            continue
+        fixed[key] = {**entry, "label": label, "value": round(100 - entry["value"], 4)}
+        if entry.get("rank") and entry.get("of"):
+            fixed[key]["rank"] = entry["of"] + 1 - entry["rank"]
+    return {**block, "rates": {**rates, **fixed}} if fixed else block
 
 
 def team_advanced(rows: list[dict]) -> dict[str, dict]:
@@ -366,13 +395,13 @@ def team_advanced(rows: list[dict]) -> dict[str, dict]:
     for group_name, spec in (("run_game", RUN_GAME), ("scheme", SCHEME)):
         pools = {}
         for suffix, path, _l, ob, db, _f in spec:
-            pools["off_" + suffix] = [v for v in (_dig(r.get("offense") or {}, path) for r in rows) if v is not None]
-            pools["def_" + suffix] = [v for v in (_dig(r.get("defense") or {}, path) for r in rows) if v is not None]
+            pools["off_" + suffix] = [v for v in (_advanced_value(r.get("offense") or {}, path) for r in rows) if v is not None]
+            pools["def_" + suffix] = [v for v in (_advanced_value(r.get("defense") or {}, path) for r in rows) if v is not None]
         for r in rows:
             rates = {}
             for suffix, path, label, ob, db, fmt in spec:
                 for side, better, prefix in (("offense", ob, "off_"), ("defense", db, "def_")):
-                    value = _dig(r.get(side) or {}, path)
+                    value = _advanced_value(r.get(side) or {}, path)
                     # A defense allows what it wants less of; what it wants more
                     # of (stuffs, havoc, passing downs forced) it generates.
                     if side == "offense":
