@@ -3,7 +3,7 @@
  "sport": "nba",
  "season": 2027,
  "slate_date": "2027-01-01",
- "generated_at_utc": "2027-01-01T10:17:21+00:00",
+ "generated_at_utc": "2027-01-01T16:43:55+00:00",
  "data_through_utc": "2027-01-01T02:00Z",
  "profile_sources": {
   "stats_nba_season": "2026-27",
@@ -4420,7 +4420,7 @@
      "detail": "Left Lower Leg",
      "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
      "date": "2026-12-22T16:11Z",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-03",
      "value": 0.04,
      "value_recent": 0.0,
      "missed": 8
@@ -8648,6 +8648,11 @@
      "player_id": "5238230",
      "player_name": "Tre Johnson",
      "value": 0.68
+    },
+    {
+     "player_id": "2581184",
+     "player_name": "Anthony Gill",
+     "value": 0.11
     }
    ],
    "home_injuries": [
@@ -8655,8 +8660,8 @@
      "player_id": "4432171",
      "player_name": "Moses Moody",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Trade Pending",
      "detail": "Left Knee Surgery",
      "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
      "date": "2026-12-29T18:35Z",
@@ -8669,8 +8674,8 @@
      "player_id": "3102531",
      "player_name": "Kristaps Porzingis",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Trade Pending",
      "detail": "Illness",
      "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
      "date": "2026-12-31T23:06Z",
@@ -8725,8 +8730,8 @@
      "player_id": "6589",
      "player_name": "Draymond Green",
      "status": "Out",
-     "source": "espn",
-     "reason": null,
+     "source": "official",
+     "reason": "Trade Pending",
      "detail": "Not Injury Related",
      "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
      "date": "2026-12-31T23:28Z",
@@ -8748,6 +8753,20 @@
      "value": 0.92,
      "value_recent": 0.0,
      "missed": 30
+    },
+    {
+     "player_id": "2581184",
+     "player_name": "Anthony Gill",
+     "status": "Out",
+     "source": "official",
+     "reason": "Not With Team",
+     "detail": null,
+     "comment": null,
+     "date": null,
+     "return_date": null,
+     "value": 0.11,
+     "value_recent": 0.0,
+     "missed": 0
     },
     {
      "player_id": "5160992",
@@ -17436,7 +17455,7 @@
      "player_name": "Cade Cunningham",
      "status": "Out",
      "source": "official",
-     "reason": "Injury/Illness - Right Knee",
+     "reason": "Injury/Illness - Right Knee Tendinopathy",
      "detail": "Right Knee",
      "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
      "date": "2026-12-26T22:11Z",
@@ -17482,7 +17501,7 @@
      "detail": "Knee",
      "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
      "date": "2026-12-30T15:38Z",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-02",
      "value": null
     },
     {
@@ -21846,13 +21865,13 @@
      "value": 0.87
     },
     {
-     "player_id": "5108024",
-     "player_name": "Yanic Konan Niederhauser",
+     "player_id": "4432170",
+     "player_name": "Isaiah Jackson",
      "value": 0.65
     },
     {
-     "player_id": "4432170",
-     "player_name": "Isaiah Jackson",
+     "player_id": "5108024",
+     "player_name": "Yanic Konan Niederhauser",
      "value": 0.65
     },
     {
@@ -34999,13 +35018,13 @@
      "value": 1.72
     },
     {
-     "player_id": "4395725",
-     "player_name": "Tyler Herro",
+     "player_id": "4591725",
+     "player_name": "Ryan Rollins",
      "value": 1.38
     },
     {
-     "player_id": "4591725",
-     "player_name": "Ryan Rollins",
+     "player_id": "4395725",
+     "player_name": "Tyler Herro",
      "value": 1.38
     },
     {
@@ -52886,7 +52905,7 @@
    }
   }
  ],
- "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_05_15AM.pdf",
+ "official_injury_report": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_11_30AM.pdf",
  "designation_play_rates": {
   "by_status": {
    "Available": {
@@ -53019,5 +53038,5 @@
   ],
   "method": "Official NBA injury report about an hour before each date's first tip, joined to the team's box score: played = logged minutes."
  },
- "published_at_utc": "2027-01-01T12:38:39+00:00"
+ "published_at_utc": "2027-01-01T21:16:39+00:00"
 }
