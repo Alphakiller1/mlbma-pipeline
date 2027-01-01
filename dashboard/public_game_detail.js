@@ -6974,7 +6974,9 @@ function seasonToggle(game) {
     ['defense', 'Defense SP+'], ['special_teams', 'Special Teams SP+']];
 
   function cfbRates(game, side) {
-    var currentYear = new Date().getUTCFullYear();
+    // Bowls and the playoff are played in January of the next calendar year.
+    var now = new Date();
+    var currentYear = now.getUTCFullYear() - (now.getUTCMonth() < 2 ? 1 : 0);
     var season = Number(game.season);
     var form = game[side + '_form'] || {};
     if (season !== currentYear || Number(form.season) !== season) return {};
